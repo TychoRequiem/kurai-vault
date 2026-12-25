@@ -189,3 +189,5 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-sand-acc-waist]]: waist accessories of Sand 7, 11, 48, 51 (two ring belts, slant belt, scroll case, double rolls, peg pouches) modelled offline: ids, slots, hide rules, sizes, steps left for Studio
 - [[2026-12-25-helper-sand-acc-upper]]: shoulder, arm and head accessories of Sand 8, 9, 10, 49, 52, 53 (three shoulder plates, laced guard, two head cloths, linen cap) modelled offline: ids, slots, hide rules, hair under the cap, steps left for Studio
 - [[2026-12-25-waffles-stone]]: three stone moves out of scanned stone, in main and tested
+
+- [[2026-12-25-helper-sand-set5]]: set 5 (Sand 7, 8, 9 with accessories) in main: ids, assets, colours changed, undo, small faults, tips for importing 10, 11, 12

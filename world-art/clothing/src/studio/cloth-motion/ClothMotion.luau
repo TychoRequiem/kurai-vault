@@ -37,8 +37,8 @@ ClothMotion.Garments = {
 	-- Sand 7
 	DressFront = { Bones = "F_c%d_r%d", Side = -1 },
 	DressBack = { Bones = "B_c%d_r%d", Side = 1, Air = 0.95 },
-	-- Sand 8: one narrow end of the sash
-	DuneEnd = { Bones = "E_c%d_r%d", Side = -1, Columns = 2, Follow = 0.5, Drop = true, Push = { "Torso", "Left Leg" } },
+	-- Sand 8: wide loose end of the sash
+	DuneEnd = { Bones = "E_c%d_r%d", Side = -1, Follow = 0.5, Drop = true },
 	-- Sand 9: slit in the middle, front and back
 	SplitSkirtFront = { Bones = "F_c%d_r%d", Side = -1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1 },
 	SplitSkirtBack = { Bones = "B_c%d_r%d", Side = 1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Air = 0.95 },
@@ -56,6 +56,16 @@ ClothMotion.Garments = {
 	TravelFrontR = { Bones = "FR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
 	TravelFrontL = { Bones = "FL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
 	TravelBack = { Bones = "B_c%d_r%d", Side = 1, Follow = 1, Air = 0.95 },
+	-- Sand 50: dress and open vest on the same grid
+	TownDressFront = { Bones = "TF_c%d_r%d", Side = -1, Follow = 1, Tail = 0.465 },
+	TownDressBack = { Bones = "TB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95, Tail = 0.465 },
+	TownVestFront = { Bones = "OF_c%d_r%d", Side = -1, Follow = 1, Tail = 0.465, Like = "TownDressFront" },
+	TownVestBack = { Bones = "OB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95, Tail = 0.465, Like = "TownDressBack" },
+	-- Sand 52: same grid as Sand 7
+	HighRobeFront = { Bones = "F_c%d_r%d", Side = -1 },
+	HighRobeBack = { Bones = "B_c%d_r%d", Side = 1, Air = 0.95 },
+	-- Sand 53: leather apron
+	WorkBibSkirt = { Bones = "WS_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.4, Stiff = 20, Damp = 1, Air = 0.55, Swing = 0.4, Sway = 0.006, Flutter = 0.015 },
 	-- Leaf 43: long skirt, open in front
 	SkirtFrontR = { Bones = "SFR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
 	SkirtFrontL = { Bones = "SFL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },

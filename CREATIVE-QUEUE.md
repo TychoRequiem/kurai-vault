@@ -22,6 +22,11 @@ Note:
 
 ## To review
 
+### SAND-SET5 Sand 7, 8, 9 with accessories in the wardrobe
+Result: `progress/clothing/set-5.jpg` · Backup: `KuraiCombatOld.<Name>_sandset5_2026-12-25` · Note: [[2026-12-25-helper-sand-set5]]
+Chosen: cowl wine red #5f3944, wrap top #4d4442, leather #463c38, headbands black as drawn; names One-Sleeve Wrap, Dune Cowl, Quilted Vest, Long Slit Skirt, Bound Sandals.
+- [ ] approve  [ ] reject  Note:
+
 ### Leaf 47: Work Jacket, Belly Wrap, Work Trousers (2026-12-25)
 - Open navy jacket with a linen band, dark shirt with a linen belly wrap, plain khaki trousers in the Night Boots.
 - Picture: `progress/clothing/leaf-47.jpg`. Not published.
