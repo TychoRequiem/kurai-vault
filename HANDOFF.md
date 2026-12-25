@@ -9,17 +9,17 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 ## 0. LATEST STATE (25 December 2026): read this first
 
-**START HERE, 25 December, 19:14 (newest; beats every block below).**
-- **Place open in Studio: Mist** (118521070278340), only one Studio (memory is short, about 2 GB free). Main is saved (v1325) and closed on this PC. The friend SmexyWaffles works in main from his own PC: first `tools/working.ps1 list`.
-- **Running helpers (if this chat is closed they stop: start a fresh one from the note):**
-  1. **Mist, round 1** scan and clear fixes: note `helper-mist-check`. `StarterGui.ShowDevelopmentGui` must go back to on. Then: lighter models (3.19M triangles, limit 1.9M), quay gaps, three looking rounds, before and after pictures to the owner.
-  2. **Sand 7, moving skirt (mesh)**: note `helper-sand07`. Dress, paint and collar are good (`progress/clothing/sand-07-wip.jpg`); the stiff halves on the legs are rejected: "this is not it man it needs to be animated cloth then so it can move". Needed: whole front and back panel from the hip with bones F_c1_r1 to F_c3_r4 and B_ likewise.
-  3. **Moving cloth system**: note `helper-moving-cloth`, script in `world-art/clothing/src/studio/cloth-motion/`. One client update for all characters. After the dry test: test in main with Sand 7, film it, show the owner. Only after the yes: Leaf 43, 44 and other long clothes.
-  4. **Since 19:23, all offline in Blender, brief `world-art/clothing/OUTFIT-BRIEF.md`, Blender only through `tools/blender-slot.ps1`:** shared Sand pieces (note `helper-sand-shared`), Sand 8, 9, 10, 11, 12 (notes `helper-sand08` to `12`), moving skirts for Leaf 43 and 44 (note `helper-leaf43-44-moving`). Sand 7 is ready offline, moving panels included. **Then:** Sand 48 to 53 the same way; test moving cloth in main with Sand 7 and film it; put everything into main; accessories; show in sets of three. Owner: "the other ones get it as well. start making as many models at the same time as you can and finish the new clothing".
-- **Clothing: 12 of 60 approved**, all of Leaf (set 4: "yes its good"). Leaf 1 to 3 stay as they are. Next set 5 = Sand 7, 8, 9. Few checks (owner). Sand colour row is a proposal, show it with set 5.
-- **VFX belongs to SmexyWaffles** (`VFX.md`); he needs no permission from the owner for anything.
-- **Vault on GitHub**, private; sign rule in AGENTS.md. After every finished step: commit and push.
-- **After that:** HD drawings of Mist, Stone, Cloud (image credits back 26 December 01:00), the 90 s loading screen in Leaf, village updates by package. Agents of the owner never publish.
+**START HERE, 25 December, 19:50 (newest; beats every block below).**
+- **Waiting for the owner's "go"** (they stopped the last start): 1) improve Sand 8 (bigger hanging sash end, top and trousers further apart in colour, gaps under the cowl), 2) model Sand 49 to 53, 3) test the moving cloth in main with Sand 7 and film it.
+- **Clothing, offline ready, not in the game:** Sand 7, 8, 9, 10, 11, 12, 48, the shared Sand pieces, moving skirts for Leaf 43 and 44. Notes `helper-sand07` to `12`, `helper-sand48`, `helper-sand-shared`, `helper-leaf43-44-moving`; pictures `progress/clothing/sand-*-wip.jpg`. Brief for the next ones: `world-art/clothing/OUTFIT-BRIEF.md`; Blender only through `tools/blender-slot.ps1`. Before Studio: load `hq_sandshared.glb` and its maps together; for Sand 11 and 48 a shorter gathered leg (end at leg y -.16) is closer to the drawing; check the wine red in game light.
+- **Moving cloth script:** note `helper-moving-cloth`, still being made (dry test); wanted: cut between loose halves, following sideways, loose ends hanging down, Tail 0.54 for Leaf 44. Never tested in the game: first check whether the bones survive the import (FBX first). Owner: "it needs to be animated cloth then so it can move", "the other ones get it as well".
+- **Then:** everything into main's wardrobe, accessories, shown in sets of three. Decisions of the main chat: vest `fit.sand` for everyone, rank stays; belts hidden under the vest of 10; ids as proposed in the notes.
+- **Approved: 12 of 60, all of Leaf.** Leaf 1 to 3 stay as they are. Few checks on clothes. Sand colour row is a proposal, show it with the first set.
+- **Mist round 1 is half done:** Studio was closed at 19:34 in the middle, not by a helper. Note `helper-mist-check` has the three checks to do first (`ShowDevelopmentGui` back on, count `MistCheckOld`, LoadMenu scripts were open), then the remaining fixes, lighter models (3.19M triangles, limit 1.9M), quay gaps and three looking rounds.
+- **Studio:** main (saved v1325) was opened again on this PC at 19:38, nothing changed since. The friend SmexyWaffles works in main from his own PC: `tools/working.ps1 list` first.
+- **VFX belongs to SmexyWaffles** (`VFX.md`); the lightning family with sounds is in main. He needs no permission from the owner.
+- **Old plans** are in `archive/backlog-removed-2026-12-25.md`. Clearing old systems in the game: only as the final step of development.
+- **Later:** HD drawings of Mist 55 to 59, Stone, Cloud (image credits back 26 December 01:00), the 90 s loading screen in Leaf, village updates by package. Agents of the owner never publish.
 
 **Older, 25 December, 13:35. Everything is paused, no helper is running, main is clean and saved (v1277), only main's Studio is open.** Owner: "have everything pause and prepare a handoff to implement the new plugin for improvement".
 

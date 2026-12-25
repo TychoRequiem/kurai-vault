@@ -78,6 +78,9 @@ You:
 
 You:
 
+## Final step of development (owner, 25 December), not before
+- **Clear old systems out of the game** (old combat and the like). Owner: "thats the final step of developmen", "its for another time". First a list for the owner.
+
 ## For you to try while playing
 I check in the Studio editor and only start a test run for code that could really break something. These are for you:
 - The loading screen as a brand-new player, and when entering a village.
