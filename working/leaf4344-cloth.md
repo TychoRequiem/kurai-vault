@@ -2,4 +2,4 @@
 - where: main: ServerStorage.KuraiClothing.Catalog, StarterPlayerScripts.KuraiClothFar, ReplicatedStorage.KuraiWardrobeNet.ClothMotion (read, backup), ReplicatedStorage.KuraiWardrobeNet.Kit (SkirtFrontR/L, SkirtBack, SkirtVeil, WrapSkirtFront, WrapSkirtBack, DressVeil, LinenApron, old skirt/dress/flap halves), ServerStorage.KuraiCombatOld (backups); progress/clothing/leaf-43-44-moving.*
 - doing: Leaf 43 and 44: moving skirt, dress and apron into main
 - started: 2026-12-25 22:28 UTC
-- last sign of life: 2026-12-25 22:28 UTC
+- last sign of life: 2026-12-25 22:37 UTC
