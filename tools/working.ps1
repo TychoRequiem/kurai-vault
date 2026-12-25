@@ -10,10 +10,17 @@ $dir = Join-Path $root 'working'
 $utf = New-Object Text.UTF8Encoding($false)
 New-Item -ItemType Directory -Force $dir | Out-Null
 
+# One at a time on this PC: several helpers using git together leave half finished commits behind.
+$one = New-Object Threading.Mutex($false, 'KuraiVaultGit')
+try { [void]$one.WaitOne([TimeSpan]::FromMinutes(3)) } catch [Threading.AbandonedMutexException] { }
+try {
+
 # Fetch only looks. Merging stops by itself when it would touch a file somebody is still editing here.
 function Sync-Vault {
 	git -C $root fetch -q origin 2>$null
 	if ($LASTEXITCODE -ne 0) { 'OFFLINE: signs from other PCs may be missing'; return }
+	git -C $root add -A -- working 2>$null
+	if (git -C $root diff --cached --name-only -- working) { git -C $root commit -q -m 'working: signs' -- working 2>$null | Out-Null }
 	if ([int](git -C $root rev-list --count HEAD..origin/main) -gt 0) {
 		git -C $root merge -q --no-edit origin/main 2>$null | Out-Null
 		if ($LASTEXITCODE -ne 0) { git -C $root merge --abort 2>$null; 'NOT MERGED: newer notes are on GitHub, but they clash with files here. Signs below are still up to date.' }
@@ -69,3 +76,4 @@ if ($Do -eq 'touch') {
 [IO.File]::Delete($file)
 Send-Sign "working: $Name done"
 "SIGN DOWN: $Name"
+} finally { try { $one.ReleaseMutex() } catch { } }
