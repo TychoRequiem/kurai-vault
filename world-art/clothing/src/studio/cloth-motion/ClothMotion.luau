@@ -71,14 +71,14 @@ ClothMotion.Garments = {
 	-- Sand 49: wide trouser legs, joined to the leg
 	DuskLegR = { Bones = "WR_c%d_r%d", Hang = "Right Leg", Sides = { -1, 1 }, Rows = 3, Follow = 0, Edge = 0, Open = 53, Margin = 0.2, Tail = 0.2183 },
 	DuskLegL = { Bones = "WL_c%d_r%d", Hang = "Left Leg", Sides = { -1, 1 }, Rows = 3, Follow = 0, Edge = 0, Open = 53, Margin = 0.2, Tail = 0.2183 },
-	-- Leaf 43: long skirt, open in front
-	SkirtFrontR = { Bones = "SFR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
-	SkirtFrontL = { Bones = "SFL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
+	-- Leaf 43: long skirt, open in front. KuraiLeafCloth: Edge .05 for 43, 44 and the apron, or their top edge rode over sash and belt in a sprint
+	SkirtFrontR = { Bones = "SFR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1, Edge = 0.05 },
+	SkirtFrontL = { Bones = "SFL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1, Edge = 0.05 },
 	SkirtBack = { Bones = "SB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95 },
 	-- Leaf 44: wrap dress and apron, .03 apart on the same grid
-	WrapSkirtFront = { Bones = "WF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54 },
+	WrapSkirtFront = { Bones = "WF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54, Edge = 0.05 },
 	WrapSkirtBack = { Bones = "WB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Air = 0.95 },
-	LinenApron = { Bones = "AP_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54, Like = "WrapSkirtFront" },
+	LinenApron = { Bones = "AP_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54, Edge = 0.05, Like = "WrapSkirtFront" },
 }
 for _, data in ClothMotion.Garments do
 	for key, value in BASE do

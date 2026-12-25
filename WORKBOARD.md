@@ -970,3 +970,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 22:27.** Clothing set 8 (Sand 51, 52, 53) in main; ALL TWELVE SAND OUTFITS in the game, looked at, saved and sent (`progress/clothing/sand-village.jpg`). Sets 7 and 8 wait for the owner's yes. Loose clothing pieces repaired. Started: moving skirts of Leaf 43 and 44 into main.
 
 - **25 December, 22:32.** OWNER on clothing sets 7 and 8: "yes" -> **SETS 7 AND 8 APPROVED, SAND COMPLETE**, 24 of 60. Handoff rewritten for a new chat; next is Mist.
+
+- **25 December, 22:43.** Moving skirts of Leaf 43 and 44 in main, looked at, saved and sent (`progress/clothing/leaf-43-44-moving.mp4`). Open: in a sweep kick the cloth flies up over the chest. No helper is running; the owner goes on in a new chat, first the Mist outfits.
