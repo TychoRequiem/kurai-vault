@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/*10* (sand_10hd.py, gen10.py, build_s10.ps1, look_s10*.json, pic_s10.py), models/hq_v10*, sand10_parts.json, progress/clothing/sand-10-wip.jpg, vault-inbox/2026-12-25-helper-sand10.md
-- doing: Outfit Sand 10, offline in Blender
-- started: 2026-12-25 19:24 UTC
-- last sign of life: 2026-12-25 19:24 UTC
