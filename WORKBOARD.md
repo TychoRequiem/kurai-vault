@@ -928,3 +928,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 18:53.** OWNER on the friend: "he does not need my permission" -> approval step taken out of AGENTS, VFX and SHARED-VAULT; only publishing, money and deleting for good stay with the owner. OWNER after seeing set 4 again: "yes fine by me" -> **CLOTHING SET 4 APPROVED** (12 of 60 outfits), its three colours added to the standard. Main saved v1325 and closed; Mist (v155) open in the same Studio, check started.
 
 - **25 December, 18:54. CORRECTION of the line above:** OWNER: "no i mean the other person working on the project does not need my permission". "yes fine by me" was about the friend, NOT about clothing: **set 4 is not approved yet** (still 9 of 60). The friend needs no permission from the owner for anything.
+
+- **25 December, 18:55.** OWNER: "i dont want to restart on leaf 1 to 3 it looks good enough" -> no HD redo of Leaf 1 to 3. After set 4 the clothing goes on with Sand.
