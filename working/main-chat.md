@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: AGENTS.md, SHARED-VAULT.md, CLAUDE.md, friends/friends.md
+- doing: let friends work freely
+- started: 2026-12-25 18:25 UTC
+- last sign of life: 2026-12-25 18:25 UTC
