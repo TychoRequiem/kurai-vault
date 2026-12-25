@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/*52*, models/hq_v52*, sand52_*, progress/clothing/sand-52-wip.jpg, vault-inbox/2026-12-25-helper-sand52.md
+- doing: Sand 52 robe (offline)
+- started: 2026-12-25 20:25 UTC
+- last sign of life: 2026-12-25 20:25 UTC
