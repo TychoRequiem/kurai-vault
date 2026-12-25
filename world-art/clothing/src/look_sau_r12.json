@@ -1,0 +1,1 @@
+{"base": "look_s12.json", "script": "look_s12.py", "wear": ["WorkGlove"], "wtint": {"WorkGloveR": "#463c38", "WorkGloveL": "#463c38"}, "xsets": {"s47": "acc47"}, "views": [[0, 4, "stand"], [180, 6, "stand"], [-28, 8, "sprint"], [-20, 8, "raise"]], "size": [480, 560], "cols": 4, "center": [0, 0.1, 0], "span": 5.2}

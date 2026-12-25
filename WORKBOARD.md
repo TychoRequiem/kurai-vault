@@ -952,3 +952,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 20:42.** Offline ready and looked at: Sand 8 (improved), 51, 52 (stitching being toned down), 53, shorter gathered leg for 11 and 48. Ochre for townspeople is #857661. Busy: Sand 49, 50, cloth test in main.
 
 - **25 December, 20:57.** ALL 12 SAND OUTFITS modelled offline (7 to 12, 48 to 53), looked at by the main chat, sent. Waist accessories (six items) ready offline. Sand 49 needs `Hang` on a leg in ClothMotion. Leather #574b46 is orange in the game: use #463c38. Busy: cloth test and film in main, accessories for shoulders, arms and head.
+
+- **25 December, 20:59.** Sand accessories for shoulders, arms and head ready offline (seven items; headscarf of 44 and gloves of 47 reused in a dye). All of Sand is now modelled; only the cloth test is running.

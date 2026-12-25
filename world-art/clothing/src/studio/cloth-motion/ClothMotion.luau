@@ -29,10 +29,10 @@ ClothMotion.Config = {
 -- Drop: a narrow loose end; on a raised leg the part below the knee slides off the outside and hangs down.
 -- Like: name of another garment with the same grid; worn together, this one makes exactly the same turns (and costs next to nothing).
 -- Stiff: how fast it returns (rad/s), Damp: 1 = no swinging on. Air: lean at high speed (1 = 45 degrees), Swing: answer to speeding up and stopping, Sway: idle, studs.
--- Puff: a raised leg pushes from this much further out (trousers are thicker than the leg). Edge: how far the held top edge (bone "hold") may give way to a thigh under it.
+-- Puff: a raised leg pushes from this much further out (trousers are thicker than the leg). Edge: how far the hinge and the held top edge (bone "hold") may ride up on a raised thigh.
 -- Carry: part of the movement of the point above that a point takes over at once.
 -- Loose: how far the hinge may be pushed. Margin: most room between limb and cloth. Wide: how far two columns may be pulled apart.
-local BASE = { Hang = "Torso", Columns = 3, Rows = 4, Side = 1, Follow = 0.3, Stiff = 16.5, Damp = 0.85, Air = 0.75, Swing = 0.5, Sway = 0.012, Flutter = 0.05, Loose = 0.1, Margin = 0.18, Wide = 1.15, Carry = 0.6, Most = 1.2, Puff = 0.1, Edge = 0.14 }
+local BASE = { Hang = "Torso", Columns = 3, Rows = 4, Side = 1, Follow = 0.3, Stiff = 16.5, Damp = 0.85, Air = 0.75, Swing = 0.5, Sway = 0.012, Flutter = 0.05, Loose = 0.1, Margin = 0.18, Wide = 1.15, Carry = 0.6, Most = 1.2, Puff = 0.1, Edge = 0.3 }
 ClothMotion.Garments = {
 	-- Sand 7
 	DressFront = { Bones = "F_c%d_r%d", Side = -1 },
@@ -88,7 +88,7 @@ local FOOT = { [-1] = 0.3, [1] = 0.1 } -- shoes stand out from the leg: toes in 
 -- rest: { column = { row = place in torso space } }, half: { limb name = half size }, bottom: height of the hem
 function Solver.panel(data, rest, half, bottom)
 	local side, rows, cols = data.Side, data.Rows + 1, data.Columns
-	local panel = { Data = data, Side = side, N = rows, C = cols, P = {}, V = {}, Rest = {}, Long = {}, Dir = {}, Room = {}, Gain = {}, Wide = {}, Limbs = {}, With = {}, Beside = {}, Edge = {}, Even = 1 }
+	local panel = { Data = data, Side = side, N = rows, C = cols, P = {}, V = {}, Rest = {}, Long = {}, Dir = {}, Room = {}, Gain = {}, Wide = {}, Limbs = {}, With = {}, Beside = {}, Edge = {}, Out = {}, Even = 1 }
 	if cols > 1 and rest[2][1].X < rest[1][1].X then panel.Even = -1 end
 	for c = 1, cols do
 		panel.With[c], panel.Beside[c] = {}, {}
@@ -206,6 +206,31 @@ local function push(p, limbs, room, side, beside, puff)
 end
 Solver.push = push
 
+-- how high a thigh comes out of the garment above, in front of the hinge of column c (up to .25 above it in a sprint), and how far out
+local OUT = 0.35 -- outwards for every stud up
+local function rise(panel, limbs, rest)
+	local most, out, side, edge = 0, 0, panel.Side, panel.Data.Edge
+	for k, limb in limbs do
+		if limb.On ~= 0 and abs(rest.X - limb.At.X) < limb.X + 0.1 then
+			local skin = limb.At + limb.N * (side * (limb.Z + panel.Data.Puff + 0.03)) -- the side of the thigh that looks at the cloth, trousers included
+			local top = skin - limb.D * limb.Y
+			local over = side * (top.Z - rest.Z)
+			local up = top.Y - rest.Y + 0.03
+			if over > 0 and up > 0 then -- the end of the leg itself: some animations lift the leg into the body
+				up = min(up, edge) * min(over * 12, 1)
+				most, out = max(most, up), max(out, min(over + 0.03, 0.2) * min(up * 12, 1))
+			end
+			local ahead = side * limb.D.Z
+			if ahead > 0.3 then -- a raised thigh: where its upper side crosses the front of the garment
+				local along = max((rest.Z + side * 0.05 - skin.Z) / limb.D.Z, -limb.Y)
+				up = max(min(skin.Y + limb.D.Y * along - rest.Y + 0.02, edge), 0) * min((ahead - 0.3) * 4, 1)
+				most, out = max(most, up), max(out, up * OUT)
+			end
+		end
+	end
+	return most, out
+end
+
 -- one step of one panel. down: where things fall, air and lag: pulls, all in torso space (1 = as strong as gravity). floor: { Normal, Height } or nil
 function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 	local data, side, rows, cols = panel.Data, panel.Side, panel.N, panel.C
@@ -227,11 +252,13 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 	local soft = 1 / (1 + h * 2 * data.Damp * data.Stiff + h * h * k)
 	for c = 1, cols do
 		local first = (c - 1) * rows + 1
-		local above = push(Rest[first], limbs, panel.Room[first], side, panel.Beside[c], puff)
-		local moved = above - Rest[first]
+		local up, out = rise(panel, limbs, Rest[first])
+		panel.Edge[c], panel.Out[c] = up, out
+		local base = Rest[first] + Vector3.new(0, up, side * out) -- the hinge rides up on the thigh together with the edge
+		local above = push(base, limbs, panel.Room[first], side, panel.Beside[c], puff)
+		local moved = above - base
 		local far = moved.Magnitude
-		if far > data.Loose then above = Rest[first] + moved * (data.Loose / far) end
-		panel.Edge[c] = max(0, min(side * (above.Z - Rest[first].Z), data.Edge))
+		if far > data.Loose then above = base + moved * (data.Loose / far) end
 		moved = above - P[first]
 		P[first] = above
 		-- a leg that swings outwards takes its cloth along sideways
@@ -289,16 +316,16 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 	end
 end
 
--- how the held top edge gives way to a thigh that rises under it: out and up at the side of that leg, still at the other side
+-- how the held top edge gives way to a thigh that rises through the garment above it: up and a little out at the side of that leg, still at the other side
 function Solver.edge(panel)
-	local edgeA, edgeB = panel.Edge[1] or 0, panel.Edge[panel.C] or 0
-	if edgeA < 0.002 and edgeB < 0.002 then return CFrame.identity end
-	local a, b = panel.Rest[1], panel.Rest[(panel.C - 1) * panel.N + 1]
-	local wide = max(abs(a.X - b.X), 0.3)
-	local slope = 0.8 * (edgeA - edgeB) / wide * (a.X < b.X and -1 or 1) -- per stud to the right
-	local out, side = (edgeA + edgeB) / 2 + 0.1 * abs(edgeA - edgeB), panel.Side
+	local C = panel.C
+	local up1, up2, out1, out2 = panel.Edge[1] or 0, panel.Edge[C] or 0, panel.Out[1] or 0, panel.Out[C] or 0
+	if up1 < 0.002 and up2 < 0.002 then return CFrame.identity end
+	local a, b = panel.Rest[1], panel.Rest[(C - 1) * panel.N + 1]
+	local wide = max(abs(a.X - b.X), 0.3) * (a.X < b.X and -1 or 1) / 0.8
+	local up, out = (up1 + up2) / 2 + 0.1 * abs(up1 - up2), (out1 + out2) / 2 + 0.1 * abs(out1 - out2)
 	local middle = CFrame.new((a + b) / 2)
-	return middle * CFrame.new(0, out * 1.25, side * out) * CFrame.Angles(0, -math.atan(side * slope), math.atan(slope * 1.25)) * middle:Inverse()
+	return middle * CFrame.new(0, up, panel.Side * out) * CFrame.Angles(0, -panel.Side * (out1 - out2) / wide, (up1 - up2) / wide) * middle:Inverse()
 end
 
 -- a frame of one character: body = { Panels, Now, Was, Half, Limbs }, Now = limb places in torso space (list in the order of body.Names)
