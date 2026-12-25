@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main place 18519811112: ReplicatedStorage.Kurai.InkWind, InkParts (new wind pieces), ServerStorage.KuraiCombatOld (new backups), playtests in main after agreement with Tycho; vault: jutsufx/ink/InkWind.luau, jutsufx/ink/wind-new/, vfx-models/elemental-3d/wind-new/, vfx-textures/real-wind/, vault-inbox/2026-12-25-waffles-wind.md, progress/jutsu/wind-*
+- doing: redo Coiled Wind, Cutting Gust, Passing Sickle and Long Gale
+- started: 2026-12-25 21:27 UTC
+- last sign of life: 2026-12-25 21:27 UTC
