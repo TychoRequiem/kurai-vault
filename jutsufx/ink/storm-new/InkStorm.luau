@@ -68,7 +68,7 @@ return function(View)
 	end
 	-- a bolt between two places that may move: three shapes, its bare core, what glows after. ends() -> from, to
 	local FLASHES = { { 0, 0.05 }, { 0.06, 0.1 }, { 0.115, 0.19 }, { 0.19, 0.31 }, { 0.31, 0.5 } }
-	local function bolt(ends, wide, thin, bow)
+	local function bolt(ends, wide, thin, bow, taper)
 		local p = ends()
 		local host = FX.host(CFrame.new(p), Vector3.one * 0.2, 0.8)
 		local x, a, b = strip(host, "rfork", wide, wide * thin)
@@ -92,7 +92,8 @@ return function(View)
 				local w = math.min(long * 0.62, wide) * (jag and 1 or 0.8)
 				x.Width0, x.Width1 = w, w * thin
 			end
-			x.Transparency = NumberSequence.new(k == 5 and FX.ss(FLASHES[5][1], FLASHES[5][2], t) or k == 4 and 0.35 * FX.ss(FLASHES[4][1], FLASHES[4][2], t) or 0)
+			local c = k == 5 and FX.ss(FLASHES[5][1], FLASHES[5][2], t) or k == 4 and 0.35 * FX.ss(FLASHES[4][1], FLASHES[4][2], t) or 0
+			x.Transparency = taper and key({ 0, 1 }, { 0.07, c }, { 0.93, c }, { 1, 1 }) or NumberSequence.new(c)
 			a.WorldCFrame, b.WorldCFrame = CFrame.fromMatrix(from, (run + side * swing).Unit, Vector3.yAxis:Cross(run)), CFrame.fromMatrix(to, (run - side * swing).Unit, Vector3.yAxis:Cross(run))
 			x.CurveSize0, x.CurveSize1 = long * 0.3, long * 0.3
 		end, function() host:Destroy() end)
@@ -104,11 +105,6 @@ return function(View)
 	local function hand(char)
 		local arm = char and (char:FindFirstChild("Right Arm") or char:FindFirstChild("RightHand"))
 		return arm and arm.CFrame * V3(0, -arm.Size.Y / 2 - 0.3, 0) or middle(char)
-	end
-	local function dust(at, n)
-		if not View.Stones then return end
-		local _, ground, rock = Kit.flatOn(at)
-		View.Stones.dust(FX.host(CFrame.new(ground + V3(0, 0.2, 0)), V3(1.6, 0.2, 1.6), 1.4), rock, { life = { 0.35, 0.7 }, speed = { 6, 13 }, size = { 0.7, 1.5 }, spread = Vector2.new(75, 75), clear = 0.4 }):Emit(n)
 	end
 
 	---------------------------------------------------------------- THUNDER STEP: he turns to lightning, passes through them, and it strikes a beat later
@@ -133,15 +129,13 @@ return function(View)
 		for _, p in d.char and d.char:GetDescendants() or {} do if p:IsA("BasePart") or p:IsA("Decal") then table.insert(body, p) end end
 		FX.run(d.time + 0.05, 0, function() for _, p in body do p.LocalTransparencyModifier = 1 end end, function() for _, p in body do p.LocalTransparencyModifier = 0 end end)
 		local head, foot = V3(0, 1.1, 0), V3(0, -1.9, 0)
-		bolt(function() return d.from, d.to end, 6.5, 0.9, 0.05)
-		bolt(function() return d.from + head, d.to + head * 0.4 end, 3.4, 0.6, 0.16)
-		bolt(function() return d.from + foot, d.to + foot * 0.8 end, 3.4, 0.6, 0.16)
+		bolt(function() return d.from, d.to end, 6.5, 0.9, 0.05, true)
+		bolt(function() return d.from + head * 0.35, d.to + head * 0.3 end, 3.8, 0.7, 0.3, true)
+		bolt(function() return d.from + foot * 0.5, d.to + foot * 0.6 end, 3.8, 0.7, 0.3, true)
 		creep(d.from, 7, 0.32)
-		dust(d.from, 5)
 		sparks(d.from, 5, 20)
 		task.delay(d.time, function()
 			creep(d.to, 6, 0.3)
-			dust(d.to, 6)
 			sparks(d.to, 7, 24)
 			glow(FX.host(CFrame.new(d.to), Vector3.one * 0.2, 0.4), key({ 0, 2.6 }, { 0.4, 1.6 }, { 1, 0 }), 0.16, 3):Emit(1)
 		end)
@@ -180,7 +174,6 @@ return function(View)
 		bolt(function() return hand(d.by) or from, heart() end, 5.5, 0.85, 0.22)
 		bolt(function() return hand(d.by) or from, heart() + V3(0, 0.8, 0) end, 3, 0.5, 0.5)
 		creep(to, 8, 0.36)
-		dust(to, 6)
 		sparks(to, 12, 32)
 		local host = FX.host(CFrame.new(to), Vector3.one * 0.2, 0.9)
 		glow(host, key({ 0, 3.6 }, { 0.35, 2.4 }, { 1, 0 }), 0.2, 3.2):Emit(1)
@@ -213,7 +206,7 @@ return function(View)
 		local up = ground + lean * HIGH
 		-- the warning: small arcs over just the spot that it hits, more and more, and a thin glimmer above
 		local spot = FX.host(CFrame.new(ground + V3(0, 0.7, 0)), V3(s * 1.3, 0.2, s * 1.3), W + 1)
-		local tell = knots(spot, 1.9, 10)
+		local tell = knots(spot, 2.7, 12)
 		tell.LockedToPart, tell.Shape, tell.ShapeStyle = false, Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume
 		local l = lamp(spot, s * 2.6)
 		local host = FX.host(CFrame.new(up), Vector3.one * 0.2, W + 1)
@@ -221,7 +214,7 @@ return function(View)
 		pin.TextureMode, pin.TextureLength, pin.Segments, pin.LightEmission, pin.Brightness, pin.Enabled = Enum.TextureMode.Wrap, LONG * 2, 1, 0.2, 1.9, false
 		FX.crackle(ground, W - 0.05, 0.05, 1.1)
 		local off, half, next = false, 0, 0
-		FX.run(W + 0.17, 0, function(_, t)
+		FX.run(W + 0.24, 0, function(_, t)
 			if off then return end
 			local g = t - W
 			if t >= next then
@@ -231,7 +224,7 @@ return function(View)
 			end
 			if g < 0 then
 				local q = t / W
-				tell.Rate, l.Brightness = 8 + 34 * q * q, 2 * q * q * r(0.4, 1)
+				tell.Rate, l.Brightness = 12 + 36 * q * q, 2 * q * q * r(0.4, 1)
 				if g < -DROP then
 					-- it draws together up there
 					local a = FX.ss(0.55, 1, q)
@@ -240,21 +233,20 @@ return function(View)
 					tip.WorldPosition, tail.WorldPosition = up, up + lean * LONG * (0.3 + 0.7 * a)
 				else
 					local at = up:Lerp(ground, 1 + g / DROP)
-					pin.Transparency, pin.Width0, pin.Width1 = NumberSequence.new(0), 2, 2
+					pin.Transparency, pin.Width0, pin.Width1 = NumberSequence.new(0), 2.8, 2.8
 					tip.WorldPosition, tail.WorldPosition = at, at + lean * LONG * 1.5
 				end
 				return
 			end
 			-- it stands in the ground for a moment and burns away from the top
-			local x = g / 0.17
+			local x = g / 0.24
 			tip.WorldPosition, tail.WorldPosition = ground - lean * 0.6, ground + lean * LONG * (1 - FX.ss(0.25, 1, x))
-			pin.Transparency, pin.Width0, pin.Width1 = NumberSequence.new(FX.ss(0.4, 1, x)), 2.2, 2.2
+			pin.Transparency, pin.Width0, pin.Width1 = NumberSequence.new(FX.ss(0.4, 1, x)), 3, 3
 		end, function() pin:Destroy() end)
 		task.delay(W, function()
 			if off then return end
 			tell.Enabled = false
 			creep(ground, s * 2.1, 0.3) -- no wider than what it hits
-			dust(ground, 4)
 			sparks(ground + V3(0, 0.4, 0), 8, 28)
 			local at = FX.host(CFrame.new(ground + V3(0, 1.1, 0)), Vector3.one * 0.2, 0.7)
 			glow(at, key({ 0, 2.6 }, { 0.35, 1.6 }, { 1, 0 }), 0.16, 2.6):Emit(1)

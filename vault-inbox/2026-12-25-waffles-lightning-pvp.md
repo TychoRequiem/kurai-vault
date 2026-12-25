@@ -1,6 +1,10 @@
-# PvP moves Thunder Step and Needle Rain in the new lightning look (25 December 2026, for SmexyWaffles). BUILT, NOT RUN YET, NOT IN THE GAME
-Waits for a playtest slot agreed with Tycho.
+# PvP moves Thunder Step and Needle Rain in the new lightning look (25 December 2026, for SmexyWaffles). TESTED ON DUMMIES, NOT IN THE GAME, not yet approved
+Film `progress/pvp-moves/07-15-lightning-new.mp4`, stills `.jpg` (SmexyWaffles' PC).
 - **Look:** `jutsufx/ink/storm-new/InkStorm.luau` (client, same shape as the other Ink modules; own copies of the few InkLightning tools it needs; only pictures and sounds that Thunderbolt and its family already use, nothing uploaded).
 - **Rules:** `jutsufx/ink/storm-new/Moves.luau` (`Moves.Flash`, `Moves.Rain` for InkJutsu), numbers from `vfx-models/pvp-moves/MOVES.md` 7 and 15. Thunder Step: 30 studs, strikes 0.34 s after passing, 10 damage, breaks beyond 22 studs. Needle Rain: 5 needles, 0.22 s apart, each spot crackles 0.45 s ahead, radius 3.5, 7 damage each.
 - **Test:** only inside a playtest, with a patched copy of the jutsu script; no live script is changed. The old yard (`vfx-models/pvp-moves/studio/Harness.luau`) changes the shared place, so not used.
 - **To make them real moves** somebody has to add: the two functions in InkJutsu, two rows and a way to cast them, `InkStorm` in InkView's list. Not decided; the other PvP moves are not in the game either.
+- **Tested in a playtest of main (two runs):** Thunder Step 10 every time and 0 when the dummy was put 28 studs away before the second beat; Needle Rain 35 on somebody who stands still, 21 to 35 on one who runs on in a straight line (20 studs/s), 28 on one who stops halfway. No errors, nothing left behind, settings back.
+- **To think about:** Needle Rain hits somebody who stands still with all five (35), more than any basic jutsu. It is easy to leave, but a stunned enemy cannot.
+- **Not checked:** block at the second beat (the older test did), walls, slopes, night, real players with lag, somebody who gets hit during Thunder Step. Sound: only measured, loud, 665 clipped samples in the film.
+- **Changed after the first run:** ends of the flash taper off, dust taken out (its picture showed as a square before it was loaded), needles and warning larger.
