@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main: ReplicatedStorage.Kurai.Ink*, InkParts and JutsuBook, ServerScriptService.Kurai.Abilities.Jutsu (and InkJutsu), ServerStorage.KuraiCombatOld (backups); vault jutsufx/ink/, progress/jutsu/, VFX.md
+- doing: Storm Dragon and Seal of Five Storms
+- started: 2026-12-25 22:53 UTC
+- last sign of life: 2026-12-25 22:53 UTC
