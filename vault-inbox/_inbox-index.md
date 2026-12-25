@@ -178,3 +178,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-sand08]]: Sand 8 garments (one-sleeve wrap top, cowl, hip cloth with one moving end, wide short trousers) modelled offline: bone table, ids, steps left for Studio
 - [[2026-12-25-helper-leaf43-44-moving]]: skirt of Leaf 43, dress and apron of Leaf 44 as moving panels, offline: bone tables, item lists, hide rules, one line needed in the cloth script
 - [[2026-12-25-helper-sand48]]: Sand 48 garments (open coat with hood and three moving panels, V-neck tunic) modelled offline: triangles, bone table, room for the belt, ids, steps left for Studio
+- [[2026-12-25-waffles-water]]: water moves in the style of Water Lash, in progress

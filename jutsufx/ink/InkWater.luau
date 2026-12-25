@@ -56,6 +56,30 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		e.Orientation, e.Speed, e.Rotation, e.LockedToPart = Enum.ParticleOrientation.VelocityParallel, NumberRange.new(0.02), LAID, true
 	end
 
+	---------------------------------------------------------------- KuraiSolidWater 2026-12-25 (SmexyWaffles: "use water lash as inspiration for the style"): solid bodies of
+	-- water with torn edges and Water Lash's own paint, instead of pictures that turn to the camera. Shapes: vfx-models/elemental-3d/water-new/ball.py; one unit = the radius
+	-- of the ball, flight along the look of the frame. The upload turned them half round: TURN puts that right.
+	local TURN = CFrame.Angles(0, math.pi, 0)
+	-- several shapes of one thing, one of them on screen at a time
+	local function solid(kind, count)
+		local parts, now, body = {}, nil, {}
+		for k = 0, count - 1 do
+			local p = FX.stone(kind .. k)
+			p.CFrame = CFrame.new(0, -5000, 0)
+			parts[k] = { Part = p, Base = p.Size, Mid = p:GetAttribute("Mid") }
+		end
+		function body.show(k, cf, size, clear)
+			local it = parts[k]
+			if now and now ~= it then now.Part.CFrame = CFrame.new(0, -5000, 0) end
+			now = it
+			it.Part.Size, it.Part.Transparency = it.Base * size, clear or 0
+			it.Part.CFrame = cf * CFrame.new(it.Mid * size) * TURN
+		end
+		function body.destroy() for _, it in parts do it.Part:Destroy() end end
+		return body
+	end
+	local FRAME, SPIN = 0.07, 8 -- seconds per shape, turns of the body round its flight in radians a second
+
 	---------------------------------------------------------------- the breath in: two threads of water run to the mouth and a small ball grows there
 	local growing = {} -- the small balls before a mouth; one goes the moment its flight begins
 	View.Charge.Water_Drop = function(d)
@@ -65,83 +89,65 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		local mouth = function() return head.Parent and (head.CFrame * CFrame.new(0, -0.15, -1.5)).Position or ground + V3(0, 4.5, 0) end
 		for k = 0, 1 do
 			local a0, far, low = k / 2 * TAU + r(-0.3, 0.3), r(3.2, 4.4), r(0.8, 2)
-			FX.ribbon({ time = d.time * 0.95 + 0.1, delay = 0.03 * k, width = r(0.24, 0.36), color = STREAM, path = function(x)
+			FX.ribbon({ time = d.time * 0.95 + 0.1, delay = 0.03 * k, width = r(0.34, 0.48), color = STREAM, path = function(x)
 				local m, w = mouth(), (1 - x) ^ 1.3
 				local a = a0 + 3 * x
 				return V3(m.X + math.cos(a) * far * w, ground.Y + low + (m.Y - ground.Y - low) * x ^ 1.6 + 0.35 * math.sin(x * 7) * w, m.Z + math.sin(a) * far * w)
 			end })
 		end
-		local host = FX.host(CFrame.new(mouth()), Vector3.one * 0.2, d.time + 0.6)
-		local e = shape(host, "waterFront", 1, d.time + 0.08, 24, 0.6)
-		e.LockedToPart, e.Size = true, key({ 0, 0.1 }, { 0.25, 0.6 }, { 0.85, 1.45 }, { 1, 1.9 })
-		e:Emit(1)
+		local host = FX.host(CFrame.new(mouth()), Vector3.one * 0.2, d.time + 0.35)
+		local body = solid("wball", 4)
 		growing[host] = true
-		host.Destroying:Once(function() growing[host] = nil end)
+		local run
+		host.Destroying:Once(function()
+			growing[host] = nil
+			FX.stop(run)
+			body.destroy()
+		end)
 		FX.sound(head.Position, "waterIn", 0.45, 1.15)
-		FX.run(d.time, 0, function() host.CFrame = CFrame.new(mouth()) end)
+		run = FX.run(d.time + 0.3, 0, function(_, t)
+			local at, q = mouth(), math.min(1, t / math.max(0.1, d.time))
+			local look = root.Parent and root.CFrame.LookVector or -Vector3.zAxis
+			host.CFrame = CFrame.new(at)
+			local wide = 0.1 + 0.8 * out(q, 1.6)
+			-- still round: its tail is pushed in, it only streams once it flies
+			body.show(math.floor(t / FRAME) % 4, CFrame.lookAt(at, at + look) * CFrame.Angles(0, 0, -t * 13), V3(wide, wide, wide * 0.62))
+		end)
 	end
 
 	---------------------------------------------------------------- the ball
 	View.Fly.Water_Drop = function(d)
 		for h in growing do if (h.Position - d.from).Magnitude < 8 then h:Destroy() end end
 		local life = d.range / d.speed + 1
-		local host = FX.host(CFrame.new(d.from), Vector3.one * 0.2, life + 3)
-		-- one body, drawn from the side, from three quarters, coming and going; only the one that fits the camera shows, turned to it.
-		-- wide: whole picture for a ball one stud across, low: how far the ball's middle lies below the picture's middle
-		local across, swell = d.size, math.min(0.14 / life, 0.4)
-		local views = {}
-		for k, o in { { "waterSide", 3.3, 0.307 }, { "waterQuarter", 2.76, 0.239 }, { "waterFront", 1.7, 0.065 }, { "waterBack", 1.7, 0.065 } } do
-			local at = Instance.new("Attachment")
-			at.Parent = host
-			local wide = across * o[2]
-			local e = shape(at, o[1], wide, life, 24, 4)
-			along(e)
-			e.Size = key({ 0, wide * 0.15 }, { swell, wide * 0.5 }, { 1, wide * 0.5 })
-			views[k] = { at = at, e = e, low = wide * o[3], clear = -1 }
-		end
-		local back, up, floor, asked = -d.dir, 0, nil, 0
-		local function face(pos)
+		local R = d.size / 2
+		local host = FX.host(CFrame.new(d.from), Vector3.one * R * 0.8, life + 3)
+		local body = solid("wball", 4)
+		local up, floor, asked = 0, nil, 0
+		local function lift(pos)
 			-- the drawn ball rides over the floor instead of sinking into it when it is aimed at someone's feet
 			if os.clock() - asked > 0.12 then
 				asked = os.clock()
 				local _, ground = Kit.flatOn(pos)
 				floor = ground.Y
 			end
-			up = math.clamp(floor + across * 0.56 - pos.Y, 0, across * 0.6)
-			local see = pos - workspace.CurrentCamera.CFrame.Position
-			see = see.Magnitude > 0.1 and see.Unit or d.dir
-			local on = d.dir:Dot(see)
-			local flat = -d.dir + see * on
-			if flat.Magnitude > 0.12 then back = flat.Unit end
-			local right = back:Cross(see)
-			local q, f = ss(0.5, 0.62, math.abs(on)), ss(0.93, 0.975, math.abs(on))
-			for k, v in views do
-				v.at.CFrame = CFrame.fromMatrix(back * v.low + V3(0, up, 0), right.Magnitude > 0.01 and right.Unit or Vector3.xAxis, back)
-				local clear = 1
-				if k == 1 then clear = q < 1 and 0 or 1 elseif k == 2 then clear = f < 1 and 1 - q or 1 elseif (k == 4) == (on > 0) then clear = 1 - f end
-				if math.abs(clear - v.clear) > 0.02 or clear % 1 == 0 and clear ~= v.clear then
-					v.clear, v.e.Transparency = clear, NumberSequence.new(clear)
-				end
-			end
+			up = math.clamp(floor + R * 1.12 - pos.Y, 0, R * 1.2)
 		end
-		face(d.from)
-		for _, v in views do v.e:Emit(1) end
-		local trail = drops(host, { life = { 0.3, 0.55 }, speed = { 1, 5 }, size = 0.13, spread = WIDE, pull = V3(0, -22, 0), shape = BALL })
-		trail.Rate, trail.Enabled = 9, true
-		local l = light(host, 11, 0.5)
+		local trail = drops(host, { life = { 0.3, 0.6 }, speed = { 1, 6 }, size = 0.17, spread = WIDE, pull = V3(0, -30, 0), shape = BALL })
+		trail.Rate, trail.Enabled = 18, true
+		local l = light(host, 11, 0.35)
 		FX.sound(d.from, "waterGo", 0.7, 1.15)
 
 		-- KuraiOneBall 2026-12-24: the server's hit is ahead of the drawn ball by the ping and up to one slow frame. The ball first flies on
 		-- to the point of the hit and bursts there, so there is never a second ball in front of it.
-		local at0, far, goal, stopped = d.from, 0, nil, false
+		local at0, far, goal, stopped, over = d.from, 0, nil, false, false
 		local moving
 		local function finish(at)
+			if over then return end
+			over = true
 			FX.stop(moving)
 			trail.Enabled = false
-			host.CFrame = CFrame.new(at)
-			face(at)
-			-- the splash begins as this very ball at this very place; the ball itself leaves a blink later
-			for _, v in views do Debris:AddItem(v.e, 0.02) end
+			lift(at)
+			body.destroy()
 			l:Destroy()
 			Debris:AddItem(host, 0.8)
 			View.splash(at + V3(0, up, 0), d.size, d.dir)
@@ -150,9 +156,12 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 			far = math.min(d.speed * t, goal or d.range)
 			at0 = d.from + d.dir * far
 			if goal and far >= goal then return finish(at0) end
-			host.CFrame = CFrame.new(at0)
-			face(at0)
-		end)
+			lift(at0)
+			local at = at0 + V3(0, up, 0)
+			host.CFrame = CFrame.new(at)
+			local wide = R * (0.42 + 0.58 * out(t / 0.13, 2))
+			body.show(math.floor(t / FRAME) % 4, CFrame.lookAt(at, at + d.dir) * CFrame.Angles(0, 0, -t * SPIN), V3(wide, wide, wide * (0.6 + 0.4 * ss(0, 0.16, t))))
+		end, body.destroy)
 		return { stop = function(e)
 			if stopped then return end
 			stopped = true
@@ -166,39 +175,31 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 			end
 		end }
 	end
-	---------------------------------------------------------------- the splash: the ball itself bursts. Its first picture is the ball's last one; the skin tears into
-	-- four uneven sheets that curl outward and fall apart into a few heavy drops. Nothing is left on the floor.
+	---------------------------------------------------------------- the splash: the ball flattens on whoever it meets, opens into one torn sheet that folds back, and falls apart.
+	-- It reaches as far as it hits. Nothing is left on the floor. calm: not from a ball but from a head of foam (River Jet), so without the first shape
+	local OPEN = { 0, 0.045, 0.12, 0.22, 0.46 } -- when each of the four shapes begins, and the end
 	function View.splash(pos, size, dir, calm)
 		local _, ground = Kit.flatOn(pos)
-		local wide = size * 3.3 -- same scale as the ball seen from the side
 		local low = pos.Y - ground.Y
 		local mid = pos
 		if low > -3 and low < size * 0.56 then mid = V3(pos.X, ground.Y + size * 0.56, pos.Z) end
+		dir = dir and dir.Magnitude > 0.1 and dir.Unit or -Vector3.zAxis
+		if math.abs(dir.Y) > 0.95 then dir = (dir + V3(0.35, 0, 0)).Unit end
 		local host = FX.host(CFrame.new(mid), Vector3.one * 0.3, 2)
-		local see = mid - workspace.CurrentCamera.CFrame.Position
-		see = see.Magnitude > 0.1 and see.Unit or -Vector3.zAxis
-		dir = dir and dir.Magnitude > 0.1 and dir.Unit or see
-		-- seen along the flight the sheets open like a star, from anywhere else they fold out sideways
-		local a
-		if math.abs(dir:Dot(see)) > 0.86 then
-			a = shape(host, "waterOpenOut", wide, 0.6, nil, 4)
-			a.LockedToPart = true
-		else
-			local at = Instance.new("Attachment")
-			-- square to the camera, like the ball itself: along the flight as it looks from here
-			local back = (-dir + see * dir:Dot(see)).Unit
-			at.CFrame = CFrame.fromMatrix(-back * wide * 0.0236, back:Cross(see).Unit, back)
-			at.Parent = host
-			a = shape(at, "waterOpen", wide, 0.6, nil, 4)
-			along(a)
-		end
-		-- calm: not from a ball but from a head of foam, so the first pictures (the whole ball) stay hidden
-		a.Transparency = calm and key({ 0, 1 }, { 0.19, 1 }, { 0.22, 0 }, { 0.94, 0 }, { 1, 1 }) or key({ 0, 0 }, { 0.94, 0 }, { 1, 1 })
-		a:Emit(1)
-		-- a few heavy drops come loose from the sheets and fall
-		local heavy = drops(host, { life = { 0.32, 0.5 }, speed = { 5, 12 }, size = 0.24, spread = WIDE, drag = 0.6, pull = V3(0, -62, 0), shape = BALL })
-		task.delay(0.16, function() if heavy.Parent then heavy:Emit(7) end end)
-		if not calm then FX.flash(mid, GLOW, 13, 0.7, 0.3) end
+		local body, wide, late = solid("wburst", 4), size * 0.36, calm and OPEN[2] or 0
+		local frame = CFrame.lookAt(mid, mid + dir)
+		FX.run(OPEN[5] - late, 0, function(_, t)
+			t += late
+			local k = 3
+			while t < OPEN[k + 1] do k -= 1 end
+			local q = math.clamp((t - OPEN[k + 1]) / (OPEN[k + 2] - OPEN[k + 1]), 0, 1)
+			-- each shape grows towards the next one, so the change does not jump; the last one falls and thins out
+			local grow = k < 3 and 0.9 + 0.16 * q or 0.97 + 0.1 * out(q, 2)
+			body.show(k, frame - V3(0, k == 3 and 3.2 * q * q or 0, 0), Vector3.one * wide * grow, k == 3 and ss(0.4, 1, q) or 0)
+		end, body.destroy)
+		local heavy = drops(host, { life = { 0.35, 0.65 }, speed = { 9, 20 }, size = 0.26, spread = WIDE, drag = 0.6, pull = V3(0, -66, 0), shape = BALL })
+		heavy:Emit(calm and 7 or 12)
+		if not calm then FX.flash(mid, GLOW, 13, 0.6, 0.3) end
 		FX.shake(pos, calm and 0.15 or 0.3, 0.22)
 		FX.sound(pos, "waterHit", 0.7, 1.15)
 	end
@@ -287,9 +288,9 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		for _, p in kept do p:Destroy() end
 		kept = {}
 		local seen = {}
-		for _, set in { { "rise", 5 }, { "roll", 7 }, { "fall", 6 } } do
+		for _, set in { { "trise", 5 }, { "troll", 7 }, { "tfall", 6 }, { "wball", 0 } } do
 			for k = 0, set[2] do
-				local from = FX.Parts["t" .. set[1] .. k]
+				local from = FX.Parts[set[1] .. k]
 				if not seen[from.TextureID] then
 					seen[from.TextureID] = true
 					local p = from:Clone()
@@ -311,15 +312,15 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		while cam.CameraType ~= Enum.CameraType.Custom do task.wait(1) end
 		task.wait(1)
 		local body = {}
-		for _, set in { { "rise", 5 }, { "roll", 7 }, { "fall", 6 } } do
+		for _, set in { { "trise", 5 }, { "troll", 7 }, { "tfall", 6 }, { "wball", 3 }, { "wburst", 3 } } do
 			for k = 0, set[2] do
-				local p = FX.stone("t" .. set[1] .. k)
+				local p = FX.stone(set[1] .. k)
 				p.Size, p.Transparency = p.Size * 6, 0.97
 				table.insert(body, p)
 			end
 		end
 		FX.run(2.4, 0, function()
-			for n, p in body do p.CFrame = cam.CFrame * CFrame.new((n % 7 - 3) * 9, (n // 7 - 1) * 9, -70) end
+			for n, p in body do p.CFrame = cam.CFrame * CFrame.new((n % 7 - 3) * 9, (n // 7 - 1.5) * 9, -70) end
 		end, function() for _, p in body do p:Destroy() end end)
 	end
 	local me = game:GetService("Players").LocalPlayer
