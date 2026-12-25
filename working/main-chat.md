@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: AGENTS.md, VFX.md, SHARED-VAULT.md, HANDOFF.md, TASK-QUEUE.md, CLOTHING-STANDARD.md
+- doing: correct two notes
+- started: 2026-12-25 18:54 UTC
+- last sign of life: 2026-12-25 18:54 UTC
