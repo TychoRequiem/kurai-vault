@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: TASK-QUEUE.md, MODEL-BACKLOG.md, GAME-PLAN.md, archive/backlog-removed-2026-12-25.md
-- doing: take old plans off the lists
-- started: 2026-12-25 19:25 UTC
-- last sign of life: 2026-12-25 19:25 UTC
