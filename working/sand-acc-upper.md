@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/sand_acc_upper*, models/hq_sand_acc_upper*, checks/sau*, progress/clothing/sand-acc-upper-wip.jpg, vault-inbox/2026-12-25-helper-sand-acc-upper.md
-- doing: Sand outfits: shoulder, arm and head accessories (offline)
-- started: 2026-12-25 20:44 UTC
-- last sign of life: 2026-12-25 20:44 UTC
