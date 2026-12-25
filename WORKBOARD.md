@@ -920,3 +920,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 18:12.** VAULT SHARED: private repository github.com/TychoRequiem/kurai-vault, first upload done (2,291 notes and scripts; no models, pictures or films). For the owner's friend; guide `SHARED-VAULT.md`, their notes go in `friends/`. What goes along is decided in `.gitignore`; `.ignore` keeps everything findable in local searches.
 
 - **25 December, 18:14.** OWNER: "lets just make a vault rule for any agent to identify itself where its working so if any agent finds that they dont do things in it first until confirming they dont interfere with eachother" -> AGENTS.md, 'Say where you work', with `tools/working.ps1` and folder `working/`; tested from two copies.
+
+- **25 December, 18:25.** OWNER about the friend: "make it easier for him to work on it freely without predetermined steps" -> AGENTS.md, 'Working for a friend of the owner'; SHARED-VAULT shortened to three steps; CLAUDE.md points to AGENTS.md. Friend on GitHub: SmexyWaffles.

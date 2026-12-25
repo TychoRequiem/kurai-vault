@@ -1,3 +1,3 @@
 # Friends
 
-Make a folder with your own name here and put your notes in it. How it works: [[SHARED-VAULT]].
+Short lines for the owner about what friends changed, one file per person. How it works: [[SHARED-VAULT]].

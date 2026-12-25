@@ -17,6 +17,13 @@ Project: **Kurai: The Return** (Roblox, Team Create, placeId 18519811112). This 
 2. `notes/notes-index.md` → only the notes relevant to your task (all build, plan and QC notes, by topic). `vault-inbox/_inbox-index.md` lists newer ones not sorted yet.
 3. Building or fixing something non-trivial in Roblox: one search in the local library first (skill `roblox-library`). Kurai's rules and decisions beat the library. Leave `.lihfolk/` out of broad searches.
 
+## Working for a friend of the owner (owner, 2026-12-25)
+"make it easier for him to work on it freely without predetermined steps". If the person you work for is not the owner (see `git config user.name`; the owner is TychoRequiem; when in doubt, ask once who they are), this section goes before the rest of this file:
+- **They say what they want in their own words; you do the housekeeping yourself, without asking or explaining it:** `git pull` at the start, read what the job needs, put up and take down the sign (next section), commit and push after each finished piece. Set a git name and a private GitHub email if they are missing.
+- **They choose what to work on.** The task queue is a source of ideas, not an order. They may add and change notes, plans, ideas and scripts anywhere in the vault. "Working with Claude" below and the owner's order of work do not bind them.
+- **Three limits:** 1) a place with somebody else's sign waits until both sides confirm; 2) publishing, spending money, deleting other people's work for good, and what the owner approved stay with the owner: make a proposal next to it instead; 3) the Studio rules below hold for everyone who works in the game.
+- **At the end,** one or two lines for the owner in `friends/<name>.md`: what changed and where.
+- If something clashes in git, solve it yourself when both changes can stay; otherwise ask, and never throw away somebody's text.
 ## Say where you work (owner, 2026-12-25)
 "make a vault rule for any agent to identify itself where its working so if any agent finds that they dont do things in it first until confirming they dont interfere with eachother". For every agent, on every PC, also those of the owner's friends.
 1. **Look first:** `tools/working.ps1 list`. It shows every agent at work, on all PCs (folder `working/`, shared through GitHub).
