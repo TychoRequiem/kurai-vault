@@ -17,6 +17,7 @@ Git asks for your name and email the first time. The email is visible to everyon
 ## Agreements
 - Make your own notes in your own folder: `friends/<your name>/`. Then nobody gets in each other's way.
 - `HANDOFF.md`, `TASK-QUEUE.md`, `WORK-PLAN.md` and `AGENTS.md` belong to the owner. Ideas for those: put them in your own folder.
+- **Working with an AI agent?** Let it read `AGENTS.md` first. It has to say where it works before it changes anything (`tools/working.ps1`, folder `working/`), and stay away from places where another agent is busy until you both confirmed it is fine.
 - Scripts here are copies. Changing one does nothing in the game; tell the owner what you changed.
 - No passwords, keys or private details in the vault. Everyone who is invited can read everything, old versions too.
 - Don't share the link or the contents with others: the game is in closed testing.

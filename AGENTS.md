@@ -17,6 +17,17 @@ Project: **Kurai: The Return** (Roblox, Team Create, placeId 18519811112). This 
 2. `notes/notes-index.md` → only the notes relevant to your task (all build, plan and QC notes, by topic). `vault-inbox/_inbox-index.md` lists newer ones not sorted yet.
 3. Building or fixing something non-trivial in Roblox: one search in the local library first (skill `roblox-library`). Kurai's rules and decisions beat the library. Leave `.lihfolk/` out of broad searches.
 
+## Say where you work (owner, 2026-12-25)
+"make a vault rule for any agent to identify itself where its working so if any agent finds that they dont do things in it first until confirming they dont interfere with eachother". For every agent, on every PC, also those of the owner's friends.
+1. **Look first:** `tools/working.ps1 list`. It shows every agent at work, on all PCs (folder `working/`, shared through GitHub).
+2. **Put up your sign before you change anything:** `tools/working.ps1 take <name> -Person <who you work for> -Where "<files, folders, exact Studio paths>" -Doing "<job in one line>"`. Be exact about where; not "the vault" or "Studio". Only reading needs no sign.
+3. **Somebody is already there, or it could overlap:** change nothing there. First confirm that you don't get in each other's way: message that agent if you can reach it, otherwise ask the person you work for to settle it with the other person. No answer is not a yes. Meanwhile do something else.
+4. **Two signs at the same moment:** the one that started first goes on, the other takes its sign down.
+5. **While busy:** `touch <name>` at least every hour, and before you go to a new place, take a new sign for it. **When done, or when you stop:** `free <name>`.
+6. **Silent for more than 2 hours:** may be stopped, may be busy. Ask; never take down another agent's sign yourself.
+7. Main agents put up a sign for each helper that changes something, or tell the helper to do it, and put this rule in the brief.
+The Studio lock (`tools/studio-lock.ps1`) stays as well: that one is for the camera, the clock and test runs.
+
 ## Working with Claude
 - Claude coordinates. Do only the task you were given; don't start unrelated work.
 - **Never edit a Studio script another agent may be editing.** Studio has no merge: last write wins silently. If unsure, report instead of editing.
