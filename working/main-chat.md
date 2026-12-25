@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: VFX.md, AGENTS.md, TASK-QUEUE.md, HANDOFF.md, .gitignore
-- doing: hand the VFX over
-- started: 2026-12-25 18:37 UTC
-- last sign of life: 2026-12-25 18:37 UTC
