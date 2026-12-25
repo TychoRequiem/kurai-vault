@@ -960,3 +960,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 21:29.** Clothing set 5 (Sand 7, 8, 9 with accessories, moving cloth) in main, looked at, saved and sent (`progress/clothing/set-5.jpg`); waits for the owner's yes. Wine red is #5f3944 in game light. Started: set 6 = Sand 10, 11, 12.
 
 - **25 December, 21:43.** OWNER on clothing set 5: "yes approve" -> **SET 5 APPROVED** (Sand 7, 8, 9 with accessories and moving cloth), 15 of 60. Sand colour row is in CLOTHING-STANDARD. Moving cloth is the standard for long clothing.
+
+- **25 December, 21:44.** Cloth script improved on disk (sweep hole .27 to .03, jump .17 to .06 s, sprint hangs lower; Sand 49 hangs from the legs), dry test only; helper sand-set6 loads it in main and looks. Only the model can solve the high kick at the belly.

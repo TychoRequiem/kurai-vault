@@ -1,6 +1,42 @@
 # Moving cloth: skirts, dresses, coats, 2026-12-25
-**ENTRIES READY 21:16** (cloth-script): Sand 8 (new line), 50, 52 and 53 are in `cloth-motion/ClothMotion.luau` on disk; all other entries unchanged and passed again. Sums unchanged so far. What ran in main until now: `ClothMotion_main_2026-12-25.luau`.
+**ENTRIES READY 21:16** (cloth-script): Sand 8 (new line), 50, 52, 53; Sand 49 came with the second version below.
 Pictures: `progress/clothing/moving-cloth-dry-test.jpg` (Sand 7 from the side, nine movements), `moving-cloth-garments.jpg` (all nine garments with their real meshes).
+
+## SECOND VERSION (cloth-script, evening): on disk, dry test passed, NOT yet in main
+Picture, before and after: `progress/clothing/moving-cloth-better.jpg`. Version that main runs: `ClothMotion_main_2026-12-25.luau` (undo = load that one).
+**Load:** `cloth-motion/pack.ps1`, then `rbxasset://n2r/cloth/cloth.rbxmx` > ClothMotion into `KuraiWardrobeNet.ClothMotion`, backup first. Nothing else changes (starter, edit and film tool the same).
+
+**New:** the dry test also plays our own clips (`animations-r6/export`: Walk2, Sprint3, Sweep, LaunchKick, Jump2, Fall2); it shows the three faults seen in the game. Slide is still made up. Angles against the torso, holes = thigh (with .07 trousers) in front of the cloth.
+| Sand 7 | Before | After |
+|---|---|---|
+| Sweep: largest hole in the back, square studs | .27 | .03 |
+| Jump out of a sprint: front panel above 70 degrees | .17 s | .06 s |
+| Sprint: lowest the front hangs between steps, three columns | 78 / 86 / 79 | 53 / 65 / 57 |
+| Walk, slide, stop | 0 in the leg; at rest after .60 s | 0 in the leg; at rest after .58 s |
+
+- `Fall` 2.8: cloth that hangs too high drops faster, the more the higher; not when somebody lies low. `rise`: looks at the corners of the top end of the leg and where it meets the garment, not at the middle of the leg; the edge goes up to .4 and out to .45.
+- **Leg garments:** `Hang = "Right Leg"`, `Sides = { -1, 1 }` (column 1 front, 2 back), `Open` = most degrees off the leg, `Edge = 0`. In the space of that leg, pushed by that leg only, with the wind of its own swinging.
+- **Cost:** 5% more sums for one figure with Sand 7 (counted); Sand 49 alone 28% of a dress. **Not measured in Studio.**
+
+**Deepest point in a bare leg, below the hinge zone. 0 = nothing above .02. Before > after.**
+| Garment | Stand, walk, slide, stop | Sprint, jump (our clips) | Sweep (our clip) | Kick (our clip) |
+|---|---|---|---|---|
+| Sand 7, 52 | 0 | 0 | 0 | .27 > .07 |
+| Sand 8 | 0 | 0 | 0 | 0 (made-up high kick .03) |
+| Sand 9 | 0 | .03 | .19 > .24 | .21 > .14 |
+| Sand 10 | 0 | .04 > .05 | .26 > .36 | .19 |
+| Sand 11 | 0 | 0 | .20 > .19 | .25 > .18 |
+| Sand 12 | 0 | 0 | .21 > .18 | .32 > .07 |
+| Sand 48 | 0 | 0 | .20 > .15 | .33 > .07 |
+| Leaf 43 | 0 | 0 | .21 > .11 | .49 > .07 |
+| Leaf 44 | 0 | 0 | .32 > .28 | .39 |
+| Sand 50 | 0 | .07 | .49 > .48 | .38 > .46 |
+| Sand 53 | 0 | 0 | .34 > .31 | .42 > .36 |
+| Sand 49 | .03 | .03 | .03 | .03 (inner corner, modelled .02 from the leg) |
+
+Leg straight out to the side: still .16 to .48 in garments that run round the side. Sand 49: at most 18 degrees towards the leg, 57 off it.
+
+**Only the model can solve:** 1) high kick: the thigh comes through the still dress at the belly, .5 to .47 square studs: the still part needs bones there or must end higher; 2) sprint: the middle column lies on both thighs in turn, so the front cannot hang down fully without a slit or more columns; 3) sweep: the panel now slides .4 up over the still dress and stands off at the other side for a moment; 4) sides of garments that run round the hip: a column of bones at the side.
 
 ## RESULT: works in the game (Sand 7, in main's Edit, tag KuraiClothMotion; place not saved by me, not published)
 **Film:** `progress/clothing/moving-cloth-sand07.mp4` (23.6 s; last third at a quarter of the speed). Twelve moments: `moving-cloth-sand07.jpg`. The film is made in the editor with our real animation clips, own clock, the module's own steps; the test runs with the real Animator are separate (below).
@@ -30,7 +66,7 @@ Pictures: `progress/clothing/moving-cloth-dry-test.jpg` (Sand 7 from the side, n
 4. Entry in `ClothMotion.Garments` if it is not there; the bone above row 1 (hold) is found by itself.
 5. `dry-test/run.ps1 -Only garments`, then `cloth-motion/pack.ps1` and read `rbxasset://n2r/cloth/cloth.rbxmx` into KuraiWardrobeNet.ClothMotion.
 6. Look with `KuraiClothTool_Cloth` at sprint .1, .25, .6, .75, walk, slide and sweep, from the front and from behind and above. Film: `ClothMotionFilm.luau`, `tools/film.ps1`, `tofilm.py`.
-**Sand 8 needs its new line:** with its present model the dry test shows .15 to .25 in the leg.
+Sand 8: new line is in.
 
 ### Ids and undo
 - Models: front 131211330344296, back 78260085890723, still parts 70703076133409. Maps v07: 136397445480106, 79502228570315, 90457836902508, 75226784959002.
@@ -45,7 +81,7 @@ Pictures: `progress/clothing/moving-cloth-dry-test.jpg` (Sand 7 from the side, n
 | `KuraiClothMotion.client.luau` | `StarterPlayerScripts.KuraiClothMotion` (LocalScript) | starts it |
 | `ClothMotionEdit.luau` | `KuraiCombatOld.KuraiClothTool_Cloth` (ModuleScript) | poses with moving cloth in the editor |
 | `ClothMotionTest.client.luau` | `StarterPlayerScripts`, during the test only | all movements, then the cost with 1, 10, 30 figures |
-| `dry-test/run.ps1` | stays here | the test outside Studio; `-Only moves`, `crowd` or `garments` |
+| `dry-test/run.ps1` | stays here | the test outside Studio; `-Only moves`, `crowd`, `garments` or `real`; `-Source` = another version |
 
 ## Method
 - **The engine does:** bending the mesh (skinned MeshPart with Bones), the weld to the torso, animation of the legs. **We do:** where each bone hangs. I found no built-in cloth, spring bone or secondary motion in the documentation or announcements (two searches, not proof that it does not exist).
