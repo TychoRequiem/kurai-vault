@@ -99,10 +99,26 @@ return function(Moves, K)
 		local token = cast.castId
 		char:SetAttribute("KuraiJutsuArmour", cast.N.id)
 		char:SetAttribute("KuraiJutsuArmourId", token)
+		-- v.guard: it hurts nobody but makes him hard: DamageService multiplies what he takes by every DefenseBoost in his Effects
+		local hard, felt
+		if v.guard and char:FindFirstChild("Effects") then
+			hard = Instance.new("NumberValue")
+			hard.Name, hard.Value, hard.Parent = "DefenseBoost", v.guard, char.Effects
+			game:GetService("Debris"):AddItem(hard, v.duration + 0.5)
+			local hum, told = char:FindFirstChildOfClass("Humanoid"), 0
+			local was = hum.Health
+			felt = hum.HealthChanged:Connect(function(h)
+				if h < was - 0.5 and os.clock() - told > 0.15 then
+					told = os.clock()
+					S.poke({ at = root.Position })
+				end
+				was = h
+			end)
+		end
 		task.spawn(function()
 			local t0, last = os.clock(), {}
 			while os.clock() - t0 < v.duration and Core.alive(char) and char:GetAttribute("KuraiJutsuArmourId") == token do
-				for _, c in foes(char, root.Position, v.reach) do
+				for _, c in v.guard and {} or foes(char, root.Position, v.reach) do
 					if os.clock() - (last[c] or -100) >= v.every then
 						last[c] = os.clock()
 						S.poke({ at = c.HumanoidRootPart.Position })
@@ -112,6 +128,8 @@ return function(Moves, K)
 				task.wait(0.15)
 			end
 			S.stop()
+			if felt then felt:Disconnect() end
+			if hard then hard:Destroy() end
 			if char:GetAttribute("KuraiJutsuArmourId") == token then
 				char:SetAttribute("KuraiJutsuArmour", nil)
 				char:SetAttribute("KuraiJutsuArmourId", nil)
@@ -324,5 +342,25 @@ return function(Moves, K)
 			S.stop({ at = pos })
 			shell:Destroy()
 		end
+	end
+
+	-- something heavy that rolls over the ground until it meets somebody, a wall or its end. A house stops it, like the waves
+	function Moves.Roll(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm, root = begin(cast, j, "ReleasePush")
+		if not arm then return end
+		arm.go(0.25, 0.4)
+		local dir = (cast.ctx.aim - root.Position) * FLAT
+		dir = dir.Magnitude > 1 and dir.Unit or (root.CFrame.LookVector * FLAT).Unit
+		local from = Core.groundAt(root.Position + dir * (v.size / 2 + 2.2))
+		local solid = workspace:Raycast(root.Position + Vector3.new(0, 1.5, 0), dir * (v.range + v.size), Core.rayParams())
+		local range = solid and math.max(2, solid.Distance - v.size - 2) or v.range
+		local n = id()
+		show(from, "fly", { id = n, jutsu = j.Id, from = from, dir = dir, speed = v.speed, range = range, size = v.size })
+		Core.spawnProjectile(cast, {
+			origin = from, dir = dir, speed = v.speed, range = range, radius = v.size / 2, damage = v.damage * cast.dmgScale, splash = v.splash,
+			knockback = v.knockback, ground = true, height = v.size, explodeAtEnd = true, visual = blank(0.2),
+			ink = function(P, pos, target) show(pos, "end", { id = n, jutsu = j.Id, at = met(P, pos, target), dir = P.dir, hit = target ~= nil }) end,
+		})
 	end
 end

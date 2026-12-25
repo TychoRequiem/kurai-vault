@@ -1,4 +1,4 @@
-# The older jutsu redone (25 December 2026, for SmexyWaffles: "redo all the old moves"). BUSY: 22 of 38 in main and tested, all lightning, fire and wind, look waits for SmexyWaffles
+# The older jutsu redone (25 December 2026, for SmexyWaffles: "redo all the old moves"). BUSY: 30 of 38 in main and tested, all lightning, fire, wind and earth, look waits for SmexyWaffles
 Film `progress/jutsu/lightning-old-forms.mp4`, stills `.jpg` (SmexyWaffles' PC).
 - **In main:** Sleeping Thunder, Thunder Skin, Thunder Twins. New modules `ReplicatedStorage.Kurai.InkBolts` (look) and `...Jutsu.InkJutsu.InkForms` (server moves Trap, Mantle, Dragon, Twins, Seals); changed `InkView` (messages set and poke), `InkLightning` (only lends its tools, View.Bolt), `JutsuBook` (three rows), `InkJutsu` (loads InkForms).
 - **Undo, all four together:** texts of `ServerStorage.KuraiCombatOld.InkView_/InkLightning_/JutsuBook_/InkJutsu_oldforms_2026-12-25`; the two new modules may stay or go.
@@ -18,5 +18,10 @@ Film `progress/jutsu/lightning-old-forms.mp4`, stills `.jpg` (SmexyWaffles' PC).
 - **Tested:** Swirl 12.6 (also when it has to bend), Sweep 20, Blades 8 a stroke (at most 3), Dragon 40, Twins 6 x 12, Seals 3 x 16, misses 0. Veil and Eye each stopped an enemy Fireball (100 -> 68, 140 -> 108: fire counts double against wind); gone after their time. No client errors. Numbers all as in the old forms.
 - **Hundred Blades** strikes at random spots like the old one: somebody in the middle was missed in 2 of 4 casts. The first film showed strokes that hung in the air; fixed.
 - **Not checked for wind:** as for fire; also grass (all on brown soil), and Field Sweep on slopes (it follows one straight line from start to end).
-- **Left:** earth 8, water 8. All server moves are there now.
+- **EARTH, all eight in main:** Rolling Boulder, Hungry Ground, Walking Tremor, Stone Shell, Granite Hide, Mountain Dragon, Clay Twins, Seal of Five Stones. New module `ReplicatedStorage.Kurai.InkCrags`; `InkRock` lets others hang up and take stones (S.hold, S.take, S.drop); `InkForms` has the move Roll, and Mantle knows `guard`; rows in `JutsuBook`. Nothing uploaded. Films `progress/jutsu/earth-old-forms.mp4` and `-shell.mp4`.
+- **Undo earth:** texts of `KuraiCombatOld.InkView_/InkRock_/JutsuBook_/InkForms_oldearth_2026-12-25`, all together.
+- **Tested:** Boulder 19.6, Pit 22, Tremor 20, Dragon 40, Twins 6 x 12, Seals 3 x 16, a Boulder that missed 0. Shell stopped an enemy Coiled Wind (210 -> 192). Hide: Thrown Stone 15 bare, 10.5 with it; its DefenseBoost is gone afterwards. No client errors, nothing left behind.
+- **Different from the old numbers:** Granite Hide did nothing before; now he takes 30% less for 10 s (`DefenseBoost` 0.7 in his Effects, which DamageService already reads), it hurts nobody. Boulder is 6.4 studs wide, rolls over the ground at 46 for 90 studs (was a flying ball of 3.84 at 54 for 120).
+- **Not checked for earth:** as for fire; also other ground than brown soil, the view from inside the Shell (the slabs turn see-through for whoever is inside), and rolling down slopes.
+- **Left:** water 8. All server moves are there.
 - **Clan jutsu are another system:** old tools (`JutsuTools`, about 35 folders), each with its own script, not in JutsuBook.

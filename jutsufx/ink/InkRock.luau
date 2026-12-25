@@ -134,6 +134,17 @@ return function(View)
 	---------------------------------------------------------------- THROWN STONE: a boulder tears out of the ground before the caster, dirt running off it
 	local BIG = 1.12 -- the scan is one wide at its widest; this makes it look as big as it hits
 	local held = {} -- stones that hang ready, until the throw takes them over
+	-- KuraiOldForms 2026-12-25: for InkCrags: hang one up, take one that hangs near a place, forget one
+	function S.hold(it) table.insert(held, it) end
+	function S.drop(it)
+		local n = table.find(held, it)
+		if n then table.remove(held, n) end
+	end
+	function S.take(at, reach)
+		for _, x in held do
+			if not x.gone and x.cf and (x.cf.Position - at).Magnitude < reach then x.gone = true return x end
+		end
+	end
 	View.Charge.Earth_Stone = function(d)
 		local root = d.char:FindFirstChild("HumanoidRootPart")
 		if not root then return end
@@ -175,7 +186,7 @@ return function(View)
 		local life = d.range / d.speed + 1
 		local it
 		for _, x in held do
-			if x.cf and (x.cf.Position - d.from).Magnitude < 7 then it, x.gone = x, true break end
+			if not x.gone and x.cf and (x.cf.Position - d.from).Magnitude < 7 then it, x.gone = x, true break end
 		end
 		if not it then
 			local _, _, rock = FX.ground(d.from)
