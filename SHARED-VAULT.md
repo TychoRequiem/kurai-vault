@@ -14,6 +14,18 @@ This vault holds the notes and scripts of **Kurai: The Return**. The game itself
 
 Git asks for your name and email the first time. The email is visible to everyone in the vault; GitHub gives you a private address under Settings > Emails.
 
+## Start working with Claude Code
+1. Do steps 1 to 3 above first, so the folder `kurai-vault` is on your PC.
+2. Open the Claude desktop app, go to the **Code** tab, start a new session and choose the folder `kurai-vault`.
+3. Send this as your first message, with your own name and job filled in:
+
+> Run git pull, then read AGENTS.md, SHARED-VAULT.md and the top of HANDOFF.md. I am NAME, a friend of the owner. Follow the rule "Say where you work": first run tools/working.ps1 list, then put up your sign before you change anything. My notes go in friends/NAME. Today I want to work on: JOB.
+
+4. When you stop, send: "Take your sign down, commit your work and push it."
+
+- **Notes, plans and scripts** work straight away.
+- **Working in the game itself** needs more: the owner gives you edit rights in Team Create, you open the place in Roblox Studio, and you connect Studio to Claude (Studio's assistant settings, MCP server). Agree with the owner on who does what: Studio keeps only the last change to a script, without a warning.
+- The owner's extra skills, the Roblox library, models and pictures are not in this copy. If a note points to one that is missing, ask the owner.
 ## Agreements
 - Make your own notes in your own folder: `friends/<your name>/`. Then nobody gets in each other's way.
 - `HANDOFF.md`, `TASK-QUEUE.md`, `WORK-PLAN.md` and `AGENTS.md` belong to the owner. Ideas for those: put them in your own folder.
