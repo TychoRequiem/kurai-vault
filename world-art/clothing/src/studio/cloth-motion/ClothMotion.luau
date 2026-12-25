@@ -49,6 +49,10 @@ ClothMotion.Garments = {
 	RobeFrontR = { Bones = "FR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
 	RobeFrontL = { Bones = "FL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
 	RobeBack = { Bones = "B_c%d_r%d", Side = 1, Follow = 1, Air = 0.95 },
+	-- Sand 48: open coat
+	TravelFrontR = { Bones = "FR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
+	TravelFrontL = { Bones = "FL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
+	TravelBack = { Bones = "B_c%d_r%d", Side = 1, Follow = 1, Air = 0.95 },
 	-- Leaf 43: long skirt, open in front
 	SkirtFrontR = { Bones = "SFR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
 	SkirtFrontL = { Bones = "SFL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
@@ -243,7 +247,7 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 			local speed = v.Magnitude
 			if speed > FASTEST then v *= FASTEST / speed end
 			local p = old + v * h
-			-- the columns hold on to each other, then fixed length, then out of the limbs; three times brings it together
+			-- the columns hold on to each other, then fixed length, then out of the limbs; twice brings it together
 			for _ = 1, 2 do
 				for other = i - rows, i + rows, rows * 2 do
 					local wide = panel.Wide[max(i, other)]
@@ -260,6 +264,7 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 				end
 				local line = p - above
 				local reach = line.Magnitude
+				if not (reach > 0.001) then line, reach = panel.Dir[i], 1 end -- never divides by nothing
 				p = above + line * (max(min(reach, long), long * least) / reach)
 				if side * p.Z < 0.08 then p = Vector3.new(p.X, p.Y, side * 0.08) end
 				if floor then
@@ -333,7 +338,7 @@ local bodies, list = {}, {} -- [character] = body; list = the same, sorted by di
 local pieces = {} -- [accessory] = character or false (not ready yet)
 local frame, clock, sincePick = 0, 0, 1
 ClothMotion.Bodies = bodies -- for the test tools
-ClothMotion.Stats = { Full = 0, Cheap = 0, Known = 0, Last = 0, Mean = 0, Max = 0, Late = 0, PerBody = 0 }
+ClothMotion.Stats = { Full = 0, Cheap = 0, Known = 0, Last = 0, Mean = 0, Max = 0, Late = 0, PerBody = 0, Broken = 0 }
 local Stats, Config = ClothMotion.Stats, ClothMotion.Config
 ClothMotion.Edit = false -- true in the editor: turns go into Bone.CFrame, because nobody plays there
 
@@ -510,6 +515,10 @@ local function full(body, dt, time)
 	for _, panel in body.Panels do
 		if panel.Lead then continue end
 		local rows, P = panel.Data.Rows, panel.P
+		if not (P[#P].Magnitude < 20) then -- should never happen; if it does, back to the modelled shape and on
+			Solver.reset(panel)
+			Stats.Broken += 1
+		end
 		for c = 1, panel.C do
 			local before
 			for r = 1, rows do

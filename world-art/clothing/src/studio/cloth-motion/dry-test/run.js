@@ -122,6 +122,7 @@ function test(name, fps, { level = 2, hitch = 0 } = {}) {
 		if (fps === 60 || level === 1) frames.push({ t, legs: rel.map((q) => [q.p, q.x, q.y, q.z].map((v) => [v.X, v.Y, v.Z])), pts: now.map((a) => a.map((q) => [q.X, q.Y, q.Z].map((v) => +v.toFixed(4)))) });
 		before = last; last = now;
 	}
+	if (M.get('Stats').get('Broken') > 0) throw new Error(`${name} ${fps}: cloth broke`);
 	const span = (a) => (a.length ? `${Math.min(...a).toFixed(0)}..${Math.max(...a).toFixed(0)}` : '-');
 	const key = `${name} ${fps}${level === 1 ? ' cheap' : ''}`;
 	results[key] = { hinge: +r.hinge.toFixed(3), short: +(r.short * 100).toFixed(1), leg: +r.leg.toFixed(3), at: r.legAt, torso: +r.torso.toFixed(3), floor: +r.floor.toFixed(3), speed: +r.speed.toFixed(0), long: +(r.long * 100).toFixed(1), wide: +r.wide.toFixed(2), narrow: +r.wideMin.toFixed(2), wide95: +r.wideAll.sort((a, b) => a - b)[Math.floor(r.wideAll.length * 0.95)].toFixed(2), shake: +r.shake.toFixed(4), front: span(r.front), back: span(r.back), rest: move.stop ? r.rest : undefined };
