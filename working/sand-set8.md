@@ -1,0 +1,5 @@
+- works for: Tycho's Claude helper, on PC MATILDE
+- where: main place 18519811112: ServerStorage.KuraiClothing (Catalog, Wear, Wardrobe, Kit), StarterPlayer.StarterPlayerScripts.KuraiClothFar, ReplicatedStorage.KuraiWardrobeNet.ClothMotion, StarterGui.KuraiWardrobe.Dress, ServerStorage.KuraiCombatOld (new backups), test figures in Workspace; vault: world-art/clothing, progress/clothing/set-8.jpg, sand-village.jpg, vault-inbox/2026-12-25-helper-sand-set8.md
+- doing: clothing set 8 (Sand 51, 52, 53) and the weld repair in Wear.Dress
+- started: 2026-12-25 22:06 UTC
+- last sign of life: 2026-12-25 22:06 UTC
