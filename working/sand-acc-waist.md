@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/acc_sandwaist.py and look_saw*, models/hq_sand_acc_waist*, vault-inbox/2026-12-25-helper-sand-acc-waist.md, progress/clothing/sand-acc-waist-wip.jpg
+- doing: waist accessories of Sand 7, 11, 48, 51 (offline, Blender)
+- started: 2026-12-25 20:44 UTC
+- last sign of life: 2026-12-25 20:44 UTC
