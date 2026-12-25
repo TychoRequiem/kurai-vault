@@ -8,6 +8,7 @@ const SETS = [
 	['Sand 9', 'sand09_bones.json', { SplitSkirtFront: 'hq_v09_front', SplitSkirtBack: 'hq_v09_back' }], ['Sand 10', 'sand10_bones.json', { ToggleFront: 'hq_v10_front', ToggleBack: 'hq_v10_back' }],
 	['Sand 11', 'sand11_bones.json', { DrapeFront: 'hq_v11_front', DrapeBack: 'hq_v11_back' }], ['Sand 12', 'sand12_bones.json', { RobeFrontR: 'hq_v12_robefrontr', RobeFrontL: 'hq_v12_robefrontl', RobeBack: 'hq_v12_robeback' }],
 	['Sand 48', 'sand48_bones.json', { TravelFrontR: 'hq_v48_travelfrontr', TravelFrontL: 'hq_v48_travelfrontl', TravelBack: 'hq_v48_travelback' }], ['Leaf 43', 'leaf43m_bones.json', { SkirtFrontR: 'hq_m43_SkirtFrontR', SkirtFrontL: 'hq_m43_SkirtFrontL', SkirtBack: 'hq_m43_SkirtBack' }], ['Leaf 44', 'leaf44m_bones.json', { WrapSkirtFront: 'hq_m44_WrapSkirtFront', WrapSkirtBack: 'hq_m44_WrapSkirtBack', LinenApron: 'hq_m44_LinenApron' }],
+	['Sand 50', 'sand50_bones.json', { TownDressFront: 'hq_v50_towndressfront', TownDressBack: 'hq_v50_towndressback', TownVestFront: 'hq_v50_townvestfront', TownVestBack: 'hq_v50_townvestback' }], ['Sand 52', 'sand52_bones.json', { HighRobeFront: 'hq_v52_highrobefront', HighRobeBack: 'hq_v52_highrobeback' }], ['Sand 53', 'sand53_bones.json', { WorkBibSkirt: 'hq_v53_workbibskirt' }],
 ];
 MOVES.slideout = { len: 2, f: hold(STAND, still({ pos: [0, 1.4, 0], root: 3, pitch: -42, vel: [0, 0, -36], legs: { R: [45, 8], L: [66, 12] } }), 0.4, 0.55, 1.5, 1.7) };
 MOVES.kickout = { len: 1.8, f: hold(STAND, still({ pitch: -10, legs: { R: [82, 25], L: [-8] } }), 0.4, 0.5, 0.9, 1.1) };

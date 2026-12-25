@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: main 18519811112: ServerStorage.KuraiClothing (Catalog, Kit: Sand* shared pieces, Dune*, QuiltVest, NightSleeve*, SkirtBand, SplitSkirtFront/Back, BroadBelt, SlantBelt, FlatScroll, LaceGuardR, RoundCap*, NapeCloth), KuraiWardrobeNet.ClothMotion, StarterPlayerScripts.KuraiClothFar, KuraiCombatOld backups _sandset5_, workspace test figures; vault: src/studio/main-2026-12-25-set5, progress/clothing/set-5.jpg
-- doing: clothing set 5: Sand 8, 9 and accessories into the wardrobe
-- started: 2026-12-25 21:15 UTC
-- last sign of life: 2026-12-25 21:20 UTC

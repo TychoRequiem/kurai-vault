@@ -1,4 +1,5 @@
 # Moving cloth: skirts, dresses, coats, 2026-12-25
+**ENTRIES READY 21:16** (cloth-script): Sand 8 (new line), 50, 52 and 53 are in `cloth-motion/ClothMotion.luau` on disk; all other entries unchanged and passed again. Sums unchanged so far. What ran in main until now: `ClothMotion_main_2026-12-25.luau`.
 Pictures: `progress/clothing/moving-cloth-dry-test.jpg` (Sand 7 from the side, nine movements), `moving-cloth-garments.jpg` (all nine garments with their real meshes).
 
 ## RESULT: works in the game (Sand 7, in main's Edit, tag KuraiClothMotion; place not saved by me, not published)

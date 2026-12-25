@@ -956,3 +956,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 20:59.** Sand accessories for shoulders, arms and head ready offline (seven items; headscarf of 44 and gloves of 47 reused in a dye). All of Sand is now modelled; only the cloth test is running.
 
 - **25 December, 21:15.** Moving cloth works in the game with Sand 7: film looked at by the main chat and sent. Bones survive the FBX import, .09 ms for one figure, .87 ms for ten. Main saved v1349. Weak: sweep kick, jump out of a sprint. Next: set 5 (Sand 7, 8, 9 with accessories) into main.
+
+- **25 December, 21:29.** Clothing set 5 (Sand 7, 8, 9 with accessories, moving cloth) in main, looked at, saved and sent (`progress/clothing/set-5.jpg`); waits for the owner's yes. Wine red is #5f3944 in game light. Started: set 6 = Sand 10, 11, 12.
