@@ -1,6 +1,41 @@
 # Moving cloth: skirts, dresses, coats, 2026-12-25
-**Script written and tested outside Studio only. Never run in Roblox: cost, bone import and timing are still unproven.**
 Pictures: `progress/clothing/moving-cloth-dry-test.jpg` (Sand 7 from the side, nine movements), `moving-cloth-garments.jpg` (all nine garments with their real meshes).
+
+## RESULT: works in the game (Sand 7, in main's Edit, tag KuraiClothMotion; place not saved by me, not published)
+**Film:** `progress/clothing/moving-cloth-sand07.mp4` (23.6 s; last third at a quarter of the speed). Twelve moments: `moving-cloth-sand07.jpg`. The film is made in the editor with our real animation clips, own clock, the module's own steps; the test runs with the real Animator are separate (below).
+
+| Checked | Result |
+|---|---|
+| Import (FBX, Open Cloud, one file per panel) | 14 bones, unrotated, in place, weights kept; bends with our SurfaceAppearance |
+| Limbs behind the animation, sprint and high kick | .001 stud: no delay |
+| Script, ms a frame at 60 a second, limit off (last version, PC busy with Blender) | 1 figure **.09**, 10 figures **.87**, 30 figures **1.02** (middle values; 95%: .15, 1.5, 1.85) |
+| Engine cost of the bones | not measurable: Studio ran in the background at 9 to 10 frames a second; whole frame with and without cloth the same within 1 ms |
+| Real player character, parts from the server, own Animate | walks right; after respawn nobody left in the list |
+| Figures removed | 0 left behind, 0 panels put back |
+| Small body (75%) | r1 to r4 .847, looks right |
+| Clothing screen (Dress) in the editor | looks right, hangs in its modelled shape |
+| Motion check, 312 moments | 2 points of skin in every clip: the V of the neck opening, nothing else |
+
+**Final values** (`BASE`): Stiff 16.5, Damp .85, Air .75 (back .95), Swing .5 as in the dry test: they looked right, not changed. **New:** Puff .1 (a raised leg pushes further out: trousers are thicker), Edge .3 (hinge and top edge ride up on a raised thigh), FOOT .3 front, .1 back (room for shoes). Config: Step 1/28, Steps 4, Every 5 (nearest five every frame, the others every second), Budget 1 ms or 6% of a slow frame.
+**Found in Studio and fixed:** thigh through the dress above the hinge in walk and sprint (our run swings the leg to 80 degrees and lifts it into the body); toes through the hem; at 9 frames a second people had to wait and legs came through; a character stored outside the world stayed in the list.
+
+**Still wrong, small:** 1) sweep kick: for a moment the back of the thigh comes through the still part of the dress, a hole the size of a fist; 2) high kick: one or two frames of trouser at the belly on the way up, and the front panel crumples at the belly and unfolds in about .3 s; 3) at a jump out of a sprint the front panel stands almost straight out for about .15 s; 4) in a sprint the front panel hardly hangs down between two steps, it stays on the knees; 5) the light changes in a line at the hinge when a panel is lifted; 6) with a belt on, the edge of the panel will ride over the lower part of the belt in a sprint.
+**Not checked:** foreground frame rate and engine cost, a real fight, two players, cheap mode by eye (beyond 60 studs or the tenth person: legs can come through, .34 in the dry test), other dyes, belts and wide sashes over the dress, far version, clothing screen in a run.
+
+### Import steps for the other garments
+1. Per panel: `POST /assets/v1/assets`, assetType Model, creator group 10611047, the FBX (`open_cloud_invoke` with `files`), then GET the operation for the id. Still parts: the GLB the same way. Maps: copy the four `_1k` pictures to `content/n2r/tex/<tag>_<set>_c/n/r/m.png`, `A.Images(tag, { set })`.
+2. `KuraiClothTool_Add` (keeps bones now): one call per model, centres from `<outfit>_parts.json`, limb Torso.
+3. **Count the bones in the Kit part** and look at one bent panel. Bones do not scale with the part: Wear and Dress do that now.
+4. Entry in `ClothMotion.Garments` if it is not there; the bone above row 1 (hold) is found by itself.
+5. `dry-test/run.ps1 -Only garments`, then `cloth-motion/pack.ps1` and read `rbxasset://n2r/cloth/cloth.rbxmx` into KuraiWardrobeNet.ClothMotion.
+6. Look with `KuraiClothTool_Cloth` at sprint .1, .25, .6, .75, walk, slide and sweep, from the front and from behind and above. Film: `ClothMotionFilm.luau`, `tools/film.ps1`, `tofilm.py`.
+**Sand 8 needs its new line:** with its present model the dry test shows .15 to .25 in the leg.
+
+### Ids and undo
+- Models: front 131211330344296, back 78260085890723, still parts 70703076133409. Maps v07: 136397445480106, 79502228570315, 90457836902508, 75226784959002.
+- Catalog: outfit 7 (`tie.sand`, `bare.sand`, `longwrap.sand`, `gathered.sand`, `opensandal.sand`), look `sunshawl` = "Split Dress", for everyone. Sandals start in #463c38: bark #574b46 was seen as #85593e, orange; it stays as second colour. Dress seen as #b89772, same hue as the drawing (#a38a6d), a little lighter: value kept.
+- All changes: `src/studio/main-2026-12-25-sand07/changes.luau`. Backups `KuraiCombatOld.<Name>_clothmotion_2026-12-25`: KuraiClothTool_Add, KuraiWardrobeDress (= StarterGui.KuraiWardrobe.Dress), KuraiClothingWear, KuraiClothingCatalog, KuraiClothFar.
+- **Undo movement only:** remove StarterPlayerScripts.KuraiClothMotion; the panels hang still. **Undo everything:** put the five backups back (KuraiClothFar's copy is switched off: switch on), remove KuraiClothMotion, KuraiWardrobeNet.ClothMotion and the six Kit parts (SandDress, SandHip, LongWrapR/L, DressFront, DressBack). If somebody edited these scripts later, take out only the marked lines.
 
 **Files** (`world-art/clothing/src/studio/cloth-motion/`)
 | File | Goes to | What |
@@ -11,17 +46,6 @@ Pictures: `progress/clothing/moving-cloth-dry-test.jpg` (Sand 7 from the side, n
 | `ClothMotionTest.client.luau` | `StarterPlayerScripts`, during the test only | all movements, then the cost with 1, 10, 30 figures |
 | `dry-test/run.ps1` | stays here | the test outside Studio; `-Only moves`, `crowd` or `garments` |
 
-## In Studio (progress, helper cloth-test, tag KuraiClothMotion)
-- **Import works (FBX, Open Cloud, one file per panel):** 14 bones, unrotated and in place, weights kept, bends in the picture with our SurfaceAppearance. Models: front 131211330344296, back 78260085890723, still parts (glb) 70703076133409. Maps v07: 136397445480106, 79502228570315, 90457836902508, 75226784959002.
-- **The engine does not scale bones with the part** (seen at 60%: cloth stays too long). So change 3 was needed, in Wear and in the clothing screen.
-- Changed, backups `KuraiCombatOld.<Name>_clothmotion_2026-12-25`: KuraiClothTool_Add, StarterGui.KuraiWardrobe.Dress (backup KuraiWardrobeDress), KuraiClothing.Wear (KuraiClothingWear), Catalog (KuraiClothingCatalog), KuraiClothFar.
-- Kit: SandDress, SandHip, LongWrapR/L, DressFront, DressBack added.
-- Catalog: outfit 7 in (`draft("Sand", 7`), look `sunshawl` = "Split Dress", hide rules; KuraiClothFar + SandHip, LongWrap. Sandals start in #463c38 (bark #574b46 came out orange, #85593e; it stays as second colour). Dress in game light #b89772, same hue as the drawing (#a38a6d), a little lighter: left as is.
-- Scripts in: KuraiWardrobeNet.ClothMotion, KuraiClothMotion (LocalScript), KuraiCombatOld.KuraiClothTool_Cloth. `cloth-motion/pack.ps1` makes one file Studio can read.
-- Edit test: all nine moves look like cloth at once. Fixed: thigh through the top edge in walk and sprint (new `Puff` .1: raised leg pushes further out; new `Edge` .14: the held top edge gives way).
-- **Test run (two runs, real Animator):** limbs behind the animation .001 stud. A real player character (server-made parts, own Animate) walking: moves right. After respawn nobody left in the list. Panels put back: 0.
-- **Cost, script, per frame at 60 frames a second, no limit on:** 1 figure .14 ms, 10 figures 1.01, 30 figures 1.54 (PC busy with Blender, Studio in the background). The limit of 1 ms then spreads the rest. Engine cost of the bones: no difference seen, but the background window makes that number weak.
-- Found and fixed there: at 9 frames a second the 1 ms limit starved people and legs came through: limit is now 1 ms or 6% of the frame; fewer, longer steps (Step 1/28, Steps 4); only the nearest 5 every frame (`Every`), the others every second; characters stored outside the world stay without work and join when they come back.
 ## Method
 - **The engine does:** bending the mesh (skinned MeshPart with Bones), the weld to the torso, animation of the legs. **We do:** where each bone hangs. I found no built-in cloth, spring bone or secondary motion in the documentation or announcements (two searches, not proof that it does not exist).
 - Every bone is a point in the space of the torso. It swings to where the cloth would hang now (gravity, air, speeding up, turning), keeps its distance to the point above, and is pushed out of the leg boxes, always to the panel's own side, so it cannot come out at the back. Cloth that meets a raised leg lies along it.
@@ -64,13 +88,13 @@ The real source is turned into JavaScript (no Luau program is on this PC). Leg m
 
 **In it now:** Sand 7, 8, 9, 10, 11, 12, 48, Leaf 43, 44. Asked for and done: the cut (9), chains of any length, sideways following (9, 11, 12), tail .54 and the apron that copies the dress (44), loose end slides off the leg past the knee (8).
 
-## MUST change elsewhere, otherwise there are no bones (not mine, not edited)
+## Changes elsewhere: DONE 1 to 3
 1. **`KuraiClothTool_Add`:** `h:ClearAllChildren()` deletes the bones. Instead: `for _, c in h:GetChildren() do if not c:IsA("Bone") then c:Destroy() end end`
 2. **`KuraiWardrobeNet.Dress`, `place`:** its clean-up deletes them too, for the clothing screen. Add `or child:IsA("Bone")` to the exceptions.
 3. **`Wear.Dress`, small bodies:** it scales `h.Size` and only the attachments directly under the handle. If step 3 below shows that bones do not scale along, add after `h.Size *= scale`: `for _, b in h:GetDescendants() do if b:IsA("Bone") and b.Parent ~= h then b.Position *= scale end end`
 4. **Motion check:** it reads panels in their modelled shape, so its numbers for them mean nothing.
 
-## Test in Studio, in this order
+## Test in Studio: DONE for Sand 7
 1. Import Sand 7 (still parts, then the two FBX). Check 14 bones per panel, unrotated. Make the changes above, backups first.
 2. Put the module and the edit tool in place. Dressed test figure: `print(E.Start(rig))`. Wanted: `attached true`, r1 at (.5, -.62, -.57) in front, r1 to r4 1.129 studs.
 3. The same on a figure at 75%: r1 to r4 must be .847. If not: change 3.

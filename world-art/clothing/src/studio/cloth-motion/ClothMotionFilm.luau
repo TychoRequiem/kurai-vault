@@ -97,8 +97,8 @@ function F.Play(plan, each)
 				Cloth.Pump(dt, true)
 			end
 			local yaw = part.Yaw and part.Yaw[1] + (part.Yaw[2] - part.Yaw[1]) * (i / (part[2] * FPS * slow)) or 90
-			local focus = place + Vector3.new(0, height * 0.85 - 0.5 + (part.Look or 0), 0)
-			eye = Vector3.new(focus.X, eye and eye.Y + (focus.Y - eye.Y) * (slow > 1 and 0.1 or 0.6) or focus.Y, focus.Z)
+			local focus = place + Vector3.new(0, height - 0.5 + (part.Look or 0), 0)
+			eye = Vector3.new(focus.X, eye and eye.Y + (focus.Y - eye.Y) * (slow > 1 and 0.1 or 0.8) or focus.Y, focus.Z)
 			local a = math.rad(yaw - F.Face)
 			local to = Vector3.new(math.sin(a), 0, -math.cos(a)) * (part.Far or 9.8) + Vector3.new(0, part.High or 1.3, 0)
 			cam.CFrame = CFrame.lookAt(eye + to, eye)

@@ -206,29 +206,29 @@ local function push(p, limbs, room, side, beside, puff)
 end
 Solver.push = push
 
--- how high a thigh comes out of the garment above, in front of the hinge of column c (up to .25 above it in a sprint), and how far out
+-- how high a thigh comes out of the garment above, in front of the hinge of a column (up to .25 above it in a sprint). Third value: how far out only the hinge goes, the edge above it stays on the body
 local OUT = 0.35 -- outwards for every stud up
 local function rise(panel, limbs, rest)
-	local most, out, side, edge = 0, 0, panel.Side, panel.Data.Edge
+	local most, out, bulge, side, edge = 0, 0, 0, panel.Side, panel.Data.Edge
 	for k, limb in limbs do
 		if limb.On ~= 0 and abs(rest.X - limb.At.X) < limb.X + 0.1 then
 			local skin = limb.At + limb.N * (side * (limb.Z + panel.Data.Puff + 0.03)) -- the side of the thigh that looks at the cloth, trousers included
 			local top = skin - limb.D * limb.Y
 			local over = side * (top.Z - rest.Z)
-			local up = top.Y - rest.Y + 0.03
-			if over > 0 and up > 0 then -- the end of the leg itself: some animations lift the leg into the body
-				up = min(up, edge) * min(over * 12, 1)
-				most, out = max(most, up), max(out, min(over + 0.03, 0.2) * min(up * 12, 1))
+			if over > 0.06 then -- the end of the leg itself: the run lifts the leg into the body and its corner comes out at the back
+				local up = top.Y - limb.N.Y / max(limb.N.Z, 0.3) * side * over - rest.Y -- where the flat end of the leg leaves the body
+				most = max(most, min(up + 0.08, edge) * min((over - 0.06) * 10, 1))
+				bulge = max(bulge, min(over + 0.03, 0.35) * max(0, min(1, up * 6 + 1)) * min((over - 0.06) * 10, 1))
 			end
 			local ahead = side * limb.D.Z
 			if ahead > 0.3 then -- a raised thigh: where its upper side crosses the front of the garment
 				local along = max((rest.Z + side * 0.05 - skin.Z) / limb.D.Z, -limb.Y)
-				up = max(min(skin.Y + limb.D.Y * along - rest.Y + 0.02, edge), 0) * min((ahead - 0.3) * 4, 1)
+				local up = max(min(skin.Y + limb.D.Y * along - rest.Y + 0.02, edge), 0) * min((ahead - 0.3) * 4, 1)
 				most, out = max(most, up), max(out, up * OUT)
 			end
 		end
 	end
-	return most, out
+	return max(most, 0), out, max(bulge, out)
 end
 
 -- one step of one panel. down: where things fall, air and lag: pulls, all in torso space (1 = as strong as gravity). floor: { Normal, Height } or nil
@@ -252,9 +252,9 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 	local soft = 1 / (1 + h * 2 * data.Damp * data.Stiff + h * h * k)
 	for c = 1, cols do
 		local first = (c - 1) * rows + 1
-		local up, out = rise(panel, limbs, Rest[first])
+		local up, out, bulge = rise(panel, limbs, Rest[first])
 		panel.Edge[c], panel.Out[c] = up, out
-		local base = Rest[first] + Vector3.new(0, up, side * out) -- the hinge rides up on the thigh together with the edge
+		local base = Rest[first] + Vector3.new(0, up, side * bulge) -- the hinge rides up on the thigh together with the edge
 		local above = push(base, limbs, panel.Room[first], side, panel.Beside[c], puff)
 		local moved = above - base
 		local far = moved.Magnitude
