@@ -1,5 +1,0 @@
-- works for: SmexyWaffles, on PC BIGDADDYPC
-- where: main: ReplicatedStorage.Kurai.Ink* and JutsuBook, ServerScriptService.Kurai.Abilities.Jutsu (and InkJutsu), ServerStorage.KuraiCombatOld (backups); vault jutsufx/ink/, progress/jutsu/, VFX.md
-- doing: Redo all 38 old jutsu and the clan jutsu in the new look
-- started: 2026-12-25 22:36 UTC
-- last sign of life: 2026-12-25 22:36 UTC
