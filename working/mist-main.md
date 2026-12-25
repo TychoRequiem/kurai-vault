@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/OUTFIT-BRIEF.md, HANDOFF.md, TASK-QUEUE.md, progress/clothing/set-9*.jpg and later sets
+- doing: coordinates the Mist outfits
+- started: 2026-12-25 23:52 UTC
+- last sign of life: 2026-12-25 23:52 UTC
