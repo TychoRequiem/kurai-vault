@@ -2,4 +2,4 @@
 - where: main place 18519811112: ServerScriptService.Kurai.Abilities.Jutsu (only playAnim) and its InkJutsu (cast animations of all Moves), ServerStorage.KuraiCombatOld (new backups), playtests in main after agreement with Tycho; vault: jutsufx/ink/storm-new/smooth_casts.luau, vault-inbox/2026-12-25-waffles-castanim.md, progress/jutsu/casts-*
 - doing: smooth cast animations for all jutsu
 - started: 2026-12-25 22:18 UTC
-- last sign of life: 2026-12-25 22:18 UTC
+- last sign of life: 2026-12-25 22:21 UTC
