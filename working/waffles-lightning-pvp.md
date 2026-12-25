@@ -1,5 +1,0 @@
-- works for: SmexyWaffles, on PC BIGDADDYPC
-- where: vault: vfx-models/pvp-moves/studio/ThunderStep.luau, NeedleRain.luau (new), vault-inbox/2026-12-25-waffles-lightning-pvp.md, progress/pvp-moves/07-* and 15-*; main place 18519811112: only playtests after agreement with Tycho, no scripts changed
-- doing: PvP moves Thunder Step and Needle Rain as tests in the new lightning look
-- started: 2026-12-25 21:50 UTC
-- last sign of life: 2026-12-25 21:55 UTC
