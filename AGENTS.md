@@ -29,6 +29,7 @@ Project: **Kurai: The Return** (Roblox, Team Create, placeId 18519811112). This 
 
 ## Say where you work (owner, 2026-12-25)
 "make a vault rule for any agent to identify itself where its working so if any agent finds that they dont do things in it first until confirming they dont interfere with eachother". For every agent, on every PC, also those of the owner's friends.
+0. **Stay up to date:** `git pull` at the start, before every new job and at least every hour while busy, and look at what changed (`git log --oneline -10`). If it touches your work, read it before you go on. Send your own finished changes at once (commit and push), so others see them.
 1. **Look first:** `tools/working.ps1 list`. It shows every agent at work, on all PCs (folder `working/`, shared through GitHub).
 2. **Put up your sign before you change anything:** `tools/working.ps1 take <name> -Person <who you work for> -Where "<files, folders, exact Studio paths>" -Doing "<job in one line>"`. Be exact about where; not "the vault" or "Studio". Only reading needs no sign.
 3. **Somebody is already there, or it could overlap:** change nothing there. First confirm that you don't get in each other's way: message that agent if you can reach it, otherwise ask the person you work for to settle it with the other person. No answer is not a yes. Meanwhile do something else.
