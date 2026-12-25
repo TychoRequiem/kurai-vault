@@ -1,4 +1,4 @@
-# Coiled Wind, Cutting Gust, Passing Sickle and Long Gale out of filmed smoke and real leaves (25 December 2026, for SmexyWaffles). In main, tested, not yet approved
+# Coiled Wind, Cutting Gust, Passing Sickle and Long Gale out of filmed smoke and real leaves (25 December 2026, for SmexyWaffles). In main, tested, approved by SmexyWaffles
 SmexyWaffles: "make it faster more windlike and make the sounds more light fast wooshes", "that sounds like ropes make it airy". Film `progress/jutsu/wind-moves.mp4`, frames `wind-moves.jpg` (SmexyWaffles' PC).
 - **Changed in main:** `ReplicatedStorage.Kurai.InkWind` (19,876 -> 23,485 characters, tag KuraiRealWind) and **the flying speed in `JutsuBook`: Gust 78 -> 120, Gale 58 -> 95, Coil 58 -> 95, Sickle 46 -> 80.** That makes them harder to dodge. Damage, range, size and push not touched.
 - **Look:** thin crescents and long threads of torn vapour; leaves green over grass, dry over soil, none over rock or sand; dust and grit in the ground's colour (View.Stones of InkRock), little over grass.
