@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: nothing
+- doing: test
+- started: 2026-12-25 19:37 UTC
+- last sign of life: 2026-12-25 19:37 UTC
