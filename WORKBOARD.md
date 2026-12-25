@@ -930,3 +930,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 18:54. CORRECTION of the line above:** OWNER: "no i mean the other person working on the project does not need my permission". "yes fine by me" was about the friend, NOT about clothing: **set 4 is not approved yet** (still 9 of 60). The friend needs no permission from the owner for anything.
 
 - **25 December, 18:55.** OWNER: "i dont want to restart on leaf 1 to 3 it looks good enough" -> no HD redo of Leaf 1 to 3. After set 4 the clothing goes on with Sand.
+
+- **25 December, 18:56.** OWNER, asked whether clothing set 4 is good like this: "yes its good" -> **CLOTHING SET 4 APPROVED**, with its three colours. All 12 of Leaf done, 12 of 60. Next: Sand, set 5 = Sand 7, 8, 9.
