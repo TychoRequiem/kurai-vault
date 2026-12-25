@@ -297,7 +297,8 @@ local SOUND = {
 FX.Sound = SOUND
 -- KuraiFireReal 2026-12-25: from = the second in the recording where it starts; hold = seconds at full volume, then gone in fade seconds. Without them as before
 -- KuraiThunderSound 2026-12-25: rise = it swells from nothing in that many seconds
-function FX.sound(pos, name, volume, speed, from, hold, fade, rise)
+-- KuraiBoom 2026-12-25: low = decibels of extra bass (0 to 10); the highs step back a little with it
+function FX.sound(pos, name, volume, speed, from, hold, fade, rise, low)
 	local a = Instance.new("Attachment")
 	a.WorldPosition = pos
 	a.Parent = workspace.Terrain
@@ -305,6 +306,10 @@ function FX.sound(pos, name, volume, speed, from, hold, fade, rise)
 	s.SoundId = "rbxassetid://" .. SOUND[name]
 	s.Volume, s.PlaybackSpeed = volume, (speed or 1) * (0.95 + math.random() * 0.1)
 	s.RollOffMinDistance, s.RollOffMaxDistance, s.RollOffMode = 18, 220, Enum.RollOffMode.InverseTapered
+	if low then
+		local eq = Instance.new("EqualizerSoundEffect")
+		eq.LowGain, eq.MidGain, eq.HighGain, eq.Parent = low, 0, -low / 2, s
+	end
 	s.Parent = a
 	if from then s.TimePosition = from end
 	if rise then s.Volume = 0 end
@@ -316,6 +321,32 @@ function FX.sound(pos, name, volume, speed, from, hold, fade, rise)
 		end)
 	end
 	Debris:AddItem(a, hold and hold + fade + 0.1 or 7)
+end
+
+-- KuraiSparks 2026-12-25 (SmexyWaffles: "sparkier and longer"): electricity that spits and snaps. One recording that keeps jumping to another
+-- spark at another pitch, so it is a single Sound however long it runs. Grows for time seconds, then dies down over tail seconds.
+function FX.crackle(pos, time, tail, volume)
+	local a = Instance.new("Attachment")
+	a.WorldPosition = pos
+	a.Parent = workspace.Terrain
+	local s = Instance.new("Sound")
+	s.SoundId, s.Looped, s.Volume = "rbxassetid://" .. SOUND.boltZap, true, 0
+	s.RollOffMinDistance, s.RollOffMaxDistance, s.RollOffMode = 18, 220, Enum.RollOffMode.InverseTapered
+	local eq = Instance.new("EqualizerSoundEffect")
+	eq.LowGain, eq.MidGain, eq.HighGain, eq.Parent = -8, 0, 6, s
+	s.Parent = a
+	s:Play()
+	local all, next = time + tail, 0
+	FX.run(all, 0, function(q)
+		local t = q * all
+		if t < next then return end
+		next = t + 0.03 + math.random() * 0.07
+		local power = t < time and 0.5 + 0.5 * t / time or 1 - (t - time) / tail
+		s.TimePosition = math.random() * 0.8
+		s.PlaybackSpeed = 1.3 + math.random() * 1.1
+		s.Volume = math.random() < 0.2 and 0 or volume * power * (0.5 + math.random() * 0.5)
+	end, function() a:Destroy() end)
+	Debris:AddItem(a, all + 1)
 end
 
 -- a light that is there for a moment

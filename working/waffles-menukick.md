@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main place 18519811112: ServerScriptService.KuraiPlayers.LoadMenu
+- doing: remove the 3 minute menu kick
+- started: 2026-12-25 19:34 UTC
+- last sign of life: 2026-12-25 19:34 UTC
