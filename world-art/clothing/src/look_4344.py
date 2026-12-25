@@ -17,5 +17,6 @@ def swing(k):
     for a, L in PN.items():
         for o in L: o.hide_render = a != k
 print('TRIS'""", 1)
+s = s.replace("ANG = dict(", "ANG = dict(slide0={'Right Leg': (82, 0), 'Left Leg': (18, 0), 'Right Arm': (-35, 25), 'Left Arm': (40, -35)}, ")
 s = s.replace("    pose(ps); c = cs[0]", "    pose(ps); swing(ps); c = cs[0]")
 __file__ = H + '/look44.py'; exec(compile(s, __file__, 'exec'))

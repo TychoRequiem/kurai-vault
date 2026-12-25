@@ -20,13 +20,13 @@ class Inst {
 	IsDescendantOf() { return true; }
 }
 const HOLD = { 'Right Leg': 0.5, 'Left Leg': -0.5 };
-function figure(space) {
+function figure(space, BONES_ = BONES) {
 	const c = new Inst('Model', 'Figure', space), part = (n, x, y, z) => { const p = new Inst('Part', n, c); p.Size = new V3(x, y, z); p.CFrame = at(0, 0, 0); c[n] = p; return p; };
 	const torso = part('Torso', 2, 2, 1); part('Right Leg', 1, 2, 1); part('Left Leg', 1, 2, 1);
 	const root = part('HumanoidRootPart', 2, 2, 1); root.AssemblyLinearVelocity = new V3();
-	c.cloth = BONES.map((d) => {
+	c.cloth = BONES_.map((d) => {
 		const acc = new Inst('Accessory', d.part, c); acc.At = { Part: d.part };
-		const h = new Inst('MeshPart', 'Handle', acc); h.seat = at(...d.centre); acc.handle = h;
+		const h = new Inst('MeshPart', 'Handle', acc); h.seat = at(...d.centre); h.Size = new V3(...d.size); acc.handle = h;
 		const made = {};
 		for (const b of d.bones) { const p = b.parent ? made[b.parent] : h; const o = b.parent ? d.bones.find((q) => q.name === b.parent).part : [0, 0, 0]; const k = new Inst('Bone', b.name, p); k.CFrame = at(b.part[0] - o[0], b.part[1] - o[1], b.part[2] - o[2]); k.Transform = at(0, 0, 0); made[b.name] = k; k.home = at(...b.torso); }
 		acc.bones = made; return acc;
@@ -122,6 +122,7 @@ function test(name, fps, { level = 2, hitch = 0 } = {}) {
 		if (fps === 60 || level === 1) frames.push({ t, legs: rel.map((q) => [q.p, q.x, q.y, q.z].map((v) => [v.X, v.Y, v.Z])), pts: now.map((a) => a.map((q) => [q.X, q.Y, q.Z].map((v) => +v.toFixed(4)))) });
 		before = last; last = now;
 	}
+	if (M.get('Stats').get('Broken') > 0) throw new Error(`${name} ${fps}: cloth broke`);
 	const span = (a) => (a.length ? `${Math.min(...a).toFixed(0)}..${Math.max(...a).toFixed(0)}` : '-');
 	const key = `${name} ${fps}${level === 1 ? ' cheap' : ''}`;
 	results[key] = { hinge: +r.hinge.toFixed(3), short: +(r.short * 100).toFixed(1), leg: +r.leg.toFixed(3), at: r.legAt, torso: +r.torso.toFixed(3), floor: +r.floor.toFixed(3), speed: +r.speed.toFixed(0), long: +(r.long * 100).toFixed(1), wide: +r.wide.toFixed(2), narrow: +r.wideMin.toFixed(2), wide95: +r.wideAll.sort((a, b) => a - b)[Math.floor(r.wideAll.length * 0.95)].toFixed(2), shake: +r.shake.toFixed(4), front: span(r.front), back: span(r.back), rest: move.stop ? r.rest : undefined };
@@ -137,4 +138,4 @@ console.log('move'.padEnd(17) + cols.map((k) => k.padStart(k === 'front' || k ==
 for (const [k, v] of Object.entries(results)) console.log(k.padEnd(17) + cols.map((q) => (q === 'at' ? '  ' + v[q] : String(v[q] === undefined ? '' : v[q]).padStart(q === 'front' || q === 'back' ? 10 : 7))).join(''));
 fs.writeFileSync(process.argv[4], JSON.stringify({ results, film }));
 }
-module.exports = { figure, place, MOVES, M, camera };
+module.exports = { figure, place, MOVES, M, camera, hold, still, STAND };

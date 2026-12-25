@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/*48*, models/*v48*, models/sand48*, vault-inbox/2026-12-25-helper-sand48.md, progress/clothing/sand-48-wip.jpg
-- doing: Sand 48: open coat, tunic (offline)
-- started: 2026-12-25 19:38 UTC
-- last sign of life: 2026-12-25 19:38 UTC

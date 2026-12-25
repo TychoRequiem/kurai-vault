@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/studio/cloth-motion
-- doing: moving cloth system
-- started: 2026-12-25 19:14 UTC
-- last sign of life: 2026-12-25 19:38 UTC

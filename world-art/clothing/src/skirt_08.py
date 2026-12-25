@@ -1,6 +1,7 @@
 """Moving end of the hip cloth of Sand 8: bones, weights and models/hq_v08_end.glb for DuneEnd. Writes with the glb() of skirt_07.py; only the bones and weights are its own.
 E_root (part centre, no weights) > E_hold (still, holds the top under the knot) > E_c1_r1 > .. E_c1_r4 and the same for c2. Unrotated at rest, + about X = forward. Numbers: models/sand08_bones.json"""
-import json, numpy as np, skirt_07 as S7
+import json, os, sys, numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import skirt_07 as S7
 CX = (-.50, -.84); Y0, STEP, N = -.46, .40, 4          # c1 = inner side, c2 = outer side, both over the left thigh
 def bones(back=0):
     from sand_08hd import EO, pk

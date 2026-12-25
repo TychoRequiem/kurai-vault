@@ -940,3 +940,9 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 19:22.** OWNER: "the other ones get it as well. start making as many models at the same time as you can and finish the new clothing" -> all long clothes get moving cloth, no separate yes needed; Sand modelled in parallel, brief `world-art/clothing/OUTFIT-BRIEF.md`, Blender queue `tools/blender-slot.ps1`. Sand 7 with moving panels looks right offline (`sand-07-wip.jpg`). First wave: Sand 8 to 12, shared Sand pieces, new skirts for Leaf 43 and 44; second wave: Sand 48 to 53.
 
 - **25 December, 19:28.** OWNER: "remove all backlogged systems we havent touched in a over 48 hours" -> queue items 12, 13, 22, 23, 24, 27, 45 to 49 and the untouched options of GAME-PLAN moved to `archive/backlog-removed-2026-12-25.md`. Nothing removed in the game. Bugs, release items and VFX stay.
+
+- **25 December, 19:38.** OWNER, on the cleanup: "i also mean inside the game", "to clear old stuff up there, like the old combat and stuff" -> list of old systems in main first, removal after the owner's yes. Studio (Mist) was closed at 19:34, not by a helper; Mist round 1 half done, see its note. Offline ready: Sand 7, 9, 12 and the shared Sand pieces.
+
+- **25 December, 19:50.** OWNER on clearing old systems in the game: "actually screw that thats the final step of developmen", "i mean cancel it right now. its for another time" -> cancelled, nothing listed or removed. The start of Sand 49 and 50 was stopped with it; asked the owner whether to go on, no answer yet. **Offline ready, looked at by the main chat, sent:** Sand 7 to 12, Sand 48, shared Sand pieces, Leaf 43 and 44 with moving cloth. None of it in the game.
+
+- **25 December, 19:55.** Moving cloth script written and dry tested (note `helper-moving-cloth`, picture `progress/clothing/moving-cloth-garments.jpg`); no helper is running now. Next steps wait for the owner's "go".

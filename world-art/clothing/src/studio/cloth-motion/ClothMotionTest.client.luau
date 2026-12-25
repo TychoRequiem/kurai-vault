@@ -51,7 +51,11 @@ end
 
 local function play(body, move)
 	local humanoid = body:FindFirstChildOfClass("Humanoid")
-	local animator = humanoid:FindFirstChildOfClass("Animator") or Instance.new("Animator", humanoid)
+	local animator = humanoid:FindFirstChildOfClass("Animator")
+	if not animator then
+		animator = Instance.new("Animator")
+		animator.Parent = humanoid
+	end
 	for _, track in animator:GetPlayingAnimationTracks() do track:Stop(0.1) end
 	local animation = Instance.new("Animation")
 	animation.AnimationId = type(move[2]) == "number" and "rbxassetid://" .. move[2] or Anims[move[2]].AnimationId
@@ -125,5 +129,5 @@ for _, count in { 1, 10, 30 } do
 end
 local left = 0
 for body in Cloth.Bodies do if not body:IsDescendantOf(workspace) then left += 1 end end
-print("[ClothMotion] done. Characters left behind in the list:", left, "(must be 0)")
+print("[ClothMotion] done. Characters left behind in the list:", left, "| panels that had to be put back:", Cloth.Stats.Broken, "(both must be 0)")
 folder:Destroy()
