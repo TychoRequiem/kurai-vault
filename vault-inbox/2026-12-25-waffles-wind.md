@@ -1,0 +1,5 @@
+# Coiled Wind, Cutting Gust, Passing Sickle and Long Gale out of filmed smoke and real leaves (25 December 2026, for SmexyWaffles). READY, NOT INSTALLED, NOT TESTED
+Waits for an agreed moment with Tycho: a playtest in main switches `SaveInStudio`, `TravelServer` and `PlaceRole` for a few minutes.
+- **Pictures** (group 10611047, approved): wmist 77933336512306, wwisp 127066687119348, wstreak 108952643231456 (128772463815933 lies the wrong way, not used), leaves dry 85307876585745 and 99391360610070, green 135882364907235 and 131298563893274. Origin `vfx-textures/real-wind/SOURCE.md`.
+- **Code:** `jutsufx/ink/wind-new/InkWind.luau` (21,647 characters; live 19,876). Replaces only `ReplicatedStorage.Kurai.InkWind`; uses View.Stones of InkRock for dust and grit in the ground's colour. Leaves: green over grass, dry over soil, none over rock or sand. Damage, speed and range not touched.
+- **Learned:** a Beam with FaceCamera off is as wide as the Y axis of its attachments and reads its picture from top to bottom along its length. Shape test `progress/jutsu/wind-shapes.jpg`.
