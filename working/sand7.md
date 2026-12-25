@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src sand_07 files, progress/clothing/sand-07*
+- doing: Sand 7: calmer cloth, collar, hem
+- started: 2026-12-25 19:11 UTC
+- last sign of life: 2026-12-25 19:11 UTC
