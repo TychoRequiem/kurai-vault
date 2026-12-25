@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src sand_07 files, progress/clothing/sand-07*, vault-inbox/2026-12-25-helper-sand07.md
-- doing: Sand 7: skirt as moving cloth with bones
-- started: 2026-12-25 19:15 UTC
-- last sign of life: 2026-12-25 19:15 UTC
