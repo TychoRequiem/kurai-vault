@@ -1,8 +1,9 @@
 # Runs Blender when there is room: at most 3 at the same time and at least 1.2 GB of free memory. Waits its turn.
-#   & tools\blender-slot.ps1 -b file.blend --python script.py -- extra arguments
+#   & tools\blender-slot.ps1 -b file.blend --python script.py '::' extra arguments
+# Write '::' where Blender wants -- (PowerShell swallows a bare --).
 # Use this instead of calling blender.exe yourself, so several helpers can model at once. No param block: all arguments go to Blender.
 $exe = 'C:\Program Files\Blender Foundation\Blender 5.3\blender.exe'
-$line = ($args | ForEach-Object { $a = [string]$_; if ($a -match '[\s"]') { '"' + ($a -replace '"', '\"') + '"' } else { $a } }) -join ' '
+$line = ($args | ForEach-Object { $a = [string]$_; if ($a -eq '::') { '--' } elseif ($a -match '[\s"]') { '"' + ($a -replace '"', '\"') + '"' } else { $a } }) -join ' '
 $gate = New-Object Threading.Mutex($false, 'KuraiBlenderSlot')
 $end = (Get-Date).AddMinutes(25)
 try { [void]$gate.WaitOne([TimeSpan]::FromMinutes(25)) } catch [Threading.AbandonedMutexException] { }

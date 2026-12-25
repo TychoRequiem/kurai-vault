@@ -19,7 +19,7 @@ One helper makes one outfit, offline in Blender, up to a good picture. Going int
 - Item ids: work out from `REDESIGN-MAP.md` and the catalog copy which old ids get your look and which are new. Nobody loses clothing: old ids and their colour ids stay. Only write the list, change nothing. Numbers from 42 up are all new ids.
 
 ## How to work
-- **Blender only through `tools/blender-slot.ps1`** (same arguments as blender.exe). Several helpers model at the same time and memory is short; it waits its turn. Small renders, no Blender left open. Change copied build scripts so they use it.
+- **Blender only through `tools/blender-slot.ps1`** (same arguments as blender.exe, but write `'::'` instead of `--`). Several helpers model at the same time and memory is short; it waits its turn. Small renders, no Blender left open. Change copied build scripts so they use it.
 - **No Roblox Studio.** Another helper works in it.
 - Sign up before you change files: `tools/working.ps1 take <your name> -Person Tycho -Where "<your files>" -Doing "<outfit>"`, `touch` every hour, `free` when done.
 - Few checks (owner: "we dont need to do this many checks on clothes, specific bugs will be found by testers"): standing front, side, back, walk, sprint from the side and behind, slide. At most three rounds. Fix what everyone sees; the rest goes in the note.
