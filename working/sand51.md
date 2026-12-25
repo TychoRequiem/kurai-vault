@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/*51*, world-art/clothing/models/*v51*, *sand51*, progress/clothing/sand-51-wip.jpg, vault-inbox/2026-12-25-helper-sand51.md
+- doing: Sand 51, offline Blender
+- started: 2026-12-25 20:24 UTC
+- last sign of life: 2026-12-25 20:24 UTC
