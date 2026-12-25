@@ -25,7 +25,7 @@
 - **Wind:** Coiled Wind, Cutting Gust, Passing Sickle, Long Gale: redone 25 December out of filmed smoke and real leaves, faster, in main ([[2026-12-25-waffles-wind]]).
 - **Water:** Water Ball, River Jet, Wellspring and Rising Tide are redone, approved by SmexyWaffles and in main; the bar for all water: `vault-inbox/2026-12-25-waffles-water.md`.
 - **Stone and plants:** Thrown Stone, Stone Spike, Rising Thorns: redone 25 December out of real scanned stone, in main ([[2026-12-25-waffles-stone]]).
-- **Clan jutsu**, and 24 older jutsu that still have the old effects (of 60): wind 8, earth 8, water 8. Lightning and fire are done. Their server moves and the way to go on: [[2026-12-25-waffles-old-forms]].
+- **Clan jutsu**, and 16 older jutsu that still have the old effects (of 60): earth 8, water 8. Lightning, fire and wind are done. Their server moves and the way to go on: [[2026-12-25-waffles-old-forms]].
 - **PvP moves:** 15 of the 16 are filmed on a dummy, none is in the game. Effects are yours; `vfx-models/pvp-moves/MOVES.md`, weakest particles per move in `vault-inbox/2026-12-25-helper-pvp-group-e.md`.
 
 ## Where it lives

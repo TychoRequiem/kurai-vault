@@ -363,8 +363,41 @@ local function flight(d, life, draw, burst)
 	end }
 end
 
+-- KuraiOldForms 2026-12-25: something small that hunts one enemy. It steers here the way the server does and is put right by every poke.
+-- draw(at, dir, seconds, gone 0..1), over(at, dir, free) once, done() at the very end
+function View.hunt(d, draw, over, done)
+	local at, dir, prey, fix, stopped, moving, clock = d.from, d.dir, d.target, V3(0, 0, 0), false, nil, 0
+	moving = FX.run(d.range / d.speed + 2, 0, function(_, t, dt)
+		clock = t
+		local root = prey and prey.Parent and prey:FindFirstChild("HumanoidRootPart")
+		local to = root and root.Position - at
+		if to and to.Magnitude > 0.5 then dir = dir:Lerp(to.Unit, math.min(1, (d.homing or 0) * dt)).Unit end
+		local mend = fix * math.min(dt * 9, 1)
+		fix -= mend
+		at += dir * d.speed * dt + mend
+		draw(at, dir, t, 0)
+	end)
+	return {
+		poke = function(e)
+			if stopped then return end
+			prey = e.target
+			fix = e.at + e.dir * d.speed * 0.04 - at
+			dir = dir:Lerp(e.dir, 0.5).Unit
+		end,
+		stop = function(e)
+			if stopped then return end
+			stopped = true
+			FX.stop(moving)
+			at = e.at or at
+			local free = not e.hit and (e.quiet or clock > d.range / d.speed - 0.1)
+			over(at, dir, free)
+			FX.run(free and 0.28 or 0.12, 0, function(x) draw(at, dir, clock + x * 0.2, x) end, done)
+		end,
+	}
+end
+
 View.FX, View.Kit = FX, { crown = crown, ribbon = ribbon, bits = bits, stone = STONE, flight = flight }
-for _, name in { "InkGround", "InkFire", "InkWater", "InkLightning", "InkWind", "InkRock", "InkFlame", "InkThorns", "InkBolts", "InkDragon", "InkSeals", "InkBlaze" } do
+for _, name in { "InkGround", "InkFire", "InkWater", "InkLightning", "InkWind", "InkRock", "InkFlame", "InkThorns", "InkBolts", "InkDragon", "InkSeals", "InkBlaze", "InkGusts" } do
 	local m = script.Parent:FindFirstChild(name)
 	if m then require(m)(View) end
 end

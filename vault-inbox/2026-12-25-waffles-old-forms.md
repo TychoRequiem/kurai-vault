@@ -1,4 +1,4 @@
-# The older jutsu redone (25 December 2026, for SmexyWaffles: "redo all the old moves"). BUSY: 14 of 38 in main and tested, all lightning and all fire, look waits for SmexyWaffles
+# The older jutsu redone (25 December 2026, for SmexyWaffles: "redo all the old moves"). BUSY: 22 of 38 in main and tested, all lightning, fire and wind, look waits for SmexyWaffles
 Film `progress/jutsu/lightning-old-forms.mp4`, stills `.jpg` (SmexyWaffles' PC).
 - **In main:** Sleeping Thunder, Thunder Skin, Thunder Twins. New modules `ReplicatedStorage.Kurai.InkBolts` (look) and `...Jutsu.InkJutsu.InkForms` (server moves Trap, Mantle, Dragon, Twins, Seals); changed `InkView` (messages set and poke), `InkLightning` (only lends its tools, View.Bolt), `JutsuBook` (three rows), `InkJutsu` (loads InkForms).
 - **Undo, all four together:** texts of `ServerStorage.KuraiCombatOld.InkView_/InkLightning_/JutsuBook_/InkJutsu_oldforms_2026-12-25`; the two new modules may stay or go.
@@ -13,5 +13,10 @@ Film `progress/jutsu/lightning-old-forms.mp4`, stills `.jpg` (SmexyWaffles' PC).
 - **Tested** (dummies, flat floor, `old-moves/test_forms.luau`): Breath 8 x 1.5, Bonfire 19.6, Tide 20, Mantle 3 every 2 s, Rain 6.4 a lump (at most 3) and 1.5 every half second in the burning patches, Dragon 40, Twins 6 x 12, Seals 3 x 16, a miss 0. Screen: an enemy Fireball ended on it (100 -> 84), the one behind it lost nothing; gone after its time. No client errors, nothing left behind.
 - **Different from the old numbers:** Bonfire is 6.4 studs wide and flies at 46 (was 3.84 and 68). Mantle did nothing before; now 3 within 5 studs plus the burn. Overlapping patches of the Rain no longer add up. Furnace Breath is still retired: only who knows it has it.
 - **Not checked for fire:** real players, night, walls and slopes, many casts at once (the Screen, the Rain and the Dragon each are some 100 to 200 particles), sound by ear, whether people really stop at the Screen.
-- **Left:** wind 8, earth 8, water 8. Server moves still to write: dome (Eye, Shell, Bell) and a homing ball (Swirl); Screen, Rain, Twins, Dragon, Seals, Trap and Mantle can be used as they are.
+- **WIND, all eight in main:** Wind Veil, Seeking Swirl, Field Sweep, Eye of the Storm, Hundred Blades, Gale Dragon, Whirlwind Twins, Seal of Five Winds. New module `ReplicatedStorage.Kurai.InkGusts`; `InkWind` lends its tools (View.Wind); `InkView` has View.hunt (something small that homes in); `InkForms` has the move Dome; rows in `JutsuBook`. Nothing uploaded. Film `progress/jutsu/wind-old-forms.mp4` (the dome has been made thinner since).
+- **Undo wind:** texts of `KuraiCombatOld.InkView_/InkWind_/JutsuBook_/InkForms_oldwind_2026-12-25`, all together.
+- **Tested:** Swirl 12.6 (also when it has to bend), Sweep 20, Blades 8 a stroke (at most 3), Dragon 40, Twins 6 x 12, Seals 3 x 16, misses 0. Veil and Eye each stopped an enemy Fireball (100 -> 68, 140 -> 108: fire counts double against wind); gone after their time. No client errors. Numbers all as in the old forms.
+- **Hundred Blades** strikes at random spots like the old one: somebody in the middle was missed in 2 of 4 casts. The first film showed strokes that hung in the air; fixed.
+- **Not checked for wind:** as for fire; also grass (all on brown soil), and Field Sweep on slopes (it follows one straight line from start to end).
+- **Left:** earth 8, water 8. All server moves are there now.
 - **Clan jutsu are another system:** old tools (`JutsuTools`, about 35 folders), each with its own script, not in JutsuBook.

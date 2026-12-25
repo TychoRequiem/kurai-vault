@@ -122,7 +122,7 @@ return function(Moves, K)
 	-- hunts one enemy. The clients steer their own picture the same way and are put right six times a second
 	function Moves.Dragon(cast, j)
 		local v, char, Core = j.Values, cast.ctx.character, K.core()
-		local arm, root = begin(cast, j, "ReleasePush")
+		local arm, root = begin(cast, j, v.anim or "ReleasePush")
 		if not arm then return end
 		arm.go(0.35, 0.4)
 		local from = root.Position + root.CFrame.LookVector * 3 + Vector3.new(0, 1.2, 0)
@@ -305,5 +305,24 @@ return function(Moves, K)
 		end
 		arm.go(0.15, 0.4)
 		task.delay(v.warn + 0.1, function() falling = false end)
+	end
+
+	-- a dome over the spot where he stands. Other people's jutsu end on it, from outside and from inside; people walk through
+	function Moves.Dome(cast, j)
+		local v, Core = j.Values, K.core()
+		local arm, root = begin(cast, j, "ReleaseRaise")
+		if not arm then return end
+		arm.go(0.3, 0.4)
+		local pos = Core.groundAt(root.Position)
+		local shell = blank(v.radius * 2)
+		shell.Name, shell.Shape, shell.CFrame, shell.CanQuery = "KuraiInkDome", Enum.PartType.Ball, CFrame.new(pos), true
+		shell.Parent = Core.defFolder()
+		local S = stay({ jutsu = j.Id, at = pos, radius = v.radius, time = v.duration }, function() return pos end)
+		local D = Core.addDefence(cast, { kind = "dome", visual = shell, cf = CFrame.new(pos), radius = v.radius, hp = v.hp, duration = v.duration })
+		D.inkHit = function(at) S.poke({ at = at }) end
+		D.crumble = function()
+			S.stop({ at = pos })
+			shell:Destroy()
+		end
 	end
 end
