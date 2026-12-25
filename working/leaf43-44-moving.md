@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/*4344*, world-art/clothing/models/hq_m43*, hq_m44*, leaf43m*, leaf44m*, checks/m43*, checks/m44*, progress/clothing/leaf-43-44-moving-wip.jpg, vault-inbox/2026-12-25-helper-leaf43-44-moving.md
+- doing: moving cloth for Leaf 43 skirt and Leaf 44 dress and apron, offline Blender
+- started: 2026-12-25 19:24 UTC
+- last sign of life: 2026-12-25 19:24 UTC

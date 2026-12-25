@@ -12,4 +12,20 @@ def pose(k):
         for n, (f, o) in ANG[k].items(): p = Matrix.Translation(C(PIV[n])); E[n].matrix_world = p @ Matrix.Rotation(math.radians(f), 4, 'X') @ Matrix.Rotation(math.radians(-o), 4, 'Y') @ p.inverted() @ Matrix.Translation(C(POS[n]))
         return
 """)
+s = s.replace("print('TRIS'", """SK = {}
+CLOTH = J.get('cloth', {})          # pose: {F: [[turn of r1-r4, added up from the torso] for c1, c2, c3], B: ..}; degrees, + = forward
+for k, side in (('front', 'F'), ('back', 'B')) if J.get('skirt', 1) else ():
+    old = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=f'{R}/models/hq_v07_{k}.glb', bone_heuristic='BLENDER'); new = [o for o in bpy.data.objects if o not in old]; d = json.load(open(f'{R}/models/sand07_bones.json'))[side == 'B']; f = f'{R}/models/hq_v07_'; g = lambda q: f + q + ('_1k' if J.get('small', 1) else '') + '.png'
+    ar = [o for o in new if o.type == 'ARMATURE'][0]; me = [o for o in new if o.type == 'MESH' and o.vertex_groups][0]; [bpy.data.objects.remove(o) for o in new if o not in (ar, me)]; me.data.materials.clear(); me.data.materials.append(mat(d['part'], g('color_game'), J['tint']['SandDress'], g('normal'), g('rough'), g('metal'))); ar.location = C(d['centre']); ar.hide_render = True; tris[d['part']] = d['tris']
+    for b in ar.pose.bones: b.rotation_mode = 'QUATERNION'
+    SK[side] = (ar, {b['name']: b for b in d['bones']})
+def swing(k):
+    for side, (ar, B) in SK.items():
+        T = CLOTH.get(k, {}).get(side, [[0] * 4] * 3)
+        for c in range(3):
+            p = None
+            for r in range(4):
+                n = f'{side}_c{c + 1}_r{r + 1}'; rest = Vector(C(B[n]['part'])); q = Matrix.Rotation(math.radians(T[c][r]), 4, 'X'); at = rest if p is None else p[0] + p[1].to_3x3() @ (rest - p[2]); b = ar.pose.bones[n]; b.matrix = Matrix.Translation(at) @ q @ Matrix.Translation(-rest) @ b.bone.matrix_local; bpy.context.view_layer.update(); p = (at, q, rest)
+print('TRIS'""")
+s = s.replace("    pose(ps); c = cs[0]", "    pose(ps); swing(ps); c = cs[0]")
 __file__ = H + '/look44.py'; exec(compile(s, __file__, 'exec'))

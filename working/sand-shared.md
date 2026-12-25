@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/sand_shared*.py, build_sshared.ps1, look_ss*.json, pic_ss.py, models/hq_sandshared*, progress/clothing/sand-shared-wip.jpg, vault-inbox/2026-12-25-helper-sand-shared.md
+- doing: shared Sand pieces: sandals, shin wraps, gathered trousers (offline Blender)
+- started: 2026-12-25 19:24 UTC
+- last sign of life: 2026-12-25 19:24 UTC
