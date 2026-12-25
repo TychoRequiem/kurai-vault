@@ -916,3 +916,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 17:45.** CLOTHING SET 4 COMPLETE (Leaf 44, 46, 47 with ten accessories), main saved v1324, looked at and sent (`progress/clothing/set-4.jpg`); waits for the owner's yes. Colours outside the standard's list to approve with it: belt `#463c38`, trousers `#8a8272`, linen `#bfbdb7`. After the yes: Leaf 1 to 3 in HD, then Sand.
 
 - **25 December, 18:01.** Real thunder sounds for the four lightning moves ready as a proposal (`progress/jutsu/lightning-sound.mp4`, note `helper-lightning-sound`), measured, not listened to; wait for the owner's ear. Install together with the family update. Owner asks about sharing the vault with friends: free way = private GitHub repo + Obsidian Git, waits for the yes.
+
+- **25 December, 18:12.** VAULT SHARED: private repository github.com/TychoRequiem/kurai-vault, first upload done (2,291 notes and scripts; no models, pictures or films). For the owner's friend; guide `SHARED-VAULT.md`, their notes go in `friends/`. What goes along is decided in `.gitignore`; `.ignore` keeps everything findable in local searches.
