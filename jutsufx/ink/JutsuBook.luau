@@ -109,6 +109,10 @@ local MOVES = {
 	Lightning_Needle = { "Blade", { wind = 0.3, speed = 160, range = 70, size = 1.2, damage = 14 } },
 	Lightning_Spark = { "Strike", { wind = 0.6, range = 60, radius = 7, damage = 18 } },
 	Lightning_Fork = { "Fork", { wind = 0.4, speed = 240, range = 40, size = 1.6, fan = 24, near = 18, damage = 14 } },
+	-- KuraiOldThree 2026-12-25: numbers of the old forms: 8 x 1.5, 18 x 1.8 after 1.2 s, 9 strikes of 8 and at most 3 each
+	Lightning_Wire = { "Wire", { wind = 0.2, ticks = 8, gap = 0.09, speed = 300, range = 45, fan = 16, size = 1.6, damage = 1.5, knockback = 6 } },
+	Lightning_Lance = { "Lance", { wind = 1.2, speed = 238, range = 140, size = 1.2, damage = 32.4, pierce = true, knockback = 14 } },
+	Lightning_Sky = { "Sky", { wind = 0.3, range = 90, radius = 16, drops = 9, over = 1.4, warn = 0.3, splash = 4.5, damage = 8, most = 3 } },
 	Wind_Gust = { "Blade", { wind = 0.3, speed = 120, range = 64, size = 10, damage = 13, pierce = true, knockback = 30 } },
 	Wind_Gale = { "Blade", { wind = 0.4, speed = 95, range = 75, size = 9, damage = 12, pierce = true, knockback = 45, anim = "ReleasePush" } },
 	Wind_Coil = { "Fireball", { wind = 0.4, speed = 95, range = 90, size = 3.8, damage = 18, splash = 5.5 } },

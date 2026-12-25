@@ -1,4 +1,4 @@
-"""Puts the three old lightning jutsu into copies of the scripts: InkLightning (look), JutsuBook (rows). InkJutsu is put together in Studio from the live text. python build_old.py"""
+"""Puts the three old lightning jutsu into copies of the scripts: InkLightning (look), JutsuBook (rows). InkJutsu is put together in Studio from the live text. Done and in main on 25 December; to build again, start from the backups without KuraiOldThree. python build_old.py"""
 import os
 D=os.path.dirname(os.path.abspath(__file__)); I=os.path.dirname(D); r=lambda p:open(p,encoding="utf8",newline="").read()
 def w(n,s): open(os.path.join(D,n),"w",encoding="utf8",newline="").write(s); print(n,len(s.encode()))
