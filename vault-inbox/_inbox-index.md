@@ -184,3 +184,5 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-sand52]]: Sand 52 high-collar wrap robe with linen waist wrap, ready offline, 7,278 triangles, bones as Sand 7
 - [[2026-12-25-helper-sand53]]: Sand 53 garments (ochre shirt with rolled sleeves, leather work apron with one moving panel) modelled offline: triangles, bone table, values for leather in the cloth script, ids, steps left for Studio
 - [[2026-12-25-helper-sand50]]: Sand 50 garments (long closed linen dress, long open vest that copies its movement, wound sash) modelled offline: triangles, bone table, entries for the cloth script, ids, steps left for Studio
+- [[2026-12-25-helper-sand49]]: Sand 49 garments (black wrap top, wine red sash, very wide trousers whose lower legs move) modelled offline: triangles, bone table in the space of the LEG, what the cloth script needs for it, ids, steps left for Studio
+- [[2026-12-25-helper-sand-acc-waist]]: waist accessories of Sand 7, 11, 48, 51 (two ring belts, slant belt, scroll case, double rolls, peg pouches) modelled offline: ids, slots, hide rules, sizes, steps left for Studio

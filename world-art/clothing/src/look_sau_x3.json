@@ -1,0 +1,1 @@
+{"base": "look_s08.json", "script": "look_s08.py", "neck": 1, "wear": ["TwinPlates", "LinenCap"], "wtint": {"TwinPlatesR": "#989286", "TwinPlatesL": "#989286", "LinenCap": "#d0cfcb"}, "views": [[-20, 6, "stand"], [160, 8, "stand"], [-28, 8, "sprint"], [-20, 8, "raise"]], "size": [480, 560], "cols": 4, "center": [0, 0.1, 0], "span": 5.2}

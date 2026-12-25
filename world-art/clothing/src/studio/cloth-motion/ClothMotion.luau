@@ -83,11 +83,12 @@ local ZERO = Vector3.new(0, 0, 0)
 local abs, min, max, sin, exp, sqrt = math.abs, math.min, math.max, math.sin, math.exp, math.sqrt
 
 local LEG = { ["Right Leg"] = 1, ["Left Leg"] = -1 } -- the side they stand on
+local FOOT = { [-1] = 0.3, [1] = 0.1 } -- shoes stand out from the leg: toes in front, heel behind; from .3 below the middle of the leg
 
 -- rest: { column = { row = place in torso space } }, half: { limb name = half size }, bottom: height of the hem
 function Solver.panel(data, rest, half, bottom)
 	local side, rows, cols = data.Side, data.Rows + 1, data.Columns
-	local panel = { Data = data, Side = side, N = rows, C = cols, P = {}, V = {}, Rest = {}, Long = {}, Dir = {}, Room = {}, Gain = {}, Wide = {}, Limbs = {}, With = {}, Beside = {}, Even = 1 }
+	local panel = { Data = data, Side = side, N = rows, C = cols, P = {}, V = {}, Rest = {}, Long = {}, Dir = {}, Room = {}, Gain = {}, Wide = {}, Limbs = {}, With = {}, Beside = {}, Edge = {}, Even = 1 }
 	if cols > 1 and rest[2][1].X < rest[1][1].X then panel.Even = -1 end
 	for c = 1, cols do
 		panel.With[c], panel.Beside[c] = {}, {}
@@ -154,9 +155,10 @@ end
 local function lie(above, dir, long, limbs, room, side, floor, drop, puff)
 	local most, along, loose = 0, nil, 0
 	local p = above + dir * long
+	local foot = FOOT[side]
 	for k, limb in limbs do
 		local q = p - limb.At
-		local deep = limb.Z + room[k] - side * q:Dot(limb.N) + (long * 0.5 + puff) * max(side * limb.D.Z, 0) -- over a raised limb a little before it touches
+		local deep = limb.Z + room[k] + (limb.On ~= 0 and foot * max(0, min(1, q:Dot(limb.D) * 2.5 - 0.75)) or 0) - side * q:Dot(limb.N) + (long * 0.5 + puff) * max(side * limb.D.Z, 0) -- over a raised limb a little before it touches
 		if deep > most then
 			deep -= 2 * (max(abs(q:Dot(limb.D)) - limb.Y, 0) + max(abs(q:Dot(limb.T)) - limb.X, 0))
 			if deep > most then
@@ -184,10 +186,11 @@ end
 -- pushes a point out of the limbs, always to the panel's own side: it can never come out at the back
 -- beside[k]: a column that belongs to leg k stays at least this far out along the leg's own width, so cloth that runs round the side is carried by a leg that goes outwards
 local function push(p, limbs, room, side, beside, puff)
+	local foot = FOOT[side]
 	for k, limb in limbs do
 		local q = p - limb.At
 		local n = limb.N
-		local deep = limb.Z + room[k] - side * q:Dot(n) + puff * max(side * limb.D.Z, 0)
+		local deep = limb.Z + room[k] + (limb.On ~= 0 and foot * max(0, min(1, q:Dot(limb.D) * 2.5 - 0.75)) or 0) - side * q:Dot(n) + puff * max(side * limb.D.Z, 0)
 		if deep > 0 then
 			deep -= 2 * (max(abs(q:Dot(limb.D)) - limb.Y, 0) + max(abs(q:Dot(limb.T)) - limb.X, 0)) -- less beyond the edges, so nothing jumps there
 			if deep > 0 then p += n * (side * deep) end
@@ -217,7 +220,7 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 	if size > along * data.Most then aside *= along * data.Most / size end -- never stands out like a board
 	local hang = (down * along + aside).Unit - DOWN
 	local blow = min(air.Magnitude, 1)
-	local puff, edge = data.Puff, 0
+	local puff = data.Puff
 	local least = floor and 0.3 or 1 -- between body and floor it may crumple for a moment, or it could never turn over
 	-- a spring that cannot run away at any step (solved for the end of the step)
 	local k = data.Stiff * data.Stiff
@@ -228,7 +231,7 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 		local moved = above - Rest[first]
 		local far = moved.Magnitude
 		if far > data.Loose then above = Rest[first] + moved * (data.Loose / far) end
-		edge = max(edge, side * (above.Z - Rest[first].Z))
+		panel.Edge[c] = max(0, min(side * (above.Z - Rest[first].Z), data.Edge))
 		moved = above - P[first]
 		P[first] = above
 		-- a leg that swings outwards takes its cloth along sideways
@@ -284,7 +287,18 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 			above = p
 		end
 	end
-	panel.Edge = min(edge, data.Edge)
+end
+
+-- how the held top edge gives way to a thigh that rises under it: out and up at the side of that leg, still at the other side
+function Solver.edge(panel)
+	local edgeA, edgeB = panel.Edge[1] or 0, panel.Edge[panel.C] or 0
+	if edgeA < 0.002 and edgeB < 0.002 then return CFrame.identity end
+	local a, b = panel.Rest[1], panel.Rest[(panel.C - 1) * panel.N + 1]
+	local wide = max(abs(a.X - b.X), 0.3)
+	local slope = 0.8 * (edgeA - edgeB) / wide * (a.X < b.X and -1 or 1) -- per stud to the right
+	local out, side = (edgeA + edgeB) / 2 + 0.1 * abs(edgeA - edgeB), panel.Side
+	local middle = CFrame.new((a + b) / 2)
+	return middle * CFrame.new(0, out * 1.25, side * out) * CFrame.Angles(0, -math.atan(side * slope), math.atan(slope * 1.25)) * middle:Inverse()
 end
 
 -- a frame of one character: body = { Panels, Now, Was, Half, Limbs }, Now = limb places in torso space (list in the order of body.Names)
@@ -533,7 +547,7 @@ local function full(body, dt, time)
 		end
 		local hold, back = panel.Hold, nil
 		if hold then -- the top edge moves out, the rows below keep their own place
-			local out = CFrame.new(0, 0, panel.Side * (panel.Edge or 0))
+			local out = Solver.edge(panel)
 			write(hold, hold.In * out * hold.Home)
 			back = out:Inverse()
 		end
