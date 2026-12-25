@@ -211,74 +211,78 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		FX.sound(pos, "waterHit", 0.7, 1.15)
 	end
 
-	---------------------------------------------------------------- RIVER JET: one firm, short jet out of both hands with a head of white foam; it bursts on whoever it meets.
-	-- KuraiRiverJet 2026-12-24. Body: one picture of the whole jet over a Beam, frayed at the hands, its foam running into the head (ww_stream.py);
-	-- loose threads of foam stream along it. Head: foam (ww_jet.py). No light, no marks.
+	---------------------------------------------------------------- RIVER JET, KuraiSolidJet 2026-12-25 (style of Water Lash, like the ball): one firm stream out of both hands, strands wound round
+	-- it, behind a heavy head. The stream is stretched to the length it has; stream and head spin round the flight. Shapes: vfx-models/elemental-3d/water-new/jet.py. Once it has met
+	-- something it bursts there and the rest of the water runs up behind it.
 	View.Charge.Water_Jet = function(d)
 		local root = d.char:FindFirstChild("HumanoidRootPart")
 		if not root then return end
 		local function hands() return root.CFrame * CFrame.new(0, 0.4, -2) end
-		local host = FX.host(hands(), Vector3.one * 0.2, d.time + 0.6)
-		local e = shape(host, "waterFront", 1, d.time + 0.08, 24, 0.6)
-		e.LockedToPart, e.Size = true, key({ 0, 0.1 }, { 0.25, 0.5 }, { 0.85, 1.1 }, { 1, 1.4 })
-		e:Emit(1)
+		local host = FX.host(hands(), Vector3.one * 0.2, d.time + 0.35)
+		local body = solid("wball", 4)
 		growing[host] = true
-		host.Destroying:Once(function() growing[host] = nil end)
+		local run
+		host.Destroying:Once(function()
+			growing[host] = nil
+			FX.stop(run)
+			body.destroy()
+		end)
 		FX.sound(root.Position, "waterIn", 0.45, 1.3)
-		FX.run(d.time, 0, function() if root.Parent then host.CFrame = hands() end end)
+		run = FX.run(d.time + 0.3, 0, function(_, t)
+			if not root.Parent then return end
+			host.CFrame = hands()
+			local wide = 0.1 + 0.65 * out(math.min(1, t / math.max(0.1, d.time)), 1.6)
+			body.show(math.floor(t / FRAME) % 4, hands() * CFrame.Angles(0, 0, -t * 16), V3(wide, wide, wide * 0.55))
+		end)
 	end
 
+	local LONG = 14 -- studs, the stream as it was modelled
 	View.Fly.Water_Jet = function(d)
 		for h in growing do if (h.Position - d.from).Magnitude < 8 then h:Destroy() end end
 		local k, life = d.size / 2.2, d.range / d.speed + 0.8
 		local root = d.from - d.dir * 0.9
-		local host = FX.host(CFrame.new(root), Vector3.one * 0.2, life + 1)
-		local tail, head, neck = Instance.new("Attachment"), Instance.new("Attachment"), Instance.new("Attachment") -- neck: inside the foam, where the jet ends
-		tail.Parent, head.Parent, neck.Parent = host, host, host
-		local function band(kind, z, clear)
-			local b = Instance.new("Beam")
-			b.Texture, b.LightInfluence, b.LightEmission, b.Brightness = FX.Sheet[kind], 0, 0, 1.5
-			b.Color, b.Transparency = ColorSequence.new(Color3.new(1, 1, 1)), clear
-			b.Attachment0, b.Attachment1, b.FaceCamera, b.Segments, b.ZOffset = tail, neck, true, 20, z
-			return b
-		end
-		local b = band("waterStream", 1.5, key({ 0, 1 }, { 0.05, 0 }, { 0.97, 0 }, { 0.99, 1 }, { 1, 1 }))
-		b.TextureMode, b.TextureLength, b.TextureSpeed = Enum.TextureMode.Stretch, 1, 0
-		b.Attachment0, b.Attachment1 = neck, tail -- the top of the picture is its head
-		b.Parent = host
-		local thread = band("waterThread", 1.7, key({ 0, 1 }, { 0.2, 1 }, { 0.36, 0.15 }, { 0.7, 0.15 }, { 0.85, 1 }, { 1, 1 }))
-		thread.TextureMode, thread.TextureLength, thread.TextureSpeed = Enum.TextureMode.Wrap, 13 * k, 2.8
-		thread.Parent = host
-		local foam = shape(head, "waterFoam", 6.4 * k, life, 20, 3)
-		foam.LockedToPart = true
-		foam:Emit(1)
+		local host = FX.host(CFrame.new(d.from), Vector3.one * k, life + 1)
+		local stream, head = solid("wjet", 4), solid("wjethead", 4)
+		local spray = drops(host, { life = { 0.3, 0.55 }, speed = { 3, 10 }, size = 0.17, spread = WIDE, pull = V3(0, -36, 0), shape = BALL })
+		spray.Rate, spray.Enabled = 30, true
 		FX.sound(d.from, "waterGo", 0.7, 1.35)
 
-		local far, goal, done, moving = 0, d.range, nil, nil
-		moving = FX.run(life, 0, function(_, t)
+		local far, goal, done, moving, met = 0, d.range, nil, nil, false
+		local function draw(t)
 			if not done then
 				far = math.max(far, math.min(d.speed * t, goal))
 				if far >= goal then
 					done = t
-					Debris:AddItem(foam, 0.14) -- until the water tears open
-					View.splash(d.from + d.dir * far, 3.2 * k, d.dir, true)
+					spray.Enabled = false
+					head.destroy()
+					View.splash(d.from + d.dir * far, 3.2 * k, d.dir, true, met)
 				end
 			end
-			-- once it has met something the rest of the water runs up behind it
-			local gone = done and ss(0.1, 0.3, t - done) or 0
-			tail.WorldPosition, head.WorldPosition = root:Lerp(d.from + d.dir * far, gone), d.from + d.dir * far
-			-- it sways a little, like the water from a hose
-			neck.WorldPosition = head.WorldPosition - d.dir * math.min(0.9 * k, (head.WorldPosition - tail.WorldPosition).Magnitude * 0.5)
-			tail.Axis, neck.Axis = (d.dir + V3(0, 0.10 * math.sin(t * 19), 0)).Unit, (d.dir + V3(0, 0.10 * math.sin(t * 19 + 2), 0)).Unit
-			local long = (neck.WorldPosition - tail.WorldPosition).Magnitude
-			local see = (head.WorldPosition + tail.WorldPosition) / 2 - workspace.CurrentCamera.CFrame.Position
-			local side = see.Magnitude > 0.1 and d.dir:Cross(see.Unit).Magnitude or 1 -- seen along its length the picture gets short, so it gets thinner too
-			local bend, wide = long / 3, k * math.min(1, 0.3 + long / (15 * k)) * (0.6 + 0.4 * side) -- a short jet is a thin one, not a squeezed one
-			b.Width0, b.Width1, thread.Width0, thread.Width1 = 5.8 * wide, 4.6 * wide, 2.2 * wide, 3.2 * wide
-			b.CurveSize0, b.CurveSize1, thread.CurveSize0, thread.CurveSize1 = -bend, -bend, bend, bend
-			if gone >= 1 then FX.stop(moving) end
-		end, function() b:Destroy() thread:Destroy() end)
-		return { stop = function(e) goal = math.max(far, e.at and (e.at - d.from):Dot(d.dir) or far) end }
+			local gone = done and ss(0.06, 0.26, t - done) or 0
+			local front = d.from + d.dir * far
+			local tail = root:Lerp(front, gone)
+			local long = (front - tail).Magnitude
+			local shape, look = math.floor(t / FRAME) % 4, CFrame.lookAt(Vector3.zero, d.dir) * CFrame.Angles(0, 0, -t * 11)
+			-- a short stream is a thin one, not a squeezed one
+			local wide = k * math.min(1, 0.45 + long / 9) * (1 - 0.45 * gone)
+			stream.show(shape, look + tail, V3(wide, wide, math.max(0.02, long / LONG)))
+			if not done then
+				host.CFrame = CFrame.new(front)
+				head.show(shape, look + front, Vector3.one * k * (0.5 + 0.4 * out(t / 0.12, 2)))
+			end
+		end
+		draw(0)
+		moving = FX.run(life, 0, function(_, t)
+			draw(t)
+			if done and t - done > 0.26 then FX.stop(moving) end
+		end, function()
+			stream.destroy()
+			head.destroy()
+		end)
+		return { stop = function(e)
+			goal = math.max(far, e.at and (e.at - d.from):Dot(d.dir) or far)
+			met = e.hit
+		end }
 	end
 
 	---------------------------------------------------------------- THE WAVE: a rolling wall of water. 21 modelled moments in order: rise0-5, roll0-7 (goes round, the crest
@@ -319,7 +323,7 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		while cam.CameraType ~= Enum.CameraType.Custom do task.wait(1) end
 		task.wait(1)
 		local body = {}
-		for _, set in { { "trise", 5 }, { "troll", 7 }, { "tfall", 6 }, { "wball", 3 }, { "wsplash", 5 } } do
+		for _, set in { { "trise", 5 }, { "troll", 7 }, { "tfall", 6 }, { "wball", 3 }, { "wsplash", 5 }, { "wjet", 3 }, { "wjethead", 3 } } do
 			for k = 0, set[2] do
 				local p = FX.stone(set[1] .. k)
 				p.Size, p.Transparency = p.Size * 6, 0.97
@@ -327,7 +331,7 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 			end
 		end
 		FX.run(2.4, 0, function()
-			for n, p in body do p.CFrame = cam.CFrame * CFrame.new((n % 7 - 3) * 9, (n // 7 - 1.5) * 9, -70) end
+			for n, p in body do p.CFrame = cam.CFrame * CFrame.new((n % 7 - 3) * 9, (n // 7 - 2.5) * 9, -70) end
 		end, function() for _, p in body do p:Destroy() end end)
 	end
 	local me = game:GetService("Players").LocalPlayer
