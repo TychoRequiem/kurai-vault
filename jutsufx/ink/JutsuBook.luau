@@ -109,10 +109,10 @@ local MOVES = {
 	Lightning_Needle = { "Blade", { wind = 0.3, speed = 160, range = 70, size = 1.2, damage = 14 } },
 	Lightning_Spark = { "Strike", { wind = 0.6, range = 60, radius = 7, damage = 18 } },
 	Lightning_Fork = { "Fork", { wind = 0.4, speed = 240, range = 40, size = 1.6, fan = 24, near = 18, damage = 14 } },
-	Wind_Gust = { "Blade", { wind = 0.3, speed = 78, range = 64, size = 10, damage = 13, pierce = true, knockback = 30 } },
-	Wind_Gale = { "Blade", { wind = 0.4, speed = 58, range = 75, size = 9, damage = 12, pierce = true, knockback = 45, anim = "ReleasePush" } },
-	Wind_Coil = { "Fireball", { wind = 0.4, speed = 58, range = 90, size = 3.8, damage = 18, splash = 5.5 } },
-	Wind_Sickle = { "Blade", { wind = 0.4, speed = 46, range = 70, size = 14, damage = 16, pierce = true, knockback = 14 } },
+	Wind_Gust = { "Blade", { wind = 0.3, speed = 120, range = 64, size = 10, damage = 13, pierce = true, knockback = 30 } },
+	Wind_Gale = { "Blade", { wind = 0.4, speed = 95, range = 75, size = 9, damage = 12, pierce = true, knockback = 45, anim = "ReleasePush" } },
+	Wind_Coil = { "Fireball", { wind = 0.4, speed = 95, range = 90, size = 3.8, damage = 18, splash = 5.5 } },
+	Wind_Sickle = { "Blade", { wind = 0.4, speed = 80, range = 70, size = 14, damage = 16, pierce = true, knockback = 14 } },
 }
 
 for _, nature in Book.Natures do

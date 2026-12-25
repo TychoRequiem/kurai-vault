@@ -191,4 +191,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-waffles-stone]]: three stone moves out of scanned stone, in main and tested
 
 - [[2026-12-25-helper-sand-set5]]: set 5 (Sand 7, 8, 9 with accessories) in main: ids, assets, colours changed, undo, small faults, tips for importing 10, 11, 12
-- [[2026-12-25-waffles-wind]]: four wind moves out of filmed smoke and real leaves, ready but not installed; needs a playtest slot in main
+- [[2026-12-25-waffles-wind]]: four wind moves out of filmed smoke and real leaves, in main and tested; they also fly faster (JutsuBook)
