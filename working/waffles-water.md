@@ -2,4 +2,4 @@
 - where: main place 18519811112: ReplicatedStorage.Kurai.InkWater, InkFX, ServerStorage.KuraiCombatOld (new backups), playtests in main; vault: jutsufx/ink/InkWater.luau, jutsufx/ink/InkFX.luau, jutsufx/ink/water-new/, vfx-models/elemental-3d/water-new/, vault-inbox/2026-12-25-waffles-water.md, progress/jutsu/water-*
 - doing: rework the four water moves
 - started: 2026-12-25 19:36 UTC
-- last sign of life: 2026-12-25 19:43 UTC
+- last sign of life: 2026-12-25 20:00 UTC
