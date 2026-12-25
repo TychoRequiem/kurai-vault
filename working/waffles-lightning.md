@@ -2,4 +2,4 @@
 - where: main place 18519811112: ReplicatedStorage.Kurai.InkLightning, ReplicatedStorage.Kurai.InkFX, ServerStorage.KuraiCombatOld (new backups), ServerStorage.SaveInStudio and playtests in main; vault: jutsufx/ink/InkLightning.luau, jutsufx/ink/InkFX.luau, jutsufx/ink/real-lightning/, VFX.md, vault-inbox/2026-12-25-waffles-lightning-install.md, friends/SmexyWaffles.md, progress/jutsu/lightning-installed*
 - doing: install the lightning family and thunder sounds
 - started: 2026-12-25 19:02 UTC
-- last sign of life: 2026-12-25 19:21 UTC
+- last sign of life: 2026-12-25 19:26 UTC
