@@ -1,6 +1,6 @@
 # VFX: handed over to SmexyWaffles
 
-**Owner, 25 December 2026: "i wont do more vfx, let him do that".** All jutsu effects are yours from now on: how you do it, in which order and with which tools is up to you. This page only tells you where things stand. The owner still says yes to a look before it is final.
+**Owner, 25 December 2026: "i wont do more vfx, let him do that".** All jutsu effects are yours from now on: how you do it, in which order and with which tools is up to you. This page only tells you where things stand. You need no permission for a look or for putting it into the game (owner: "he does not need my permission"); publishing the game stays with the owner.
 
 ## Look at these first
 | Clip (folder `progress/jutsu/`) | What |
@@ -8,7 +8,7 @@
 | `fireball-v12-real-sound.mp4` | Fireball, approved: "fireball is nice". The bar for all jutsu |
 | `thunderbolt-aftermath.mp4` | Thunderbolt, approved: "i like it yes". The bar for all lightning |
 | `leaf-earth-wall-2026-12-24.jpg` | Earth Wall in Leaf |
-| `lightning-family.mp4` | Forked Bolt, Thunder Needle, Storm Pearl: made, the owner has not said yes or no yet |
+| `lightning-family.mp4` | Forked Bolt, Thunder Needle, Storm Pearl: made and tested in the editor, not in the game yet; yours to decide |
 | `lightning-sound.mp4` | Real sounds for the four lightning moves: same |
 
 ## What the owner likes, in their own words

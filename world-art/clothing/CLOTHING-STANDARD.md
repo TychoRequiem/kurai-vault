@@ -16,8 +16,9 @@
 | Navy, the base of Leaf | #363e55, #3c4766, #414c6a, #434b64 |
 | Night | #303136, #2f2e31, #45474e |
 | Leaf green (vest, cape) | #617066, #586762, #56654f, #4b5a49 |
-| Bark, leather | #64503e, #574b46, #86705a |
-| Linen, bandage | #dedcd8, #b5ad98, #a39a80 |
+| Bark, leather | #64503e, #574b46, #86705a, #463c38 (dark belt, set 4) |
+| Linen, bandage | #dedcd8, #b5ad98, #a39a80, #bfbdb7 (greyer, set 4) |
+| Sand, work trousers | #8a8272 (set 4) |
 | Accent, one per outfit, small | wine #4a2338, red brown #74393f, #6d3638, rust #a05c3e |
 - Muted, a little grey, never bright or pure. A new village keeps the same greyness and brightness and only changes the hue of its base and accent (write its row here with the first outfit).
 - Every piece also comes in the shared dyes night, pine, bark, linen, navy, so pieces of different outfits mix.
