@@ -9,7 +9,7 @@ JT, JS = 1.03, .22; SV = lambda y: (JT - y) * 64                   # jacket slee
 ES = -.24                                                          # end of the shirt sleeve
 WT, WB = -.365, -.545                                              # belt
 HT, RH = -.42, .552; HEML, RISE = -.08, .030                       # trousers: top, round shell under the hip joint; hem, how much higher it is between the legs
-WINE = '#52292d'; STR = 7   # shows as a dye of #664548: the export takes saturation out of painted colours, not out of dyes                                        # stripe: covers the outer side and 7 units (.11) of front and back
+WINE = '#52292d'; STR = 7   # set 8: run stripe_v51.py after painting, it brings the stripe to a dye of #5f3944; without it, it shows as #664548: the export takes saturation out of painted colours, not out of dyes                                        # stripe: covers the outer side and 7 units (.11) of front and back
 HA = np.radians([8, 20, 34, 50])
 pk = lambda q, y: float(np.interp(-np.mean(y), [-a for a, _ in q], [b for _, b in q]))
 FX = lambda x: 96 - 64 * x; BX = lambda x: 288 + 64 * x; uf_ = lambda t: 64 * (np.asarray(t, float) - .5)          # x on the body -> across the painting

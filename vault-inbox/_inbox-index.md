@@ -198,3 +198,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-waffles-lightning-pvp]]: PvP moves Thunder Step and Needle Rain in the new lightning look, tested on dummies, not in the game
 - [[2026-12-25-waffles-lightning-old]]: Live Wire, Storm Lance and Breaking Sky in the new lightning look, in main and tested
 - [[2026-12-25-waffles-castanim]]: smooth cast animations for all jutsu, ready, not installed; needs a playtest slot in main
+- [[2026-12-25-helper-sand-set8]]: set 8 (Sand 51, 52, 53) in main, last of the Sand village, and the repair in Wear.Dress for loose pieces: ids, assets, count, undo, small faults
