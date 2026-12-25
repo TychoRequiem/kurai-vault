@@ -364,7 +364,7 @@ local function flight(d, life, draw, burst)
 end
 
 View.FX, View.Kit = FX, { crown = crown, ribbon = ribbon, bits = bits, stone = STONE, flight = flight }
-for _, name in { "InkGround", "InkFire", "InkWater", "InkLightning", "InkWind", "InkRock", "InkFlame", "InkThorns", "InkBolts", "InkDragon", "InkSeals" } do
+for _, name in { "InkGround", "InkFire", "InkWater", "InkLightning", "InkWind", "InkRock", "InkFlame", "InkThorns", "InkBolts", "InkDragon", "InkSeals", "InkBlaze" } do
 	local m = script.Parent:FindFirstChild(name)
 	if m then require(m)(View) end
 end

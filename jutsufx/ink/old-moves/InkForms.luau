@@ -216,4 +216,94 @@ return function(Moves, K)
 		end
 		S.stop({ at = middle, hit = true })
 	end
+
+	-- a steady stream out of the mouth: many small hits, as long as the breath lasts and nobody hits him
+	function Moves.Stream(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm, root = begin(cast, j, "BreathAnimHand")
+		if not arm then return end
+		arm.hold()
+		local function mouth() return root.Position + root.CFrame.LookVector * 2 + Vector3.new(0, 1.2, 0) end
+		local n, time = id(), v.ticks * v.gap
+		show(root.Position, "fly", { id = n, jutsu = j.Id, char = char, from = mouth(), dir = Core.aimDir(char, cast.ctx.aim, mouth()), range = v.range, speed = v.range / time, time = time })
+		for _ = 1, v.ticks do
+			if not still(char) then break end
+			local from = mouth()
+			Core.spawnProjectile(cast, {
+				origin = from, dir = Core.aimDir(char, cast.ctx.aim, from), speed = v.speed, range = v.range, radius = v.size / 2, damage = v.damage * cast.dmgScale, power = v.damage * 2 * cast.dmgScale,
+				pierce = true, knockback = v.knockback, visual = blank(0.2), ink = function() end, inkHit = function() end,
+			})
+			task.wait(v.gap)
+		end
+		show(root.Position, "end", { id = n, jutsu = j.Id, at = root.Position })
+		arm.go(0.2, 0.35)
+	end
+
+	-- a wall that is no stone: it stops people and other people's jutsu, his own go through. It stands until its strength or its time is up
+	function Moves.Screen(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm, root = begin(cast, j, "ReleaseGroundSlam")
+		if not arm then return end
+		arm.go(0.25, 0.4)
+		local pos = Core.placeAt(cast, v.range)
+		local face = (root.Position - pos) * FLAT
+		face = face.Magnitude > 0.1 and face.Unit or -root.CFrame.LookVector
+		local base = CFrame.lookAt(pos, pos + face)
+		local size = Vector3.new(v.width, v.height, v.thick)
+		local wall = blank(1)
+		wall.Name, wall.Size, wall.CFrame = "KuraiInkWall", size, base * CFrame.new(0, v.height / 2 - 0.5, 0)
+		wall.CanCollide, wall.CanQuery = true, true
+		wall.Parent = Core.defFolder()
+		local S = stay({ jutsu = j.Id, at = base, width = v.width, height = v.height, time = v.duration }, function() return pos end)
+		local D = Core.addDefence(cast, { kind = "wall", visual = wall, cf = wall.CFrame, size = size, hp = v.hp, duration = v.duration, radius = v.width / 2 })
+		D.inkHit = function(at) S.poke({ at = at }) end
+		D.crumble = function()
+			S.stop({ at = pos })
+			wall.CanCollide, wall.CanQuery = false, false
+			wall:Destroy()
+		end
+	end
+
+	-- lumps come down over a wide area, nobody is hit more than v.most times; where they land it goes on burning for v.stay seconds
+	function Moves.Rain(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm = begin(cast, j, "ReleaseRaise")
+		if not arm then return end
+		arm.hold()
+		local middle, hits, beds, falling = Core.placeAt(cast, v.range), {}, {}, true
+		if v.stay then
+			task.spawn(function()
+				while falling or #beds > 0 do
+					task.wait(0.5)
+					for i = #beds, 1, -1 do if os.clock() > beds[i].till then table.remove(beds, i) end end
+					if #beds > 0 and char.Parent then
+						for _, c in foes(char, middle, v.radius + v.splash + 4) do
+							local p = c.HumanoidRootPart.Position
+							for _, b in beds do
+								-- however many fires he stands in, he burns once
+								if ((p - b.at) * FLAT).Magnitude <= v.splash and math.abs(p.Y - b.at.Y) < 6 then
+									Core.applyHit(cast, c, v.burn * cast.dmgScale, { knockback = 0, stun = 0 })
+									break
+								end
+							end
+						end
+					end
+				end
+			end)
+		end
+		for _ = 1, v.drops do
+			if not still(char) then break end
+			local a, far = math.random() * math.pi * 2, math.sqrt(math.random()) * v.radius
+			local at = Core.groundAt(middle + Vector3.new(math.cos(a) * far, 0, math.sin(a) * far))
+			show(at, "strike", { id = id(), jutsu = j.Id, at = at, wait = v.warn, radius = v.splash, stay = v.stay })
+			task.delay(v.warn, function()
+				local once = setmetatable({}, { __index = function(_, c) return (hits[c] or 0) >= v.most end, __newindex = function(_, c) hits[c] = (hits[c] or 0) + 1 end })
+				Core.splashHit(cast, at + Vector3.new(0, 2, 0), v.splash, v.damage * cast.dmgScale, once, at)
+				if v.stay then table.insert(beds, { at = at, till = os.clock() + v.stay }) end
+			end)
+			task.wait(v.over / v.drops)
+		end
+		arm.go(0.15, 0.4)
+		task.delay(v.warn + 0.1, function() falling = false end)
+	end
 end

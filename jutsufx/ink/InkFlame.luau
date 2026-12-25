@@ -258,4 +258,7 @@ return function(View)
 			FX.Tween(burning, 0.4, { Volume = 0 })
 		end)
 	end
+
+	-- KuraiOldForms 2026-12-25: the same tools for InkBlaze
+	View.Flame = { flame = flame, sparks = sparks, smoke = smoke, lamp = lamp, flicker = flicker, day = day, key = key, gather = gather, mouthOf = mouthOf, free = free, anywhere = anywhere, dry = dry, GOLD = GOLD, DRY = DRY }
 end
