@@ -80,8 +80,6 @@ flowchart LR
 
 ### 3.1 Combat (CombatCore). State: DONE, LOCKED until tester feedback; Fists/Katana/Black Rod/Executioner migrated, ~60 weapons phase 2; stun/push/anim overlap fixed; special-block loop after stun open.
 - **3.1A Keep posture as-is, migrate weapons.** Finish ~60 weapons in batches of 10. Pro: safe, consistent. Con: no new depth. L (many runs, each S). links: 2A, 3.2A. clashes: none.
-- **3.1B Weapon-art layer.** Each weapon family gets 1 hold-key art (spend posture/stamina for a unique move: sweep, thrust, guard-break). Pro: variety. Con: tuning and anim cost. M. links: 3.2B, 3.7C. clashes: 3.1A only in sequencing.
-- **3.1C Team combat.** Assist chains: a hit by one squadmate opens a window where the next ally's hit does posture bonus; revive/cover mechanics. Pro: squad identity. Con: balance across PvP. M. links: 2C, 3.12A/B, 3.10C. clashes: 3.11B.
 
 ### 3.2 Classes. State: DONE 6 kits on `Abilities._Kit` (Taijutsu, Ninjutsu, Kenjutsu, Medical, Fuinjutsu, Genjutsu); missing passives (firstSignFree, Severing x0.8, Tool Master x0.7) and UI bits.
 - **3.2A Six fixed classes, subclass at lvl 40.** One class per character, 2 subclasses each (see 4.1). Pro: clear identity, already built. Con: less flexible. S-M. links: 2A, 3.5A, 3.5C. clashes: 3.2C.
@@ -89,9 +87,6 @@ flowchart LR
 - **3.2C Discipline points (classless).** All kits split into skill-trees; class = starting tilt. Pro: freedom. Con: big rework, UI heavy, exploit-prone. L. links: 2B, 3.5B. clashes: 3.2A, 3.14C.
 
 ### 3.3 Casting (handsigns). State: DONE (Z -> signs -> element -> form -> M1); sign delay 0.35 s to 0.05 s by stat; 0.4 s jutsu gap and dash-cancel only partial.
-- **3.3A Keep Z-signs, add forms.** 4 new forms (Wave, Rain, Burst, Beam). Pro: cheap. Con: same feel. S-M. links: 3.4A, 3.5A.
-- **3.3B Seal chains.** Players can chain 2 forms by ending sign 1 on the next form's first sign (combo cast, extra chakra). Pro: skill ceiling. Con: UX complexity, anti-exploit spam. M. links: 3.4B, 3.17A.
-- **3.3C Quick-cast after mastery.** Mastered jutsu bind to hotbar keys (signs shown as short flourish, skipping delay); unmastered need full signs. Pro: reward for mastery, less tedium. Con: weakens the handsign identity. M. links: 3.5B, 3.4B, 3.14B. clashes: 3.4A purity.
 
 ### 3.4 Jutsu roster. State: PARTIAL, forms exist (Ball/Stream/Wall/Spear/Dome) x 5 elements, no named roster; VFX only Ball/Stream/Wall built. (VFX deprioritised, see s6.)
 - **3.4A Element x form grid + signatures.** 25 named jutsu (table in 4.4) + 1 signature per element. Learn at trainers. Pro: simple, built mostly. Con: predictable. S-M. links: 3.3A, 3.5A, 3.9A. clashes: 3.4B.
@@ -99,34 +94,16 @@ flowchart LR
 - **3.4C Scroll collection.** ~60 hand-named jutsu of rarity C-S found as scrolls (drops, quests, vaults); each is tradeable once. Pro: chase loot, trading economy. Con: content-heavy, RNG complaints. L. links: 3.7C, 3.6C, 3.9C, 3.10A. clashes: 3.5A pure XP gating.
 
 ### 3.5 Progression / levels / stats. State: PARTIAL, 6 stats with rank caps, menu on M shows 0/100 for test char (bug); handsign cap 12 for Academy (test: 100).
-- **3.5A Level grind 1-100.** XP from kills/quests/training; rank gates on stat caps (table in 5). Pro: familiar, easy tune. Con: grindy. M. links: 2C, 3.2A, 3.7A, 3.11A. clashes: 3.5C.
-- **3.5B Mastery per jutsu/weapon.** No global level; each jutsu/weapon levels by use (faster signs, bigger form, lower cost); stats grow via training. Pro: organic, fits "earn it". Con: hard to gate content, needs per-item tracking. L. links: 2B, 3.3C, 3.4B, 3.8B. clashes: 3.5A.
-- **3.5C Rank exams.** Milestone trials (written scroll, duel, escort) unlock rank; stat caps lift per rank; XP hidden. Pro: story beats, low grind. Con: exam content cost. M-L. links: 2A, 3.9B, 3.10C, 3.13B. clashes: 2B, 3.5B.
 
 ### 3.6 Economy. State: PARTIAL, `EconomyManager` startup reads paced, shops + Chakra Paper exist; sinks/sources undefined.
-- **3.6A One currency (Ryo).** Quests/drops/sell in; gear, paper, repairs, travel out. Pro: simple. Con: inflation over time. S. links: 3.7A, 3.5A.
-- **3.6B Ryo + Shards.** Shards drop from bosses only, buy rare scrolls/cosmetics. Pro: boss value. Con: two sinks to tune. M. links: 3.10A, 3.4C, 3.16B.
-- **3.6C Barter/materials.** Almost no coin; trade materials and scrolls, vendors accept goods. Pro: immersion. Con: confusing for new players. M. links: 3.7C, 3.4C, 3.9C. clashes: 3.16B.
 
 ### 3.7 Items/gear. State: PARTIAL, ~60 weapons, 6 outfits per village (published), Chakra Paper tool.
-- **3.7A Tiered gear C-S.** Stat bonuses capped by rank; drops and shop. Pro: loot drive. Con: power creep. M. links: 2C, 3.5A, 3.6A.
-- **3.7B Utility-only gear.** No stat gear; tools (kunai, smoke, antidotes) + cosmetics; skill decides. Pro: fair, simple balance. Con: less loot thrill. S. links: 3.5B, 3.16A, 3.1A.
-- **3.7C Crafting/upgrades.** Materials from zones feed a smith/seal-maker to craft and upgrade. Pro: depth. Con: UI + data load. L. links: 3.4C, 3.6C, 3.8B.
 
 ### 3.8 World/map. State: DONE overhaul (25 zones, stairs, 0 void edges); streaming stream-out mode and radius undecided.
-- **3.8A Level-banded zones.** Region ladder by level (4.2). Pro: safe pacing. Con: world feels gated. S-M. links: 3.5A, 3.10A. clashes: 3.8B.
-- **3.8B Open world, danger by region.** No level gates; warning signs, strong NPCs, roaming bosses. Pro: freedom. Con: new players die lost; needs streaming tuned. M. links: 2B, 3.5B, 3.10B, 3.11B. clashes: 2A, 3.5C.
-- **3.8C Hub village + mission maps.** Villages stay, missions load instanced maps. Pro: low runtime cost, control. Con: world rarely seen. L. links: 2A, 2C, 3.9B, 3.10C.
 
 ### 3.9 NPCs/quests. State: audit MISSING; trainers/shops partly exist; boss skills exist.
-- **3.9A Trainers + bounty board.** Trainer per class per village (jutsu unlocks), board of hunt/fetch/escort. Pro: simple. Con: samey. M. links: 3.4A, 3.8A, 3.5A.
-- **3.9B Mission scrolls.** Kage office hands rank-graded missions to squads; report back. Pro: structure. Con: instance maps needed. M-L. links: 2A, 3.5C, 3.8C, 3.12A.
-- **3.9C Rumours/events.** NPCs spread rumours that point to hidden jutsu, scroll vaults, weekly world events. Pro: discovery, little UI. Con: hard to write well. L. links: 2B, 3.4C, 3.8B, 3.13B.
 
 ### 3.10 Bosses/raids. State: skills exist (lunge-flight, feather-volley, lightning rings, AoE rings); not audited as bosses.
-- **3.10A Fixed zone bosses + raid.** 4 zone bosses + 1 raid, telegraph-ring patterns, 3 phases max. Pro: classic, reuses skills. Con: static. M-L. links: 3.8A, 3.6B, 3.4C.
-- **3.10B Roaming world bosses.** Timed spawns that wander, any player can join. Pro: events. Con: griefing, server load. M. links: 2B, 3.8B, 3.11B.
-- **3.10C Instanced mission bosses.** Spawn per squad with scaled hp. Pro: fair, cheap. Con: less shared moments. M. links: 2A, 2C, 3.9B, 3.8C.
 
 ### 3.11 PvP. State: PARTIAL, combat log (resets to village), CombatGuard; Lives2 and Grip kill cost undecided.
 - **3.11A Opt-in duels + war zones.** Duel prompt anywhere; open PvP only in marked zones. Pro: safe. Con: low drama. S-M. links: 3.5A, 3.1A.
@@ -135,22 +112,14 @@ flowchart LR
 
 ### 3.12 Clans/teams. State: PARTIAL; squad UI restyled (unticked checklist), Y-ping rewritten (unpublished, bugs unverified).
 - **3.12A Squads only (4).** Finish squad UI and ping. Pro: done mostly. Con: little social depth. S. links: 2A, 3.9B, 3.1C.
-- **3.12B Clans of 20 with hall.** Shared hall, clan element bias on paper, weekly goal. Pro: retention. Con: data + permissions. L. links: 2C, 3.6A, 3.10A.
-- **3.12C Village factions.** Pledge to a village; territory buffs, war events. Pro: world feel. Con: balance of populations. L. links: 3.11A/B, 3.13B.
 
 ### 3.13 Intro/name reveal. State: BUILT (IntroService, H key); 2-player test NOT run; transformed-name and `Effects.DisplayName` replication open.
 - **3.13A Keep as built.** Fix 3 items. Pro: cheap. S. links: 3.14A.
-- **3.13B + Reputation.** Known names accrue reputation; wanted/notice boards show names seen by many. Pro: social weight. Con: needs data. M. links: 3.5C, 3.11B, 3.12C, 3.9C.
-- **3.13C Aliases and masks.** Choose alias identities and masks; introductions can be false names (until unmasked). Pro: unique, roleplay. Con: moderation. M. links: 3.4B, 3.11B. clashes: 3.13B partially.
 
 ### 3.14 UI/menu. State: DONE M menu + squad UI; class UI bits missing (ward alert, seals view, Diagnose, Blackout, Mind's Eye). All UI via Fable.
-- **3.14A Tabbed M menu.** Profile, Stats, Jutsu, Elements, Reputation. Pro: clear. Con: gamey. S. links: 3.13A, 3.5A.
-- **3.14B Diegetic journal.** The menu is an in-world scroll/book item with hand-drawn pages. Pro: immersion. Con: slow to scan. M. links: 2A, 3.13B, 3.3C.
-- **3.14C Context prompts only.** No menu; stats shown at trainers, jutsu by sign tutor. Pro: purest. Con: hard to read, players get lost. L. clashes: 3.2C, 3.5A.
 
 ### 3.15 Data/saves. State: DONE full replacement, rejoin at last position; safe shutdown.
 - **3.15A Keep + schema version.** Version field, migration stub, 60 s autosave. S. links: all.
-- **3.15B Character slots (3).** Pro: experimentation. Con: data x3, monetisation hook. M. links: 3.16B, 3.2B.
 - **3.15C Backups + rollback.** Periodic snapshots, owner restore command. Pro: safety. Con: storage. M. links: 3.17B.
 
 ### 3.16 Monetisation (fair). State: MISSING.
@@ -171,14 +140,8 @@ flowchart LR
 - **4.1C 4 core classes branching at lvl 20/50.** Merge Medical+Fuinjutsu into Support; Kenjutsu+Taijutsu into Blade/Fist branches. links: 3.2C. M (rework).
 
 ### 4.2 Zones (25 exist; owner maps real names later)
-- **4.2A Level bands.** 1-15 Starter village/Training Yard/Reed Marsh; 15-30 Pine Road/River Gate/Old Quarry; 30-50 Salt Cliffs/Ash Fields/Hollow Woods; 50-75 Storm Ridge/Sunken Ruins; 75-100 Kurai Spire/Shadow Vale (war zone). links: 3.8A.
-- **4.2B Faction regions.** 4 regions, each tied to a village, own enemies/weather/boss. links: 3.12C, 3.8B.
-- **4.2C Hub + mission map set.** 6 villages + 12 instanced mission maps (forest, ruins, fort, cavern, cliff, river). links: 3.8C.
 
 ### 4.3 Boss styles
-- **4.3A Pattern bosses.** Zone examples: Quarry Warden (lvl 25 lunge + stomp), Ash Hawk Matriarch (45 lunge/flight + feather volley), Ridge Stormwright (65 lightning rings), Sunken Judge (80 seals), raid The Hollow Sovereign (100). links: 3.10A.
-- **4.3B Mechanic/puzzle bosses.** Break seals, light lamps, avoid illusions to expose a weak window. links: 3.10B, 4.1A (Fuinjutsu/Genjutsu synergy).
-- **4.3C Rival duels.** Humanoid bosses that use player kits (e.g. a rogue Kenjutsu duelist). links: 3.10C, 3.13B.
 
 ### 4.4 Example jutsu roster for 3.4A (forms Ball/Stream/Wall/Spear/Dome)
 | Element | Ball | Stream | Wall | Spear | Dome | Signature |
@@ -191,15 +154,6 @@ flowchart LR
 Elements come from Chakra Paper (Element1/2Known); odds/count in s8.
 
 ## 5. Numbers for 3.5A (only if picked; P)
-| Lv | XP to next | Rank | Stat cap | Unlock |
-|---|---|---|---|---|
-| 1-9 | 100xL | Academy | 25 | class, Ball, first paper |
-| 10-19 | 150xL | Initiate | 40 | Stream, 2nd paper, squads |
-| 20-39 | 200xL | Operative | 60 | Wall/Spear, clans |
-| 40-59 | 300xL | Veteran | 75 | subclass, Dome, zone bosses |
-| 60-79 | 450xL | Elite | 90 | signature, raid |
-| 80-100 | 700xL | Master | 100 | ladder |
-XP split: kills 40, quests 35, training 15, bosses 10 %. Pace: lvl 20 ~4 h, 60 ~25 h, 100 ~70 h. 3.5B/3.5C replace this with use-count thresholds or exam gates (same caps by rank).
 
 ## 6. Roadmap lines outside the web
 Jutsu VFX is deprioritised: after the picks, run `proposals/jutsu-vfx.md` P1-P3 (verify inventory, Fire pilot end to end, Earth Faultline fix). Weapon migration (3.1A) runs in parallel in batches. Release cleanup is always the last milestone: remove every `TESTING` block/line (`ClassService`, `CastingService`, `StatsService.cap`, `KuraiTestConsole`, `Remotes.KuraiTestMsg`), set `KuraiFlags.TestGrantOpen=false`, fix `paperEffects[element]` nil.
