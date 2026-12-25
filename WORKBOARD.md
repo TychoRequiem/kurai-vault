@@ -922,3 +922,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 18:14.** OWNER: "lets just make a vault rule for any agent to identify itself where its working so if any agent finds that they dont do things in it first until confirming they dont interfere with eachother" -> AGENTS.md, 'Say where you work', with `tools/working.ps1` and folder `working/`; tested from two copies.
 
 - **25 December, 18:25.** OWNER about the friend: "make it easier for him to work on it freely without predetermined steps" -> AGENTS.md, 'Working for a friend of the owner'; SHARED-VAULT shortened to three steps; CLAUDE.md points to AGENTS.md. Friend on GitHub: SmexyWaffles.
+
+- **25 December, 18:37.** OWNER: "i wont do more vfx, let him do that" -> all VFX handed over to SmexyWaffles: `VFX.md`, rule in AGENTS.md, queue marked. Lightning family, slope fix and sounds were not installed; he can do that after the owner's yes.

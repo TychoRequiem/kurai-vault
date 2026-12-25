@@ -19,7 +19,13 @@
 
 # Not ours to share, or not useful to others
 /.lihfolk/
-/.claude/
+/.claude/*
+!/.claude/skills/
+/.claude/skills/*
+!/.claude/skills/roblox-vfx-basics/
+!/.claude/skills/aoe-telegraph-ring/
+!/.claude/skills/lightning-strike-rings/
+!/.claude/skills/feather-volley/
 /.agents/
 /medieval/
 /references/
@@ -47,3 +53,19 @@ __pycache__/
 
 # Model text exports
 /armour/**/*.txt
+
+# VFX is done by a friend (VFX.md): the pictures and clips needed for it
+!/progress/jutsu/fireball-v12-real-sound.mp4
+!/progress/jutsu/fireball-v10b-30-moments.jpg
+!/progress/jutsu/thunderbolt-*.mp4
+!/progress/jutsu/thunderbolt-*.jpg
+!/progress/jutsu/lightning-family.*
+!/progress/jutsu/lightning-sound.mp4
+!/progress/jutsu/leaf-earth-wall-2026-12-24.jpg
+!/progress/jutsu/all-jutsu-2026-12-24.jpg
+!/progress/jutsu/zonito-*.jpg
+!/progress/pvp-moves/*-strip.jpg
+!/vfx-models/elemental-3d/real-lightning/both/*.png
+!/vfx-models/elemental-3d/real-lightning/family/*.png
+/progress/jutsu/thunderbolt-dummy.mp4
+/progress/jutsu/thunderbolt-vs-source.jpg

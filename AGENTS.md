@@ -24,6 +24,9 @@ Project: **Kurai: The Return** (Roblox, Team Create, placeId 18519811112). This 
 - **Three limits:** 1) a place with somebody else's sign waits until both sides confirm; 2) publishing, spending money, deleting other people's work for good, and what the owner approved stay with the owner: make a proposal next to it instead; 3) the Studio rules below hold for everyone who works in the game.
 - **At the end,** one or two lines for the owner in `friends/<name>.md`: what changed and where.
 - If something clashes in git, solve it yourself when both changes can stay; otherwise ask, and never throw away somebody's text.
+## VFX is SmexyWaffles' work (owner, 2026-12-25)
+"i wont do more vfx, let him do that". Agents of the owner start no VFX work (jutsu effects, particles, lightning, effects of PvP moves) and change no Ink modules, unless the owner asks for it again. State and open work: `VFX.md`. Whoever finds a fault in an effect writes it there, under a heading `Faults`.
+
 ## Say where you work (owner, 2026-12-25)
 "make a vault rule for any agent to identify itself where its working so if any agent finds that they dont do things in it first until confirming they dont interfere with eachother". For every agent, on every PC, also those of the owner's friends.
 1. **Look first:** `tools/working.ps1 list`. It shows every agent at work, on all PCs (folder `working/`, shared through GitHub).

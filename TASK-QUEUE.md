@@ -11,6 +11,7 @@ Nothing written = I do it as described, from top to bottom. **(?)** = I need you
 You:
 
 ## B. Jutsu and combat
+**VFX goes to SmexyWaffles (owner, 25 December: "i wont do more vfx, let him do that"): items 4 to 10, 14 and 52, and the effects of 51. Everybody else skips those; state in `VFX.md`. Left for the owner's agents: 12, 13 and 15 (hit sounds).**
 52. **BUSY. Fireball approved ("i like it") and in main; the other new jutsu now. Better particles with the ZonitoVisuals plugin** (owner, 25 December). Plan: `vault-inbox/2026-12-25-plan-zonitovisuals.md`. One example first (round Fireball), then all new jutsu, the lightning and the PvP moves.
 4. **LOOK APPROVED ("fireball is nice"). Faster and own sounds built (main v1188), sound waits for the owner's yes, then package and Leaf; then items 5 to 9.** Owner: "almost correct, it just goes from red flames to nothingness too quick, about 7 frames of dissipation" -> longer burn-out built and filmed. **New Fireball.** Read `vault-inbox/2026-12-24-vfx-method-research-2.md` and `vault-inbox/2026-12-24-vfx-method-research.md` first (owner asked for that research). Owner: "no its not" the look (v9). Do not polish v9 any further: other method, one new version straight next to the reference (`jutsufx/ink/ref-target-sheet.jpg`), shown before anything else is made. Owner: "go into more detail than 5 frames": study and compare in at least 24 moments. Items 5 to 9 wait for the yes.
 5. **Fire:** Tongue of Flame, Scattering Sparks.

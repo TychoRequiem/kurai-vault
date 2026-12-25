@@ -1,0 +1,45 @@
+# VFX: handed over to SmexyWaffles
+
+**Owner, 25 December 2026: "i wont do more vfx, let him do that".** All jutsu effects are yours from now on: how you do it, in which order and with which tools is up to you. This page only tells you where things stand. The owner still says yes to a look before it is final.
+
+## Look at these first
+| Clip (folder `progress/jutsu/`) | What |
+|---|---|
+| `fireball-v12-real-sound.mp4` | Fireball, approved: "fireball is nice". The bar for all jutsu |
+| `thunderbolt-aftermath.mp4` | Thunderbolt, approved: "i like it yes". The bar for all lightning |
+| `leaf-earth-wall-2026-12-24.jpg` | Earth Wall in Leaf |
+| `lightning-family.mp4` | Forked Bolt, Thunder Needle, Storm Pearl: made, the owner has not said yes or no yet |
+| `lightning-sound.mp4` | Real sounds for the four lightning moves: same |
+
+## What the owner likes, in their own words
+- On lightning: "i dont like the current style of lightning at all and it doesnt resemble the other jutsus in realism", then "rather than more realism more anime like quality", then "or a bit of both" -> "i like the new lightning", "make it smaller".
+- "i dont need a storm cloud just a lightning shock", "less darkness in the lightning as well".
+- On jutsu in general: "the jutsu it makes need to look good and fitting to the game".
+- On fire: a burn-out that is too quick is wrong; let it die down.
+
+## Ready, only has to go into the game
+1. **Three lightning moves + Thunderbolt on slopes.** Upload three pictures (`pearl`, `needle`, `fork`), then install. Exact steps: `vault-inbox/2026-12-25-helper-lightning-family.md`.
+2. **Lightning sounds.** Steps: `vault-inbox/2026-12-25-helper-lightning-sound.md`, ids in `sfx/lightning/sounds.json`. Use the `InkLightning` of step 1.
+
+## Open, pick what you like
+- **Lightning:** Thunder Step, Needle Rain (also PvP move 15).
+- **Fire:** Tongue of Flame, Scattering Sparks.
+- **Wind:** Coiled Wind, Cutting Gust, Passing Sickle, Long Gale.
+- **Water:** Water Ball, Rising Tide (moving wave), Wellspring, River Jet.
+- **Stone and plants:** Thrown Stone, Stone Spike, Rising Thorns.
+- **Clan jutsu**, and 41 older jutsu that still have the old effects.
+- **PvP moves:** 15 of the 16 are filmed on a dummy, none is in the game. Effects are yours; `vfx-models/pvp-moves/MOVES.md`, weakest particles per move in `vault-inbox/2026-12-25-helper-pvp-group-e.md`.
+
+## Where it lives
+- **In the game:** place 18519811112, `ReplicatedStorage.Kurai`: one module per element (`InkFire`, `InkLightning`, `InkRock`, `InkWater` and so on), `InkFX` with the shared tools, `InkView`. Old versions: `ServerStorage.KuraiCombatOld`.
+- **In the vault:** `jutsufx/ink/` (copies of the modules and the test and film tools), `vfx-models/elemental-3d/` (Blender and Python that make the pictures), `notes/jutsu-vfx/`, and three research notes `vault-inbox/2026-12-24-vfx-method-research*.md`.
+- **Particle pictures from the ZonitoVisuals plugin:** note id and artist in `vfx-textures/zonito/used.md`; leave out pictures without a clear origin.
+- Something you need that is not in this copy (textures, models, older films)? Ask the owner, or look at the asset in Roblox.
+
+## Good to know
+- The size of an effect shows what it hits. Thunderbolt hits 7 studs, so its ground discharge is 7 studs.
+- Few particles and parts, no loop per player, everything gone soon after the hit: villages are heavy already.
+- PC only, keyboard and mouse.
+- Before you change a module: put a copy in `KuraiCombatOld` with the date. Studio keeps only the last change, without a warning.
+- A test run in Studio writes to live player data: `ServerStorage.SaveInStudio` to false first, and back afterwards.
+- You need edit rights in Team Create, and the right to upload for the group Comet Arts. Both come from the owner.
