@@ -1,0 +1,5 @@
+- works for: Friend, on PC MATILDE
+- where: jutsufx/ink
+- doing: test of the rule
+- started: 2026-12-25 18:14 UTC
+- last sign of life: 2026-12-25 18:14 UTC
