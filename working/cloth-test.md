@@ -1,0 +1,5 @@
+- works for: Claude helper (matvo PC), on PC MATILDE
+- where: main place 18519811112: ReplicatedStorage.KuraiWardrobeNet (Catalog, Dress, Kit, ClothMotion), StarterPlayerScripts.KuraiClothFar / KuraiClothMotion / KuraiClothMotionTest, ServerStorage.KuraiCombatOld.KuraiClothTool_* ; vault: world-art/clothing/src/studio/cloth-motion/, main-2026-12-25-sand07/, vault-inbox/2026-12-25-helper-moving-cloth.md, progress/clothing/moving-cloth-sand07.*
+- doing: moving cloth of Sand 7: import, wardrobe, test, film
+- started: 2026-12-25 20:25 UTC
+- last sign of life: 2026-12-25 20:25 UTC
