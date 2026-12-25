@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main place 18519811112: ReplicatedStorage.Kurai.JutsuBook (only the speed of the four Wind_ moves); vault: jutsufx/ink/JutsuBook.luau
+- doing: wind moves fly faster
+- started: 2026-12-25 21:44 UTC
+- last sign of life: 2026-12-25 21:44 UTC
