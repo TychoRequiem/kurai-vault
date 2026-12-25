@@ -172,3 +172,9 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-sand09]]: Sand 9 garments (quilted vest, black sleeves, long split skirt with bones) modelled offline: bone table, cut needed in the cloth script, ids, steps left for Studio
 - [[2026-12-25-helper-sand-shared]]: shared Sand pieces (open and crossed sandal, bare foot, shin wraps, gathered trousers), modelled offline, part names and sizes
 - [[2026-12-25-waffles-lightning-install]]: lightning family and thunder sounds installed and tested in main
+- [[2026-12-25-helper-sand12]]: Sand 12 garments (open robe, linen wrap, mesh shirt) modelled offline; panel layout two fronts and one back, also for Sand 48 and 50
+- [[2026-12-25-helper-sand10]]: Sand 10 garments (rank vest with toggles and shoulder flaps, long sleeves, trousers with knee seam) modelled offline: bone table, rank rule, ids, steps left for Studio
+- [[2026-12-25-helper-sand11]]: Sand 11 garments (shoulder drape with moving panels, ribbed high-neck shirt) modelled offline: triangles, bone table, ids, steps left for Studio
+- [[2026-12-25-helper-sand08]]: Sand 8 garments (one-sleeve wrap top, cowl, hip cloth with one moving end, wide short trousers) modelled offline: bone table, ids, steps left for Studio
+- [[2026-12-25-helper-leaf43-44-moving]]: skirt of Leaf 43, dress and apron of Leaf 44 as moving panels, offline: bone tables, item lists, hide rules, one line needed in the cloth script
+- [[2026-12-25-helper-sand48]]: Sand 48 garments (open coat with hood and three moving panels, V-neck tunic) modelled offline: triangles, bone table, room for the belt, ids, steps left for Studio

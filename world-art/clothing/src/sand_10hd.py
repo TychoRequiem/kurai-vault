@@ -1,5 +1,5 @@
 """Sand 10 in HD (10-hd.png): the rank vest of Sand (old id flak): longer sand vest with a small stand-up collar, three wooden toggles, two flap pockets, short flaps over the shoulders; dark brown long sleeves; dark brown trousers, gathered at the ankle, seam at the knee. One sheet, v10.
-Parts: ToggleVest (body to the hinge at y -.62, collar, pockets, toggles, shoulder flaps), ToggleFront and ToggleBack (the lower .40 of the vest: moving strips, skirt_10.py), PlainSleeveR/L, SeamHip, SeamLegR/L. Reused: OpenSandalR/L + BareToesR/L (4, l4).
+Parts: ToggleVest (body to the hinge at y -.62, collar, pockets, toggles, shoulder flaps), ToggleFront and ToggleBack (the lower .40 of the vest: moving strips, skirt_10.py), PlainSleeveR/L, SeamHip, SeamLegR/L. Worn with SandOpenSandalR/L + SandFootR/L (sand_shared.py).
 Front and back strip meet in the middle of the side, where they stand still, so the vest stays one closed tube. Construction after sand_07hd.py. Follows CLOTHING-STANDARD.md, not the drawing, where they differ."""
 from hd import *
 S, KV = 'v10', 4.9; TOP = 1.02; V = lambda y: (TOP - y) * 64
@@ -105,7 +105,7 @@ def shflap(M, s):
     p, l = P['flp'], P['lin']; X = np.array([FX0, FX0 + .014, .60, .76, .90, 1.02, 1.12, FX1 - .014, FX1]); Q = np.r_[-1, -.985, np.linspace(-.84, .84, 9), .985, 1]; th = .036; G = np.zeros((len(X), len(Q), 3)); R_ = np.zeros(G.shape[:2])
     for i, x in enumerate(X):
         a = np.radians(FA - 9 * float(S01((abs(x - (FX0 + FX1) / 2) / ((FX1 - FX0) / 2) - .72) / .28)) ** 2) * Q; box = ((np.abs(np.cos(a)) / .556) ** 16 + (np.abs(np.sin(a)) / .634) ** 16) ** (-1 / 16) + .052; w = float(sstep(.50, 1.02, x)); r = lerp(box, np.maximum(box, FR), w) - .026 * float(sstep(1.04, 1.19, x))
-        r = r + .7 * (p.rel(np.full(len(Q), (x - FX0) / (FX1 - FX0) * FW), (Q + 1) / 2 * FH) - MED(p)); r = r - th * ((i in (0, len(X) - 1)) | (np.abs(Q) > .99)) * (1 - .9 * (i == 0) * np.exp(-((np.abs(np.degrees(a)) - 41) / 13) ** 4))          # the inner edge stays above the square corner of the vest
+        r = r + .7 * (p.rel(np.full(len(Q), (x - FX0) / (FX1 - FX0) * FW), (Q + 1) / 2 * FH) - MED(p)); r = r - th * ((i in (0, len(X) - 1)) | (np.abs(Q) > .99)) * (1 - .95 * (i == 0) * np.exp(-((np.abs(np.degrees(a)) - 46) / 13) ** 4)) + .022 * (i < 3) * np.exp(-((np.abs(np.degrees(a)) - 47) / 12) ** 2)          # the inner edge stays above the square corner of the vest
         G[i] = np.stack([0 * a + x * s, .5 + r * np.cos(a), r * np.sin(a)], 1); R_[i] = a
     U_, V_ = np.meshgrid((X - FX0) / (FX1 - FX0) * FW, (Q + 1) / 2 * FH, indexing='ij'); face(M, G, *p.uv(U_, V_), (0, 1, 0))
     e = G[-1]; a = R_[-1]; i_ = np.stack([e[:, 0] - .02 * s, .5 + .47 * np.cos(a), .47 * np.sin(a)], 1); u = 15 + 12 * np.sin(np.linspace(0, 5, len(Q))); face(M, [e, i_], l.uv(u, 0)[0], l.uv(0, np.array([4., 26.]))[1], (s, 0, 0))          # closed at the side: under the flap lies cloth, not air
