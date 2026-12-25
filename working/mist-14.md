@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/*14* (v14), world-art/clothing/models/*14*, progress/clothing/mist-14-wip.jpg, vault-inbox/2026-12-25-helper-mist14.md
+- doing: Mist outfit 14 offline in Blender
+- started: 2026-12-25 23:54 UTC
+- last sign of life: 2026-12-25 23:54 UTC
