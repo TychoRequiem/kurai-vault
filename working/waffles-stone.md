@@ -2,4 +2,4 @@
 - where: main place 18519811112: ReplicatedStorage.Kurai.InkRock, InkThorns, InkParts (new stone pieces), ServerStorage.KuraiCombatOld (new backups), playtests in main; vault: jutsufx/ink/InkRock.luau, InkThorns.luau, jutsufx/ink/stone-new/, vfx-models/elemental-3d/stone-new/, vfx-textures/real-stone/, vault-inbox/2026-12-25-waffles-stone.md, progress/jutsu/stone-*
 - doing: redo Thrown Stone, Stone Spike and Rising Thorns
 - started: 2026-12-25 21:07 UTC
-- last sign of life: 2026-12-25 21:17 UTC
+- last sign of life: 2026-12-25 21:22 UTC
