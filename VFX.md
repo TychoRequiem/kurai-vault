@@ -20,7 +20,7 @@
 ## Installed and tested in main (25 December): `vault-inbox/2026-12-25-waffles-lightning-install.md`
 
 ## Open, pick what you like
-- **Lightning:** Thunder Step, Needle Rain (also PvP move 15).
+- **Lightning:** Thunder Step and Needle Rain are PvP moves 7 and 15, not jutsu, and not in the game; rebuilt and tested on dummies in the new look ([[2026-12-25-waffles-lightning-pvp]]). Eight older lightning jutsu still have the old effects: Live Wire, Storm Lance, Breaking Sky, Sleeping Thunder, Thunder Skin, Storm Dragon, Thunder Twins, Seal of Five Storms.
 - **Fire:** Tongue of Flame, Scattering Sparks and the flames on a burning body are redone with filmed fire, approved by SmexyWaffles and in main; night still to be looked at: `vault-inbox/2026-12-25-waffles-fire.md`.
 - **Wind:** Coiled Wind, Cutting Gust, Passing Sickle, Long Gale: redone 25 December out of filmed smoke and real leaves, faster, in main ([[2026-12-25-waffles-wind]]).
 - **Water:** Water Ball, River Jet, Wellspring and Rising Tide are redone, approved by SmexyWaffles and in main; the bar for all water: `vault-inbox/2026-12-25-waffles-water.md`.

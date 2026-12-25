@@ -195,3 +195,5 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-sand-set6]]: set 6 (Sand 10, 11, 12) in main, two repairs in set 5, better cloth script loaded: ids, assets, undo, small faults, tips for 48 to 53
 - [[2026-12-25-waffles-wind]]: four wind moves out of filmed smoke and real leaves, in main and tested; they also fly faster (JutsuBook)
 - [[2026-12-25-helper-sand-set7]]: set 7 (Sand 48, 49, 50) in main: ids, assets, ochre for 50 and 53, undo, small faults, why pieces sometimes do not hang on, tips for 51 to 53
+- [[2026-12-25-waffles-lightning-pvp]]: PvP moves Thunder Step and Needle Rain in the new lightning look, tested on dummies, not in the game
+- [[2026-12-25-waffles-lightning-old]]: Live Wire, Storm Lance and Breaking Sky in the new lightning look, built, not installed; needs a playtest slot in main
