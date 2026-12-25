@@ -18,7 +18,7 @@ Prefer to write by hand? Open the same folder in Obsidian and install the commun
 
 ## Good to know
 - You can work on anything. If somebody is already busy in the same place, Claude tells you, and you sort it out together first.
-- You need no permission for your work. Only publishing the game, spending money and deleting someone else's work for good stay with the owner.
+- You need no permission from the owner. Claude does ask you first before it publishes, spends money or deletes something for good.
 - Scripts here are copies: changing one does nothing in the game yet. To work in the game you need edit rights from the owner in Team Create and your own Roblox Studio connected to Claude.
 - No passwords or keys in the vault, and keep the contents to yourselves: the game is in closed testing.
 - Every old version is kept on GitHub, so you can't break anything for good.

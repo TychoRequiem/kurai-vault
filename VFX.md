@@ -1,6 +1,6 @@
 # VFX: handed over to SmexyWaffles
 
-**Owner, 25 December 2026: "i wont do more vfx, let him do that".** All jutsu effects are yours from now on: how you do it, in which order and with which tools is up to you. This page only tells you where things stand. You need no permission for a look or for putting it into the game (owner: "he does not need my permission"); publishing the game stays with the owner.
+**Owner, 25 December 2026: "i wont do more vfx, let him do that".** All jutsu effects are yours from now on: how you do it, in which order and with which tools is up to you. This page only tells you where things stand. You need no permission from the owner, for anything (owner: "the other person working on the project does not need my permission").
 
 ## Look at these first
 | Clip (folder `progress/jutsu/`) | What |
