@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/*08*, world-art/clothing/src/*s08*, world-art/clothing/models/*08*, world-art/clothing/checks/s08*, progress/clothing/sand-08-wip.jpg, vault-inbox/2026-12-25-helper-sand08.md
-- doing: Sand 8 outfit, offline in Blender
-- started: 2026-12-25 19:24 UTC
-- last sign of life: 2026-12-25 19:24 UTC

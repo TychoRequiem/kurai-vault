@@ -167,5 +167,9 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-acc4446]]: the six accessories of Leaf 44 and 46 (headscarf, fan, pouch, pack, cap, wraps) in main: ids, slots, rules, undo
 - [[2026-12-25-helper-lightning-sound]]: real sounds for the four lightning moves (Creator Store), film with sound, settings and install steps, not installed
 - [[2026-12-25-helper-sand07]]: Sand 7 garments (split dress, long bandages) modelled offline: triangles, colour row for Sand, ids, steps left for Studio
+- [[2026-12-25-waffles-lightning-install]]: lightning family and thunder sounds installed in main, play test still to do
+- [[2026-12-25-helper-mist-check]]: Mist round 1 scan, broken off because Studio was closed: rock collision fixed (80 parts, not saved by hand), list of open points, 25 heaviest kinds
+- [[2026-12-25-helper-sand09]]: Sand 9 garments (quilted vest, black sleeves, long split skirt with bones) modelled offline: bone table, cut needed in the cloth script, ids, steps left for Studio
+- [[2026-12-25-helper-sand-shared]]: shared Sand pieces (open and crossed sandal, bare foot, shin wraps, gathered trousers), modelled offline, part names and sizes
 - [[2026-12-25-waffles-lightning-install]]: lightning family and thunder sounds installed and tested in main
 - [[2026-12-25-waffles-water]]: water moves in the style of Water Lash, in progress
