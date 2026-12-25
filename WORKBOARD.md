@@ -948,3 +948,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 19:55.** Moving cloth script written and dry tested (note `helper-moving-cloth`, picture `progress/clothing/moving-cloth-garments.jpg`); no helper is running now. Next steps wait for the owner's "go".
 
 - **25 December, 20:24.** OWNER: "go" -> started: moving cloth test in main with Sand 7, Sand 8 improvement, shorter gathered leg, Sand 49 to 53.
+
+- **25 December, 20:42.** Offline ready and looked at: Sand 8 (improved), 51, 52 (stitching being toned down), 53, shorter gathered leg for 11 and 48. Ochre for townspeople is #857661. Busy: Sand 49, 50, cloth test in main.

@@ -181,3 +181,7 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-waffles-water]]: four water moves redone as solid, realistic water, in main
 - [[2026-12-25-helper-moving-cloth]]: script that moves skirts, dresses and coats as cloth (ClothMotion): method, cost limit, how to add a garment, changes needed in Add, Dress and Wear, test steps for Studio
 - [[2026-12-25-waffles-fire]]: Tongue of Flame and Scattering Sparks out of real filmed fire, in main
+- [[2026-12-25-helper-sand51]]: Sand 51 garments (short cord jacket with stand-up collar, elbow shirt, tie belt, striped shorts) modelled offline: triangles, ids, steps left for Studio
+- [[2026-12-25-helper-sand52]]: Sand 52 high-collar wrap robe with linen waist wrap, ready offline, 7,278 triangles, bones as Sand 7
+- [[2026-12-25-helper-sand53]]: Sand 53 garments (ochre shirt with rolled sleeves, leather work apron with one moving panel) modelled offline: triangles, bone table, values for leather in the cloth script, ids, steps left for Studio
+- [[2026-12-25-helper-sand50]]: Sand 50 garments (long closed linen dress, long open vest that copies its movement, wound sash) modelled offline: triangles, bone table, entries for the cloth script, ids, steps left for Studio

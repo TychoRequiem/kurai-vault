@@ -9,9 +9,9 @@ WT, WB = .0, -.36                             # waist cloth
 HC = -.32                                     # upper edge of the hip cloth, under the waist cloth
 SLE = -.52; HEML = -.14; HT, RH = -.34, .552  # end of the sleeve (arm), hem of the trousers (leg), their waistband (torso) and the round shell under the hip joint
 pk = lambda q, y: float(np.interp(-np.mean(y), [-a for a, _ in q], [b for _, b in q]))
-_h = Pch([-1, -.5, 0, .5, 1, 1.5, 2, 2.4, 2.75, 3, 3.5, 4, 4.4, 5, 5.5, 6, 6.5, 7], [-.66, -.80, -.90, -.93, -.88, -.78, -.66, -.57, -.51, -.49, -.48, -.49, -.54, -.66, -.80, -.90, -.93, -.88])
+_h = Pch([-1, -.5, 0, .5, 1, 1.5, 2, 2.4, 2.75, 3, 3.5, 4, 4.4, 5, 5.5, 6, 6.5, 7], [-.72, -.90, -1.05, -1.11, -1.03, -.87, -.71, -.60, -.53, -.50, -.49, -.50, -.56, -.72, -.90, -1.05, -1.11, -1.03])
 HEM_ = lambda t: _h(np.asarray(t, float))     # hem of the hip cloth: low at the right hip, up to the knot at the left
-KN = A3(-.70, -.41, 0)                        # the knot
+KN = A3(-.59, -.33, 0)                        # the knot
 def calm(c, k=.12):
     """light cloth: only the fine grain of the shared finish stays (Sand 7)"""
     f = c.noise; c.noise = lambda *a: f(*a) * (k if max(a) >= 2.5 else 1.)
@@ -43,7 +43,7 @@ def paint_v08():
     for x, d in ((70, 1), (122, -1), (198, 1), (250, -1)): m = c.poly([(x, 54), (x + 7 * d, h + 4), (x - 2 * d, h + 4)], .6); c.shade(m, .86)
     seamline(c, [(-2, 5), (258, 5)], (1.6,)); seamline(c, [(160, 0), (160, h)], (1.6,)); edgeband(c, h - c.y, 6.2); dash(c, h - c.y - 4.8, c.x * 257.4 / 256); fine(A, 1.05, .95, celshade=.28)
     L, c = pnt('lap', S, 1345, 1572, 130, 14, 4.9, 8003, smooth=1.3); c.ripple(.28, 3, 8); c.H += .7 * np.sin(np.pi * S01(c.y / 14)) ** .5; [stitches(c, [(0, y), (130, y)], (0,)) for y in (2.0, 12.0)]; fine(L, 1.08, 1.02)
-    T, c = pnt('should', S, 1620, 498, 42, 60, 3.0, 8004, smooth=2); c.ripple(.3, 7, 6); stitches(c, [(39.4, 0), (39.4, 60)], (0,)); fine(T, 1.05, 1.05); lining(S, 1640, 720, 8005, '#8c8884')
+    T, c = pnt('should', S, 1908, 498, 42, 60, 3.0, 8004, smooth=2); c.ripple(.3, 7, 6); stitches(c, [(39.4, 0), (39.4, 60)], (0,)); fine(T, 1.05, 1.05); lining(S, 1730, 720, 8005, '#8c8884')
     # cowl: x = angle (middle of the front 170, back 0), the hem at v 56. Three falls of cloth, each over the one below it, dip in front and behind and gather at the shoulders
     C, c = pnt('cowl', S, 18, 1040, CW, 60, K8, 8006, True, 2.2); c.ripple(.35, 7, 10); ph = PHI(c.x / CW); A_ = CA(ph)
     edgeband(c, CV - c.y, 5.2, 1., .9); dash(c, CV - c.y - 3.9, c.x * 339.3 / 340)
@@ -67,17 +67,18 @@ def paint_v08():
     for x in r.uniform(0, 384, 16): y = r.uniform(3, h - 3); c.fold((x, y), (x + r.uniform(20, 38), y + r.uniform(-1.6, 1.6)), w=1.5, amp=.6, taper=(.2, .1))
     fine(U_, 1.06, .93, celshade=.26)
     # hip cloth: folds run from the knot to the right hip, in front and behind
-    h = (HC + .935) * 64; D_, c = pnt('hip', S, 18, 1858, 384, h, K9, 8010, True, 2.4); c.ripple(.08, 9, 6); e = (HC - HEM_(c.x / 64)) * 64 - c.y; ku, kv = -KN[0] * 64 + 128, (HC - KN[1]) * 64          # e = distance to the hem
-    for x1, v1, a in ((60, 10, 1.7), (54, 20, 2.0), (64, 30, 1.9), (104, 27, 1.5), (34, 28, 1.3)): c.fold((ku - 9, kv - 1 + v1 * .10), (x1, v1), bend=-.10, w=2.6, amp=a, taper=(.20, .05))
-    for x1, v1, a in ((390, 10, 1.7), (396, 20, 2.0), (386, 30, 1.9), (346, 27, 1.5), (416, 28, 1.3)): c.fold((262, 4 + v1 * .12), (x1, v1), bend=.10, w=2.6, amp=a, taper=(.20, .05))
+    h = (HC + 1.125) * 64; D_, c = pnt('hip', S, 18, 1858, 384, h, 3.6, 8010, True, 2.4); c.ripple(.08, 9, 6); e = (HC - HEM_(c.x / 64)) * 64 - c.y; ku, kv = -KN[0] * 64 + 128, (HC - KN[1]) * 64          # e = distance to the hem
+    for x1, v1, a in ((60, 12, 1.8), (52, 25, 2.1), (62, 38, 2.0), (100, 31, 1.6), (34, 38, 1.4)): c.fold((ku - 9, kv - 1 + v1 * .10), (x1, v1), bend=-.10, w=2.6, amp=a, taper=(.20, .05))
+    for x1, v1, a in ((390, 12, 1.8), (398, 25, 2.1), (388, 38, 2.0), (350, 31, 1.6), (416, 38, 1.4)): c.fold((262, 4 + v1 * .12), (x1, v1), bend=.10, w=2.6, amp=a, taper=(.20, .05))
     [c.fold((ku + 8, 2 + i * 3.2), (262, 1.5 + i * 3.4), w=1.6, amp=1.2, taper=(.1, .1)) for i in range(3)]
-    for q in ([(ku - 12, kv + 2), (112, 16), (76, 26), (70, 21), (110, 12)], [(266, 7), (334, 17), (372, 27), (378, 22), (338, 13)]): c.shade(c.poly(q, .7), .88)          # long flat shadow under a fold, as drawn
+    for q in ([(ku - 12, kv + 3), (112, 19), (76, 33), (70, 27), (110, 14)], [(266, 7), (334, 20), (372, 34), (378, 28), (338, 15)]): c.shade(c.poly(q, .7), .88)          # long flat shadow under a fold, as drawn
     edgeband(c, e, 5.4); dash(c, e - 4.0, c.x * 382.2 / 384); calm(c); fine(D_, 1.03, .97, celshade=.26, dirt=.015, wear=.35)
-    N, c = pnt('end', S, 1342, 498, 46, 106, K8, 8011, False, 2.2); c.ripple(.08, 9, 6)
-    for x, y0, x1, y1, a in ((18, 2, 9, 60, 1.8), (22, 2, 20, 92, 1.9), (27, 2, 33, 70, 1.8), (31, 4, 40, 98, 1.4), (14, 30, 14, 76, 1.1)): c.fold((x, y0), (x1, y1), bend=.02, w=2.4, amp=a, taper=(.24, .06))
-    c.shade(c.poly([(23, 6), (28, 108), (21, 108), (22, 40)], .6), .86); lo, hi, hv = endedges(c.y); dh = (hv(c.x) - c.y) * .78
-    e = np.minimum(np.minimum(c.x - lo, hi - c.x), dh); edgeband(c, e, 4.6, sstep(12, 20, c.y)); dash(c, e - 3.4, np.where(dh <= np.minimum(c.x - lo, hi - c.x), c.x * 1.28, c.y), sstep(14, 22, c.y)); calm(c); fine(N, 1.03, .98, celshade=.26, dirt=.015, wear=.35)
-    N, c = pnt('knot', S, 1790, 498, 40, 34, K8, 8012, smooth=1.8); c.ripple(.12, 6, 5); [crease(c, *q, 1.6, 2.0, .16) for q in ((4, 6, 30, 12), (6, 16, 34, 17), (4, 27, 32, 22), (12, 2, 20, 32))]; calm(c); fine(N, 1.03, .92, celshade=.28, dirt=.015, wear=.35)
+    N, c = pnt('end', S, 1342, 498, 80, 110, K9, 8011, False, 2.4); c.ripple(.08, 9, 6); lo, hi, hv = endedges(c.y); q = (c.x - lo) / np.maximum(hi - lo, 1); at_ = lambda a, v: (float(lerp(endedges(np.array([v]))[0][0], endedges(np.array([v]))[1][0], a)), v)
+    ed = [at_(.36, -3), at_(.40, 30), at_(.43, 60), at_(.42, 114)]; m = c.poly(ed + [(90, 114), (90, -4)], .3); c.layer(m, CLO, 1.3, keep=1, shadow=.62, sr=2.6); ink(c, ed, .5, .40)          # the outer half lies over the inner one, as drawn
+    for a0, a1, v1, a in ((.14, .10, 72, 1.6), (.26, .24, 84, 1.8), (.50, .49, 96, 1.8), (.64, .66, 104, 2.0), (.76, .81, 108, 1.7), (.88, .92, 86, 1.3)): c.fold(at_(a0, 1), at_(a1, v1), bend=.015, w=3.0, amp=a, taper=(.20, .06))          # few, long
+    for x, v in ((.18, 15), (.55, 20), (.72, 13), (.86, 18)): c.fold(at_(x, 1), at_(x, v), w=2.0, amp=1.0, taper=(.42, .05))          # gathered under the knot
+    c.shade(c.poly([at_(.68, 24), at_(.76, 112), at_(.66, 112)], .8), .88); dh = (hv(c.x) - c.y) * .89; s_ = np.minimum(c.x - lo, hi - c.x); e = np.minimum(s_, dh); edgeband(c, e, 5.0, sstep(12, 20, c.y)); dash(c, e - 3.7, np.where(dh <= s_, c.x * 1.12, c.y), sstep(14, 22, c.y)); calm(c); fine(N, 1.03, .98, celshade=.26, dirt=.015, wear=.35)
+    N, c = pnt('knot', S, 1715, 498, 40, 34, K9, 8012, smooth=1.8); c.ripple(.12, 6, 5); [crease(c, *q, 1.6, 2.0, .16) for q in ((4, 6, 30, 12), (6, 16, 34, 17), (4, 27, 32, 22), (12, 2, 20, 32))]; calm(c); fine(N, 1.03, .92, celshade=.28, dirt=.015, wear=.35)
 # ---------------------------------------------------------------- top
 TP = [(1.02, .058, .060), (.72, .118, .100), (.42, .126, .098), (.12, .096, .082), (-.03, .072, .070), (-.30, .068, .068), (BOT, .076, .076)]
 full = surf(TP, .040); md = neckmod(1.0, .985); GN = lambda y: .85 * float(S01((np.mean(y) + .62) / .3))
@@ -96,7 +97,7 @@ def dunesleeve(M):
 def dunecowl(n=41):
     """profile round the neck: inside, rolled lip, three falls of cloth, hem; pushed off the shoulders everywhere, so it lies on top of any shirt that keeps to the standard"""
     M = Mesh('DuneCowl', 'Torso'); p = P['cowl']; w_ = np.linspace(0, 1, n); ph = PHI(w_); s, k = np.sin(ph), np.cos(ph); s[[0, -1]] = 0; f = (1 + k) / 2          # ph 0 = front, + = to the wearer's left
-    top = 1.30 - .33 * f ** 1.3; ell = lambda rx, rz, e: np.stack([-np.sign(s) * np.abs(s) ** e * rx, -np.sign(k) * np.abs(k) ** e * rz], 1); L, Hm = ell(.800, .795, 1.), ell(1.10, .715, .52); ax = np.abs(Hm[:, 0])
+    top = 1.30 - .33 * f ** 1.3; ell = lambda rx, rz, e: np.stack([-np.sign(s) * np.abs(s) ** e * rx, -np.sign(k) * np.abs(k) ** e * rz], 1); L, Hm = ell(.800, .795, 1.), ell(1.085, .715, .52); ax = np.abs(Hm[:, 0])
     hy = np.where(k > 0, .27, .33) + .82 * np.clip(ax / 1.04, 0, 1) ** 3.1 - .02 * np.sin(ph) * (k > 0)          # hem: low in the middle, over the arm at the shoulder
     def push(Q, d):
         c_, h = A3(0, 0, 0), A3(.95, 1.0, .55); q = np.abs(Q) - h; o = np.maximum(q, 0); l = np.linalg.norm(o, axis=-1); g = o * np.sign(Q) / np.maximum(l, 1e-6)[..., None]; return Q + g * np.clip(d - l, 0, .3)[..., None] * (l > 1e-6)[..., None]
@@ -106,13 +107,11 @@ def dunecowl(n=41):
     X = p.uv(u, 0)[0]; Yv = lambda w: p.uv(0, w)[1]; G, W = [], []          # inside of the neck
     for r_, dy, dv in ((.722, -.30, 13), (.728, -.13, 8), (.752, -.030, 3)): q = ell(r_, r_, 1.); G.append(np.stack([q[:, 0], np.minimum(top + dy, 1.02 if dy < -.2 else 9), q[:, 1]], 1)); W.append(np.maximum(v[0] - dv, .4))
     M.grid(np.array(G + list(O)), X, np.array([Yv(w) for w in W] + [Yv(w) for w in v]), flip=False); l = P['lin']; ul = l.uv(15 + 12 * np.sin(np.linspace(0, 4 * np.pi, n)), 0)[0]
-    I = O - N * .034; j = [11, 9, 6, 3]; M.grid(np.array([O[11]] + [I[i] for i in j]), ul, l.uv(0, np.array([2, 4, 10, 18, 27]))[1], flip=False); return fixout(M).finish(62)
+    I = O - N * .034; body = np.clip(I[11], [-1.012, -9, -.56], [1.012, 1.0, .56]); M.grid(np.array([O[11], I[11], lerp(I[11], body, .35), lerp(I[11], body, .7), body]), ul, l.uv(0, np.array([2, 4, 10, 18, 27]))[1], flip=False); return fixout(M).finish(62)
 def fixout(M):
-    """first grid must look away from the neck roll, the second one inwards: turn them if not"""
-    V_ = np.vstack(M.v)
-    for i, (g, want) in enumerate(zip(M.f, (1, -1))):
-        a, b, c_ = (V_[g[:, q]] for q in range(3)); m = (a + b + c_) / 3; n = np.cross(b - a, c_ - a); r = np.hypot(m[:, 0], m[:, 2]); out = m - np.stack([m[:, 0] / r * .76, 0 * r + .75, m[:, 2] / r * .76], 1)
-        if (n * out).sum() * want < 0: M.f[i] = g[:, ::-1]
+    """the outside must look away from the neck roll; the closing wall underneath goes on from the hem in the same order, so it turns along with it"""
+    V_ = np.vstack(M.v); a, b, c_ = (V_[M.f[0][:, q]] for q in range(3)); m = (a + b + c_) / 3; n = np.cross(b - a, c_ - a); r = np.hypot(m[:, 0], m[:, 2]); out = m - np.stack([m[:, 0] / r * .76, 0 * r + .75, m[:, 2] / r * .76], 1)
+    if (n * out).sum() < 0: M.f = [f[:, ::-1] for f in M.f]
     return M
 # ---------------------------------------------------------------- waist cloth, hip cloth, hanging end
 bl_ = lambda t: np.sin(np.pi * np.clip(np.asarray(t, float) % 3 - 1, 0, 2) / 2)
@@ -124,21 +123,22 @@ def drape_off(t, f): return np.interp(f, [0, .2, 1], [.086, .100, .128]) + .010 
 def dunedrape():
     M = Mesh('DuneDrape', 'Torso'); p = P['hip']; T = [.02, .5, .97, 1.03, 1.35, 1.68, 2.0, 2.28, 2.52, 2.75, 2.97, 3.03, 3.5, 3.97, 4.03, 4.33, 4.67, 5.0, 5.33, 5.67, 5.97, 6.02]
     sheet(M, p, 1, .5, T, [0, .16, .34, .52, .70, .87, .975, 1.], lambda t, f: drape_off(t, np.mean(f)), HC, gain=lambda f: float(np.interp(f, [0, .1, 1], [.2, 1, 1])), th=.032, line=4, yf=lambda t, f: lerp(HC, HEM_(t), f), lp=P['lin'], tuck=(1, 0))
-    z = -(.5 + .125); q = P['knot']; pillow(M, q, A3(KN[0] + .13, KN[1] + .025, z + .02), (.26, .19, .12), rot_z(-16), (4, 4), .5, edge=.45); pillow(M, q, A3(KN[0] - .13, KN[1] + .02, z + .02), (.24, .18, .12), rot_z(14), (4, 4), .5, edge=.45); pillow(M, q, A3(KN[0], KN[1] - .005, z - .01), (.25, .26, .20), rot_z(10), (6, 6), .7, edge=.45); return M.finish(56)
-YE, Y0E = -.40, -.46          # top of the hanging end (under the knot), its hinge
-XO = [(-.40, -.815), (-.52, -.850), (-.80, -.905), (-1.3, -.935), (-2.05, -.950)]; XI = [(-.40, -.585), (-.52, -.540), (-.80, -.470), (-1.3, -.390), (-2.05, -.330)]          # outer and inner edge
-EHEM = lambda x: np.interp(x, [-.95, -.33], [-2.03, -1.50])          # slanted hem, the point on the outside
-EO = [(YE, .140), (-.60, .172), (-1.0, .186), (-1.5, .235), (-1.8, .262), (-2.05, .285)]
+    T = np.array(T); y = lerp(HC, HEM_(T), .985); a, b = outline(T, 1, .5, drape_off(T, 1.) - .028), outline(T, 1, .5, 0 * T + .012); l = P['lin']; face(M, [np.stack([a[0], y, a[1]], 1), np.stack([b[0], y + .01, b[1]], 1)], l.uv(15 + 12 * np.sin(np.linspace(0, 9, len(T))), 0)[0], l.uv(0, np.array([6, 24]))[1], (0, -1, 0))          # closed behind the hem: no light between hip cloth and trousers
+    z = -(.5 + .125); q = P['knot']; pillow(M, q, A3(KN[0], KN[1] + .015, z + .02), (.70, .24, .15), rot_z(-3), (8, 4), .8, edge=.35); pillow(M, q, A3(KN[0] - .02, KN[1] + .005, z - .02), (.27, .29, .22), rot_z(9), (6, 6), .8, edge=.40); return M.finish(56)
+YE, Y0E = -.38, -.46          # top of the hanging end (under the knot), its hinge
+XO = [(-.38, -.900), (-.52, -.920), (-.80, -.950), (-1.05, -.990), (-1.4, -1.070), (-2.10, -1.130)]; XI = [(-.38, -.270), (-.52, -.250), (-.80, -.170), (-1.3, -.060), (-2.10, .020)]          # outer and inner edge: a third of the hips wide at the top, 1.1 at the hem
+EHEM = lambda x: np.interp(x, [-1.13, .02], [-2.08, -1.50])          # slanted hem, the point on the outside just above the hem of the trousers
+EO = [(YE, .150), (-.60, .195), (-1.0, .210), (-1.5, .262), (-1.8, .290), (-2.10, .315)]; UX = .08
 def endedges(v):
-    """edges of the painting (46 wide: u = 64 * (inner side - x)) at height v, and the hem"""
-    y = YE - v / 64; f = lambda q: (-.29 - np.interp(-y, [-a for a, _ in q], [b for _, b in q])) * 64; return f(XI), f(XO), lambda u: (YE - EHEM(-.29 - u / 64)) * 64
+    """edges of the painting (80 wide: u = 64 * (UX - x)) at height v, and the hem"""
+    y = YE - v / 64; f = lambda q: (UX - np.interp(-y, [-a for a, _ in q], [b for _, b in q])) * 64; return f(XI), f(XO), lambda u: (YE - EHEM(UX - u / 64)) * 64
 def duneend():
-    """one narrow panel, 5 columns by 11 rows: front, folded edge and back are one closed skin, both sides show the cloth itself"""
-    M = Mesh('DuneEnd', 'Torso'); p = P['end']; F = np.r_[0, .055, np.linspace(.13, .985, 9), 1.]; k = np.array([0, .06, .28, .5, .72, .94, 1.]); G, X, Y, N = [], [], [], []
+    """one broad panel, 8 columns by 12 rows: front, folded edge and back are one closed skin, both sides show the cloth itself"""
+    M = Mesh('DuneEnd', 'Torso'); p = P['end']; F = np.r_[0, .055, np.linspace(.13, .985, 10), 1.]; k = np.array([0, .04, .18, .34, .50, .66, .82, .96, 1.]); G, X, Y, N = [], [], [], []
     for f in F:
-        xo = lambda y: np.array([lerp(pk(XI, q), pk(XO, q), a) for q, a in zip(y, k)]); x = xo(np.full(7, YE)); y = np.full(7, YE)
+        xo = lambda y: np.array([lerp(pk(XI, q), pk(XO, q), a) for q, a in zip(y, k)]); x = xo(np.full(len(k), YE)); y = np.full(len(k), YE)
         for _ in range(6): y = lerp(YE, EHEM(x), f); x = xo(y)
-        u, v = (-.29 - x) * 64, (YE - y) * 64; o = np.array([pk(EO, q) for q in y]); fold = .020 * np.sin(k * 2.0 * np.pi + .6) * S01(f * 2.2) - .012 * (np.abs(k - .5) > .45); G.append(np.stack([x, y, -(.5 + o + fold + (p.rel(u, v) - MED(p)) * .7 * S01(f * 6))], 1)); a, b = p.uv(u, v); X.append(a); Y.append(b)
+        u, v = (UX - x) * 64, (YE - y) * 64; o = np.array([pk(EO, q) for q in y]); fold = .028 * np.sin(k * 3.0 * np.pi + 1.2) * S01(f * 1.8) - .012 * (np.abs(k - .5) > .45); G.append(np.stack([x, y, -(.5 + o + fold + (p.rel(u, v) - MED(p)) * .7 * S01(f * 6))], 1)); a, b = p.uv(u, v); X.append(a); Y.append(b)
     G, X, Y = map(np.array, (G, X, Y)); I = G + [0, 0, .030]; face(M, G, X, Y, (0, 0, -1)); face(M, I, X, Y, (0, 0, 1)); e = 1.2 * p.c.k
     for a, d, w in ((0, 1, 1), (-1, -1, -1)): face(M, np.stack([G[:, a], I[:, a]], 1), np.stack([X[:, a], X[:, a] + e * w], 1), np.stack([Y[:, a], Y[:, a]], 1), (d, 0, 0))
     for a, d in ((0, 1), (-1, -1)): face(M, np.stack([G[a], I[a]]), np.stack([X[a], X[a]]), np.stack([Y[a], Y[a] + d * e]), (0, d, 0))

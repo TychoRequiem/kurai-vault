@@ -1,4 +1,4 @@
-"""Shared Sand pieces, sheet 'sandshared' (2048 source, 1024 in the game): SandOpenSandalR/L, SandCrossSandalR/L, SandFootR/L (toes and bare instep, skin), SandShinWrapR/L, SandGatherLegR/L (gathered below the knee), SandGatherHip.
+"""Shared Sand pieces, sheet 'sandshared' (2048 source, 1024 in the game): SandOpenSandalR/L, SandCrossSandalR/L, SandFootR/L (toes and bare instep, skin), SandShinWrapR/L, SandGatherLegR/L (gathered, ends y -.312), SandGatherLegShortR/L (ends y -.162), SandGatherHip.
 All names start with Sand: OpenSandal, BareToes and ShinWrap are parts of Leaf 4 that are in the game.
 Reused, not here: BaggyLegR/L (43, l43) for trousers gathered at the ankle, LongWrapR/L (Sand 7, v07) for the forearms."""
 from hd import *
@@ -67,6 +67,10 @@ KNEE = [(1.0, .030), (.80, .048), (.45, .070), (.12, .100), (-.05, .136), (-.15,
 def gatherleg(M):
     """the leg of 43, but gathered just below the knee"""
     G = limb2(M, P['gat'], TL, [1.0, .84, .58, .31, .06, -.09, -.19, -.235, -.25], limb_off(KNEE, .5), 1.0, gain=.95, tuck=(0, 1), kv=1.03); capring(M, P['gat'], G[0]); sheet(M, P['gcf'], .5, .5, TL + [4.02], [-.230, -.242, -.300, -.312], limb_off([(-.230, .062), (-.242, .082), (-.300, .080), (-.312, .062)], .6), -.230, gain=.7, tuck=(1, 1), kv=7 / (.082 * 64))
+SHORT = [(1.0, .030), (.80, .050), (.50, .076), (.25, .104), (.10, .136), (.0, .142), (-.07, .112), (-.10, .070)]
+def gathershort(M):
+    """the first version again, lower end y -.162: for 11 and 48, so more of the shin wrap shows"""
+    G = limb2(M, P['gsh'], TL, [1.0, .84, .60, .36, .16, .04, -.04, -.085, -.10], limb_off(SHORT, .5), 1.0, gain=.95, tuck=(0, 1), kv=1.03); capring(M, P['gsh'], G[0]); sheet(M, P['gcf'], .5, .5, TL + [4.02], [-.080, -.092, -.150, -.162], limb_off([(-.080, .062), (-.092, .082), (-.150, .080), (-.162, .062)], .6), -.080, gain=.7, tuck=(1, 1), kv=7 / (.082 * 64))
 def gatherhip(): M = s7.sandhip(); M.name = 'SandGatherHip'; return M
 # ---------------------------------------------------------------- paint
 def hide(p, a=1.03, b=.92, **k): fine(p, a, b, twill=.012, celshade=.18, dirt=.10, wear=.40, rough=.74, **k)
@@ -90,6 +94,10 @@ def paint_shared():
     F, c = pnt('gcf', S, 18, 1350, 256, 7, 7.6, 8111, True, 1.2); q = np.random.default_rng(3); c.H += .7 * np.sin(np.pi * S01(c.y / 7)) ** .5; [c.fold((x + q.uniform(-1, 1), -1), (x + q.uniform(-1.4, 1.4), 8), w=1.3, amp=1.1 * q.uniform(.6, 1.2), taper=(.3, .3)) for x in np.arange(0, 256, 5.2)]; stitches(c, [(-2, 5.2), (258, 5.2)], (0,)); fine(F, 1.04, .9, twill=.012)
     # skin: white, so the colour of the player stays true (one patch, see hq_sandshared_neutral.json)
     N, c = pnt('foot', S, 1862, 440, 48, 40, 3.4, 8112, False, 1.6, '#ffffff'); c.D *= 1 - .10 * np.exp(-((c.y - 8) / 3) ** 2); N.done(weave=0, dirt=0, wear=0, sun=.05, rough=.62); toe_paint(S, 1862, 590, 8113)
+    r = np.random.default_rng(45); A, c = split('gsh', S, [(18, 1440), (850, 1440)], 256, 72, 6.2, 8101, 2.6); c.ripple(.34, 10, 5)          # SandGatherLegShort; its cuff reads 'gcf'
+    for q in ((118, 8, 92, 22), (122, 16, 98, 38), (198, 8, 226, 20), (194, 18, 216, 38), (74, 28, 92, 38), (232, 30, 216, 44), (20, 30, 36, 42), (108, 42, 88, 50), (150, 44, 172, 40)): crease(c, *q, 1.7, 2.5, .10)
+    for x, y, d in ((14, 67, 9), (40, 68, -8), (70, 67, 8), (92, 68, -9), (118, 67, -7), (146, 68, 9), (176, 67, -8), (204, 68, 8), (232, 67, -7)): c.fold((x, y), (x + d, y - r.uniform(13, 22)), w=2.7, amp=1.9, bend=.05 * np.sign(d), taper=(.42, .04))
+    gather(c, 72, 9, 40, 43, 1.3); [seamline(c, [(x, 0), (x, 72)], (1.6, 3.1)) for x in (32, 160)]; s7.calm(c, .35); fine(A, 1.05, .93)
     import json; json.dump([1856, 434, 178, 262], open(f'{R}/models/hq_{S}_neutral.json', 'w'))
-B = dict(**two(S, 'SandOpenSandal', 'Leg', opensandal, cr=50), **two(S, 'SandCrossSandal', 'Leg', crosssandal, cr=50), **two(S, 'SandFoot', 'Leg', barefoot, cr=62), **two(S, 'SandShinWrap', 'Leg', shinwrap), **two(S, 'SandGatherLeg', 'Leg', gatherleg), SandGatherHip=(gatherhip, S))
+B = dict(**two(S, 'SandOpenSandal', 'Leg', opensandal, cr=50), **two(S, 'SandCrossSandal', 'Leg', crosssandal, cr=50), **two(S, 'SandFoot', 'Leg', barefoot, cr=62), **two(S, 'SandShinWrap', 'Leg', shinwrap), **two(S, 'SandGatherLeg', 'Leg', gatherleg), SandGatherHip=(gatherhip, S), **two(S, 'SandGatherLegShort', 'Leg', gathershort))
 if __name__ == '__main__': run('sandshared', {S: (2048, 2048)}, [paint_shared], B, [])

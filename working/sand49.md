@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/*49*, models/hq_v49*, progress/clothing/sand-49*, vault-inbox/2026-12-25-helper-sand49.md
-- doing: outfit Sand 49 (offline Blender)
-- started: 2026-12-25 20:24 UTC
-- last sign of life: 2026-12-25 20:24 UTC
