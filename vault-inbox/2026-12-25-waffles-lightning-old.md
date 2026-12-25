@@ -1,4 +1,4 @@
-# Live Wire, Storm Lance and Breaking Sky in the new lightning look (25 December 2026, for SmexyWaffles). IN MAIN, tested, not yet approved
+# Live Wire, Storm Lance and Breaking Sky in the new lightning look (25 December 2026, for SmexyWaffles). IN MAIN, tested, approved by SmexyWaffles
 SmexyWaffles after the first run: "make the vfx more like the other lightning moves and smoother", "as well as the animation smoothness". Film `progress/jutsu/lightning-old-three.mp4`, stills `.jpg` (SmexyWaffles' PC).
 - **Changed in main:** `ReplicatedStorage.Kurai.InkLightning` (33,290 -> 46,895, tag KuraiOldThree, at the end), `JutsuBook` (13,391 -> 13,929, three rows), `ServerScriptService...Jutsu.InkJutsu` (14,868 -> 20,958, Moves Wire, Lance, Sky before `Ink.run`). Parts: `jutsufx/ink/storm-new/OldThree.luau`, `OldMoves.luau`. **The vault copy `jutsufx/ink/InkJutsu.luau` was already older than the live script and still is; do not install it.**
 - **Undo:** texts of `ServerStorage.KuraiCombatOld.InkLightning_/JutsuBook_/InkJutsu_oldthree_2026-12-25`, all three together: then the old effects are back.
