@@ -8,17 +8,70 @@
 		local hand = char and (char:FindFirstChild("Right Arm") or char:FindFirstChild("RightHand"))
 		return hand and hand.CFrame * V3(0, -hand.Size.Y / 2 - 0.35, 0)
 	end
+	-- KuraiSmoothBolt 2026-12-25 (SmexyWaffles: "more like the other lightning moves and smoother"): a bolt that stays. Its white core never goes out and sways; over it two jagged shapes
+	-- come and go, the one fades in while the other fades out, so nothing jumps. most: studs wide at most
+	local LIFE = 0.17
+	local function living(host, most, z)
+		local me, parts = { gone = 0 }, {}
+		for k = 1, 3 do
+			local a, b = spot(host), spot(host)
+			local x = strip(host, a, b, k == 1 and "rcore0" or "rfork", 1, 1, z + k * 0.05)
+			if k > 1 then x.TextureMode = Enum.TextureMode.Wrap end
+			parts[k] = { beam = x, from = a, to = b, seed = r(0, 90), turn = -1, third = k - 1 }
+		end
+		-- p, q: its two ends; clear 0..1; soft: its first end thins out
+		function me.draw(p, q, t, clear, soft)
+			local run = q - p
+			local long = math.max(run.Magnitude, 0.3)
+			run = long > 0.3 and run.Unit or Vector3.xAxis
+			local side = run:Cross(math.abs(run.Y) > 0.95 and Vector3.xAxis or Vector3.yAxis).Unit
+			local up = side:Cross(run)
+			for k, x in parts do
+				local much = 0.92
+				if k > 1 then
+					local at = t / LIFE + (k - 2) * 0.5
+					local n = math.floor(at)
+					if n ~= x.turn then
+						x.turn, x.seed, x.third = n, r(0, 90), (x.third + 1) % 3
+						x.beam:SetTextureOffset(x.third / 3)
+					end
+					much = math.sin((at - n) * math.pi) ^ 0.6
+				end
+				local bend = side * math.noise(t * 2.4, x.seed) * 0.7 + up * math.noise(t * 2.4, x.seed, 7) * 0.5
+				x.from.WorldCFrame, x.to.WorldCFrame = facing(p, (run + bend).Unit), facing(q, (run - bend).Unit)
+				local w = math.min(long * 0.62, most) * (k == 1 and 0.75 or 1)
+				x.beam.CurveSize0, x.beam.CurveSize1, x.beam.Width0, x.beam.Width1 = long * 0.33, long * 0.33, w, w
+				if k > 1 then x.beam.TextureLength = long * 3 end
+				local c = 1 - (1 - clear) * much
+				x.beam.Transparency = soft and key({ 0, 1 }, { 0.35, c }, { 1, c }) or NumberSequence.new(c)
+			end
+		end
+		-- it lets go: the core melts into what glows after. ends() -> p, q
+		function me.melt(time, ends, soft)
+			local a, b = spot(host), spot(host)
+			local glowing = strip(host, a, b, "rember0", 1, 1, z)
+			for k = 2, 3 do parts[k].beam.Enabled = false end
+			FX.run(time, 0, function(x)
+				local p, q = ends()
+				local run, long = (q - p).Unit, math.max((q - p).Magnitude, 0.3)
+				local core = parts[1]
+				core.from.WorldCFrame, core.to.WorldCFrame, a.WorldCFrame, b.WorldCFrame = facing(p, run), facing(q, run), facing(p, run), facing(q, run)
+				core.beam.CurveSize0, core.beam.CurveSize1 = 0, 0
+				local w = math.min(long * 0.62, most) * 0.75
+				glowing.Width0, glowing.Width1 = w, w
+				local c, e = FX.ss(0, 0.55, x), 1 - FX.ss(0.1, 0.4, x) * (1 - FX.ss(0.5, 1, x))
+				core.beam.Transparency = soft and key({ 0, 1 }, { 0.35, c }, { 1, c }) or NumberSequence.new(c)
+				glowing.Transparency = soft and key({ 0, 1 }, { 0.35, e }, { 1, e }) or NumberSequence.new(e)
+			end, function() host:Destroy() end)
+		end
+		return me
+	end
+
 	-- d: char, target (or nil), from, dir, range, time
 	View.Fly.Lightning_Wire = function(d)
 		sight.FilterDescendantsInstances = { FX.Home, workspace:FindFirstChild("Alive"), workspace:FindFirstChild("Projectiles"), workspace:FindFirstChild("KuraiJutsu") }
 		local host = FX.host(CFrame.new(d.from), Vector3.one * 0.2, d.time + 1.4)
-		local lines = {}
-		for k, w in { 4.6, 2.6 } do
-			local a, b = spot(host), spot(host)
-			local x = strip(host, a, b, "rfork", w, w * 0.8, 1.4 + k * 0.1)
-			x.TextureMode = Enum.TextureMode.Wrap
-			lines[k] = { beam = x, from = a, to = b, wide = w, bow = V3(), piece = k }
-		end
+		local bolt = living(host, 5.4, 1.4)
 		local far = FX.host(CFrame.new(d.from), V3(1.6, 3, 1.2), d.time + 1)
 		local on = knots(far, 2.8, 0)
 		on.LockedToPart, on.Shape, on.ShapeStyle, on.Rotation, on.ZOffset = false, Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume, NumberRange.new(-180, 180), 2.6
@@ -33,7 +86,7 @@
 		hum:Play()
 		FX.sound(d.from, "boltSnap", 2, 1.1, 0, 0.05, 0.1, nil, 3)
 		FX.crackle(d.from, d.time, 0.25, 2)
-		local over, next, touched = nil, 0, false
+		local over, touched, goal = nil, false, nil
 		local function ends()
 			local p = palmOf(d.char) or d.from
 			local root = d.target and d.target:FindFirstChild("HumanoidRootPart")
@@ -42,51 +95,35 @@
 			if wall then q = wall.Position end
 			return p, q, root ~= nil and not wall
 		end
-		local function draw(t, clear, dead)
+		local function draw(t)
 			local p, q, body = ends()
-			local reach = math.min(1, 0.1 + t / 0.06)
-			q = p:Lerp(q, reach)
-			local run = q - p
-			local long = math.max(run.Magnitude, 0.5)
-			run = run.Unit
-			local fresh = t >= next and not dead
-			if fresh then next = t + 0.05 end
-			for k, x in lines do
-				if fresh then
-					x.bow = rng:NextUnitVector() * r(0.1, k == 1 and 0.3 or 0.7)
-					x.beam:SetTextureOffset(rng:NextInteger(0, 2) / 3)
-				end
-				x.from.WorldCFrame, x.to.WorldCFrame = facing(p, (run + x.bow).Unit), facing(q, (run - x.bow).Unit)
-				x.beam.CurveSize0, x.beam.CurveSize1, x.beam.TextureLength = long * 0.33, long * 0.33, long * 3
-				local w = math.min(long * 0.62, x.wide)
-				x.beam.Width0, x.beam.Width1, x.beam.Transparency = w * 0.6, w, NumberSequence.new(clear)
-			end
+			goal = goal and goal:Lerp(q, 0.45) or q -- it follows, it does not jump
+			local reach = FX.ss(0, 0.09, t)
+			q = p:Lerp(goal, math.max(reach, 0.05))
+			bolt.draw(p, q, t, 0)
 			host.CFrame, far.CFrame = CFrame.new(p), CFrame.new(q)
-			on.Rate = not dead and reach == 1 and (body and 34 or 12) or 0
-			l.Brightness, l2.Brightness = dead and 0 or 2 * r(0.4, 1), dead and 0 or 1.2 * r(0.4, 1)
+			on.Rate = reach == 1 and (body and 34 or 12) or 0
+			local beat = 0.8 + 0.4 * math.noise(t * 9, 3)
+			l.Brightness, l2.Brightness = 2 * beat * reach, 1.2 * beat
 			if body and reach == 1 and not touched then
 				touched = true
 				land(q, { sparks = 8, speed = 24, hops = { { 0.1, 0.05, 2.4 }, { 0.3, 0.05, 2 }, { 0.5, 0.05, 1.8 } } })
+				glow(FX.host(CFrame.new(q), Vector3.one * 0.2, 0.4), key({ 0, 2.4 }, { 0.4, 1.5 }, { 1, 0 }), 0.2, 2.8):Emit(1)
 				FX.shake(q, 0.18, 0.2)
 			end
 		end
 		local run
-		local function let(t0)
+		local function let()
 			if over then return end
 			over = true
 			FX.stop(run)
-			grip.Enabled = false
-			FX.Tween(hum, 0.12, { Volume = 0 })
-			-- it lets go: only the thin core stays, then what glows after
-			for k, x in lines do x.beam.TextureMode, x.beam.TextureLength = Enum.TextureMode.Stretch, 1 end
-			FX.run(0.32, 0, function(x)
-				for k, s in lines do s.beam.Texture = FX.Sheet[(x < 0.35 and "rcore" or "rember") .. k % 2] end
-				draw(t0, x < 0.35 and 0.1 or FX.ss(0.35, 1, x), true)
-			end, function() host:Destroy() end)
+			grip.Enabled, on.Enabled = false, false
+			for _, x in { l, l2 } do FX.Tween(x, 0.2, { Brightness = 0 }) end
+			FX.Tween(hum, 0.18, { Volume = 0 })
+			bolt.melt(0.42, function() local p, q = ends() goal = goal and goal:Lerp(q, 0.45) or q return p, goal end)
 		end
-		local now = 0
-		run = FX.run(d.time + 0.1, 0, function(_, t) now = t draw(t, 0) end, function() let(now) end)
-		return { stop = function() let(math.max(now, 0.07)) end }
+		run = FX.run(d.time + 0.1, 0, function(_, t) draw(t) end, let)
+		return { stop = let }
 	end
 
 	-- STORM LANCE: it grows out of the fist for more than a second, longer and louder, then it goes straight through everything on its way
@@ -109,9 +146,9 @@
 					return b:Destroy()
 				end
 				local way = root and root.CFrame.LookVector or Vector3.zAxis
-				local long = 1 + 9.5 * FX.out(q, 1.6)
-				put(host.Position - way * long * 0.5, host.Position + way * long * 0.5)
-				if q - last > 0.05 then last = q other() end
+				local long = 1 + 9.5 * FX.ss(0, 0.92, q)
+				put(host.Position - way * long * 0.45, host.Position + way * long * 0.55)
+				if q - last > 0.09 then last = q other() end
 				e.Rate, low.Rate = 8 + 34 * q, 26 * FX.ss(0.3, 1, q)
 				if root then feet.CFrame = CFrame.new(root.Position - V3(0, 2.6, 0)) end
 			end
@@ -122,18 +159,11 @@
 		local host = FX.host(CFrame.new(d.from), Vector3.one * 0.2, life + 1.5)
 		local b, put, other = pin(host, 4.4)
 		put(d.from - d.dir * 6, d.from)
-		-- the way it went stands in the air behind it, as a bolt that keeps changing
-		local a0, a1 = spot(host, d.from), spot(host, d.from)
-		local way = strip(host, a0, a1, "rfork", 3.4, 3.4, 1.3)
-		way.TextureMode = Enum.TextureMode.Wrap
-		-- arcs that hang on to it
-		local arcs = {}
-		for k = 1, 2 do
-			local p, q = spot(host), spot(host)
-			local x = strip(host, p, q, "rcore" .. k - 1, 3.4, 1, 1.9)
-			x.TextureMode, x.TextureLength, x.Segments, x.Transparency = Enum.TextureMode.Wrap, 9, 4, key({ 0, 0 }, { 0.6, 0.15 }, { 1, 1 })
-			arcs[k] = { from = p, to = q, beam = x }
-		end
+		-- what hangs in the air behind it, and one more that winds round it
+		local trail = FX.host(CFrame.new(d.from), Vector3.one * 0.2, life + 1.5)
+		local way, round = living(trail, 4.2, 1.2), living(host, 2.6, 1.9)
+		local hand = palmOf(d.char)
+		local shift = hand and (hand - d.from).Magnitude < 9 and hand - d.from or Vector3.zero -- it leaves the hand and glides on to its way
 		local l = light(host, 20, 2)
 		l.Color = AIR
 		local next = 0
@@ -141,33 +171,25 @@
 		FX.sound(d.from, "boltZap", 1.6, 0.9, 0.362, 0.2, 0.25, nil, 5)
 		FX.flash(d.from, AIR, 20, 2.6, 0.2)
 		FX.shake(d.from, 0.3, 0.2)
+		local function from() return d.from + shift end
 		return Kit.flight(d, life, function(at, t)
 			local far = (at - d.from).Magnitude
+			at += shift * (1 - FX.ss(0, 0.1, t))
 			local tail = at - d.dir * math.min(long, far + 3)
 			put(tail, at)
 			host.CFrame = CFrame.new(at)
-			a0.WorldPosition, a1.WorldPosition = d.from, far > 4 and at - d.dir * math.min(long * 0.6, far) or d.from + d.dir * 0.2
+			l.Brightness = 2 + 0.6 * math.noise(t * 14, 5)
+			way.draw(far > 44 and at - d.dir * 44 or from(), at - d.dir * math.min(3, far * 0.5), t, 0, far > 44)
+			round.draw(tail, at, t, 0.1)
 			if t < next then return end
-			next = t + 0.045
+			next = t + 0.08
 			other()
-			way.TextureLength = 48
-			way:SetTextureOffset(r(0, 1))
-			l.Brightness = r(1.4, 2.4)
-			for _, x in arcs do
-				local off = rng:NextUnitVector() * 0.9
-				x.from.WorldPosition, x.to.WorldPosition = at - d.dir * r(1, 4) + off, tail + d.dir * r(0, 4) - off
-				x.beam:SetTextureOffset(r(0, 1))
-			end
 		end, function(at)
-			b.Enabled, l.Enabled = false, false
-			for _, x in arcs do x.beam.Enabled = false end
-			host.CFrame = CFrame.new(at)
-			a0.WorldPosition, a1.WorldPosition = d.from, at
-			way.TextureMode, way.TextureLength = Enum.TextureMode.Stretch, 1
-			FX.run(0.45, 0, function(x)
-				way.Texture = FX.Sheet[x < 0.4 and "rcore0" or "rember0"]
-				way.Transparency = NumberSequence.new(x < 0.4 and 0.1 or FX.ss(0.4, 1, x))
-			end, function() host:Destroy() end)
+			local far = (at - d.from).Magnitude
+			local tail = far > 44 and at - d.dir * 44 or from()
+			way.melt(0.5, function() return tail, at end, far > 44)
+			b.Transparency = NumberSequence.new(0)
+			FX.run(0.12, 0, function(x) b.Transparency = NumberSequence.new(x) l.Brightness = 2 * (1 - x) round.draw(at - d.dir * long * (1 - x), at, 1 + x * 0.12, x) end, function() host:Destroy() end)
 			land(at, { star = 6, life = 0.24, sparks = 14, speed = 38, hops = { { 0.2, 0.06, 4 }, { 0.34, 0.05, 3 }, { 0.5, 0.05, 2.2 } } })
 			FX.flash(at, AIR, 24, 3, 0.24)
 			FX.shake(at, 0.5, 0.25)
@@ -199,28 +221,28 @@
 		local slant = V3(r(-0.12, 0.12), 1, r(-0.12, 0.12)).Unit * high
 		local top, foot = spot(host, ground + slant), spot(host, ground - V3(0, 0.3, 0))
 		local pick = rng:NextInteger(0, 1)
-		-- { from, till, picture, how clear at its end }
-		local PLAN = { { 0, 0.05, "rbolt" .. 1 - pick, 0 }, { 0.065, 0.13, "rbolt" .. pick, 0 }, { 0.13, 0.22, "rcore" .. pick, 0.35 }, { 0.22, 0.42, "rember" .. pick, 1 } }
-		local x = strip(host, top, foot, PLAN[1][3], high / 2, high / 2, 1.5)
-		x.Enabled, x.Segments = false, 12
-		local off, now = false, nil
-		FX.run(W + 0.43, 0, function(_, t)
+		-- { comes from, is there, goes from, is gone, picture }: every one melts into the next
+		local PLAN = { { -0.01, 0, 0.05, 0.085, "rbolt" .. 1 - pick }, { 0.045, 0.075, 0.13, 0.2, "rbolt" .. pick }, { 0.12, 0.16, 0.22, 0.36, "rcore" .. pick }, { 0.24, 0.32, 0.36, 0.62, "rember" .. pick } }
+		local x = {}
+		for k, p in PLAN do
+			x[k] = strip(host, top, foot, p[5], high / 2, high / 2, 1.6 - k * 0.05)
+			x[k].Enabled, x[k].Segments = false, 12
+		end
+		local off = false
+		FX.run(W + 0.63, 0, function(_, t)
 			if off then return end
 			local g = t - W
 			if g < 0 then
-				tell.Rate, l.Brightness = 12 + 40 * t / W, 1.6 * t / W * r(0.4, 1)
+				tell.Rate, l.Brightness = 12 + 40 * t / W, 1.6 * t / W
 				return
 			end
-			local k
-			for i, p in PLAN do if g >= p[1] and g < p[2] then k = i end end
-			x.Enabled = k ~= nil
-			l.Brightness = 3 * math.exp(-g / 0.09)
-			if not k then return end
-			local p = PLAN[k]
-			if k ~= now then now, x.Texture = k, FX.Sheet[p[3]] end
-			local c = p[4] * FX.ss(p[1], p[2], g)
-			x.Transparency = key({ 0, 1 }, { 0.3, c }, { 1, c })
-		end, function() x:Destroy() end)
+			l.Brightness = 3 * math.exp(-g / 0.11)
+			for k, p in PLAN do
+				local much = FX.ss(p[1], p[2], g) * (1 - FX.ss(p[3], p[4], g))
+				x[k].Enabled = much > 0.02
+				if x[k].Enabled then x[k].Transparency = key({ 0, 1 }, { 0.3, 1 - much }, { 1, 1 - much }) end
+			end
+		end, function() for _, b in x do b:Destroy() end end)
 		task.delay(W, function()
 			if off then return end
 			tell.Enabled = false
@@ -239,7 +261,8 @@
 			FX.sound(ground, "boltThunder", 0.95, r(0.65, 0.9), 0.574, 0.18, 0.8, nil, 6)
 		end)
 		return { stop = function()
-			off, tell.Enabled, x.Enabled = true, false, false
+			off, tell.Enabled = true, false
+			for _, b in x do b.Enabled = false end
 			l.Brightness = 0
 		end }
 	end

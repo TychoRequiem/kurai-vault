@@ -6,3 +6,4 @@
 - 25 December 2026: Thrown Stone, Stone Spike and Rising Thorns redone in main out of real scanned stone, in the colour of the ground. Note: `vault-inbox/2026-12-25-waffles-stone.md`.
 - 25 December 2026: Coiled Wind, Cutting Gust, Passing Sickle and Long Gale redone in main out of filmed smoke and real leaves, with airy sounds. They also fly faster (speeds in `JutsuBook`). Note: `vault-inbox/2026-12-25-waffles-wind.md`.
 - 25 December 2026: PvP moves Thunder Step and Needle Rain built in the new lightning look and tested on dummies; not in the game, no live script changed. Note: `vault-inbox/2026-12-25-waffles-lightning-pvp.md`.
+- 25 December 2026: Live Wire, Storm Lance and Breaking Sky redone in main in the new lightning look with smooth cast animations (`InkLightning`, `InkJutsu`, `JutsuBook`). Teachers already offer the older jutsu, although TASK-QUEUE 10 says only the new ones. Note: `vault-inbox/2026-12-25-waffles-lightning-old.md`.
