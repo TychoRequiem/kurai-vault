@@ -1,0 +1,2 @@
+# Real scanned stone (25 December 2026, for SmexyWaffles)
+Poly Haven (polyhaven.com), CC0: free for any use, no credit needed. `namaqualand_boulder_04` (thrown stone and its pieces), `boulder_01` (crag at the foot of the thorns), `namaqualand_rocks_01` (chips), `rock_face_03` (surface and relief of spear, thorns and crag). 1k files, checked against the site's checksums; they stay on SmexyWaffles' PC. Made into game stones by `vfx-models/elemental-3d/stone-new/` (`stones.py`, `surface.py`).

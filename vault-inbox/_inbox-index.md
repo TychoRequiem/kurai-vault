@@ -188,3 +188,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-sand49]]: Sand 49 garments (black wrap top, wine red sash, very wide trousers whose lower legs move) modelled offline: triangles, bone table in the space of the LEG, what the cloth script needs for it, ids, steps left for Studio
 - [[2026-12-25-helper-sand-acc-waist]]: waist accessories of Sand 7, 11, 48, 51 (two ring belts, slant belt, scroll case, double rolls, peg pouches) modelled offline: ids, slots, hide rules, sizes, steps left for Studio
 - [[2026-12-25-helper-sand-acc-upper]]: shoulder, arm and head accessories of Sand 8, 9, 10, 49, 52, 53 (three shoulder plates, laced guard, two head cloths, linen cap) modelled offline: ids, slots, hide rules, hair under the cap, steps left for Studio
+- [[2026-12-25-waffles-stone]]: three stone moves out of scanned stone, ready but not installed; needs a playtest slot in main
