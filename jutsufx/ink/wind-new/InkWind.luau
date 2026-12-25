@@ -10,12 +10,22 @@ return function(View)
 	FX.Sheet.wmist, FX.Sheet.wwisp, FX.Sheet.wstreak = "rbxassetid://77933336512306", "rbxassetid://127066687119348", "rbxassetid://108952643231456"
 	FX.Sheet.leafA, FX.Sheet.leafB = "rbxassetid://85307876585745", "rbxassetid://99391360610070"
 	FX.Sheet.leafC, FX.Sheet.leafD = "rbxassetid://135882364907235", "rbxassetid://131298563893274"
-	-- Pro Sound Effects, Creator Store: a blustery wind with a low howl; a burst of air going by; a hissing burst; a rustle of dry leaves
-	FX.Sound.airBed, FX.Sound.airGo, FX.Sound.airHit, FX.Sound.airLeaves = 9113286782, 9114157527, 9118883081, 9114576507
+	-- Pro Sound Effects, Creator Store, only moving air (SmexyWaffles: "light fast wooshes", "that sounds like ropes make it airy"): a rising airy swish; a burst of air going by; dry leaves
+	FX.Sound.airRise, FX.Sound.airGo, FX.Sound.airLeaves = 9120734010, 9114157527, 9114576507
 	local BALL, BOX, TAU, WIDE = Enum.ParticleEmitterShape.Sphere, Enum.ParticleEmitterShape.Box, math.pi * 2, Vector2.new(180, 180)
 	local AIR = Color3.fromRGB(226, 233, 236)
 
 	---------------------------------------------------------------- tools
+	-- a breath of air going by: swells softly, gone in half a second; low = less than nothing: the rumble goes, the air stays. more: a second breath under it
+	local function swish(at, volume, pitch, more)
+		FX.sound(at, "airRise", volume, pitch * 1.3, 0.28, 0.26, 0.3, 0.05, -8)
+		if more then FX.sound(at, "airGo", volume * more, pitch * 1.3, nil, 0.3, 0.3, 0.05, -9) end
+	end
+	-- drawn out along the way it flies
+	local function streaky(e, how)
+		e.Orientation, e.Rotation, e.RotSpeed, e.Squash = Enum.ParticleOrientation.VelocityParallel, NumberRange.new(0), NumberRange.new(0), NumberSequence.new(-how) -- less than nothing: longer along the way it goes
+		return e
+	end
 	local function key(t, v) return NumberSequenceKeypoint.new(t, v) end
 	-- filmed vapour. kind: wmist thick, wwisp threads. o as FX.dust; clear: how thin at its thickest
 	local function vapour(host, kind, o)
@@ -110,7 +120,7 @@ return function(View)
 	-- what the wind tears off the ground on its way: dust, grit, leaves
 	local function wake(dir, wide, o)
 		local me, last, host = {}, -1, nil
-		local up = (dir * (o.lean or 0.6) + V3(0, 0.6, 0)).Unit
+		local up = (dir * (o.lean or 1.6) + V3(0, 0.6, 0)).Unit
 		local list = {}
 		function me.at(pos, t)
 			if t - last < 0.06 then return end
@@ -122,10 +132,11 @@ return function(View)
 				host = FX.host(CFrame.fromMatrix(g.at, side, up), V3(wide, 0.2, 1.4), 6)
 				me.leaf = g.leaf
 				if View.Stones then
-					table.insert(list, View.Stones.dust(host, g.rock, { life = { 0.5, 1 }, speed = { 4, 13 }, size = o.size or { 0.9, 1.8 }, spread = Vector2.new(25, 25), shape = BOX, rate = o.dust, clear = 0.42, z = -0.4, pull = V3(0, 3, 0) }))
+					local few = g.leaf == "green" and 0.3 or 1
+					table.insert(list, streaky(View.Stones.dust(host, g.rock, { life = { 0.3, 0.6 }, speed = { 18, 42 }, size = o.size or { 0.5, 1.1 }, spread = Vector2.new(14, 14), shape = BOX, rate = o.dust * few, clear = 0.5, z = -0.4, drag = 3, pull = V3(0, 4, 0) }), 1.1))
 					table.insert(list, View.Stones.grit(host, g.rock, { life = { 0.4, 0.8 }, speed = { 10, 26 }, size = 0.14, spread = Vector2.new(30, 30), shape = BOX, rate = o.grit }))
 				end
-				if g.leaf then for _, e in leaves(host, g.leaf, o.leaves, { life = { 0.8, 1.5 }, speed = { 12, o.fast or 26 }, spread = Vector2.new(30, 30), shape = BOX, rate = true }) do table.insert(list, e) end end
+				if g.leaf then for _, e in leaves(host, g.leaf, o.leaves, { life = { 0.8, 1.5 }, speed = { 20, o.fast or 40 }, spread = Vector2.new(30, 30), shape = BOX, rate = true }) do table.insert(list, e) end end
 			end
 			if host then
 				for _, e in list do e.Enabled = g ~= nil end
@@ -139,17 +150,37 @@ return function(View)
 		return me
 	end
 
+	-- long thin threads of air that run along behind it. o: n, x and y (how far aside and up), z (where they begin, behind the front), long, w, clear
+	local function threads(host, o)
+		local list, all = {}, {}
+		for i = 1, o.n do
+			local c = o.clear + i % 3 * 0.12
+			local it = band(host, { face = true, long = r(12, 20), speed = -r(2, 4), seg = 16, z = i * 0.1, clear = { { 0, 1 }, { 0.12, c }, { 0.5, c + 0.14 }, { 1, 1 } } })
+			list[i] = it
+			all[i] = { it = it, x = o.n > 1 and ((i - 1) / (o.n - 1) * 2 - 1) * o.x + r(-0.3, 0.3) or 0, y = r(-o.y, o.y), z = r(o.z[1], o.z[2]), long = r(o.long[1], o.long[2]), w = r(o.w[1], o.w[2]), beat = r(0, 6) }
+		end
+		return list, function(t, far, fan)
+			for _, s in all do
+				local z1 = math.min(s.z + s.long, math.max(far, s.z + 0.5))
+				local long = z1 - s.z
+				local y0, y1 = s.y * fan + 0.4 * math.sin(t * 14 + s.beat), s.y * fan + 0.4 * math.sin(t * 14 + s.beat - long * 0.16)
+				local tilt = 0.14 * math.cos(t * 14 + s.beat)
+				lay(s.it, V3(s.x * fan, y0, s.z), V3(0, -tilt, 1).Unit, Vector3.xAxis, V3(s.x * (far > 26 and fan or fan * 0.6), y1, z1), V3(0, tilt, 1).Unit, Vector3.xAxis, s.w * 0.6, s.w, long * 0.35, long * 0.35)
+			end
+		end
+	end
+
 	-- the air comes apart against something. s: how big; dir: the way it flew
 	local function burst(at, s, dir, o)
 		o = o or {}
 		local host = FX.host(CFrame.new(at), V3(1, 1, 1) * s, 2.2)
-		vapour(host, "wmist", { life = { 0.35, 0.7 }, speed = { 6 * s, 15 * s }, size = { 1.1 * s, 2 * s }, clear = 0.2, drag = 5, roll = 140 }):Emit(o.mist or 6)
-		vapour(host, "wwisp", { life = { 0.3, 0.6 }, speed = { 8 * s, 18 * s }, size = { 1.1 * s, 2.1 * s }, clear = 0.15, drag = 5, roll = 160, z = 0.5 }):Emit(o.wisp or 5)
+		vapour(host, "wmist", { life = { 0.22, 0.45 }, speed = { 12 * s, 28 * s }, size = { 0.9 * s, 1.8 * s }, clear = 0.4, drag = 6, roll = 140 }):Emit(o.mist or 6)
+		streaky(vapour(host, "wwisp", { life = { 0.2, 0.42 }, speed = { 16 * s, 34 * s }, size = { 0.9 * s, 1.8 * s }, clear = 0.25, drag = 6, z = 0.5 }), 0.9):Emit(o.wisp or 5)
 		local g = floor(at, 6)
 		if not g then return end
 		if View.Stones then
 			local low = FX.host(CFrame.new(g.at + V3(0, 0.3, 0)), V3(2 * s, 0.4, 2 * s), 2.2)
-			View.Stones.dust(low, g.rock, { life = { 0.5, 1.1 }, speed = { 6 * s, 14 * s }, size = { 1 * s, 1.9 * s }, spread = Vector2.new(75, 75), shape = BOX, clear = 0.35 }):Emit(o.dust or 6)
+			View.Stones.dust(low, g.rock, { life = { 0.35, 0.75 }, speed = { 12 * s, 24 * s }, size = { 0.8 * s, 1.6 * s }, spread = Vector2.new(75, 75), shape = BOX, clear = 0.48 }):Emit(math.ceil((o.dust or 5) * (g.leaf == "green" and 0.4 or 1)))
 			View.Stones.grit(low, g.rock, { life = { 0.5, 0.9 }, speed = { 14, 30 }, size = 0.16, spread = Vector2.new(65, 65), shape = BOX }):Emit(o.grit or 7)
 		end
 		if g.leaf then leaves(host, g.leaf, o.leaves or 5, { life = { 0.9, 1.7 }, speed = { 10, 24 }, drag = 2.4 }) end
@@ -167,7 +198,7 @@ return function(View)
 		if g and g.leaf then for _, e in leaves(host, g.leaf, 14, { life = { 0.3, 0.42 }, speed = { 6, 10 }, drag = 0, pull = Vector3.zero, rate = true }) do table.insert(list, e) end end
 		for _, e in list do e.ShapeInOut, e.SpreadAngle = Enum.ParticleEmitterShapeInOut.Inward, Vector2.new(20, 20) end
 		FX.run(time, 0, function() if hand.Parent then host.CFrame = CFrame.new((hand.Position + root.Position) / 2) end end, function() for _, e in list do e.Enabled = false end end)
-		FX.sound(root.Position, "airBed", 0.8, 1.7, 0.5, time + 0.05, 0.3, time * 0.7)
+		FX.sound(root.Position, "airRise", 0.6, 1.7, nil, time + 0.1, 0.2, nil, -8)
 	end
 	for _, n in { "Gust", "Coil", "Sickle", "Gale" } do View.Charge["Wind_" .. n] = gather end
 
@@ -204,39 +235,45 @@ return function(View)
 
 	---------------------------------------------------------------- CUTTING GUST and PASSING SICKLE: a crescent of squeezed air. The gust is narrow, steep and fast; the sickle lies flat at the waist and takes far more along
 	local function cut(d, o)
-		local turn = facing(d) * CFrame.Angles(0, 0, o.tilt)
+		local turn = facing(d) * CFrame.Angles(0, 0, o.tilt) * CFrame.Angles(o.lift or 0, 0, 0)
 		local host = FX.host(turn + d.from, V3(d.size * 0.8, 0.3, 0.6), d.range / d.speed + 3)
 		local list, set = crescent(host, d.size / 2, d.size * o.deep, d.size * o.broad)
-		local mist = vapour(host, "wmist", { life = { 0.3, 0.6 }, speed = { 0, 3 }, size = { 0.8, 1.6 }, shape = BOX, rate = o.mist, clear = 0.45, roll = 120, z = -0.3 })
-		local wisp = vapour(host, "wwisp", { life = { 0.25, 0.5 }, speed = { 0, 3 }, size = { 0.9, 1.7 }, shape = BOX, rate = o.mist * 0.7, clear = 0.4, roll = 120 })
+		local wisp = streaky(vapour(host, "wwisp", { life = { 0.18, 0.36 }, speed = { 20, 46 }, size = { 0.8, 1.6 }, shape = BOX, spread = Vector2.new(7, 7), rate = o.mist, clear = 0.4, drag = 2 }), 1.3)
+		wisp.EmissionDirection = Enum.NormalId.Front
+		local lines = FX.host(facing(d) + d.from, Vector3.one * 0.2, d.range / d.speed + 3)
+		local thin, run = threads(lines, o.thin)
 		local low = wake(d.dir, d.size * 0.7, o.wake)
-		FX.sound(d.from, "airGo", o.loud, o.pitch)
+		swish(d.from, o.loud, o.pitch, 0.5)
 		return glide(d, {
 			wide = d.size / 2 + 2,
-			draw = function(at, t, _, gone)
+			draw = function(at, t, far, gone)
 				host.CFrame = turn + at
-				if t < 0.25 then set(0.3 + 0.7 * out(t / 0.16, 2)) end
-				fade(list, math.max(gone, 1 - t / 0.06))
+				lines.CFrame = facing(d) + at
+				if t < 0.2 then set(0.3 + 0.7 * out(t / 0.1, 2)) end
+				run(t, far, 1)
+				fade(list, math.max(gone, 1 - t / 0.04))
+				fade(thin, math.max(gone, 1 - far / 6))
 				if gone == 0 then low.at(at, t) end
 			end,
 			over = function(at, free)
-				mist.Enabled, wisp.Enabled = false, false
+				wisp.Enabled = false
 				low.stop()
 				if free then return end
 				burst(at, o.burst, d.dir)
-				FX.sound(at, "airHit", 0.9, 0.85, nil, nil, nil, nil, 4)
+				swish(at, 0.9, 1.35)
 			end,
 			gone = function()
 				for _, it in list do it.m.Enabled = false end
-				Debris:AddItem(host, 0.8)
+				Debris:AddItem(host, 0.6)
+				lines:Destroy()
 			end,
 		})
 	end
 	View.Fly.Wind_Gust = function(d)
-		return cut(d, { tilt = math.rad(r(22, 34)) * (rng:NextInteger(0, 1) * 2 - 1), deep = 0.5, broad = 0.24, mist = 26, loud = 1.3, pitch = 1.1, burst = 1, wake = { dust = 40, grit = 24, leaves = 12, size = { 0.7, 1.5 }, fast = 34 } })
+		return cut(d, { tilt = math.rad(r(38, 50)) * (rng:NextInteger(0, 1) * 2 - 1), lift = 0.14, deep = 0.62, broad = 0.24, mist = 30, loud = 1.2, pitch = 1.25, burst = 0.9, thin = { n = 4, x = 2.6, y = 1.6, z = { 1, 4 }, long = { 9, 16 }, w = { 0.5, 1.1 }, clear = 0.4 }, wake = { dust = 34, grit = 20, leaves = 12, fast = 50 } })
 	end
 	View.Fly.Wind_Sickle = function(d)
-		return cut(d, { tilt = math.rad(r(-9, 9)), deep = 0.42, broad = 0.22, mist = 34, loud = 1.4, pitch = 0.8, burst = 1.15, wake = { dust = 55, grit = 34, leaves = 26, size = { 1, 2 }, fast = 28 } })
+		return cut(d, { tilt = math.rad(r(-10, 10)), lift = 0.32, deep = 0.5, broad = 0.22, mist = 40, loud = 1.3, pitch = 1, burst = 1.05, thin = { n = 5, x = 5, y = 0.9, z = { 2, 5 }, long = { 10, 18 }, w = { 0.6, 1.3 }, clear = 0.42 }, wake = { dust = 50, grit = 30, leaves = 26, size = { 0.6, 1.3 }, fast = 46 } })
 	end
 	-- it goes through somebody and on; wait until the drawn air is there as well
 	local function through(d, fn)
@@ -251,7 +288,7 @@ return function(View)
 	View.Hit.Wind_Gust = function(d)
 		through(d, function()
 			burst(d.at, 0.8, nil, { mist = 4, wisp = 5, dust = 4, leaves = 3 })
-			FX.sound(d.at, "airHit", 0.9, 1, nil, nil, nil, nil, 4)
+			swish(d.at, 0.9, 1.45)
 			FX.shake(d.at, 0.25, 0.2)
 		end)
 	end
@@ -263,25 +300,29 @@ return function(View)
 		local face = facing(d)
 		local host = FX.host(face + d.from, V3(1, 1, 1) * rad, d.range / d.speed + 3)
 		local all, hoops = {}, {}
-		for i, o in { { CFrame.Angles(math.pi / 2, 0, 0.25), 0.1, 7, 1, 0.95 }, { CFrame.Angles(0.5, 0.4, 0.5), 0.2, -6, -13, 0.88 }, { CFrame.Angles(-0.5, 1.2, -0.7), 0.25, 6, 15, 0.8 }, { CFrame.Angles(1.1, 0.3, 1.2), 0.3, -6, 11, 0.7 } } do
+		for i, o in { { CFrame.Angles(math.pi / 2, 0, 0.25), 0.16, 14, 3, 0.95 }, { CFrame.Angles(0.5, 0.4, 0.5), 0.3, -12, -26, 0.88 }, { CFrame.Angles(-0.5, 1.2, -0.7), 0.36, 12, 30, 0.8 }, { CFrame.Angles(1.1, 0.3, 1.2), 0.45, -12, 22, 0.7 } } do
 			local list, set = hoop(host, o[1], o[2], o[3])
 			for _, it in list do table.insert(all, it) end
 			hoops[i] = { set = set, o = o }
 		end
-		local core = vapour(host, "wmist", { life = { 0.22, 0.36 }, speed = { 0, 0.5 }, size = { rad * 0.95, rad * 1.35 }, rate = 34, clear = 0.2, drag = 0, pull = Vector3.zero })
-		core.LockedToPart, core.RotSpeed = true, NumberRange.new(380, 620)
-		local wisp = vapour(host, "wwisp", { life = { 0.3, 0.55 }, speed = { 1, 5 }, size = { rad * 0.6, rad * 1.1 }, rate = 30, clear = 0.3, roll = 260 })
+		local core = vapour(host, "wmist", { life = { 0.22, 0.36 }, speed = { 0, 0.5 }, size = { rad * 0.95, rad * 1.35 }, rate = 16, clear = 0.62, drag = 0, pull = Vector3.zero })
+		core.LockedToPart, core.RotSpeed = true, NumberRange.new(700, 1000)
+		local wisp = vapour(host, "wwisp", { life = { 0.3, 0.55 }, speed = { 1, 5 }, size = { rad * 0.45, rad * 0.85 }, rate = 22, clear = 0.45, roll = 420 })
+		local lines = FX.host(face + d.from, Vector3.one * 0.2, d.range / d.speed + 3)
+		local thin, run = threads(lines, { n = 4, x = rad * 0.7, y = rad * 0.7, z = { 0.4, 1.6 }, long = { 8, 14 }, w = { 0.5, 1 }, clear = 0.42 })
 		local g = floor(d.from, 7)
 		local list = { core, wisp }
 		if g and g.leaf then for _, e in leaves(host, g.leaf, 12, { life = { 0.4, 0.8 }, speed = { 2, 6 }, drag = 1, pull = V3(0, -4, 0), rate = true }) do table.insert(list, e) end end
-		local low = wake(d.dir, 2.4, { dust = 34, grit = 14, leaves = 8, size = { 0.7, 1.4 } })
-		FX.sound(d.from, "airGo", 1.2, 0.75)
-		FX.sound(d.from, "airBed", 0.9, 2, 2, 0.6, 0.4)
+		local low = wake(d.dir, 2.4, { dust = 28, grit = 12, leaves = 8 })
+		swish(d.from, 1.1, 1.05, 0.7)
 		return glide(d, {
 			wide = 5, quick = 0.12,
-			draw = function(at, t, _, gone)
-				host.CFrame = face * CFrame.Angles(0, 0, t * 5) + at
-				local k = (0.25 + 0.75 * out(t / 0.18, 2)) * (1 + 1.4 * gone) * (1 + 0.04 * math.sin(t * 37))
+			draw = function(at, t, far, gone)
+				host.CFrame = face * CFrame.Angles(0, 0, t * 9) + at
+				lines.CFrame = face + at
+				run(t, far, 1)
+				fade(thin, math.max(gone, 1 - far / 6))
+				local k = (0.25 + 0.75 * out(t / 0.12, 2)) * (1 + 1.4 * gone) * (1 + 0.04 * math.sin(t * 37))
 				for _, h in hoops do h.set(t * h.o[4], rad * h.o[5] * k, rad * (0.95 - 0.12 * h.o[5]) * k) end
 				fade(all, gone)
 				if gone == 0 then low.at(at, t) end
@@ -290,25 +331,27 @@ return function(View)
 				for _, e in list do e.Enabled = false end
 				low.stop()
 				if free then return end
-				burst(at, 1.35, d.dir, { mist = 10, wisp = 9, dust = 12, grit = 14, leaves = 10 })
+				burst(at, 1.35, d.dir, { mist = 5, wisp = 10, dust = 8, grit = 14, leaves = 12 })
 				-- it unwinds: two hoops open to where it still hurts
 				local open = FX.host(CFrame.new(at), V3(1, 1, 1) * 0.2, 1)
 				local a, sa = hoop(open, CFrame.Angles(0.12, 0, 0.1), 0.15, 8)
 				local b, sb = hoop(open, face * CFrame.Angles(1.3, 0, 0.3), 0.35, -8)
-				FX.run(0.38, 0, function(x)
+				FX.run(0.26, 0, function(x)
 					local far = 1 + ((d.splash or 5.5) * 0.95 - 1) * out(x, 2.4)
-					sa(x * 5, far, 1.9 * (1 - 0.4 * x))
-					sb(-x * 4, far * 0.8, 1.5 * (1 - 0.4 * x))
+					sa(x * 9, far, 1.9 * (1 - 0.4 * x))
+					sb(-x * 7, far * 0.8, 1.5 * (1 - 0.4 * x))
 					fade(a, x ^ 1.4)
 					fade(b, x ^ 1.2)
 				end, function() open:Destroy() end)
-				FX.sound(at, "airHit", 1.4, 0.7, nil, nil, nil, nil, 7)
+				FX.sound(at, "airGo", 0.9, 1.3, nil, 0.4, 0.4, nil, -7)
+				swish(at, 1, 1.2)
 				if g and g.leaf then FX.sound(at, "airLeaves", 0.8, 1.1) end
 				FX.shake(at, 0.45, 0.3)
 			end,
 			gone = function()
 				for _, it in all do it.m.Enabled = false end
 				Debris:AddItem(host, 0.9)
+				lines:Destroy()
 			end,
 		})
 	end
@@ -317,40 +360,26 @@ return function(View)
 	View.Fly.Wind_Gale = function(d)
 		local face, k = facing(d), d.size / 9
 		local host = FX.host(face + d.from, V3(8, 4.4, 1) * k, d.range / d.speed + 3)
-		local list, thread = {}, {}
-		for i = 1, 7 do
-			local it = band(host, { face = true, long = r(12, 20), speed = -r(0.5, 1.6), seg = 16, z = i * 0.1, clear = { { 0, 1 }, { 0.12, 0.3 + i % 3 * 0.12 }, { 0.5, 0.45 + i % 3 * 0.1 }, { 1, 1 } } })
-			list[i] = it
-			thread[i] = { it = it, x = (i - 4) * 1.15 + r(-0.3, 0.3), y = r(-1.7, 1.9), z = r(-3, 4), long = r(15, 25), w = r(1, 2.3), beat = r(0, 6) }
-		end
+		local list, run = threads(host, { n = 8, x = 3.8 * k, y = 1.9 * k, z = { -3, 4 }, long = { 16, 28 }, w = { 0.8 * k, 1.9 * k }, clear = 0.32 })
 		-- driven ahead of it, a little faster than it goes
 		local function drive(kind, o)
 			o.shape, o.spread = BOX, Vector2.new(9, 9)
 			local e = vapour(host, kind, o)
 			e.EmissionDirection = Enum.NormalId.Front
-			return e
+			return streaky(e, 1.2)
 		end
-		local on = { drive("wmist", { life = { 0.4, 0.8 }, speed = { 14, 34 }, size = { 1.2, 2.4 }, rate = 34, clear = 0.42, drag = 2 }), drive("wwisp", { life = { 0.35, 0.7 }, speed = { 14, 34 }, size = { 1.1, 2.2 }, rate = 22, clear = 0.35, drag = 2 }) }
-		local low = wake(d.dir, d.size * 0.9, { dust = 70, grit = 44, leaves = 16, size = { 1.1, 2.3 }, lean = 1.3, fast = 40 })
+		local on = { drive("wmist", { life = { 0.25, 0.5 }, speed = { 26, 60 }, size = { 0.9, 1.9 }, rate = 26, clear = 0.55, drag = 2 }), drive("wwisp", { life = { 0.25, 0.5 }, speed = { 26, 60 }, size = { 0.9, 1.9 }, rate = 26, clear = 0.4, drag = 2 }) }
+		local low = wake(d.dir, d.size * 0.9, { dust = 64, grit = 40, leaves = 16, size = { 0.7, 1.5 }, lean = 2, fast = 60 })
 		local g = floor(d.from, 7)
-		if g and g.leaf then for _, e in leaves(host, g.leaf, 26, { life = { 0.8, 1.5 }, speed = { 18, 42 }, spread = Vector2.new(14, 14), shape = BOX, drag = 1.2, pull = V3(0, -5, 0), rate = true }) do e.EmissionDirection = Enum.NormalId.Front table.insert(on, e) end end
-		FX.sound(d.from, "airGo", 1.2, 0.6)
-		FX.sound(d.from + d.dir * 12, "airBed", 1.8, 1.35, 1, math.max(d.range / d.speed - 0.4, 0.5), 0.7, 0.15)
+		if g and g.leaf then for _, e in leaves(host, g.leaf, 26, { life = { 0.8, 1.5 }, speed = { 28, 64 }, spread = Vector2.new(14, 14), shape = BOX, drag = 1.2, pull = V3(0, -5, 0), rate = true }) do e.EmissionDirection = Enum.NormalId.Front table.insert(on, e) end end
+		for i = 0, 3 do task.delay(i * 0.13, swish, d.from + d.dir * i * 12, 1.1 - i * 0.12, 0.95 + i * 0.12, i == 0 and 0.6 or nil) end -- one after the other, running off
 		if g and g.leaf then FX.sound(d.from + d.dir * 10, "airLeaves", 0.6, 1) end
-		local X = Vector3.xAxis
 		return glide(d, {
 			wide = d.size / 2 + 3, quick = 0.2,
 			draw = function(at, t, far, gone)
 				host.CFrame = face + at
 				local fan = 0.2 + 0.8 * ss(0, 10, far)
-				for _, s in thread do
-					local z0 = s.z
-					local z1 = math.min(z0 + s.long, math.max(far, z0 + 0.5))
-					local long = z1 - z0
-					local y0, y1 = s.y * fan + 0.45 * math.sin(t * 9 + s.beat), s.y * fan + 0.45 * math.sin(t * 9 + s.beat - long * 0.16)
-					local tilt = 0.16 * math.cos(t * 9 + s.beat)
-					lay(s.it, V3(s.x * fan * k, y0 * k, z0), V3(0, -tilt, 1).Unit, X, V3(s.x * (far > 26 and fan or fan * 0.6) * k, y1 * k, z1), V3(0, tilt, 1).Unit, X, s.w * k * 0.6, s.w * k, long * 0.35, long * 0.35)
-				end
+				run(t, far, fan)
 				fade(list, math.max(gone, 1 - far / 5))
 				if gone == 0 then low.at(at, t) end
 			end,
@@ -359,7 +388,7 @@ return function(View)
 				low.stop()
 				if free then return end
 				burst(at, 1.2, d.dir, { mist = 8, wisp = 4, dust = 8 })
-				FX.sound(at, "airHit", 0.7, 0.7, nil, nil, nil, nil, 4)
+				swish(at, 0.8, 1.1)
 			end,
 			gone = function()
 				for _, it in list do it.m.Enabled = false end
@@ -370,7 +399,7 @@ return function(View)
 	View.Hit.Wind_Gale = function(d)
 		through(d, function()
 			burst(d.at, 0.8, nil, { mist = 4, wisp = 2, dust = 4, grit = 5, leaves = 3 })
-			FX.sound(d.at, "airHit", 0.6, 0.8)
+			swish(d.at, 0.7, 1.3)
 			FX.shake(d.at, 0.25, 0.25)
 		end)
 	end
