@@ -12,11 +12,11 @@ return function(View)
 	local ROW = { { 1.5, -0.5, 0.5 }, { 6, 0.55, 0.62 }, { 10.8, -0.45, 0.74 }, { 16, 0.5, 0.87 }, { 21.4, 0, 1 } }
 
 	-- one stone: comes up along its own lean with a jerk, a small overshoot, stands, sinks back the same way. deep: how much of it stays in the ground
-	local function stone(name, foot, k, tall, deep, rock, delay)
+	local function stone(name, foot, k, tall, deep, rock, delay, soil)
 		local it
 		local whole = RISE + STAND + SINK
 		FX.run(whole, delay, function(_, t)
-			it = it or S.make(name, k, rock)
+			it = it or S.make(name, k, rock, soil and S.tone(rock, true) or nil)
 			local e = out(t / RISE, 2.4) + 0.06 * math.sin(math.clamp((t - RISE * 0.7) / 0.16, 0, 1) * math.pi)
 			local shake = t < RISE * 1.4 and 0.06 or 0
 			it.put(foot * CFrame.new(r(-shake, shake), tall * (-deep - 1.05 * (1 - e) - 1.05 * ss(RISE + STAND, whole, t)), r(-shake, shake)))
@@ -37,7 +37,8 @@ return function(View)
 		end
 		-- the crag it breaks out of, half in the ground
 		local c = tall * r(0.62, 0.78)
-		stone("scrag", base * CFrame.new(0, 0, tall * 0.08) * CFrame.Angles(0, r(0, 6), 0), V3(c, c * 0.8, c), c * 0.5, 0.1, rock, delay)
+		stone("scrag", base * CFrame.new(0, 0, tall * 0.08) * CFrame.Angles(0, r(0, 6), 0), V3(c, c * 0.7, c), c * 0.45, 0.08, rock, delay, true)
+		stone("scrag", base * CFrame.new(-tall * 0.12, 0, -tall * 0.2) * CFrame.Angles(0.3, r(0, 6), 0.2), V3(c, c * 0.6, c) * 0.7, c * 0.3, 0.1, rock, delay + 0.02, true)
 		task.delay(delay, function()
 			local ring = FX.host(CFrame.new(ground + V3(0, 0.3, 0)), V3(tall * 0.55, 0.3, tall * 0.55), 2.4)
 			S.dust(ring, rock, { life = { 0.55, 1 }, speed = { 4, 10 }, size = { tall * 0.18, tall * 0.33 }, spread = Vector2.new(60, 60), shape = Enum.ParticleEmitterShape.Disc, clear = 0.12, z = 0.3 }):Emit(5)

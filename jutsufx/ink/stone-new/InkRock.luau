@@ -18,11 +18,13 @@ return function(View)
 	---------------------------------------------------------------- tools
 	local S = {}
 	View.Stones = S
-	-- the ground's own colour, freshly broken: a little paler, no two quite the same. The surfaces are 0.72 bright on average, so this puts it right
-	local function tone(rock)
-		local c, m = rock.Color:Lerp(Color3.new(1, 1, 1), 0.10 + math.random() * 0.08), 1.32
+	-- the ground's own colour, freshly broken: a little paler than the ground looks, no two quite the same. The ground's material darkens its colour by about half; so does this.
+	-- soil: what is pushed up with it, darker than the stone
+	local function tone(rock, soil)
+		local c, m = rock.Color:Lerp(Color3.new(1, 1, 1), 0.05 + math.random() * 0.08), soil and 0.62 or 0.9
 		return Color3.new(math.min(1, c.R * m), math.min(1, c.G * m), math.min(1, c.B * m))
 	end
+	S.tone = tone
 	function S.make(name, k, rock, color)
 		local src = SET[name]
 		local p = src:Clone()
@@ -35,7 +37,10 @@ return function(View)
 		return it
 	end
 	-- the dust of that ground, not the orange of the soil
-	function S.tint(rock) return Kit.stone[rock.Dust].Dust:Lerp(rock.Color, 0.6):Lerp(Color3.fromRGB(150, 140, 128), 0.35) end
+	function S.tint(rock)
+		if rock.Dust == "grey" then return Color3.fromRGB(126, 126, 128):Lerp(rock.Color, 0.3):Lerp(Color3.new(), 0.12) end
+		return Kit.stone[rock.Dust].Dust:Lerp(rock.Color, 0.65):Lerp(Color3.fromRGB(128, 116, 104), 0.4):Lerp(Color3.new(), 0.2)
+	end
 	-- o: life, speed, size (studs, half its width), spread, drag, pull, rate, clear (how thin at its thickest)
 	function S.dust(host, rock, o)
 		local e = FX.dust(host, "rockDust", { life = o.life, speed = o.speed, size = o.size, color = S.tint(rock), turn = 180, roll = 22, spread = o.spread or WIDE, shape = o.shape or BALL, drag = o.drag or 4, pull = o.pull or V3(0, 2, 0), z = o.z })
@@ -82,8 +87,8 @@ return function(View)
 		end
 	end
 	function S.crack(at, volume, speed, tail)
-		FX.sound(at, "stoneBreak" .. rng:NextInteger(1, 3), volume, speed, nil, nil, nil, nil, 5)
-		FX.sound(at, "earthHit", volume * 0.42, speed)
+		FX.sound(at, "stoneBreak" .. rng:NextInteger(1, 3), volume, speed, nil, nil, nil, nil, 3)
+		FX.sound(at, "earthHit", volume * 0.36, speed)
 		if tail then FX.sound(at, "stoneRoll", tail, 1) end
 	end
 
@@ -182,7 +187,7 @@ return function(View)
 		local axis = V3(d.dir.Z, 0.22, -d.dir.X).Unit
 		local host = FX.host(CFrame.new(d.from), Vector3.one * d.size * 0.6, life + 2)
 		local on = {
-			S.dust(host, rock, { life = { 0.45, 0.85 }, speed = { 0.5, 2.5 }, size = { 0.55, 1.15 }, pull = V3(0, -1, 0), rate = 30, clear = 0.3, z = -0.5 }),
+			S.dust(host, rock, { life = { 0.35, 0.8 }, speed = { 0.3, 2 }, size = { 0.8, 1.5 }, pull = V3(0, -1, 0), rate = 55, clear = 0.56, z = -0.5 }),
 			S.grit(host, rock, { life = { 0.4, 0.7 }, speed = { 1, 5 }, size = 0.17, rate = 26 }),
 		}
 		FX.sound(d.from, "stoneLoose", 0.9, 0.8, 0.1, 0.35, 0.3, nil, 4)
@@ -286,7 +291,7 @@ return function(View)
 		local straight = CFrame.lookAt(Vector3.zero, d.dir)
 		local host = FX.host(CFrame.new(d.from), V3(1.2, 1.2, 7 * k), life + 2)
 		local on = {
-			S.dust(host, rock, { life = { 0.4, 0.75 }, speed = { 0.3, 1.5 }, size = { 0.4, 0.85 }, pull = V3(0, -1, 0), rate = 26, clear = 0.38, shape = Enum.ParticleEmitterShape.Box, z = -0.4 }),
+			S.dust(host, rock, { life = { 0.35, 0.7 }, speed = { 0.3, 1.5 }, size = { 0.6, 1.15 }, pull = V3(0, -1, 0), rate = 44, clear = 0.58, shape = Enum.ParticleEmitterShape.Box, z = -0.4 }),
 			S.grit(host, rock, { life = { 0.35, 0.65 }, speed = { 0, 3 }, size = 0.14, rate = 22, shape = Enum.ParticleEmitterShape.Box }),
 		}
 		FX.sound(d.from, "stoneSlide", 1.3, 0.95, 0.1, 0.5, 0.4, nil, 4)
@@ -305,11 +310,13 @@ return function(View)
 			local cf = CFrame.new(at - d.dir * (HALF * k - 1)) * (s.mid and s.mid.Rotation or straight)
 			s.p:Destroy()
 			local _, ground = Kit.flatOn(at)
-			-- its own four parts, where they were: the point is thrown back the most, the thick end pushes on
+			-- its own four parts, where they were: they fall aside in turn, the point flies highest
 			for i = 0, 3 do
 				local it = S.make("sspear" .. i, k, rock, s.color)
 				it.put(cf * CFrame.new(MIDDLE.Position * k))
-				S.tumble(it.p, d.dir * (6 - i * 4.5 + r(-1.5, 1.5)) + V3(r(-5, 5), r(5, 9) + i * 2, r(-5, 5)), ground.Y, r(2.5, 6))
+				local out1 = d.dir:Cross(Vector3.yAxis)
+				out1 = out1.Magnitude > 0.05 and out1.Unit or Vector3.xAxis
+				S.tumble(it.p, d.dir * (r(-3, 1) - i * 1.5) + out1 * ((i % 2 == 0 and 1 or -1) * r(5, 9)) + V3(0, r(4, 8) + i * 2.5, 0), ground.Y, r(3, 7), r(1.7, 2.2))
 			end
 			S.chips(at, rock, 7, { 0.25, 0.55 }, { 4, 13 }, { 6, 18 }, d.dir * -4)
 			local cloud = FX.host(CFrame.new(at - d.dir * 0.8), Vector3.one * 1.6, 2.6)
