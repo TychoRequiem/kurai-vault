@@ -1,0 +1,1 @@
+{"base": "look_s49.json", "script": "look_s49.py", "wear": ["LayerPlates"], "wtint": {"LayerPlatesR": "#989286", "LayerPlatesL": "#989286"}, "views": [[-20, 6, "stand"], [160, 8, "stand"], [-28, 8, "sprint"], [-20, 8, "raise"]], "size": [480, 560], "cols": 4, "center": [0, 0.1, 0], "span": 5.2}
