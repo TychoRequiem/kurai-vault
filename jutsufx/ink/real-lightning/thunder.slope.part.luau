@@ -30,7 +30,7 @@
 		heart:Emit(1)
 		local l = light(host, 9, 0)
 		l.Color = AIR
-		FX.sound(host.Position, "boltIn", 0.45, 1.1)
+		FX.sound(host.Position, "boltCoil", 0.8, 0.9, 0.13, d.time - 0.02, 0.04, d.time - 0.02) -- KuraiThunderSound 2026-12-25: swells until it strikes
 		FX.run(d.time, 0, function(q)
 			host.CFrame = at()
 			e.Rate = 10 + 26 * q
@@ -265,7 +265,12 @@
 			end)
 			after(ground, s, rock, function() return off end, tilt)
 			FX.shake(ground, 0.8, 0.32)
-			FX.sound(ground, "boltHit", 0.95, 1)
+			-- KuraiThunderSound: a dry crack, thunder under it, then a faint coil for the arcs that still leap
+			FX.sound(ground, "boltCrack", 0.68, 0.75, 0.03, 0.05, 0.13)
+			FX.sound(ground, "boltThunder", 0.75, 0.85, 0.574, 0.22, 1.18)
+			task.delay(0.2, function()
+				if not off then FX.sound(ground, "boltCoil", 0.26, 1, 0.95, 0.4, 0.55, 0.05) end
+			end)
 		end)
 		return { stop = function()
 			off, tell.Enabled = true, false

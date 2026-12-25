@@ -1,7 +1,6 @@
 -- KuraiInkJutsu 2026-12-23: LIGHTNING, after the owner's own clips (Kurai.mp4, Skyfang.mp4): a white core, hard jagged arcs with a
 -- glow, a new shape every few hundredths. Bright and short. No marks, cracks, rings or stones on the floor.
 -- KuraiBlueBolt 2026-12-25: blue instead of yellow (owner). Colours only. Pictures: vfx-models/elemental-3d/bolt_src.py blue
-local Debris = game:GetService("Debris")
 return function(View)
 	local FX, Kit = View.FX, View.Kit
 	local V3, C = Vector3.new, Color3.fromRGB
@@ -9,19 +8,7 @@ return function(View)
 	local function r(a, b) return rng:NextNumber(a, b) end
 	-- KuraiBlueBolt: core and body are what you see on the screen; the pictures carry them already, the needle and the lamps take them from here
 	local BLUE = { core = C(226, 241, 255), body = C(20, 88, 255), edge = C(8, 38, 190), light = C(110, 165, 255) }
-	local BOLTS = { "bolt0", "bolt1", "bolt2", "bolt3", "boltGhost" }
 	local HIGH, BROAD = 64, 16 -- studs that a bolt picture shows
-
-	-- the yellow ones, same order: 134266954717537 131582739821031 75747991706010 75176145060003, 132366851104563,
-	-- 90127916397270 114247857393709 71366223943095, 84930839213828 114149274087285 76356637861113
-	for name, id in {
-		bolt0 = "rbxassetid://125996386044177", bolt1 = "rbxassetid://134554312765735", bolt2 = "rbxassetid://99980137482309", bolt3 = "rbxassetid://119344490780905",
-		boltGhost = "rbxassetid://135237798150137",
-		boltBurst = "rbxassetid://107978254736278", boltArc = "rbxassetid://118575445919458", boltPop = "rbxassetid://111702978959642",
-		boltFront = "rbxassetid://95849816226535", boltSide = "rbxassetid://103981806571824", boltQuarter = "rbxassetid://116721335129441",
-	} do
-		FX.Sheet[name] = id
-	end
 
 	local function key(...)
 		local list = {}
@@ -44,32 +31,6 @@ return function(View)
 		if rate then e.FlipbookMode, e.FlipbookFramerate, e.FlipbookStartRandom = Enum.ParticleFlipbookMode.Loop, NumberRange.new(rate), true end
 		return e
 	end
-	-- loose arcs that jump about, one stroke each
-	local function arcs(host, wide, rate)
-		local e = shape(host, "boltArc", wide, 1, 0, 1.5)
-		e.Lifetime, e.Size = NumberRange.new(0.05, 0.1), NumberSequence.new(wide * 0.42, wide * 0.12)
-		e.Rotation, e.LockedToPart = NumberRange.new(-180, 180), false
-		e.Shape, e.ShapeStyle = Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume
-		e.Rate, e.Enabled = rate, true
-		return e
-	end
-	-- a knot of lightning in the raised hand
-	local function gather(d, wide, sound, dark)
-		local hand = d.char:FindFirstChild("Right Arm") or d.char:FindFirstChild("RightHand")
-		if not hand then return end
-		local function at() return hand.CFrame * CFrame.new(0, -hand.Size.Y / 2 - 0.35, 0) end
-		local host = FX.host(at(), Vector3.one * 0.2, d.time + 0.6)
-		local e = shape(host, "boltFront", wide, d.time, 28, 0.8)
-		e.Size = key({ 0, wide * 0.08 }, { 0.6, wide * 0.4 }, { 0.92, wide * 0.5 }, { 1, 0 })
-		e:Emit(1)
-		local l = light(host, 8, 0)
-		FX.sound(host.Position, "boltIn", 0.45, sound)
-		FX.run(d.time, 0, function(q)
-			host.CFrame = at()
-			l.Brightness = dark and 0 or 0.8 * q * r(0.6, 1)
-		end, function() l:Destroy() end)
-	end
-
 	---------------------------------------------------------------- THUNDERBOLT: it gathers in the hand, a faint feeler comes down, then it strikes
 	-- KuraiRealLightning 2026-12-25 (owner: "a bit of both", real and anime): the paths, fine branches and the discharge over the ground come from a simulated
 	-- discharge, with bold anime strokes over them: vfx-models/elemental-3d/real-lightning/both.py. Every flash is another bolt; the last one cools down.
@@ -102,7 +63,7 @@ return function(View)
 		heart:Emit(1)
 		local l = light(host, 9, 0)
 		l.Color = AIR
-		FX.sound(host.Position, "boltIn", 0.45, 1.1)
+		FX.sound(host.Position, "boltCoil", 0.8, 0.9, 0.13, d.time - 0.02, 0.04, d.time - 0.02) -- KuraiThunderSound 2026-12-25: swells until it strikes
 		FX.run(d.time, 0, function(q)
 			host.CFrame = at()
 			e.Rate = 10 + 26 * q
@@ -130,8 +91,11 @@ return function(View)
 	local STONES = { "chip0", "chip1", "chip3", "rubble0", "rubble3" }
 	local THREAD = ColorSequence.new(C(96, 156, 255), C(28, 84, 255))
 	local FALL = 44
-	local function after(ground, s, rock, stopped)
-		local host = FX.host(CFrame.new(ground), Vector3.one * 0.2, 1.5)
+	-- KuraiThunderSlope 2026-12-25: tilt = how the ground leans at the strike (nothing at all on level ground). Discharge and arcs lie along it, the stones
+	-- come down on it.
+	local function after(ground, s, rock, stopped, tilt)
+		local up = tilt.UpVector
+		local host = FX.host(CFrame.new(ground) * tilt, Vector3.one * 0.2, 1.5)
 		local lamp = light(host, 11 * s, 0)
 		lamp.Color = AIR
 		local hops = {}
@@ -163,7 +127,7 @@ return function(View)
 			b.Enabled = true
 			if not bush then return end
 			local w = 3.4 * s * big
-			tuft.CFrame = CFrame.new(ground + p + V3(0, 0.3 * w, 0))
+			tuft.CFrame = CFrame.new(ground + tilt * (p + V3(0, 0.3 * w, 0)))
 			tufts.Size = NumberSequence.new(w / 2)
 			tufts:Emit(1)
 		end
@@ -174,14 +138,24 @@ return function(View)
 			p.Size *= r(0.24, 0.36) * math.min(s, 1.5)
 			p.Anchored, p.CanCollide, p.CanQuery, p.CanTouch, p.CastShadow = true, false, false, false, false
 			FX.skin(p, rock)
-			local it = { part = p, full = p.Size, at = ground + out * 0.7 * s + V3(0, 0.4, 0), go = out * r(4.5, 7) * s + V3(0, r(12, 17), 0), axis = rng:NextUnitVector(), spin = r(8, 15) }
-			-- where it comes down: one look at the ground there, a small hop, then it lies still
-			local rough = it.go.Y * 2 / FALL
-			local _, land = Kit.flatOn(it.at + V3(it.go.X, 0, it.go.Z) * rough)
-			local drop = it.at.Y - math.min(land.Y, ground.Y + 1.5) - p.Size.Y * 0.3
-			it.t1 = (it.go.Y + math.sqrt(math.max(it.go.Y ^ 2 + 2 * FALL * drop, 0))) / FALL
-			it.up = 0.26 * (FALL * it.t1 - it.go.Y)
-			it.t2 = 2 * it.up / FALL
+			local it = { part = p, full = p.Size, at = ground + tilt * (out * 0.7 * s + V3(0, 0.4, 0)), go = tilt * (out * r(4.5, 7) * s) + V3(0, r(12, 17), 0), axis = rng:NextUnitVector(), spin = r(8, 15) }
+			-- where it comes down: a look at the ground there from well above the slope, a small hop, then it lies still. Something high in the way
+			-- (a wall, a step): it stays short of it
+			local rise, pull = it.go:Dot(up), FALL * up.Y
+			local rough, step = rise * 2 / pull, 0
+			for try = 1, 2 do
+				local near = it.at + it.go * rough - V3(0, FALL / 2 * rough * rough, 0)
+				local _, land = Kit.flatOn(near, 6)
+				step = (land - ground):Dot(up) / up.Y
+				if step <= 1.5 then break end
+				step = 0
+				if try == 1 then it.go = up * rise + (it.go - up * rise) * 0.3 end
+			end
+			local drop = (it.at - ground):Dot(up) - step * up.Y - p.Size.Y * 0.3
+			it.t1 = (rise + math.sqrt(math.max(rise ^ 2 + 2 * pull * drop, 0))) / pull
+			it.up = 0.26 * (pull * it.t1 - rise)
+			it.t2 = 2 * it.up / pull
+			it.slide = (it.go - up * rise - V3(0, FALL, 0) * it.t1 + up * pull * it.t1) * 0.4
 			p.CFrame = CFrame.new(it.at)
 			local t0, t1, trail = Instance.new("Attachment"), Instance.new("Attachment"), Instance.new("Trail")
 			t0.Position, t1.Position, t0.Parent, t1.Parent = V3(0, 0.065, 0), V3(0, -0.065, 0), p, p
@@ -210,7 +184,7 @@ return function(View)
 				local pos = it.at + it.go * b - V3(0, FALL / 2 * b * b, 0)
 				local e = math.clamp(t - it.t1, 0, it.t2)
 				if e > 0 then
-					pos += V3(it.go.X * 0.4 * e, it.up * e - FALL / 2 * e * e, it.go.Z * 0.4 * e)
+					pos += it.slide * e + up * (it.up * e - FALL * up.Y / 2 * e * e)
 					it.trail.Enabled = false
 				end
 				if t > 1.1 then it.part.Size = it.full * math.max(0.02, 1 - (t - 1.1) / 0.22) end
@@ -220,10 +194,12 @@ return function(View)
 	end
 
 	View.Strike.Lightning_Spark = function(d)
-		local _, ground, rock = Kit.flatOn(d.at)
+		local lie, ground, rock = Kit.flatOn(d.at)
+		local up = lie.UpVector
+		local tilt = up.Y < 0.9998 and up.Y > 0.3 and CFrame.fromAxisAngle(Vector3.yAxis:Cross(up).Unit, math.acos(up.Y)) or CFrame.identity
 		local W, s = d.wait, d.radius / 7
 		-- small arcs over the spot, more and more of them
-		local spot = FX.host(CFrame.new(ground + V3(0, 0.9 * s * BIG, 0)), V3(5, 0.2, 5) * s, W + 1.6)
+		local spot = FX.host(CFrame.new(ground) * tilt * CFrame.new(0, 0.9 * s * BIG, 0), V3(5, 0.2, 5) * s, W + 1.6)
 		local tell = knots(spot, 3 * s * BIG, 8)
 		tell.LockedToPart, tell.Shape, tell.ShapeStyle = false, Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume
 		local glow = light(spot, 12 * s * BIG, 0)
@@ -287,7 +263,7 @@ return function(View)
 			glow.Range = 58 * BIG
 			-- the discharge that creeps over the ground, flat on it, no wider than what it hits; lighter than the bolt
 			local wide = 15.4 * s
-			local flat = shape(FX.host(CFrame.new(ground + V3(0, 0.16, 0)), Vector3.one * 0.2, 1.4), "rground", wide, 0.4, nil, 0.2)
+			local flat = shape(FX.host(CFrame.new(ground) * tilt * CFrame.new(0, 0.16, 0), Vector3.one * 0.2, 1.4), "rground", wide, 0.4, nil, 0.2)
 			flat.FlipbookLayout, flat.FlipbookBlendFrames = Enum.ParticleFlipbookLayout.Grid2x2, true
 			flat.Orientation, flat.Speed, flat.EmissionDirection = Enum.ParticleOrientation.VelocityPerpendicular, NumberRange.new(0.01), Enum.NormalId.Top
 			flat.Brightness = 1.9
@@ -313,16 +289,21 @@ return function(View)
 			-- a little thin dark smoke that stays low
 			task.delay(0.12, function()
 				if off then return end
-				local fog = shape(FX.host(CFrame.new(ground + V3(0, 1.2 * s, 0)), V3(4.6 * s, 0.4, 4.6 * s), 1.46), "zfog", 1, 1.4, nil, 0.4)
+				local fog = shape(FX.host(CFrame.new(ground) * tilt * CFrame.new(0, 1.2 * s, 0), V3(4.6 * s, 0.4, 4.6 * s), 1.46), "zfog", 1, 1.4, nil, 0.4)
 				fog.Shape, fog.ShapeStyle = Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume
 				fog.Color, fog.LightInfluence, fog.Brightness = ColorSequence.new(C(66, 62, 60)), 1, 1
 				fog.Size, fog.Transparency = key({ 0, 1.4 * s }, { 0.25, 2.6 * s }, { 1, 3.6 * s }), key({ 0, 0.8 }, { 0.2, 0.25 }, { 0.6, 0.45 }, { 1, 1 })
 				fog.Rotation, fog.Acceleration, fog.LockedToPart = NumberRange.new(-180, 180), V3(0, 1, 0), false
 				fog:Emit(3)
 			end)
-			after(ground, s, rock, function() return off end)
+			after(ground, s, rock, function() return off end, tilt)
 			FX.shake(ground, 0.8, 0.32)
-			FX.sound(ground, "boltHit", 0.95, 1)
+			-- KuraiThunderSound: a dry crack, thunder under it, then a faint coil for the arcs that still leap
+			FX.sound(ground, "boltCrack", 0.68, 0.75, 0.03, 0.05, 0.13)
+			FX.sound(ground, "boltThunder", 0.75, 0.85, 0.574, 0.22, 1.18)
+			task.delay(0.2, function()
+				if not off then FX.sound(ground, "boltCoil", 0.26, 1, 0.95, 0.4, 0.55, 0.05) end
+			end)
 		end)
 		return { stop = function()
 			off, tell.Enabled = true, false
@@ -331,9 +312,113 @@ return function(View)
 		end }
 	end
 
-	---------------------------------------------------------------- FORKED BOLT: one thin bolt from the hand that splits; four shapes, then its core fades
-	View.Charge.Lightning_Fork = function(d) gather(d, 3, 1.3) end
+	---------------------------------------------------------------- KuraiLightningFamily 2026-12-25: the three small ones in the look of Thunderbolt: its own pictures
+	-- (white core, bright blue edge, fine branches), another shape per flash, a short crackle where they land. Needs the part of Thunderbolt above it.
+	-- rpearl, rneedle, rfork: vfx-models/elemental-3d/real-lightning/family.py
+	for name, id in { rpearl = "rbxassetid://121595515131306", rneedle = "rbxassetid://107076269355221", rfork = "rbxassetid://77486470023454" } do FX.Sheet[name] = id end
+	local GRID1, GRID2 = Enum.ParticleFlipbookLayout.None, Enum.ParticleFlipbookLayout.Grid2x2
+	local HOT = ColorSequence.new({ ColorSequenceKeypoint.new(0, C(255, 255, 255)), ColorSequenceKeypoint.new(0.2, C(196, 218, 255)), ColorSequenceKeypoint.new(0.5, C(84, 134, 255)), ColorSequenceKeypoint.new(1, C(30, 50, 140)) })
 
+	-- a strip of lightning between two points of a host; wide at its first and at its second end
+	local function strip(host, a, b, name, w0, w1, z)
+		local x = Instance.new("Beam")
+		x.Texture, x.TextureMode, x.TextureLength, x.TextureSpeed = FX.Sheet[name], Enum.TextureMode.Stretch, 1, 0
+		x.LightInfluence, x.LightEmission, x.Brightness, x.Color = 0, 0.15, 1.6, ColorSequence.new(Color3.new(1, 1, 1))
+		x.Attachment0, x.Attachment1, x.FaceCamera, x.Segments, x.ZOffset = a, b, true, 10, z or 1.5
+		x.Width0, x.Width1, x.Transparency, x.Parent = w0, w1, NumberSequence.new(0), host
+		return x
+	end
+	local function spot(host, at)
+		local a = Instance.new("Attachment")
+		a.Parent = host
+		if at then a.WorldPosition = at end
+		return a
+	end
+	-- a Beam bends along the x axis of its two ends
+	local function facing(at, x)
+		return CFrame.fromMatrix(at, x, x:Cross(math.abs(x.Y) > 0.95 and Vector3.xAxis or Vector3.yAxis).Unit)
+	end
+	local function glow(host, size, life, z)
+		local e = shape(host, "f9glow", 1, life, nil, z)
+		e.FlipbookLayout, e.Color, e.LightEmission = GRID1, ColorSequence.new(C(178, 206, 255)), 1
+		e.Size = size
+		return e
+	end
+
+	-- in the hand, while it gathers. hum: { sound, volume, speed, from, fade } (KuraiThunderSound), swells until it is let go. each(cframe of the palm, share of the time) moves what belongs to the move itself
+	local function palm(d, hum, lamp, make)
+		local hand = d.char:FindFirstChild("Right Arm") or d.char:FindFirstChild("RightHand")
+		if not hand then return end
+		local function at() return hand.CFrame * CFrame.new(0, -hand.Size.Y / 2 - 0.3, 0) end
+		local host = FX.host(at(), Vector3.one * 0.2, d.time + 0.4)
+		local each = make(host)
+		local l = light(host, 8, 0)
+		l.Color = AIR
+		FX.sound(host.Position, hum[1], hum[2], hum[3], hum[4], d.time - 0.02, hum[5], d.time - 0.02)
+		FX.run(d.time, 0, function(q)
+			host.CFrame = at()
+			l.Brightness = lamp * q * r(0.4, 1)
+			each(q)
+		end, function()
+			l:Destroy()
+			each(nil)
+		end)
+	end
+
+	-- where one lands. o: star (studs, the discharge seen head on), life, sparks, speed, hops { seconds after it, how long, studs }
+	local function land(at, o)
+		local host = FX.host(CFrame.new(at), Vector3.one * 0.2, 1.1)
+		if o.star then
+			local star = shape(host, "rground", o.star, o.life, nil, 3)
+			star.FlipbookLayout, star.FlipbookBlendFrames, star.LightEmission, star.Brightness = GRID2, true, 0.3, 1.8
+			star.Rotation, star.Transparency = NumberRange.new(-180, 180), key({ 0, 0 }, { 0.65, 0.1 }, { 1, 1 })
+			star:Emit(1)
+		end
+		local bits = FX.flecks(host, { life = { 0.3, 0.7 }, speed = { o.speed * 0.4, o.speed }, size = 0.3, spread = Vector2.new(180, 180), drag = 2, pull = V3(0, -34, 0) })
+		bits.Texture, bits.FlipbookLayout, bits.FlipbookMode = FX.Sheet.zspark, Enum.ParticleFlipbookLayout.Grid4x4, Enum.ParticleFlipbookMode.OneShot
+		bits.Rotation, bits.Squash, bits.LightEmission, bits.Brightness, bits.ZOffset, bits.Color = NumberRange.new(-90), NumberSequence.new(0), 1, 4, 2, HOT
+		bits.Size = NumberSequence.new({ NumberSequenceKeypoint.new(0, 0.28, 0.12), NumberSequenceKeypoint.new(1, 0.2, 0.08) })
+		bits:Emit(o.sparks)
+		local a, b = spot(host), spot(host)
+		local hop = strip(host, a, b, "rcore0", 1, 1, 2)
+		hop.TextureMode, hop.Transparency, hop.Enabled = Enum.TextureMode.Wrap, key({ 0, 1 }, { 0.16, 0 }, { 0.8, 0.05 }, { 1, 1 }), false
+		local n, till = 1, 0
+		local last = o.hops[#o.hops]
+		FX.run(last[1] + last[2] + 0.03, 0, function(_, t)
+			if hop.Enabled and t >= till then hop.Enabled = false end
+			local x = o.hops[n]
+			if not x or t < x[1] then return end
+			-- from one side of the place to the other, in a bow round it
+			local cam = workspace.CurrentCamera.CFrame
+			local turn, long = r(0, 6.283), x[3]
+			local along = cam.RightVector * math.cos(turn) + cam.UpVector * math.sin(turn)
+			local out = along:Cross(cam.LookVector) * (rng:NextInteger(0, 1) * 2 - 1)
+			local side = cam.LookVector
+			local p, q = out * long * 0.12 - along * long / 2, out * long * 0.12 + along * long / 2
+			a.CFrame, b.CFrame = CFrame.fromMatrix(p, (along + out * 0.8).Unit, side), CFrame.fromMatrix(q, (along - out * 0.8).Unit, side)
+			hop.Texture = FX.Sheet["rcore" .. n % 2]
+			hop.CurveSize0, hop.CurveSize1, hop.Width0, hop.Width1, hop.TextureLength = long * 0.35, long * 0.35, long * 1.9, long * 1.4, long * 3.2
+			hop:SetTextureOffset(r(0, 1))
+			hop.Enabled, till, n = true, t + x[2], n + 1
+		end, function() hop:Destroy() end)
+		return host
+	end
+
+	---------------------------------------------------------------- FORKED BOLT: one thin bolt from the hand that splits; three shapes, then its core cools down
+	View.Charge.Lightning_Fork = function(d)
+		palm(d, { "boltCoil", 0.6, 1.1, 0.13, 0.04 }, 1.1, function(host)
+			local e = knots(host, 1.9, 0)
+			e.Enabled, e.LockedToPart, e.Rotation = true, true, NumberRange.new(-180, 180)
+			local heart = glow(host, key({ 0, 0.1 }, { 0.9, 0.6 }, { 1, 0 }), d.time, 1.2)
+			heart:Emit(1)
+			return function(q)
+				if q then e.Rate = 8 + 22 * q else e.Enabled = false end
+			end
+		end)
+	end
+
+	-- { from, till }, seconds after it is let go: three shapes, then the thin core, then what glows after
+	local FLASHES = { { 0, 0.05 }, { 0.065, 0.105 }, { 0.125, 0.205 }, { 0.205, 0.33 }, { 0.33, 0.52 } }
 	View.Hit.Lightning_Fork = function(d)
 		local hand = d.char and (d.char:FindFirstChild("Right Arm") or d.char:FindFirstChild("RightHand"))
 		local from = hand and hand.CFrame * V3(0, -hand.Size.Y / 2 - 0.35, 0) or d.from
@@ -342,130 +427,184 @@ return function(View)
 			near = math.min(near, (e.at - from).Magnitude)
 			way += (e.at - from).Unit
 		end
-		local split = from + way.Unit * near * 0.42 + V3(0, near * 0.02, 0)
-		local host = FX.host(CFrame.new(split), Vector3.one * 0.2, 1.2)
-		local function point(at)
-			local a = Instance.new("Attachment")
-			a.Parent, a.WorldPosition = host, at
-			return a
+		way = way.Unit
+		local split = from + way * near * 0.42 + V3(0, near * 0.02, 0)
+		local host = FX.host(CFrame.new(split), Vector3.one * 0.2, 1)
+		local lines = {}
+		local function line(p, q, most, thin, leave)
+			local long = (q - p).Magnitude
+			local a, b = spot(host, p), spot(host, q)
+			local x = strip(host, a, b, "rfork", 1, 1)
+			-- a branch leaves the way the bolt was going and then bends to its own end
+			local run = (q - p).Unit
+			a.WorldCFrame, b.WorldCFrame = facing(p, leave and (way * 0.8 + run * 0.2).Unit or run), facing(q, run)
+			x.CurveSize0, x.CurveSize1 = long * 0.3, long * 0.3
+			table.insert(lines, { beam = x, long = long, most = most, thin = thin })
 		end
-		local fork, beams = point(split), {}
-		local function line(a, b, wide, thin)
-			local x = Instance.new("Beam")
-			x.TextureMode, x.TextureLength, x.TextureSpeed = Enum.TextureMode.Stretch, 1, 0
-			x.LightInfluence, x.LightEmission, x.Brightness, x.Color = 0, 0, 1.5, ColorSequence.new(Color3.new(1, 1, 1))
-			x.Attachment0, x.Attachment1, x.FaceCamera, x.Segments, x.ZOffset = a, b, true, 1, 1.5
-			x.Width0, x.Width1, x.Parent = wide, thin, host
-			table.insert(beams, x)
-		end
-		-- a picture is faint at its first end and bright at its second: the bright ends meet in the fork, under a small knot
-		line(point(from:Lerp(split, -0.12)), fork, 5, 5)
-		for _, e in d.ends do line(point(e.hit and split:Lerp(e.at, 1.1) or e.at), fork, e.hit and 4.4 or 1.5, 4.4) end
-		shape(host, "boltFront", 2.4, 0.26, 28, 2.5):Emit(1)
-		local last
-		FX.run(0.36, 0, function(_, t)
-			local now = math.min(5, math.floor(t / 0.06) + 1)
-			if now ~= last then
-				last = now
-				for i, x in beams do x.Texture = FX.Sheet[now == 5 and "boltGhost" or BOLTS[(now + i) % 4 + 1]] end
+		-- the branches are thinner than the bolt they come from
+		local stem = math.clamp((split - from).Magnitude * 0.62, 2, 5.5)
+		line(from, split, stem, 1)
+		for _, e in d.ends do line(split, e.at, stem * 0.72, e.hit and 0.8 or 0.12, true) end
+		local core, now = rng:NextInteger(0, 1), nil
+		FX.run(FLASHES[5][2], 0, function(_, t)
+			local k, f
+			for i, x in FLASHES do if t >= x[1] and t < x[2] then k, f = i, x end end
+			if k ~= now then
+				now = k
+				for i, l in lines do
+					local x = l.beam
+					x.Enabled = k ~= nil
+					if not k then continue end
+					-- rfork holds three bolts under each other, each as long as this piece
+					local bolt = k < 4
+					local wide = math.min(l.long * 0.62, l.most) * (bolt and 1 or 0.8)
+					x.Texture, x.TextureMode, x.TextureLength = FX.Sheet[bolt and "rfork" or (k == 4 and "rcore" or "rember") .. (core + i) % 2], bolt and Enum.TextureMode.Wrap or Enum.TextureMode.Stretch, bolt and l.long * 3 or 1
+					x.Width0, x.Width1 = wide, wide * l.thin
+					x:SetTextureOffset(bolt and (core + k + i) % 3 / 3 or 0)
+				end
 			end
-			if now == 5 then
-				local clear = NumberSequence.new(math.clamp((t - 0.24) / 0.12, 0, 1))
-				for _, x in beams do x.Transparency = clear end
+			if k and k >= 3 then
+				local clear = k == 5 and FX.ss(f[1], f[2], t) or k == 4 and 0.35 * FX.ss(f[1], f[2], t) or 0
+				for _, l in lines do l.beam.Transparency = NumberSequence.new(clear) end
 			end
-		end, function() for _, x in beams do x:Destroy() end end)
+		end, function() for _, l in lines do l.beam:Destroy() end end)
 		for _, e in d.ends do
-			if e.hit then shape(FX.host(CFrame.new(e.at), Vector3.one * 0.2, 1), "boltPop", 6, 0.4, nil, 3):Emit(1) end
+			if e.hit then
+				local on = land(e.at, { sparks = 5, speed = 20, hops = { { 0.24, 0.06, 2.6 }, { 0.42, 0.05, 1.9 } } })
+				local tuft = knots(on, 3.6)
+				tuft.Rotation, tuft.ZOffset = NumberRange.new(-180, 180), 3
+				for _, k in { 0, 0.065, 0.125 } do task.delay(k, function() if tuft.Parent then tuft:Emit(1) end end) end
+			end
 		end
-		FX.flash(split, BLUE.light, 18, 2, 0.2)
+		FX.flash(split, AIR, 18, 2, 0.2)
 		FX.shake(d.ends[1].at, 0.3, 0.2)
-		FX.sound(split, "boltHit", 0.65, 1.7)
+		FX.sound(split, "boltZap", 0.8, 1.5, 0.362, 0.17, 0.1)
+		-- one small thump, however many bodies it finds
+		for _, e in d.ends do
+			if e.hit then
+				FX.sound(e.at, "boltThunder", 0.4, 1.5, 0.574, 0.05, 0.2)
+				break
+			end
+		end
 	end
 
-	---------------------------------------------------------------- THUNDER NEEDLE: one straight, thin needle of light, gone almost as soon as it is thrown
-	-- KuraiNeedle 2026-12-24. No jagged arcs in flight (that is Forked Bolt) and no knot (Storm Pearl). No light on the floor.
-	View.Charge.Lightning_Needle = function(d) gather(d, 2, 1.7, true) end
+	---------------------------------------------------------------- THUNDER NEEDLE: one straight, thin needle of light with tiny barbs, gone almost as soon as it is thrown
+	-- KuraiNeedle 2026-12-24. No jagged arcs in flight (that is Forked Bolt) and no knot (Storm Pearl).
+	-- the picture holds two needles above each other: half a picture further is the other one
+	local function pin(host, wide)
+		local tail, tip = spot(host), spot(host)
+		local b = strip(host, tail, tip, "rneedle", wide, wide, 1.6)
+		b.TextureMode, b.Segments, b.LightEmission, b.Brightness = Enum.TextureMode.Wrap, 1, 0.2, 1.8
+		local half = 0
+		return b, function(back, front)
+			tail.WorldPosition, tip.WorldPosition = back, front
+			local long = math.max((front - back).Magnitude, 0.1)
+			b.TextureLength = long * 2
+			-- a short one is thin as well: always a needle, never a stub
+			b.Width0, b.Width1 = wide * math.min(long / 4, 1), wide * math.min(long / 4, 1)
+		end, function()
+			half = 0.5 - half
+			b:SetTextureOffset(half)
+		end
+	end
+	View.Charge.Lightning_Needle = function(d)
+		palm(d, { "boltCoil", 0.4, 1.3, 0.13, 0.03 }, 0.7, function(host)
+			-- it draws out to both sides of the fist, along the way he looks
+			local root = d.char:FindFirstChild("HumanoidRootPart")
+			local b, put = pin(host, 1)
+			return function(q)
+				if not q then return b:Destroy() end
+				local way = root and root.CFrame.LookVector or Vector3.zAxis
+				local long = 2.4 * FX.out(q, 2)
+				put(host.Position - way * long * 0.45, host.Position + way * long * 0.55)
+			end
+		end)
+	end
 
 	View.Fly.Lightning_Needle = function(d)
-		local life, long = d.range / d.speed + 1, 11
+		local life, long = d.range / d.speed + 1, 9
 		local host = FX.host(CFrame.new(d.from), Vector3.one * 0.2, life + 1)
-		local tail, tip = Instance.new("Attachment"), Instance.new("Attachment")
-		tail.Parent, tip.Parent = host, host
-		for n, o in { { 1.6, ColorSequence.new(BLUE.edge, BLUE.body), 0, 0 }, { 0.6, ColorSequence.new(BLUE.core), 0, 0.3 } } do
-			local b = Instance.new("Beam")
-			b.Texture, b.TextureMode, b.TextureLength, b.TextureSpeed = FX.Sheet.fleck, Enum.TextureMode.Stretch, 1, 0
-			b.LightInfluence, b.LightEmission, b.Brightness, b.Color, b.Transparency = 0, o[4], 1.8, o[2], NumberSequence.new(o[3])
-			b.Attachment0, b.Attachment1, b.FaceCamera, b.Segments, b.ZOffset = tail, tip, true, 1, 1.5 + n * 0.1
-			b.Width0, b.Width1, b.Parent = o[1] * 0.35, o[1], host
-		end
-		local far = 0
-		local function put(at, back)
-			tip.WorldPosition, tail.WorldPosition = at, at - d.dir * back
-		end
-		put(d.from, 0.5)
-		FX.sound(d.from, "boltIn", 0.5, 2)
-		return Kit.flight(d, life, function(at)
-			far = (at - d.from).Magnitude
-			put(at, math.min(long, far + 1))
+		local b, put, other = pin(host, d.size * 1.7)
+		put(d.from - d.dir * 2, d.from)
+		local next = 0
+		FX.sound(d.from, "boltSnap", 1.8, 1.4, 0, 0.03, 0.07) -- one snap at the throw, nothing at the hit
+		return Kit.flight(d, life, function(at, t)
+			put(at - d.dir * math.min(long, (at - d.from).Magnitude + 2), at)
+			if t >= next then
+				next = t + 0.045
+				other()
+			end
 		end, function(at)
-			-- it runs into the body, then one tiny flash
-			far = math.min(long, (at - d.from).Magnitude + 1)
-			FX.run(0.05, 0, function(q) put(at, far * (1 - q)) end, function()
+			-- it runs into the body, then one tiny star
+			local left = math.min(long, (at - d.from).Magnitude + 2)
+			FX.run(0.05, 0, function(q) put(at - d.dir * left * (1 - q), at) end, function()
 				host:Destroy()
-				shape(FX.host(CFrame.new(at), Vector3.one * 0.2, 0.8), "boltPop", 4.2, 0.3, nil, 3):Emit(1)
+				land(at, { star = 2.7, life = 0.14, sparks = 5, speed = 24, hops = { { 0.2, 0.05, 1.7 } } })
 				FX.shake(at, 0.12, 0.12)
-				FX.sound(at, "boltHit", 0.45, 1.9)
 			end)
 		end)
 	end
 
 	---------------------------------------------------------------- STORM PEARL: a knot of lightning, thrown by hand
-	View.Charge.Lightning_Pearl = function(d) gather(d, 4.4, 1.35) end
+	-- the ball itself fills half of its picture
+	local function ball(host, size, life)
+		local e = shape(host, "rpearl", size * 2, life, 24, 2)
+		e.LightEmission, e.Brightness = 0.15, 1.6
+		return e
+	end
+	View.Charge.Lightning_Pearl = function(d)
+		palm(d, { "boltBuzz", 0.6, 0.8, 0.1, 0.03 }, 1.4, function(host)
+			local e = ball(host, 1, d.time)
+			e.Size = key({ 0, 0.1 }, { 0.7, 1.5 }, { 0.93, 2 }, { 1, 0 })
+			e:Emit(1)
+			return function() end
+		end)
+	end
 
-	local LAID = NumberRange.new(-90) -- pictures along the flight lie on their side
 	View.Fly.Lightning_Pearl = function(d)
-		local life, k = d.range / d.speed + 1, d.size / 2.6
-		local host = FX.host(CFrame.new(d.from), Vector3.one * 0.2, life + 2)
-		-- from the side with arcs that trail, at an angle, and head on; only the one that fits the camera shows, turned to it
-		local views = {}
-		for n, o in { { "boltSide", 8, 1.9 }, { "boltQuarter", 8, 1.9 }, { "boltFront", 6.4, 0 } } do
-			local at = Instance.new("Attachment")
-			at.Parent = host
-			local e = shape(at, o[1], o[2] * k, life, 30, 2 + n * 0.1)
-			e.Orientation, e.Speed, e.Rotation = Enum.ParticleOrientation.VelocityParallel, NumberRange.new(0.02), LAID
-			views[n] = { at = at, e = e, low = o[3] * k, clear = -1 }
+		local life, size = d.range / d.speed + 1, d.size * 0.9 -- a little smaller than what it hits
+		local host = FX.host(CFrame.new(d.from), Vector3.one * 0.2, life + 1)
+		local heart = glow(host, NumberSequence.new(size * 0.55), life, 1.9)
+		heart.Transparency = NumberSequence.new(0.25)
+		heart:Emit(1)
+		local e = ball(host, size, life)
+		e:Emit(1)
+		-- two torn arcs drag behind it, others all the time
+		local tails = {}
+		for k = 1, 2 do
+			local a, b = spot(host), spot(host)
+			local x = strip(host, a, b, "rcore" .. k - 1, size * 1.5, size * 0.2, 1.4)
+			x.TextureMode, x.TextureLength, x.Segments = Enum.TextureMode.Wrap, size * 3.2, 4
+			x.Transparency = key({ 0, 0 }, { 0.6, 0.15 }, { 1, 1 })
+			tails[k] = { beam = x, from = a, to = b }
 		end
-		local back = -d.dir
-		local function face(pos)
-			local see = pos - workspace.CurrentCamera.CFrame.Position
-			see = see.Magnitude > 0.1 and see.Unit or d.dir
-			local flat = -d.dir + see * d.dir:Dot(see)
-			if flat.Magnitude > 0.12 then back = flat.Unit end
-			local right, on = back:Cross(see), math.abs(d.dir:Dot(see))
-			local best = on < 0.6 and 1 or on < 0.93 and 2 or 3
-			for n, v in views do
-				v.at.CFrame = CFrame.fromMatrix(back * v.low, right.Magnitude > 0.01 and right.Unit or Vector3.xAxis, back)
-				local clear = n == best and 0 or 1
-				if clear ~= v.clear then v.clear, v.e.Transparency = clear, NumberSequence.new(clear) end
-			end
-		end
-		face(d.from)
-		for _, v in views do v.e:Emit(1) end
 		local l = light(host, 10, 0.8)
-		FX.sound(d.from, "boltIn", 0.55, 1.5)
-		return Kit.flight(d, life, function(at)
+		l.Color = AIR
+		local next = 0
+		local hum = Instance.new("Sound") -- KuraiThunderSound: flies along with the ball and ends in the hit
+		hum.SoundId, hum.Looped, hum.Volume, hum.PlaybackSpeed, hum.TimePosition = "rbxassetid://" .. FX.Sound.boltBuzz, true, 0.6, 0.8, 0.5
+		hum.RollOffMinDistance, hum.RollOffMaxDistance, hum.RollOffMode, hum.Parent = 18, 220, Enum.RollOffMode.InverseTapered, host
+		hum:Play()
+		return Kit.flight(d, life, function(at, t)
 			host.CFrame = CFrame.new(at)
-			face(at)
 			l.Brightness = r(0.5, 0.9)
+			if t < next then return end
+			next = t + 0.045
+			local far = math.min((at - d.from).Magnitude, size * 3)
+			for _, x in tails do
+				local off = rng:NextUnitVector() * size * 0.3
+				x.from.Position, x.to.Position = off, off * 1.5 - d.dir * far * r(0.7, 1)
+				x.beam:SetTextureOffset(r(0, 1))
+			end
 		end, function(pos)
-			for _, v in views do v.e:Destroy() end
-			l:Destroy()
-			Debris:AddItem(host, 0.1)
-			local at = FX.host(CFrame.new(pos), Vector3.one * 0.2, 1.2)
-			shape(at, "boltPop", 11 * k, 0.5, nil, 3):Emit(1)
-			FX.flash(pos, BLUE.light, 18, 2.4, 0.2)
+			host:Destroy()
+			land(pos, { star = size * 2.7, life = 0.3, sparks = 10, speed = 30, hops = { { 0.24, 0.06, size * 1.5 }, { 0.36, 0.05, size * 1.2 }, { 0.54, 0.06, size * 0.8 } } })
+			local at = FX.host(CFrame.new(pos), Vector3.one * 0.2, 0.6)
+			glow(at, key({ 0, size * 0.9 }, { 0.4, size * 0.6 }, { 1, 0 }), 0.2, 3.2):Emit(1)
+			FX.flash(pos, AIR, 18, 2.4, 0.2)
 			FX.shake(pos, 0.3, 0.2)
-			FX.sound(pos, "boltHit", 0.55, 1.45)
+			FX.sound(pos, "boltBurst", 0.45, 0.8, 0.13, 0.07, 0.2)
+			FX.sound(pos, "boltThunder", 0.45, 1.2, 0.574, 0.1, 0.3)
 		end)
 	end
 end

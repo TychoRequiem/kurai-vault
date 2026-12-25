@@ -289,12 +289,15 @@ end
 local SOUND = {
 	earthUp = 5618365929, earthHit = 180299920, earthDown = 168514932,
 	waterIn = 1201103772, waterGo = 2846734837, waterHit = 5564174993,
-	boltIn = 4086010159, boltHit = 3929458420, gustIn = 1228181736, gustGo = 4580495407, gustHit = 220834000,
+	-- KuraiThunderSound 2026-12-25: real recordings (Pro Sound Effects), settings: sfx/lightning/sounds.json
+	boltCoil = 9119992547, boltBuzz = 9119993024, boltCrack = 9116279146, boltZap = 9116275293, boltSnap = 9116279339, boltBurst = 9116274241, boltThunder = 9120016241,
+	gustIn = 1228181736, gustGo = 4580495407, gustHit = 220834000,
 	fireIn = 4282884353, fireGo = 632831227, fireHit = 632919727,
 }
 FX.Sound = SOUND
 -- KuraiFireReal 2026-12-25: from = the second in the recording where it starts; hold = seconds at full volume, then gone in fade seconds. Without them as before
-function FX.sound(pos, name, volume, speed, from, hold, fade)
+-- KuraiThunderSound 2026-12-25: rise = it swells from nothing in that many seconds
+function FX.sound(pos, name, volume, speed, from, hold, fade, rise)
 	local a = Instance.new("Attachment")
 	a.WorldPosition = pos
 	a.Parent = workspace.Terrain
@@ -304,7 +307,9 @@ function FX.sound(pos, name, volume, speed, from, hold, fade)
 	s.RollOffMinDistance, s.RollOffMaxDistance, s.RollOffMode = 18, 220, Enum.RollOffMode.InverseTapered
 	s.Parent = a
 	if from then s.TimePosition = from end
+	if rise then s.Volume = 0 end
 	s:Play()
+	if rise then FX.Tween(s, rise, { Volume = volume }, Enum.EasingStyle.Linear) end
 	if hold then
 		task.delay(hold, function()
 			if s.Parent then FX.Tween(s, fade, { Volume = 0 }, Enum.EasingStyle.Linear) end
