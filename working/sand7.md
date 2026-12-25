@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src sand_07 files, progress/clothing/sand-07*
-- doing: model Sand 7
-- started: 2026-12-25 18:57 UTC
-- last sign of life: 2026-12-25 18:57 UTC
