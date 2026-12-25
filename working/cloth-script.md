@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/studio/cloth-motion
-- doing: extend cloth script
-- started: 2026-12-25 21:15 UTC
-- last sign of life: 2026-12-25 21:37 UTC
