@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: HANDOFF.md, TASK-QUEUE.md, WORKBOARD.md
-- doing: Leaf 1 to 3 stay as they are
-- started: 2026-12-25 18:54 UTC
-- last sign of life: 2026-12-25 18:54 UTC
