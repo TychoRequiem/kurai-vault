@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main place 18519811112: ReplicatedStorage.Kurai.InkFire, InkFlame, ServerStorage.KuraiCombatOld (new backups), playtests in main; vault: jutsufx/ink/InkFire.luau, InkFlame.luau, jutsufx/ink/fire-new/, vfx-textures/real-fire/, vault-inbox/2026-12-25-waffles-fire.md, progress/jutsu/fire-*
+- doing: redo Scattering Sparks and Tongue of Flame with real fire
+- started: 2026-12-25 20:37 UTC
+- last sign of life: 2026-12-25 20:37 UTC
