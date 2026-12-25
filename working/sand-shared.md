@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/sand_shared.py, look_ss*.json, pic_ss.py, models/hq_sandshared*, sandshared_parts.json, progress/clothing/sand-shared-wip.jpg, vault-inbox/2026-12-25-helper-sand-shared.md
+- doing: short gathered leg as its own part
+- started: 2026-12-25 20:24 UTC
+- last sign of life: 2026-12-25 20:24 UTC
