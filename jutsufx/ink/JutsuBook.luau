@@ -116,7 +116,9 @@ local MOVES = {
 	-- KuraiOldForms 2026-12-25 (SmexyWaffles): the older jutsu. Numbers of the old forms; Skin really hurts now (before, nothing read its 6)
 	Lightning_Snare = { "Trap", { wind = 0.4, range = 40, arm = 0.6, trigger = 5, splash = 7, damage = 22, duration = 30 } },
 	Lightning_Skin = { "Mantle", { wind = 0.35, duration = 10, reach = 5, every = 2, damage = 6, knockback = 8, stun = 0.2 } },
+	Lightning_Dragon = { "Dragon", { wind = 0.7, speed = 84, range = 160, size = 4.5, homing = 3, damage = 40, splash = 6, knockback = 35 } },
 	Lightning_Twins = { "Twins", { wind = 0.4, count = 3, speed = 53, duration = 6, every = 0.9, reach = 4.5, acquire = 45, blows = 2, damage = 12, knockback = 12 } },
+	Lightning_Seals = { "Seals", { wind = 0.35, range = 45, count = 3, ring = 9, delay = 1, speed = 126, reach = 40, size = 2.4, damage = 16, splash = 3 } },
 	Wind_Gust = { "Blade", { wind = 0.3, speed = 120, range = 64, size = 10, damage = 13, pierce = true, knockback = 30 } },
 	Wind_Gale = { "Blade", { wind = 0.4, speed = 95, range = 75, size = 9, damage = 12, pierce = true, knockback = 45, anim = "ReleasePush" } },
 	Wind_Coil = { "Fireball", { wind = 0.4, speed = 95, range = 90, size = 3.8, damage = 18, splash = 5.5 } },

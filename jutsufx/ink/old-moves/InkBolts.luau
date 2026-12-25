@@ -53,6 +53,48 @@ return function(View)
 		e:Emit(1)
 	end
 
+	-- it breaks out of the ground, up and outwards on all sides; also where the Storm Dragon strikes
+	function View.boltBurst(at, radius, rock)
+		local lie, ground = Kit.flatOn(at)
+		local tilt, s = tiltOf(lie.UpVector), radius / 7
+		local up = tilt.UpVector
+		-- it wakes: out of one point under the foot, up and outwards on all sides
+		local base = ground + up * 0.2
+		local jet = FX.host(CFrame.new(base), Vector3.one * 0.2, 1.6)
+		local arms, first = {}, r(0, 6.283)
+		for k = 1, 6 do
+			local a = first + (k + r(-0.25, 0.25)) * 1.047
+			local far = r(0.55, 0.9) * radius
+			arms[k] = { bolt = B.living(FX.host(CFrame.new(base), Vector3.one * 0.2, 1.6), 5 * s, 1.5), to = base + tilt * V3(math.cos(a) * far, r(1.5, 5.5) * s, math.sin(a) * far) }
+		end
+		local a, b = spot(jet, base + up * 15 * s), spot(jet, base)
+		local pillar = {}
+		for k, name in { "rbolt0", "rbolt1", "rcore0", "rember0" } do pillar[k] = strip(jet, a, b, name, 9 * s, 9 * s, 1.7) pillar[k].Enabled = false end
+		local WHEN = { { 0, 0.055 }, { 0.055, 0.12 }, { 0.12, 0.26 }, { 0.22, 0.5 } }
+		local grow = 0
+		FX.run(0.52, 0, function(_, t)
+			grow = FX.ss(0, 0.05, t)
+			a.WorldPosition = base + up * 15 * s * math.max(grow, 0.1)
+			for k, x in pillar do
+				local w = WHEN[k]
+				local much = t >= w[1] and t < w[2] and (k < 3 and 1 or 1 - FX.ss(w[1] + (w[2] - w[1]) * 0.35, w[2], t)) or 0
+				x.Enabled = much > 0.02
+				-- its top thins out into the air
+				if x.Enabled then x.Transparency = key({ 0, 1 }, { 0.45, 1 - much }, { 1, 1 - much }) end
+			end
+			if t < 0.22 then for _, m in arms do m.bolt.draw(base, base:Lerp(m.to, math.max(grow, 0.08)), t, 0) end end
+		end, function() for _, x in pillar do x:Destroy() end end)
+		task.delay(0.23, function() for _, m in arms do m.bolt.melt(0.4, function() return base, m.to end) end end)
+		creep(ground, tilt, radius * 2.15, 0.45)
+		local on = B.land(ground + V3(0, 1.4, 0), { star = 9 * s, life = 0.24, sparks = 16, speed = 42, hops = { { 0.24, 0.06, 5 }, { 0.38, 0.05, 3.6 }, { 0.55, 0.05, 2.6 } } })
+		B.glow(on, key({ 0, 5 * s }, { 0.35, 3.4 * s }, { 1, 0 }), 0.24, 2.6):Emit(1)
+		B.after(ground, s, rock, function() return false end, tilt)
+		FX.flash(ground + V3(0, 3, 0), AIR, 34, 3.4, 0.28)
+		FX.shake(ground, 0.75, 0.32)
+		FX.sound(ground, "boltCrack", 1.1, 0.8, 0.03, 0.07, 0.18, nil, 4)
+		FX.sound(ground, "boltThunder", 1.7, 0.65, 0.574, 0.4, 1.4, nil, 9)
+	end
+
 	---------------------------------------------------------------- SLEEPING THUNDER: it runs into the ground and lies there. Now and then something stirs. A foot wakes it
 	View.Charge.Lightning_Snare = View.Charge.Lightning_Fork
 	View.Set.Lightning_Snare = function(d)
@@ -107,41 +149,7 @@ return function(View)
 			FX.Tween(l, 0.2, { Brightness = 0 })
 			task.delay(0.5, function() host:Destroy() end)
 			if not e.hit then return end
-			-- it wakes: out of one point under the foot, up and outwards on all sides
-			local base = ground + up * 0.2
-			local jet = FX.host(CFrame.new(base), Vector3.one * 0.2, 1.6)
-			local arms, first = {}, r(0, 6.283)
-			for k = 1, 6 do
-				local a = first + (k + r(-0.25, 0.25)) * 1.047
-				local far = r(0.55, 0.9) * d.radius
-				arms[k] = { bolt = B.living(FX.host(CFrame.new(base), Vector3.one * 0.2, 1.6), 5 * s, 1.5), to = base + tilt * V3(math.cos(a) * far, r(1.5, 5.5) * s, math.sin(a) * far) }
-			end
-			local a, b = spot(jet, base + up * 15 * s), spot(jet, base)
-			local pillar = {}
-			for k, name in { "rbolt0", "rbolt1", "rcore0", "rember0" } do pillar[k] = strip(jet, a, b, name, 9 * s, 9 * s, 1.7) pillar[k].Enabled = false end
-			local WHEN = { { 0, 0.055 }, { 0.055, 0.12 }, { 0.12, 0.26 }, { 0.22, 0.5 } }
-			local grow = 0
-			FX.run(0.52, 0, function(_, t)
-				grow = FX.ss(0, 0.05, t)
-				a.WorldPosition = base + up * 15 * s * math.max(grow, 0.1)
-				for k, x in pillar do
-					local w = WHEN[k]
-					local much = t >= w[1] and t < w[2] and (k < 3 and 1 or 1 - FX.ss(w[1] + (w[2] - w[1]) * 0.35, w[2], t)) or 0
-					x.Enabled = much > 0.02
-					-- its top thins out into the air
-					if x.Enabled then x.Transparency = key({ 0, 1 }, { 0.45, 1 - much }, { 1, 1 - much }) end
-				end
-				if t < 0.22 then for _, m in arms do m.bolt.draw(base, base:Lerp(m.to, math.max(grow, 0.08)), t, 0) end end
-			end, function() for _, x in pillar do x:Destroy() end end)
-			task.delay(0.23, function() for _, m in arms do m.bolt.melt(0.4, function() return base, m.to end) end end)
-			creep(ground, tilt, d.radius * 2.15, 0.45)
-			local on = B.land(ground + V3(0, 1.4, 0), { star = 9 * s, life = 0.24, sparks = 16, speed = 42, hops = { { 0.24, 0.06, 5 }, { 0.38, 0.05, 3.6 }, { 0.55, 0.05, 2.6 } } })
-			B.glow(on, key({ 0, 5 * s }, { 0.35, 3.4 * s }, { 1, 0 }), 0.24, 2.6):Emit(1)
-			B.after(ground, s, rock, function() return false end, tilt)
-			FX.flash(ground + V3(0, 3, 0), AIR, 34, 3.4, 0.28)
-			FX.shake(ground, 0.75, 0.32)
-			FX.sound(ground, "boltCrack", 1.1, 0.8, 0.03, 0.07, 0.18, nil, 4)
-			FX.sound(ground, "boltThunder", 1.7, 0.65, 0.574, 0.4, 1.4, nil, 9)
+			View.boltBurst(d.at, d.radius, rock)
 		end }
 	end
 
