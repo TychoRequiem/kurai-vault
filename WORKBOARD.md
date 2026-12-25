@@ -946,3 +946,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 19:50.** OWNER on clearing old systems in the game: "actually screw that thats the final step of developmen", "i mean cancel it right now. its for another time" -> cancelled, nothing listed or removed. The start of Sand 49 and 50 was stopped with it; asked the owner whether to go on, no answer yet. **Offline ready, looked at by the main chat, sent:** Sand 7 to 12, Sand 48, shared Sand pieces, Leaf 43 and 44 with moving cloth. None of it in the game.
 
 - **25 December, 19:55.** Moving cloth script written and dry tested (note `helper-moving-cloth`, picture `progress/clothing/moving-cloth-garments.jpg`); no helper is running now. Next steps wait for the owner's "go".
+
+- **25 December, 20:24.** OWNER: "go" -> started: moving cloth test in main with Sand 7, Sand 8 improvement, shorter gathered leg, Sand 49 to 53.
