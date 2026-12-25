@@ -1,4 +1,4 @@
-# Water moves in the style of Water Lash (25 December 2026, for SmexyWaffles). all four INSTALLED in main with a realistic surface, wait for a verdict
+# Water moves in the style of Water Lash (25 December 2026, for SmexyWaffles). all four INSTALLED in main with a realistic surface, APPROVED by SmexyWaffles ("Yes, looks good")
 SmexyWaffles: "use water lash already in the game as inspiration for the style". So: solid 3D bodies of water with torn edges and Water Lash's own paint, instead of pictures that turn to the camera.
 Look: `progress/jutsu/water-ball-solid.mp4` and `.jpg` (on SmexyWaffles' PC only).
 - **Changed in main:** `ReplicatedStorage.Kurai.InkWater` (24,473 -> 24,411 characters, tag KuraiSolidWater: charge, ball, splash; River Jet's hit uses the same splash) and eight new pieces in `InkParts`: `wball0-3`, `wburst0-3` (3,740 to 5,366 triangles, one on screen at a time).
