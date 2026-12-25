@@ -74,6 +74,9 @@
 			end
 			up = math.clamp(floor + R * 1.12 - pos.Y, 0, R * 1.2)
 		end
+		-- drawn at once, or there is no ball for one frame between the mouth and the flight
+		lift(d.from)
+		body.show(0, CFrame.lookAt(d.from, d.from + d.dir) + V3(0, up, 0), V3(R * 0.42, R * 0.42, R * 0.25))
 		local trail = drops(host, { life = { 0.3, 0.6 }, speed = { 1, 6 }, size = 0.17, spread = WIDE, pull = V3(0, -30, 0), shape = BALL })
 		trail.Rate, trail.Enabled = 18, true
 		local l = light(host, 11, 0.35)
@@ -81,7 +84,7 @@
 
 		-- KuraiOneBall 2026-12-24: the server's hit is ahead of the drawn ball by the ping and up to one slow frame. The ball first flies on
 		-- to the point of the hit and bursts there, so there is never a second ball in front of it.
-		local at0, far, goal, stopped, over = d.from, 0, nil, false, false
+		local at0, far, goal, stopped, over, met = d.from, 0, nil, false, false, false
 		local moving
 		local function finish(at)
 			if over then return end
@@ -92,7 +95,7 @@
 			body.destroy()
 			l:Destroy()
 			Debris:AddItem(host, 0.8)
-			View.splash(at + V3(0, up, 0), d.size, d.dir)
+			View.splash(at + V3(0, up, 0), d.size, d.dir, false, met)
 		end
 		moving = FX.run(life, 0, function(_, t)
 			far = math.min(d.speed * t, goal or d.range)
@@ -106,7 +109,7 @@
 		end, body.destroy)
 		return { stop = function(e)
 			if stopped then return end
-			stopped = true
+			stopped, met = true, e.hit
 			local reach = e.at and (e.at - d.from):Dot(d.dir) or far
 			local ahead = reach - far
 			if ahead > 0.5 and ahead < d.speed * 0.25 then
@@ -117,10 +120,11 @@
 			end
 		end }
 	end
-	---------------------------------------------------------------- the splash: the ball flattens on whoever it meets, opens into one torn sheet that folds back, and falls apart.
-	-- It reaches as far as it hits. Nothing is left on the floor. calm: not from a ball but from a head of foam (River Jet), so without the first shape
-	local OPEN = { 0, 0.045, 0.12, 0.22, 0.46 } -- when each of the four shapes begins, and the end
-	function View.splash(pos, size, dir, calm)
+	---------------------------------------------------------------- the splash, KuraiSplashEnd 2026-12-25 (SmexyWaffles: "the end of the move feels weird"): six moments of one sheet of water.
+	-- It lands on the body, opens, gets holes, tears into strands and ends as falling drops (water-new/splash.py). It reaches as far as it hits. Nothing is left on the floor.
+	-- calm: not from a ball but from a head of foam (River Jet), so without the first shape. met: it met somebody, so it opens on them and not in front of them
+	local OPEN = { 0, 0.04, 0.1, 0.17, 0.25, 0.34, 0.56 } -- when each of the six shapes begins, and the end
+	function View.splash(pos, size, dir, calm, met)
 		local _, ground = Kit.flatOn(pos)
 		local low = pos.Y - ground.Y
 		local mid = pos
@@ -128,17 +132,20 @@
 		dir = dir and dir.Magnitude > 0.1 and dir.Unit or -Vector3.zAxis
 		if math.abs(dir.Y) > 0.95 then dir = (dir + V3(0.35, 0, 0)).Unit end
 		local host = FX.host(CFrame.new(mid), Vector3.one * 0.3, 2)
-		local body, wide, late = solid("wburst", 4), size * 0.36, calm and OPEN[2] or 0
-		local frame = CFrame.lookAt(mid, mid + dir)
-		FX.run(OPEN[5] - late, 0, function(_, t)
+		local body, wide, late = solid("wsplash", 6), size * 0.36, calm and OPEN[2] or 0
+		local frame, last = CFrame.lookAt(mid, mid + dir), #OPEN - 2
+		local function draw(t)
 			t += late
-			local k = 3
+			local k = last
 			while t < OPEN[k + 1] do k -= 1 end
 			local q = math.clamp((t - OPEN[k + 1]) / (OPEN[k + 2] - OPEN[k + 1]), 0, 1)
-			-- each shape grows towards the next one, so the change does not jump; the last one falls and thins out
-			local grow = k < 3 and 0.9 + 0.16 * q or 0.97 + 0.1 * out(q, 2)
-			body.show(k, frame - V3(0, k == 3 and 3.2 * q * q or 0, 0), Vector3.one * wide * grow, k == 3 and ss(0.4, 1, q) or 0)
-		end, body.destroy)
+			-- each shape grows towards the next one, so the change does not jump; the drops of the last one fall faster and faster
+			local grow = k == 0 and 1.25 - 0.12 * q or k < last and 0.95 + 0.1 * q or 1 + 0.06 * q -- the first one is as big as the ball was
+			local on = met and 1.6 * ss(0, 0.05, t) or 0 -- the water runs on into the body
+			body.show(k, frame + dir * on - V3(0, k == last and 1.5 * q + 4 * q * q or 0, 0), Vector3.one * wide * grow, k == last and ss(0.6, 1, q) or 0)
+		end
+		draw(0) -- at once: a loop started now draws only in the next frame, and for one frame there would be no water at all
+		FX.run(OPEN[#OPEN] - late, 0, function(_, t) draw(t) end, body.destroy)
 		local heavy = drops(host, { life = { 0.35, 0.65 }, speed = { 9, 20 }, size = 0.26, spread = WIDE, drag = 0.6, pull = V3(0, -66, 0), shape = BALL })
 		heavy:Emit(calm and 7 or 12)
 		if not calm then FX.flash(mid, GLOW, 13, 0.6, 0.3) end
