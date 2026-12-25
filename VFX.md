@@ -24,7 +24,7 @@
 - **Fire:** Tongue of Flame, Scattering Sparks and the flames on a burning body are redone with filmed fire, approved by SmexyWaffles and in main; night still to be looked at: `vault-inbox/2026-12-25-waffles-fire.md`.
 - **Wind:** Coiled Wind, Cutting Gust, Passing Sickle, Long Gale.
 - **Water:** Water Ball, River Jet, Wellspring and Rising Tide are redone, approved by SmexyWaffles and in main; the bar for all water: `vault-inbox/2026-12-25-waffles-water.md`.
-- **Stone and plants:** Thrown Stone, Stone Spike, Rising Thorns.
+- **Stone and plants:** Thrown Stone, Stone Spike, Rising Thorns: redone 25 December out of real scanned stone, in main ([[2026-12-25-waffles-stone]]).
 - **Clan jutsu**, and 41 older jutsu that still have the old effects.
 - **PvP moves:** 15 of the 16 are filmed on a dummy, none is in the game. Effects are yours; `vfx-models/pvp-moves/MOVES.md`, weakest particles per move in `vault-inbox/2026-12-25-helper-pvp-group-e.md`.
 
