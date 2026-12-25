@@ -1,0 +1,10 @@
+# The older jutsu redone (25 December 2026, for SmexyWaffles: "redo all the old moves"). BUSY: 3 of 38 in main and tested, look waits for SmexyWaffles
+Film `progress/jutsu/lightning-old-forms.mp4`, stills `.jpg` (SmexyWaffles' PC).
+- **In main:** Sleeping Thunder, Thunder Skin, Thunder Twins. New modules `ReplicatedStorage.Kurai.InkBolts` (look) and `...Jutsu.InkJutsu.InkForms` (server moves Trap, Mantle, Dragon, Twins, Seals); changed `InkView` (messages set and poke), `InkLightning` (only lends its tools, View.Bolt), `JutsuBook` (three rows), `InkJutsu` (loads InkForms).
+- **Undo, all four together:** texts of `ServerStorage.KuraiCombatOld.InkView_/InkLightning_/JutsuBook_/InkJutsu_oldforms_2026-12-25`; the two new modules may stay or go.
+- **Numbers as in the old forms,** with one change: Thunder Skin did nothing at all before (nothing reads KuraiJutsuArmour). Now 6 damage to whoever is within 5 studs, at most once every 2 s each, for 10 s. Burning Mantle and Granite Hide have the same hole.
+- **Tested** (dummies, flat floor): Snare 22, nothing while nobody stands on it; Skin 5 x 6; Twins 6 x 12; no client errors. The run was from the menu, so `_G.AddItem` (DamageService 2065) was missing: an error on every hit, on Thunderbolt too; what comes after the damage itself (combat tags and so on) was not tested.
+- **Not checked:** real players and their clothes on the copies, walls, slopes, night, sound by ear, many casts at once. Not saved by hand, not published.
+- **Waiting:** Studio may not upload from this folder. Storm Dragon and Seal of Five Storms (and the other four dragons and seals) need `vfx-models/elemental-3d/dragon/out/dragon.glb` and `out/seal.png` uploaded (group 10611047). Looks for them (InkDragon, InkSeals) are not written yet; their rows stand in `jutsufx/ink/old-moves/build.py`.
+- **Left:** fire 9, wind 8, earth 8, water 8, lightning 2. Server moves still to write: wall (Screen, Veil, Curtain), dome (Eye, Shell, Bell), wide wave, rain (use Sky), stream, homing ball.
+- **Clan jutsu are another system:** old tools (`JutsuTools`, about 35 folders), each with its own script, not in JutsuBook.

@@ -20,12 +20,12 @@
 ## Installed and tested in main (25 December): `vault-inbox/2026-12-25-waffles-lightning-install.md`
 
 ## Open, pick what you like
-- **Lightning:** Thunder Step and Needle Rain are PvP moves 7 and 15, not jutsu, and not in the game; rebuilt and tested on dummies in the new look ([[2026-12-25-waffles-lightning-pvp]]). Live Wire, Storm Lance and Breaking Sky are redone and in main ([[2026-12-25-waffles-lightning-old]]). Five older lightning jutsu still have the old effects: Sleeping Thunder, Thunder Skin, Storm Dragon, Thunder Twins, Seal of Five Storms.
+- **Lightning:** Thunder Step and Needle Rain are PvP moves 7 and 15, not jutsu, and not in the game; rebuilt and tested on dummies in the new look ([[2026-12-25-waffles-lightning-pvp]]). Live Wire, Storm Lance and Breaking Sky are redone and in main ([[2026-12-25-waffles-lightning-old]]). Sleeping Thunder, Thunder Skin and Thunder Twins are redone and in main; Storm Dragon and Seal of Five Storms wait for an upload ([[2026-12-25-waffles-old-forms]]).
 - **Fire:** Tongue of Flame, Scattering Sparks and the flames on a burning body are redone with filmed fire, approved by SmexyWaffles and in main; night still to be looked at: `vault-inbox/2026-12-25-waffles-fire.md`.
 - **Wind:** Coiled Wind, Cutting Gust, Passing Sickle, Long Gale: redone 25 December out of filmed smoke and real leaves, faster, in main ([[2026-12-25-waffles-wind]]).
 - **Water:** Water Ball, River Jet, Wellspring and Rising Tide are redone, approved by SmexyWaffles and in main; the bar for all water: `vault-inbox/2026-12-25-waffles-water.md`.
 - **Stone and plants:** Thrown Stone, Stone Spike, Rising Thorns: redone 25 December out of real scanned stone, in main ([[2026-12-25-waffles-stone]]).
-- **Clan jutsu**, and 38 older jutsu that still have the old effects.
+- **Clan jutsu**, and 35 older jutsu that still have the old effects (of 60; the lightning ones above are counted). Their server moves and the way to go on: [[2026-12-25-waffles-old-forms]].
 - **PvP moves:** 15 of the 16 are filmed on a dummy, none is in the game. Effects are yours; `vfx-models/pvp-moves/MOVES.md`, weakest particles per move in `vault-inbox/2026-12-25-helper-pvp-group-e.md`.
 
 ## Where it lives

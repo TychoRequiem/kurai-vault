@@ -113,6 +113,10 @@ local MOVES = {
 	Lightning_Wire = { "Wire", { wind = 0.2, ticks = 8, gap = 0.09, speed = 300, range = 45, fan = 16, size = 1.6, damage = 1.5, knockback = 6 } },
 	Lightning_Lance = { "Lance", { wind = 1.2, speed = 238, range = 140, size = 1.2, damage = 32.4, pierce = true, knockback = 14 } },
 	Lightning_Sky = { "Sky", { wind = 0.3, range = 90, radius = 16, drops = 9, over = 1.4, warn = 0.3, splash = 4.5, damage = 8, most = 3 } },
+	-- KuraiOldForms 2026-12-25 (SmexyWaffles): the older jutsu. Numbers of the old forms; Skin really hurts now (before, nothing read its 6)
+	Lightning_Snare = { "Trap", { wind = 0.4, range = 40, arm = 0.6, trigger = 5, splash = 7, damage = 22, duration = 30 } },
+	Lightning_Skin = { "Mantle", { wind = 0.35, duration = 10, reach = 5, every = 2, damage = 6, knockback = 8, stun = 0.2 } },
+	Lightning_Twins = { "Twins", { wind = 0.4, count = 3, speed = 53, duration = 6, every = 0.9, reach = 4.5, acquire = 45, blows = 2, damage = 12, knockback = 12 } },
 	Wind_Gust = { "Blade", { wind = 0.3, speed = 120, range = 64, size = 10, damage = 13, pierce = true, knockback = 30 } },
 	Wind_Gale = { "Blade", { wind = 0.4, speed = 95, range = 75, size = 9, damage = 12, pierce = true, knockback = 45, anim = "ReleasePush" } },
 	Wind_Coil = { "Fireball", { wind = 0.4, speed = 95, range = 90, size = 3.8, damage = 18, splash = 5.5 } },

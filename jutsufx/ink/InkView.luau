@@ -319,6 +319,20 @@ View["end"] = function(d)
 	f.stop(d)
 end
 
+-- KuraiOldForms 2026-12-25: something that stays for a while (a trap, a coat, a copy, a ring of seals). View.Set[jutsu](d) -> { poke = function(d), stop = function(d) }.
+-- d.time = how long it stays, d.age = how long it has been there already for whoever comes later. Something that flies may have poke as well (it is told where it is)
+View.Set = {}
+function View.set(d)
+	local make = View.Set[d.jutsu]
+	if not make or flying[d.id] then return end
+	flying[d.id] = make(d)
+	task.delay(d.time - (d.age or 0) + 1.5, function() View["end"]({ id = d.id, quiet = true }) end)
+end
+function View.poke(d)
+	local f = flying[d.id]
+	if f and f.poke then f.poke(d) end
+end
+
 -- KuraiOneBall 2026-12-24: the server's hit is ahead of the drawn picture by the ping and up to one slow frame. The picture first flies
 -- on to the point of the hit (0.25 s at most) and bursts there, so the two are never seen together and nothing jumps.
 -- draw(at, seconds) every frame, burst(at) once at the end
@@ -350,7 +364,7 @@ local function flight(d, life, draw, burst)
 end
 
 View.FX, View.Kit = FX, { crown = crown, ribbon = ribbon, bits = bits, stone = STONE, flight = flight }
-for _, name in { "InkGround", "InkFire", "InkWater", "InkLightning", "InkWind", "InkRock", "InkFlame", "InkThorns" } do
+for _, name in { "InkGround", "InkFire", "InkWater", "InkLightning", "InkWind", "InkRock", "InkFlame", "InkThorns", "InkBolts", "InkDragon", "InkSeals" } do
 	local m = script.Parent:FindFirstChild(name)
 	if m then require(m)(View) end
 end
@@ -412,7 +426,7 @@ local function keep(char)
 	char.Destroying:Once(function() for _, p in kept do p:Destroy() end end)
 end
 
-local HEARD = { charge = true, fly = true, ["end"] = true, strike = true, hit = true, rise = true, chip = true, fall = true, flicker = true, burn = true }
+local HEARD = { charge = true, fly = true, ["end"] = true, strike = true, hit = true, rise = true, chip = true, fall = true, flicker = true, burn = true, set = true, poke = true }
 function View.start()
 	task.spawn(function()
 		local me = game.Players.LocalPlayer

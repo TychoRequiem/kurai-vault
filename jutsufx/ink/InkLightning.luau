@@ -879,4 +879,6 @@ return function(View)
 			l.Brightness = 0
 		end }
 	end
+	-- KuraiOldForms 2026-12-25: the same tools for InkBolts, InkDragon and InkSeals
+	View.Bolt = { key = key, light = light, shape = shape, knots = knots, after = after, strip = strip, spot = spot, facing = facing, glow = glow, palm = palm, land = land, pin = pin, ball = ball, palmOf = palmOf, living = living, AIR = AIR, HOT = HOT }
 end
