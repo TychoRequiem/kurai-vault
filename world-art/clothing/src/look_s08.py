@@ -6,7 +6,6 @@ def rep(a, b):
     assert t.count(a) == 1, (t.count(a), a); t = t.replace(a, b)
 rep("ANG = dict(", "ANG = dict(sprintL={'Left Leg': (62, 0), 'Right Leg': (-48, 0), 'Left Arm': (-50, -6), 'Right Arm': (55, 6)}, walkL={'Left Leg': (26, 0), 'Right Leg': (-26, 0), 'Left Arm': (-22, 0), 'Right Arm': (22, 0)}, slideL={'Left Leg': (82, -8), 'Right Leg': (18, 10), 'Left Arm': (-35, -25), 'Right Arm': (40, 35)}, kickL={'Left Leg': (112, -4), 'Right Leg': (-12, 0), 'Left Arm': (-30, -30), 'Right Arm': (45, 30)}, ")
 rep("for k, side in (('front', 'F'), ('back', 'B')) if", "for k, side in (('end', 'E'),) if"); rep("hq_v07_{k}.glb", "hq_v08_{k}.glb"); rep("sand07_bones.json'))[side == 'B']", "sand08_bones.json'))[0]"); rep("hq_v07_'; g", "hq_v08_'; g"); rep("J['tint']['SandDress']", "J['tint']['DuneEnd']")
-rep("[[0] * 4] * 3)", "[[0] * 4] * 2)"); rep("for c in range(3):", "for c in range(2):")
 rep("SK = {}\n", """SK = {}
 if J.get('neck', 1):
     def flatmat(h): m = bpy.data.materials.new('n'); m.use_nodes = True; m.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value = (*lin(h), 1); return m

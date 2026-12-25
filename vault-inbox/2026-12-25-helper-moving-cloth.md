@@ -11,6 +11,14 @@ Pictures: `progress/clothing/moving-cloth-dry-test.jpg` (Sand 7 from the side, n
 | `ClothMotionTest.client.luau` | `StarterPlayerScripts`, during the test only | all movements, then the cost with 1, 10, 30 figures |
 | `dry-test/run.ps1` | stays here | the test outside Studio; `-Only moves`, `crowd` or `garments` |
 
+## In Studio (progress, helper cloth-test, tag KuraiClothMotion)
+- **Import works (FBX, Open Cloud, one file per panel):** 14 bones, unrotated and in place, weights kept, bends in the picture with our SurfaceAppearance. Models: front 131211330344296, back 78260085890723, still parts (glb) 70703076133409. Maps v07: 136397445480106, 79502228570315, 90457836902508, 75226784959002.
+- **The engine does not scale bones with the part** (seen at 60%: cloth stays too long). So change 3 was needed, in Wear and in the clothing screen.
+- Changed, backups `KuraiCombatOld.<Name>_clothmotion_2026-12-25`: KuraiClothTool_Add, StarterGui.KuraiWardrobe.Dress (backup KuraiWardrobeDress), KuraiClothing.Wear (KuraiClothingWear), Catalog (KuraiClothingCatalog), KuraiClothFar.
+- Kit: SandDress, SandHip, LongWrapR/L, DressFront, DressBack added.
+- Catalog: outfit 7 in (`draft("Sand", 7`), look `sunshawl` = "Split Dress", hide rules; KuraiClothFar + SandHip, LongWrap. Sandals start in #463c38 (bark #574b46 came out orange, #85593e; it stays as second colour). Dress in game light #b89772, same hue as the drawing (#a38a6d), a little lighter: left as is.
+- Scripts in: KuraiWardrobeNet.ClothMotion, KuraiClothMotion (LocalScript), KuraiCombatOld.KuraiClothTool_Cloth. `cloth-motion/pack.ps1` makes one file Studio can read.
+- Edit test: all nine moves look like cloth at once. Fixed: thigh through the top edge in walk and sprint (new `Puff` .1: raised leg pushes further out; new `Edge` .14: the held top edge gives way).
 ## Method
 - **The engine does:** bending the mesh (skinned MeshPart with Bones), the weld to the torso, animation of the legs. **We do:** where each bone hangs. I found no built-in cloth, spring bone or secondary motion in the documentation or announcements (two searches, not proof that it does not exist).
 - Every bone is a point in the space of the torso. It swings to where the cloth would hang now (gravity, air, speeding up, turning), keeps its distance to the point above, and is pushed out of the leg boxes, always to the panel's own side, so it cannot come out at the back. Cloth that meets a raised leg lies along it.
