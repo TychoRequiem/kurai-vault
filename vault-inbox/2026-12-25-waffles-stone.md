@@ -1,4 +1,4 @@
-# Thrown Stone, Stone Spike and Rising Thorns out of real scanned stone (25 December 2026, for SmexyWaffles). In main, tested, not yet approved
+# Thrown Stone, Stone Spike and Rising Thorns out of real scanned stone (25 December 2026, for SmexyWaffles). In main, tested, approved by SmexyWaffles
 Film `progress/jutsu/stone-moves.mp4`, frames `stone-moves.jpg` (SmexyWaffles' PC).
 - **Shapes:** `vfx-models/elemental-3d/stone-new/` (`stones.py`, `surface.py`, `look.py`, `glb.py`, sizes in `about.json`), scans `vfx-textures/real-stone/SOURCE.md` (Poly Haven, CC0). Boulder 4,200 triangles and its seven pieces, spear 3,600 and its four parts, three thorns, a crag, four chips. Preview `progress/jutsu/stone-shapes.jpg` (SmexyWaffles' PC).
 - **Uploaded** (group 10611047, approved): shapes 89925736254088 (turned half round, TURN in the code). Boulder colour 115656692353417, normal 92206985000118, rough 137290518394479; face (spear, thorns, crag) 124612891183348, 95569515102452, 108738711181163; chips 95562944880206, 127497764501184.
