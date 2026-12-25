@@ -932,3 +932,7 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 18:55.** OWNER: "i dont want to restart on leaf 1 to 3 it looks good enough" -> no HD redo of Leaf 1 to 3. After set 4 the clothing goes on with Sand.
 
 - **25 December, 18:56.** OWNER, asked whether clothing set 4 is good like this: "yes its good" -> **CLOTHING SET 4 APPROVED**, with its three colours. All 12 of Leaf done, 12 of 60. Next: Sand, set 5 = Sand 7, 8, 9.
+
+- **25 December, 19:10.** Sand 7 modelled offline (`progress/clothing/sand-07-wip.jpg`), looked at by the main chat: shape good, one more round for blotchy cloth and the collar. Decided: look id sunshawl stays and becomes outfit 7. Sand colour row is a proposal, to the owner with set 5. Not in main yet (main is closed for Mist).
+
+- **25 December, 19:14.** OWNER on Sand 7 in a sprint (`world-art/clothing/owner-example-stiff-skirt.png`): "this is not it man it needs to be animated cloth then so it can move" -> stiff leg halves REJECTED for long clothing. New: whole panels from the hip with bones, moved by one client script; Sand 7 is the example, shown moving before any other garment gets it. Two helpers: the mesh (note `helper-sand07`), the system (note `helper-moving-cloth`).
