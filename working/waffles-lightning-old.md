@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main place 18519811112: ReplicatedStorage.Kurai.InkLightning, JutsuBook (only rows Lightning_Wire, Lightning_Lance, Lightning_Sky), ServerScriptService.Kurai.Abilities.Jutsu.InkJutsu (three new Moves), ServerStorage.KuraiCombatOld (new backups), playtests in main after agreement with Tycho; vault: jutsufx/ink/storm-new/, InkLightning.luau, JutsuBook.luau, InkJutsu.luau, vault-inbox/2026-12-25-waffles-lightning-old.md, progress/jutsu/lightning-old-*
+- doing: new look for Live Wire, Storm Lance and Breaking Sky
+- started: 2026-12-25 22:01 UTC
+- last sign of life: 2026-12-25 22:01 UTC
