@@ -962,3 +962,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 21:43.** OWNER on clothing set 5: "yes approve" -> **SET 5 APPROVED** (Sand 7, 8, 9 with accessories and moving cloth), 15 of 60. Sand colour row is in CLOTHING-STANDARD. Moving cloth is the standard for long clothing.
 
 - **25 December, 21:44.** Cloth script improved on disk (sweep hole .27 to .03, jump .17 to .06 s, sprint hangs lower; Sand 49 hangs from the legs), dry test only; helper sand-set6 loads it in main and looks. Only the model can solve the high kick at the belly.
+
+- **25 December, 21:50.** Clothing set 6 (Sand 10, 11, 12) in main, looked at, saved and sent (`progress/clothing/set-6.jpg`); waits for the owner's yes. No old clothing id lost (compared). Started: set 7 = Sand 48, 49, 50.
