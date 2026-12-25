@@ -30,7 +30,8 @@
 		heart:Emit(1)
 		local l = light(host, 9, 0)
 		l.Color = AIR
-		FX.sound(host.Position, "boltCoil", 0.8, 0.9, 0.13, d.time - 0.02, 0.04, d.time - 0.02) -- KuraiThunderSound 2026-12-25: swells until it strikes
+		FX.sound(host.Position, "boltCoil", 1.6, 0.9, 0.13, d.time, 0.5, d.time * 0.6) -- KuraiSparks 2026-12-25: swells, and rings on after the strike
+		FX.crackle(host.Position, d.time, 0.6, 2.2)
 		FX.run(d.time, 0, function(q)
 			host.CFrame = at()
 			e.Rate = 10 + 26 * q
@@ -266,8 +267,10 @@
 			after(ground, s, rock, function() return off end, tilt)
 			FX.shake(ground, 0.8, 0.32)
 			-- KuraiThunderSound: a dry crack, thunder under it, then a faint coil for the arcs that still leap
-			FX.sound(ground, "boltCrack", 0.68, 0.75, 0.03, 0.05, 0.13)
-			FX.sound(ground, "boltThunder", 0.75, 0.85, 0.574, 0.22, 1.18)
+			-- KuraiBoom 2026-12-25 (SmexyWaffles: "more boomier and loud"): deeper, longer, louder, and a very low layer under it
+			FX.sound(ground, "boltCrack", 1.2, 0.65, 0.03, 0.07, 0.18, nil, 4)
+			FX.sound(ground, "boltThunder", 1.5, 0.65, 0.574, 0.5, 1.7, nil, 8)
+			FX.sound(ground, "boltThunder", 1.3, 0.42, 0.574, 0.35, 1.9, nil, 10)
 			task.delay(0.2, function()
 				if not off then FX.sound(ground, "boltCoil", 0.26, 1, 0.95, 0.4, 0.55, 0.05) end
 			end)

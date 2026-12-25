@@ -63,7 +63,8 @@ return function(View)
 		heart:Emit(1)
 		local l = light(host, 9, 0)
 		l.Color = AIR
-		FX.sound(host.Position, "boltCoil", 0.8, 0.9, 0.13, d.time - 0.02, 0.04, d.time - 0.02) -- KuraiThunderSound 2026-12-25: swells until it strikes
+		FX.sound(host.Position, "boltCoil", 1.6, 0.9, 0.13, d.time, 0.5, d.time * 0.6) -- KuraiSparks 2026-12-25: swells, and rings on after the strike
+		FX.crackle(host.Position, d.time, 0.6, 2.2)
 		FX.run(d.time, 0, function(q)
 			host.CFrame = at()
 			e.Rate = 10 + 26 * q
@@ -299,8 +300,10 @@ return function(View)
 			after(ground, s, rock, function() return off end, tilt)
 			FX.shake(ground, 0.8, 0.32)
 			-- KuraiThunderSound: a dry crack, thunder under it, then a faint coil for the arcs that still leap
-			FX.sound(ground, "boltCrack", 0.68, 0.75, 0.03, 0.05, 0.13)
-			FX.sound(ground, "boltThunder", 0.75, 0.85, 0.574, 0.22, 1.18)
+			-- KuraiBoom 2026-12-25 (SmexyWaffles: "more boomier and loud"): deeper, longer, louder, and a very low layer under it
+			FX.sound(ground, "boltCrack", 1.2, 0.65, 0.03, 0.07, 0.18, nil, 4)
+			FX.sound(ground, "boltThunder", 1.5, 0.65, 0.574, 0.5, 1.7, nil, 8)
+			FX.sound(ground, "boltThunder", 1.3, 0.42, 0.574, 0.35, 1.9, nil, 10)
 			task.delay(0.2, function()
 				if not off then FX.sound(ground, "boltCoil", 0.26, 1, 0.95, 0.4, 0.55, 0.05) end
 			end)
@@ -345,7 +348,7 @@ return function(View)
 		return e
 	end
 
-	-- in the hand, while it gathers. hum: { sound, volume, speed, from, fade } (KuraiThunderSound), swells until it is let go. each(cframe of the palm, share of the time) moves what belongs to the move itself
+	-- in the hand, while it gathers. hum: { sound, volume, speed, from, fade } (KuraiThunderSound), swells, and rings on after it is let go. each(cframe of the palm, share of the time) moves what belongs to the move itself
 	local function palm(d, hum, lamp, make)
 		local hand = d.char:FindFirstChild("Right Arm") or d.char:FindFirstChild("RightHand")
 		if not hand then return end
@@ -354,7 +357,8 @@ return function(View)
 		local each = make(host)
 		local l = light(host, 8, 0)
 		l.Color = AIR
-		FX.sound(host.Position, hum[1], hum[2], hum[3], hum[4], d.time - 0.02, hum[5], d.time - 0.02)
+		FX.sound(host.Position, hum[1], hum[2], hum[3], hum[4], d.time, hum[5], d.time * 0.6)
+		FX.crackle(host.Position, d.time, 0.5, 2) -- KuraiSparks 2026-12-25
 		FX.run(d.time, 0, function(q)
 			host.CFrame = at()
 			l.Brightness = lamp * q * r(0.4, 1)
@@ -406,7 +410,7 @@ return function(View)
 
 	---------------------------------------------------------------- FORKED BOLT: one thin bolt from the hand that splits; three shapes, then its core cools down
 	View.Charge.Lightning_Fork = function(d)
-		palm(d, { "boltCoil", 0.6, 1.1, 0.13, 0.04 }, 1.1, function(host)
+		palm(d, { "boltCoil", 1.4, 1.1, 0.13, 0.45 }, 1.1, function(host)
 			local e = knots(host, 1.9, 0)
 			e.Enabled, e.LockedToPart, e.Rotation = true, true, NumberRange.new(-180, 180)
 			local heart = glow(host, key({ 0, 0.1 }, { 0.9, 0.6 }, { 1, 0 }), d.time, 1.2)
@@ -478,11 +482,11 @@ return function(View)
 		end
 		FX.flash(split, AIR, 18, 2, 0.2)
 		FX.shake(d.ends[1].at, 0.3, 0.2)
-		FX.sound(split, "boltZap", 0.8, 1.5, 0.362, 0.17, 0.1)
-		-- one small thump, however many bodies it finds
+		FX.sound(split, "boltZap", 1.2, 1.35, 0.362, 0.19, 0.12, nil, 3)
+		-- one deep thump, however many bodies it finds (KuraiBoom 2026-12-25)
 		for _, e in d.ends do
 			if e.hit then
-				FX.sound(e.at, "boltThunder", 0.4, 1.5, 0.574, 0.05, 0.2)
+				FX.sound(e.at, "boltThunder", 1.5, 0.8, 0.574, 0.18, 0.8, nil, 8)
 				break
 			end
 		end
@@ -508,7 +512,7 @@ return function(View)
 		end
 	end
 	View.Charge.Lightning_Needle = function(d)
-		palm(d, { "boltCoil", 0.4, 1.3, 0.13, 0.03 }, 0.7, function(host)
+		palm(d, { "boltCoil", 1.2, 1.3, 0.13, 0.45 }, 0.7, function(host)
 			-- it draws out to both sides of the fist, along the way he looks
 			local root = d.char:FindFirstChild("HumanoidRootPart")
 			local b, put = pin(host, 1)
@@ -527,7 +531,7 @@ return function(View)
 		local b, put, other = pin(host, d.size * 1.7)
 		put(d.from - d.dir * 2, d.from)
 		local next = 0
-		FX.sound(d.from, "boltSnap", 1.8, 1.4, 0, 0.03, 0.07) -- one snap at the throw, nothing at the hit
+		FX.sound(d.from, "boltSnap", 2.4, 1.2, 0, 0.05, 0.1, nil, 3)
 		return Kit.flight(d, life, function(at, t)
 			put(at - d.dir * math.min(long, (at - d.from).Magnitude + 2), at)
 			if t >= next then
@@ -541,6 +545,7 @@ return function(View)
 				host:Destroy()
 				land(at, { star = 2.7, life = 0.14, sparks = 5, speed = 24, hops = { { 0.2, 0.05, 1.7 } } })
 				FX.shake(at, 0.12, 0.12)
+				FX.sound(at, "boltThunder", 1.2, 0.95, 0.574, 0.12, 0.5, nil, 8) -- KuraiBoom 2026-12-25: a short thump where it lands
 			end)
 		end)
 	end
@@ -553,7 +558,7 @@ return function(View)
 		return e
 	end
 	View.Charge.Lightning_Pearl = function(d)
-		palm(d, { "boltBuzz", 0.6, 0.8, 0.1, 0.03 }, 1.4, function(host)
+		palm(d, { "boltBuzz", 1.4, 0.8, 0.1, 0.45 }, 1.4, function(host)
 			local e = ball(host, 1, d.time)
 			e.Size = key({ 0, 0.1 }, { 0.7, 1.5 }, { 0.93, 2 }, { 1, 0 })
 			e:Emit(1)
@@ -603,8 +608,8 @@ return function(View)
 			glow(at, key({ 0, size * 0.9 }, { 0.4, size * 0.6 }, { 1, 0 }), 0.2, 3.2):Emit(1)
 			FX.flash(pos, AIR, 18, 2.4, 0.2)
 			FX.shake(pos, 0.3, 0.2)
-			FX.sound(pos, "boltBurst", 0.45, 0.8, 0.13, 0.07, 0.2)
-			FX.sound(pos, "boltThunder", 0.45, 1.2, 0.574, 0.1, 0.3)
+			FX.sound(pos, "boltBurst", 0.9, 0.7, 0.13, 0.1, 0.3, nil, 5) -- KuraiBoom 2026-12-25
+			FX.sound(pos, "boltThunder", 1.7, 0.7, 0.574, 0.3, 1.1, nil, 9)
 		end)
 	end
 end
