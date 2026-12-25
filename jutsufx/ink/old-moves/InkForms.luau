@@ -1,0 +1,219 @@
+-- KuraiOldForms 2026-12-25 (SmexyWaffles: "redo all the old moves"): the moves of the older jutsu, for InkJutsu. Server: who is hit, when, how hard. Numbers stand in JutsuBook and are those of the old forms.
+-- The clients draw them: remote Ink, "set" = something that stays for a while, "poke" = something happens to it, "end" = it is over.
+return function(Moves, K)
+	local show, id, still, turnTo, strike, blank, met = K.show, K.id, K.still, K.turnTo, K.strike, K.blank, K.met
+	local FAR = 260
+	local remote = game:GetService("ReplicatedStorage").Kurai.Remotes:WaitForChild("Ink")
+	local FLAT = Vector3.new(1, 0, 1)
+
+	-- everybody alive within reach whom this caster may hurt
+	local function foes(char, pos, reach)
+		local Core, list = K.core(), {}
+		for _, c in workspace.Alive:GetChildren() do
+			local r = c ~= char and Core.alive(c) and c:FindFirstChild("HumanoidRootPart")
+			if r and (r.Position - pos).Magnitude <= reach and Core.nearestEnemy(char, r.Position, 1) == c then table.insert(list, c) end
+		end
+		return list
+	end
+
+	-- something that stays. Whoever walks up to it later is told as well. where() -> its place now
+	local function stay(data, where)
+		local n, t0, seen, over = id(), os.clock(), {}, false
+		data.id = n
+		local function tell()
+			local pos = where()
+			if not pos then return end
+			for _, p in game.Players:GetPlayers() do
+				local r = p.Character and p.Character:FindFirstChild("HumanoidRootPart")
+				if not seen[p] and (not r or (r.Position - pos).Magnitude < FAR) then
+					seen[p] = true
+					data.age = os.clock() - t0
+					remote:FireClient(p, "set", data)
+				end
+			end
+		end
+		tell()
+		if data.time > 3 then
+			task.spawn(function()
+				while not over and os.clock() - t0 < data.time do
+					task.wait(1)
+					if not over then tell() end
+				end
+			end)
+		end
+		local function send(what, d)
+			d.id, d.jutsu = n, data.jutsu
+			for p in seen do if p.Parent then remote:FireClient(p, what, d) end end
+		end
+		return {
+			poke = function(d) if not over then send("poke", d) end end,
+			stop = function(d)
+				if over then return end
+				over = true
+				send("end", d or {})
+			end,
+		}
+	end
+
+	-- the usual beginning: turn, draw back, wait. Gives the arm, or nil when he was hit
+	local function begin(cast, j, clip)
+		local v, char = j.Values, cast.ctx.character
+		turnTo(char, cast.ctx.aim)
+		local arm = strike(char, clip, v.wind)
+		show(char.HumanoidRootPart.Position, "charge", { jutsu = j.Id, char = char, time = v.wind })
+		task.wait(v.wind)
+		if not still(char) then arm.stop() return nil end
+		return arm, char.HumanoidRootPart
+	end
+
+	-- left in the ground, waiting for a foot
+	function Moves.Trap(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm, root = begin(cast, j, "ReleaseGroundSlam")
+		if not arm then return end
+		arm.go(0.25, 0.4)
+		local pos = Core.placeAt(cast, v.range)
+		local S = stay({ jutsu = j.Id, at = pos, from = root.Position, radius = v.splash, arm = v.arm, time = v.arm + v.duration }, function() return pos end)
+		task.spawn(function()
+			task.wait(v.arm)
+			local t0 = os.clock()
+			while os.clock() - t0 < v.duration and char.Parent do
+				if #foes(char, pos, v.trigger) > 0 then
+					S.stop({ at = pos, hit = true })
+					Core.splashHit(cast, pos + Vector3.new(0, 1, 0), v.splash, v.damage * cast.dmgScale, {}, pos)
+					return
+				end
+				task.wait(0.1)
+			end
+			S.stop({ at = pos })
+		end)
+	end
+
+	-- worn on the body: whoever comes close pays for it, each of them once every v.every seconds
+	function Moves.Mantle(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm, root = begin(cast, j, "ReleaseRaise")
+		if not arm then return end
+		arm.go(0.25, 0.4)
+		local S = stay({ jutsu = j.Id, char = char, at = root.Position, time = v.duration }, function() return root.Parent and root.Position end)
+		local token = cast.castId
+		char:SetAttribute("KuraiJutsuArmour", cast.N.id)
+		char:SetAttribute("KuraiJutsuArmourId", token)
+		task.spawn(function()
+			local t0, last = os.clock(), {}
+			while os.clock() - t0 < v.duration and Core.alive(char) and char:GetAttribute("KuraiJutsuArmourId") == token do
+				for _, c in foes(char, root.Position, v.reach) do
+					if os.clock() - (last[c] or -100) >= v.every then
+						last[c] = os.clock()
+						S.poke({ at = c.HumanoidRootPart.Position })
+						Core.applyHit(cast, c, v.damage * cast.dmgScale, { from = root.Position, knockback = v.knockback, stun = v.stun })
+					end
+				end
+				task.wait(0.15)
+			end
+			S.stop()
+			if char:GetAttribute("KuraiJutsuArmourId") == token then
+				char:SetAttribute("KuraiJutsuArmour", nil)
+				char:SetAttribute("KuraiJutsuArmourId", nil)
+			end
+		end)
+	end
+
+	-- hunts one enemy. The clients steer their own picture the same way and are put right six times a second
+	function Moves.Dragon(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm, root = begin(cast, j, "ReleasePush")
+		if not arm then return end
+		arm.go(0.35, 0.4)
+		local from = root.Position + root.CFrame.LookVector * 3 + Vector3.new(0, 1.2, 0)
+		local dir = Core.aimDir(char, cast.ctx.aim, from)
+		local goal = Core.nearestEnemy(char, cast.ctx.aim, 35) or Core.nearestEnemy(char, from + dir * 15, 35)
+		local n = id()
+		show(from, "fly", { id = n, jutsu = j.Id, char = char, from = from, dir = dir, speed = v.speed, range = v.range, size = v.size, homing = v.homing, target = goal })
+		local P = Core.spawnProjectile(cast, {
+			origin = from, dir = dir, speed = v.speed, range = v.range, radius = v.size / 2, damage = v.damage * cast.dmgScale, splash = v.splash,
+			knockback = v.knockback, homing = v.homing, visual = blank(0.2),
+			ink = function(P, pos, target) show(pos, "end", { id = n, jutsu = j.Id, at = met(P, pos, target), dir = P.dir, hit = target ~= nil }) end,
+		})
+		P.target = goal
+		task.spawn(function()
+			while not P.dead do
+				task.wait(0.16)
+				if not P.dead then show(P.pos, "poke", { id = n, at = P.pos, dir = P.dir, target = P.target }) end
+			end
+		end)
+	end
+
+	-- copies of himself that run at the enemy and strike. Only their places live here; the clients draw the bodies
+	function Moves.Twins(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm, root = begin(cast, j, "ReleasePush")
+		if not arm then return end
+		arm.go(0.25, 0.4)
+		local first = Core.nearestEnemy(char, cast.ctx.aim, v.acquire)
+		for k = 1, v.count do
+			local side = (k - (v.count + 1) / 2) * 4
+			local start = root.CFrame * CFrame.new(side == 0 and 3 or side, 0, -2)
+			local pos, target, blows = start.Position, first, v.blows
+			local S = stay({ jutsu = j.Id, char = char, k = k, at = pos, look = start.LookVector, speed = v.speed, time = v.duration + 0.5 }, function() return pos end)
+			task.spawn(function()
+				local t0, last, told = os.clock(), 0, 0
+				while os.clock() - t0 < v.duration do
+					local dt = task.wait(0.05)
+					if not Core.alive(char) then break end
+					if not target or not Core.alive(target) then target = Core.nearestEnemy(char, pos, v.acquire) end
+					local goal = target and target.HumanoidRootPart.Position or cast.ctx.aim
+					local to = (goal - pos) * FLAT
+					-- they come from different sides, not all in one spot
+					local a = (k - 1) / v.count * math.pi * 2
+					local own = target and goal + Vector3.new(math.cos(a), 0, math.sin(a)) * (v.reach - 1.5) or goal
+					local way = (own - pos) * FLAT
+					if to.Magnitude > v.reach - 1 then
+						pos += way.Unit * math.min(way.Magnitude, v.speed * dt)
+						pos = Vector3.new(pos.X, Core.groundAt(pos).Y + 3, pos.Z)
+					end
+					local blow = target and to.Magnitude <= v.reach and os.clock() - last >= v.every
+					if blow or os.clock() - told > 0.14 then
+						told = os.clock()
+						S.poke({ at = pos, goal = goal, blow = blow or nil })
+					end
+					if blow then
+						last = os.clock()
+						Core.applyHit(cast, target, v.damage * cast.dmgScale, { from = pos, knockback = v.knockback })
+						blows -= 1
+						if blows <= 0 then task.wait(0.3) break end
+					end
+				end
+				S.stop({ at = pos })
+			end)
+		end
+	end
+
+	-- a ring of seals round a place: they are written, glow for a moment, and all of them let go at whoever stands inside
+	function Moves.Seals(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm = begin(cast, j, "ReleaseGroundSlam")
+		if not arm then return end
+		arm.go(0.3, 0.4)
+		local middle, spots = Core.placeAt(cast, v.range), {}
+		for k = 1, v.count do
+			local a = k / v.count * math.pi * 2
+			spots[k] = Core.groundAt(middle + Vector3.new(math.cos(a), 0, math.sin(a)) * v.ring)
+		end
+		local S = stay({ jutsu = j.Id, at = middle, spots = spots, wait = v.delay, time = v.delay + 1 }, function() return middle end)
+		task.wait(v.delay)
+		for _, p in spots do
+			local from = p + Vector3.new(0, 2, 0)
+			local target = Core.nearestEnemy(char, middle, 25)
+			local goal = target and target.HumanoidRootPart.Position or middle + Vector3.new(0, 2, 0)
+			local dir = (goal - from).Magnitude > 0.5 and (goal - from).Unit or Vector3.yAxis
+			local n = id()
+			show(from, "fly", { id = n, jutsu = j.Id, from = from, dir = dir, speed = v.speed, range = v.reach, size = v.size })
+			Core.spawnProjectile(cast, {
+				origin = from, dir = dir, speed = v.speed, range = v.reach, radius = v.size / 2, damage = v.damage * cast.dmgScale, splash = v.splash, visual = blank(0.2),
+				ink = function(P, pos, t) show(pos, "end", { id = n, jutsu = j.Id, at = met(P, pos, t), dir = P.dir, hit = t ~= nil, size = v.size }) end,
+			})
+		end
+		S.stop({ at = middle, hit = true })
+	end
+end
