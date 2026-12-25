@@ -1,4 +1,4 @@
-# Tongue of Flame and Scattering Sparks out of real filmed fire (25 December 2026, for SmexyWaffles). INSTALLED in main, wait for a verdict
+# Tongue of Flame and Scattering Sparks out of real filmed fire (25 December 2026, for SmexyWaffles). INSTALLED in main, APPROVED by SmexyWaffles ("Yes, looks good")
 SmexyWaffles: "make them extremely realistic", "use real life fire", "make the sounds more flame like and less wooshy".
 Look: `progress/jutsu/fire-moves-real.mp4`, stills `fire-moves-real-tongue.jpg` and `-sparks.jpg` (on SmexyWaffles' PC only). In the clip the crackle is still a bit softer than in the game now.
 - **Changed in main:** only `ReplicatedStorage.Kurai.InkFlame` (4,582 -> 17,224 characters, tags KuraiRealFire, KuraiFlameSound). It now holds both moves and the flames on a burning body (`View.burn`, for every fire jutsu, the Fireball's too). `InkFire` (the Fireball) is not touched. Undo: text of `ServerStorage.KuraiCombatOld.InkFlame_realfire_2026-12-25`.
