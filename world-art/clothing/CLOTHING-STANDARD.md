@@ -23,6 +23,18 @@
 - Muted, a little grey, never bright or pure. A new village keeps the same greyness and brightness and only changes the hue of its base and accent (write its row here with the first outfit).
 - Every piece also comes in the shared dyes night, pine, bark, linen, navy, so pieces of different outfits mix.
 
+**Sand (approved with set 5, owner, 25 December: "yes approve"):**
+| Role | Values |
+|---|---|
+| Sand base | #989286, #8a8272, #aaa598 |
+| Dark | #303136, #3f3a39, #4d4442 (warm top) |
+| Leather | #463c38 (#574b46 turns orange in game light) |
+| Linen | #d0cfcb, #bfbdb7 |
+| Accent | wine #5f3944 |
+| Headband | black |
+
+**Long clothing is moving cloth** (owner: "it needs to be animated cloth then so it can move"): whole panels with bones hanging from the hip, never stiff halves on the legs. How: `OUTFIT-BRIEF.md` and note `helper-moving-cloth`.
+
 ## Material and detail
 - Same painted cloth everywhere: fine twill, soft shading, a visible seam line with small stitches along edges. Same brightness and stitch size as sheet v43 and l43 (`src/leaf_43hd.py`); reuse those paint functions, do not invent new ones.
 - Metal small and dull (#8c8f8a to #8d9298): snaps, simple buckles, a guard plate. No gold, except a small button.

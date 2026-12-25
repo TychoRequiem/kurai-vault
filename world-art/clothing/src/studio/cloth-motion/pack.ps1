@@ -1,7 +1,7 @@
 # Puts the sources of this folder in one file that Studio can read: game:GetObjects("rbxasset://n2r/cloth/cloth.rbxmx") -> ModuleScripts with the names of the files.
 $here = $PSScriptRoot
 $x = '<roblox version="4">'
-Get-ChildItem $here -Filter *.luau | ForEach-Object {
+Get-ChildItem $here -Filter *.luau | Where-Object Name -notmatch '_main_' | ForEach-Object {
 	$s = [IO.File]::ReadAllText($_.FullName).Replace(']]>', ']] >')
 	$n = $_.Name -replace '(\.client)?\.luau$', ''
 	$x += '<Item class="ModuleScript"><Properties><string name="Name">' + $n + '</string><ProtectedString name="Source"><![CDATA[' + $s + ']]></ProtectedString></Properties></Item>'

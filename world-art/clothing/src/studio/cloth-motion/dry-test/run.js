@@ -26,9 +26,9 @@ function figure(space, BONES_ = BONES) {
 	const root = part('HumanoidRootPart', 2, 2, 1); root.AssemblyLinearVelocity = new V3();
 	c.cloth = BONES_.map((d) => {
 		const acc = new Inst('Accessory', d.part, c); acc.At = { Part: d.part };
-		const h = new Inst('MeshPart', 'Handle', acc); h.seat = at(...d.centre); h.Size = new V3(...d.size); acc.handle = h;
+		const h = new Inst('MeshPart', 'Handle', acc); h.seat = at(...d.centre); h.Size = new V3(...d.size); h.on = d.limb || 'Torso'; acc.handle = h;
 		const made = {};
-		for (const b of d.bones) { const p = b.parent ? made[b.parent] : h; const o = b.parent ? d.bones.find((q) => q.name === b.parent).part : [0, 0, 0]; const k = new Inst('Bone', b.name, p); k.CFrame = at(b.part[0] - o[0], b.part[1] - o[1], b.part[2] - o[2]); k.Transform = at(0, 0, 0); made[b.name] = k; k.home = at(...b.torso); }
+		for (const b of d.bones) { const p = b.parent ? made[b.parent] : h; const o = b.parent ? d.bones.find((q) => q.name === b.parent).part : [0, 0, 0]; const k = new Inst('Bone', b.name, p); k.CFrame = at(b.part[0] - o[0], b.part[1] - o[1], b.part[2] - o[2]); k.Transform = at(0, 0, 0); made[b.name] = k; k.home = at(...(b.torso || b.limb)); }
 		acc.bones = made; return acc;
 	});
 	c.torso = torso; c.root = root;
@@ -36,13 +36,21 @@ function figure(space, BONES_ = BONES) {
 }
 // pose: { pos, pitch (+ = lean forward), yaw, roll, legs: { R: [forward, out, twist], L } } in degrees
 function place(c, p) {
+	if (p.real) { // our own animation: places read from the clip
+		const at0 = at(...p.pos).times(turn(Y, (p.yaw || 0) * rad));
+		c.root.CFrame = at0; c.root.AssemblyLinearVelocity = new V3(...p.vel);
+		c.torso.CFrame = at0.times(p.real.torso);
+		for (const n of ['Right Leg', 'Left Leg']) c[n].CFrame = c.torso.CFrame.times(p.real[n]);
+		for (const a of c.cloth) a.handle.CFrame = c[a.handle.on].CFrame.times(a.handle.seat);
+		return;
+	}
 	c.torso.CFrame = at(...p.pos).times(turn(Y, (p.yaw || 0) * rad)).times(turn(X, -(p.pitch || 0) * rad)).times(turn(Zed, (p.roll || 0) * rad));
 	c.root.CFrame = at(p.pos[0], p.root === undefined ? p.pos[1] : p.root, p.pos[2]); c.root.AssemblyLinearVelocity = new V3(...p.vel);
 	for (const [k, name] of [['R', 'Right Leg'], ['L', 'Left Leg']]) {
 		const [f, o, t] = [...p.legs[k], 0, 0], s = HOLD[name];
 		c[name].CFrame = c.torso.CFrame.times(at(s, -1, 0)).times(turn(Zed, (o || 0) * rad * Math.sign(s))).times(turn(X, f * rad)).times(turn(Y, (t || 0) * rad)).times(at(0, -1, 0));
 	}
-	for (const a of c.cloth) a.handle.CFrame = c.torso.CFrame.times(a.handle.seat);
+	for (const a of c.cloth) a.handle.CFrame = c[a.handle.on].CFrame.times(a.handle.seat);
 }
 // ---- the cloth as it would be drawn: points of the mesh moved by the bones, weights as in skirt_07.py
 const STEP = 0.375, Y0 = -0.62;
@@ -87,6 +95,33 @@ const MOVES = {
 	teleport: { len: 2, f: (t) => (t < 1 ? run(t, 32, 62, 1.7, 14, 0.9) : { ...STAND, pos: [500, 40, 500], yaw: 137 }) },
 	turning: { len: 2, f: (t) => ({ ...run(t, 32, 62, 1.7, 14, 0.9), pos: [0, 3, 0], yaw: 180 * clamp((t - 1) / 0.12, 0, 1), vel: t < 1.06 ? [0, 0, -32] : [0, 0, 32] }) },
 };
+// ---- the same with our own animations, read by clips.py (run.ps1 does it)
+const REAL = [];
+if (process.env.CLOTH_CLIPS && fs.existsSync(process.env.CLOTH_CLIPS)) {
+	const D = JSON.parse(fs.readFileSync(process.env.CLOTH_CLIPS, 'utf8')), cf = (a) => new CF(new V3(a[0], a[1], a[2]), new V3(a[3], a[4], a[5]), new V3(a[6], a[7], a[8]), new V3(a[9], a[10], a[11]));
+	for (const c of Object.values(D)) c.frames = c.frames.map((f) => { const torso = cf(f.Torso); return { torso, 'Right Leg': torso.ToObjectSpace(cf(f['Right Leg'])), 'Left Leg': torso.ToObjectSpace(cf(f['Left Leg'])) }; });
+	const mixed = (a, b, k) => Object.fromEntries(Object.keys(a).map((n) => [n, a[n].Lerp(b[n], k)]));
+	const clip = (n, t) => { const c = D[n], u = (c.loop ? t % c.length : clamp(t, 0, c.length)) / c.length * (c.frames.length - 1), i = Math.min(Math.floor(u), c.frames.length - 2); return mixed(c.frames[i], c.frames[i + 1], u - i); };
+	const still0 = { torso: at(0, 0, 0), 'Right Leg': at(0.5, -2, 0), 'Left Leg': at(-0.5, -2, 0) };
+	const FADE = 0.1; // between two animations
+	// parts: [clip or null, from second, speed forwards, speed upwards at the start]
+	const play = (...parts) => (t) => {
+		const pose = (i, u) => (parts[i][0] ? clip(parts[i][0], u - parts[i][1]) : still0);
+		let i = 0; while (i + 1 < parts.length && t >= parts[i + 1][1]) i++;
+		let q = pose(i, t); if (i > 0 && t - parts[i][1] < FADE) q = mixed(pose(i - 1, t), q, ease((t - parts[i][1]) / FADE));
+		let z = 0, y = 3, up = 0;
+		parts.forEach((p, k) => { const end = k + 1 < parts.length ? parts[k + 1][1] : 1e9, d = clamp(t, p[1], end) - p[1]; z -= p[2] * d; });
+		for (const p of parts) if (p[3] && t >= p[1]) { const d = t - p[1], h = p[3] * d - 98.1 * d * d; if (h > 0) { y = 3 + h; up = p[3] - 196.2 * d; } }
+		return { real: q, pos: [0, y, z], vel: [0, up, -parts[i][2]] };
+	};
+	MOVES['our walk'] = { len: 3, f: play(['Walk2', 0, 14]) };
+	MOVES['our sprint'] = { len: 3, f: play(['Sprint3', 0, 32]) };
+	MOVES['our stop'] = { len: 3.2, f: play(['Sprint3', 0, 32], [null, 2, 0]) };
+	MOVES['our sweep'] = { len: 1.7, f: play([null, 0, 0], ['Sweep', 0.4, 0], [null, 1.2, 0]) };
+	MOVES['our kick'] = { len: 1.7, f: play([null, 0, 0], ['LaunchKick', 0.4, 0], [null, 1.15, 0]) };
+	MOVES['our jump'] = { len: 2.7, f: play(['Sprint3', 0, 32], ['Jump2', 2, 32, 50], ['Fall2', 2.4, 32], [null, 2.51, 0]) };
+	REAL.push('our walk', 'our sprint', 'our stop', 'our sweep', 'our kick', 'our jump');
+}
 const camera = { CFrame: at(0, 3, 0), FieldOfView: 70 };
 G.workspace = { CurrentCamera: camera, Raycast: (from) => ({ Normal: new V3(0, 1, 0), Position: new V3(from.X, 0, from.Z) }) };
 G.typeof = (x) => typeof x;
@@ -131,11 +166,11 @@ function test(name, fps, { level = 2, hitch = 0 } = {}) {
 	return results[key];
 }
 if (require.main === module) {
-for (const name of Object.keys(MOVES)) for (const fps of [144, 60, 30, 10]) test(name, fps);
+for (const name of Object.keys(MOVES).filter((n) => !REAL.includes(n))) for (const fps of [144, 60, 30, 10]) test(name, fps);
 for (const name of ['walk', 'sprint', 'slide', 'highkick', 'jump']) test(name, 60, { level: 1 });
 const cols = ['leg', 'hinge', 'torso', 'floor', 'speed', 'long', 'short', 'wide', 'wide95', 'narrow', 'shake', 'front', 'back', 'rest', 'at'];
 console.log('move'.padEnd(17) + cols.map((k) => k.padStart(k === 'front' || k === 'back' ? 10 : 7)).join(''));
 for (const [k, v] of Object.entries(results)) console.log(k.padEnd(17) + cols.map((q) => (q === 'at' ? '  ' + v[q] : String(v[q] === undefined ? '' : v[q]).padStart(q === 'front' || q === 'back' ? 10 : 7))).join(''));
 fs.writeFileSync(process.argv[4], JSON.stringify({ results, film }));
 }
-module.exports = { figure, place, MOVES, M, camera, hold, still, STAND };
+module.exports = { figure, place, MOVES, M, camera, hold, still, STAND, REAL };

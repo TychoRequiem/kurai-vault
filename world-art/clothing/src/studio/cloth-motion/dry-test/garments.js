@@ -1,14 +1,14 @@
 'use strict';
 // All garments with bones, with their real meshes: every point is moved by the bones as the engine does it and tested against the legs.
-// node garments.js <ClothMotion.js> <sand07_bones.json> <models folder> [out.json]
-const { figure, place, MOVES, M, camera, hold, still, STAND } = require('./run.js'), R = require('./roblox.js'), { G, V3, add, sub, mul } = R, fs = require('fs'), path = require('path');
+// node garments.js <ClothMotion.js> <sand07_bones.json> <models folder> [out.json] [titles, with a comma between]
+const { figure, place, MOVES, M, camera, hold, still, STAND, REAL } = require('./run.js'), R = require('./roblox.js'), { G, V3, add, sub, mul } = R, fs = require('fs'), path = require('path');
 const dir = process.argv[4], C = M.get('Config');
 const SETS = [
 	['Sand 7', 'sand07_bones.json', { DressFront: 'hq_v07_front', DressBack: 'hq_v07_back' }], ['Sand 8', 'sand08_bones.json', { DuneEnd: 'hq_v08_end' }],
 	['Sand 9', 'sand09_bones.json', { SplitSkirtFront: 'hq_v09_front', SplitSkirtBack: 'hq_v09_back' }], ['Sand 10', 'sand10_bones.json', { ToggleFront: 'hq_v10_front', ToggleBack: 'hq_v10_back' }],
 	['Sand 11', 'sand11_bones.json', { DrapeFront: 'hq_v11_front', DrapeBack: 'hq_v11_back' }], ['Sand 12', 'sand12_bones.json', { RobeFrontR: 'hq_v12_robefrontr', RobeFrontL: 'hq_v12_robefrontl', RobeBack: 'hq_v12_robeback' }],
 	['Sand 48', 'sand48_bones.json', { TravelFrontR: 'hq_v48_travelfrontr', TravelFrontL: 'hq_v48_travelfrontl', TravelBack: 'hq_v48_travelback' }], ['Leaf 43', 'leaf43m_bones.json', { SkirtFrontR: 'hq_m43_SkirtFrontR', SkirtFrontL: 'hq_m43_SkirtFrontL', SkirtBack: 'hq_m43_SkirtBack' }], ['Leaf 44', 'leaf44m_bones.json', { WrapSkirtFront: 'hq_m44_WrapSkirtFront', WrapSkirtBack: 'hq_m44_WrapSkirtBack', LinenApron: 'hq_m44_LinenApron' }],
-	['Sand 50', 'sand50_bones.json', { TownDressFront: 'hq_v50_towndressfront', TownDressBack: 'hq_v50_towndressback', TownVestFront: 'hq_v50_townvestfront', TownVestBack: 'hq_v50_townvestback' }], ['Sand 52', 'sand52_bones.json', { HighRobeFront: 'hq_v52_highrobefront', HighRobeBack: 'hq_v52_highrobeback' }], ['Sand 53', 'sand53_bones.json', { WorkBibSkirt: 'hq_v53_workbibskirt' }],
+	['Sand 50', 'sand50_bones.json', { TownDressFront: 'hq_v50_towndressfront', TownDressBack: 'hq_v50_towndressback', TownVestFront: 'hq_v50_townvestfront', TownVestBack: 'hq_v50_townvestback' }], ['Sand 52', 'sand52_bones.json', { HighRobeFront: 'hq_v52_highrobefront', HighRobeBack: 'hq_v52_highrobeback' }], ['Sand 49', 'sand49_bones.json', { DuskLegR: 'hq_v49_dusklegr', DuskLegL: 'hq_v49_dusklegl' }], ['Sand 53', 'sand53_bones.json', { WorkBibSkirt: 'hq_v53_workbibskirt' }],
 ];
 MOVES.slideout = { len: 2, f: hold(STAND, still({ pos: [0, 1.4, 0], root: 3, pitch: -42, vel: [0, 0, -36], legs: { R: [45, 8], L: [66, 12] } }), 0.4, 0.55, 1.5, 1.7) };
 MOVES.kickout = { len: 1.8, f: hold(STAND, still({ pitch: -10, legs: { R: [82, 25], L: [-8] } }), 0.4, 0.5, 0.9, 1.1) };
@@ -34,24 +34,28 @@ function drawn(acc, m) {
 }
 C.set('Budget', 1e9); C.set('Full', 10);
 const film = {}, tris = {};
-console.log('\nALL GARMENTS, REAL MESHES. Deepest point inside a leg (studs), below the hinge zone (.35) | in brackets: most points deeper than .02 at one moment | widest 1% of the edges against rest');
-const names = ['stand', 'walk', 'sprint', 'stop', 'slide', 'slideout', 'highkick', 'kickout', 'sidekick', 'sweep', 'jump', 'thrown', 'sit'];
+if (require.main === module) console.log('\nALL GARMENTS, REAL MESHES. Deepest point inside a leg (studs), below the hinge zone (.35) | in brackets: most points deeper than .02 at one moment | widest 1% of the edges against rest');
+const names = ['stand', 'walk', 'sprint', 'stop', 'slide', 'slideout', 'highkick', 'kickout', 'sidekick', 'sweep', 'jump', 'thrown', 'sit', ...REAL];
+if (require.main === module) {
 for (const [title, json, files] of SETS) {
+	if (process.argv[6] && !process.argv[6].split(',').includes(title)) continue;
 	if (!fs.existsSync(path.join(dir, json))) { console.log(title, 'no file'); continue; }
+	if (!Object.keys(files).every((n) => M.get('Garments').get(n))) { console.log(title, 'no entry'); continue; }
 	const D = JSON.parse(fs.readFileSync(path.join(dir, json), 'utf8')), out = [], meshes = D.map((d) => mesh(files[d.part]));
 	tris[title] = meshes.map((m) => m.tris);
 	for (const name of names) {
 		const move = MOVES[name], c = figure(G.workspace, D); place(c, move.f(0));
 		c.cloth.forEach((a) => { if (!R.tr(M.get('Attach')(a))) throw new Error(`${a.Name} not attached`); });
 		const base = c.cloth.map((a, k) => drawn(a, meshes[k])), hinge = c.cloth.map((a) => Math.max(...Object.entries(a.bones).filter(([n]) => n.endsWith('_r1')).map(([, b]) => b.home.p.Y)));
-		const legs = ['Right Leg', 'Left Leg'], rest = [0.5, -0.5].map((x) => G.CFrame.new(x, -2, 0)), wide = [], frames = [];
+		const legs = ['Right Leg', 'Left Leg'], rest2 = [0.5, -0.5].map((x) => G.CFrame.new(x, -2, 0)), wide = [], frames = [];
 		let worst = 0, share = 0, where = '';
 		for (let t = 0, i = 0; t <= move.len; t += 1 / 60, i++) {
 			place(c, move.f(t)); camera.CFrame = c.torso.CFrame; M.get('Pump')(1 / 60, true);
-			const rel = legs.map((n) => c.torso.CFrame.ToObjectSpace(c[n].CFrame)), now = c.cloth.map((a, k) => drawn(a, meshes[k]));
+			const legs2 = legs.map((n) => c.torso.CFrame.ToObjectSpace(c[n].CFrame)), now = c.cloth.map((a, k) => drawn(a, meshes[k]));
 			let n = 0, all = 0;
 			now.forEach((pts, k) => {
 				pts.forEach((q, j) => {
+					const own = D[k].limb, rel = own ? [G.CFrame.identity] : legs2, rest = own ? rel : rest2; // cloth on a leg: in the space of that leg
 					const r = base[k][j]; if (!(Math.abs(q.X) < 20)) throw new Error(`${title} ${name} NaN`);
 					if (r.Y > hinge[k] - 0.35 || Math.max(...rest.map((cf) => inside(cf, r))) > 0) return;
 					all++; const d = Math.max(...rel.map((cf) => inside(cf, q)));
@@ -61,13 +65,18 @@ for (const [title, json, files] of SETS) {
 				if (i % 6 === 0) for (const [u, v] of meshes[k].edges) { const l = sub(base[k][u], base[k][v]).Magnitude; if (l > 0.06) wide.push(sub(pts[u], pts[v]).Magnitude / l); }
 			});
 			share = Math.max(share, n / Math.max(all, 1));
-			if (process.argv[5]) frames.push({ t, legs: rel.map((q) => [q.p, q.x, q.y, q.z].map((v) => [v.X, v.Y, v.Z])), pts: now.map((a) => a.map((q) => [q.X, q.Y, q.Z].map((v) => +v.toFixed(3)))) });
+			if (process.argv[5]) frames.push({ t, legs: legs2.map((q) => [q.p, q.x, q.y, q.z].map((v) => [v.X, v.Y, v.Z])), pts: now.map((a, k) => a.map((q) => (D[k].limb ? legs2[legs.indexOf(D[k].limb)].PointToWorldSpace(q) : q)).map((q) => [q.X, q.Y, q.Z].map((v) => +v.toFixed(3)))) });
 		}
 		wide.sort((a, b) => a - b);
-		out.push(`${name.padEnd(9)} ${worst.toFixed(3)} (${(share * 100).toFixed(0)}%) x${wide[Math.floor(wide.length * 0.99)].toFixed(2)}${worst > 0.05 ? '  ' + where : ''}`);
+		out.push(`${name.padEnd(9)} ${worst.toFixed(3)} (${(share * 100).toFixed(0)}%) x${wide[Math.floor(wide.length * 0.99)].toFixed(2)}${worst > 0.025 ? '  ' + where : ''}`);
 		if (process.argv[5]) film[`${title} ${name}`] = frames;
 		c.cloth.forEach((a) => M.get('Release')(a));
 	}
 	console.log(`== ${title}\n   ${out.join('\n   ')}`);
 }
-if (process.argv[5]) fs.writeFileSync(process.argv[5], JSON.stringify({ film, tris }));
+if (process.argv[5]) { // piece by piece: too long for one text
+	const f = fs.openSync(process.argv[5], 'w'), put = (x) => fs.writeSync(f, x);
+	put('{"film":{'); Object.entries(film).forEach(([k, v], i) => put(`${i ? ',' : ''}${JSON.stringify(k)}:${JSON.stringify(v)}`)); put(`},"tris":${JSON.stringify(tris)}}`); fs.closeSync(f);
+}
+}
+module.exports = { SETS, mesh, drawn, inside };
