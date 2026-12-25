@@ -9,5 +9,5 @@ Look and listen: `progress/jutsu/lightning-installed.mp4`, picture `lightning-in
 **Play tests** (dummy on dummy): Thunderbolt 18, the other three 14, every cast; Thunderbolt hits at 5 studs beside the aim point, not at 10. No errors from these scripts, no effects left behind. First casts are complete once a character has spawned.
 
 **Open:** slopes, walls, several targets, other players, sound at a distance and in a fight with many casts not tested. Place not saved by hand, not published, not in the villages.
-**For the next test:** without a character the pictures are not preloaded (white blocks), and the menu kicks after 180 s ("No camping server menu"), which ends the run.
+**For the next test:** without a character the pictures are not preloaded (white blocks). The menu kick after 180 s that ended test runs has since been removed from main.
 Settings are back: SaveInStudio true, TravelServer on, PlaceRole Menu.
