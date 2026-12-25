@@ -168,3 +168,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-lightning-sound]]: real sounds for the four lightning moves (Creator Store), film with sound, settings and install steps, not installed
 - [[2026-12-25-helper-sand07]]: Sand 7 garments (split dress, long bandages) modelled offline: triangles, colour row for Sand, ids, steps left for Studio
 - [[2026-12-25-waffles-lightning-install]]: lightning family and thunder sounds installed and tested in main
+- [[2026-12-25-waffles-water]]: water moves in the style of Water Lash, in progress
