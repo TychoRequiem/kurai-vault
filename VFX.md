@@ -8,7 +8,7 @@
 | `fireball-v12-real-sound.mp4` | Fireball, approved: "fireball is nice". The bar for all jutsu |
 | `thunderbolt-aftermath.mp4` | Thunderbolt, approved: "i like it yes". The bar for all lightning |
 | `leaf-earth-wall-2026-12-24.jpg` | Earth Wall in Leaf |
-| `lightning-family.mp4` | Forked Bolt, Thunder Needle, Storm Pearl: made and tested in the editor, not in the game yet; yours to decide |
+| `lightning-family.mp4` | Forked Bolt, Thunder Needle, Storm Pearl: installed in main, play test still to do |
 | `lightning-sound.mp4` | Real sounds for the four lightning moves: same |
 
 ## What the owner likes, in their own words
@@ -17,7 +17,7 @@
 - On jutsu in general: "the jutsu it makes need to look good and fitting to the game".
 - On fire: a burn-out that is too quick is wrong; let it die down.
 
-## Ready, only has to go into the game
+## Installed in main, still to play test (25 December): `vault-inbox/2026-12-25-waffles-lightning-install.md`
 1. **Three lightning moves + Thunderbolt on slopes.** Upload three pictures (`pearl`, `needle`, `fork`), then install. Exact steps: `vault-inbox/2026-12-25-helper-lightning-family.md`.
 2. **Lightning sounds.** Steps: `vault-inbox/2026-12-25-helper-lightning-sound.md`, ids in `sfx/lightning/sounds.json`. Use the `InkLightning` of step 1.
 

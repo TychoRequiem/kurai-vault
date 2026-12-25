@@ -34,7 +34,7 @@ return function(View)
 	---------------------------------------------------------------- THUNDERBOLT: it gathers in the hand, a faint feeler comes down, then it strikes
 	-- KuraiRealLightning 2026-12-25 (owner: "a bit of both", real and anime): the paths, fine branches and the discharge over the ground come from a simulated
 	-- discharge, with bold anime strokes over them: vfx-models/elemental-3d/real-lightning/both.py. Every flash is another bolt; the last one cools down.
-	for name, id in { rbolt0 = "rbxasset://n2r/real/bolt0_109.png", rbolt1 = "rbxasset://n2r/real/bolt1_109.png", rbolt2 = "rbxasset://n2r/real/bolt2_109.png", rcore0 = "rbxasset://n2r/real/core0_109.png", rcore1 = "rbxasset://n2r/real/core1_109.png", rember0 = "rbxasset://n2r/real/ember0_109.png", rember1 = "rbxasset://n2r/real/ember1_109.png", rground = "rbxasset://n2r/real/ground_109.png", rcrown = "rbxasset://n2r/real/crown_109.png" } do FX.Sheet[name] = id end
+	for name, id in { rbolt0 = "rbxasset://n2r/real/bolt0_110.png", rbolt1 = "rbxasset://n2r/real/bolt1_110.png", rbolt2 = "rbxasset://n2r/real/bolt2_110.png", rcore0 = "rbxasset://n2r/real/core0_110.png", rcore1 = "rbxasset://n2r/real/core1_110.png", rember0 = "rbxasset://n2r/real/ember0_110.png", rember1 = "rbxasset://n2r/real/ember1_110.png", rground = "rbxasset://n2r/real/ground_110.png", rcrown = "rbxasset://n2r/real/crown_110.png" } do FX.Sheet[name] = id end
 	FX.Sheet.zspark, FX.Sheet.zfog = "rbxassetid://16879603071", "rbxassetid://16509877465" -- ZonitoVisuals, see vfx-textures/zonito/used.md
 	local AIR = C(150, 184, 255) -- what its light does to the world
 	-- KuraiThunderAfter 2026-12-25 (owner: "make it smaller"): BIG scales bolt, crown, flash, lamp, splinters and smoke together. The discharge flat on the
@@ -63,7 +63,7 @@ return function(View)
 		heart:Emit(1)
 		local l = light(host, 9, 0)
 		l.Color = AIR
-		FX.sound(host.Position, "boltIn", 0.45, 1.1)
+		FX.sound(host.Position, "boltCoil", 0.8, 0.9, 0.13, d.time - 0.02, 0.04, d.time - 0.02) -- KuraiThunderSound 2026-12-25: swells until it strikes
 		FX.run(d.time, 0, function(q)
 			host.CFrame = at()
 			e.Rate = 10 + 26 * q
@@ -298,7 +298,12 @@ return function(View)
 			end)
 			after(ground, s, rock, function() return off end, tilt)
 			FX.shake(ground, 0.8, 0.32)
-			FX.sound(ground, "boltHit", 0.95, 1)
+			-- KuraiThunderSound: a dry crack, thunder under it, then a faint coil for the arcs that still leap
+			FX.sound(ground, "boltCrack", 0.68, 0.75, 0.03, 0.05, 0.13)
+			FX.sound(ground, "boltThunder", 0.75, 0.85, 0.574, 0.22, 1.18)
+			task.delay(0.2, function()
+				if not off then FX.sound(ground, "boltCoil", 0.26, 1, 0.95, 0.4, 0.55, 0.05) end
+			end)
 		end)
 		return { stop = function()
 			off, tell.Enabled = true, false
@@ -310,7 +315,7 @@ return function(View)
 	---------------------------------------------------------------- KuraiLightningFamily 2026-12-25: the three small ones in the look of Thunderbolt: its own pictures
 	-- (white core, bright blue edge, fine branches), another shape per flash, a short crackle where they land. Needs the part of Thunderbolt above it.
 	-- rpearl, rneedle, rfork: vfx-models/elemental-3d/real-lightning/family.py
-	for name, id in { rpearl = "rbxasset://n2r/real/pearl_109.png", rneedle = "rbxasset://n2r/real/needle_109.png", rfork = "rbxasset://n2r/real/fork_109.png" } do FX.Sheet[name] = id end
+	for name, id in { rpearl = "rbxasset://n2r/real/pearl_110.png", rneedle = "rbxasset://n2r/real/needle_110.png", rfork = "rbxasset://n2r/real/fork_110.png" } do FX.Sheet[name] = id end
 	local GRID1, GRID2 = Enum.ParticleFlipbookLayout.None, Enum.ParticleFlipbookLayout.Grid2x2
 	local HOT = ColorSequence.new({ ColorSequenceKeypoint.new(0, C(255, 255, 255)), ColorSequenceKeypoint.new(0.2, C(196, 218, 255)), ColorSequenceKeypoint.new(0.5, C(84, 134, 255)), ColorSequenceKeypoint.new(1, C(30, 50, 140)) })
 
@@ -340,8 +345,8 @@ return function(View)
 		return e
 	end
 
-	-- in the hand, while it gathers. each(cframe of the palm, share of the time) moves what belongs to the move itself
-	local function palm(d, pitch, lamp, make)
+	-- in the hand, while it gathers. hum: { sound, volume, speed, from, fade } (KuraiThunderSound), swells until it is let go. each(cframe of the palm, share of the time) moves what belongs to the move itself
+	local function palm(d, hum, lamp, make)
 		local hand = d.char:FindFirstChild("Right Arm") or d.char:FindFirstChild("RightHand")
 		if not hand then return end
 		local function at() return hand.CFrame * CFrame.new(0, -hand.Size.Y / 2 - 0.3, 0) end
@@ -349,7 +354,7 @@ return function(View)
 		local each = make(host)
 		local l = light(host, 8, 0)
 		l.Color = AIR
-		FX.sound(host.Position, "boltIn", 0.45, pitch)
+		FX.sound(host.Position, hum[1], hum[2], hum[3], hum[4], d.time - 0.02, hum[5], d.time - 0.02)
 		FX.run(d.time, 0, function(q)
 			host.CFrame = at()
 			l.Brightness = lamp * q * r(0.4, 1)
@@ -401,7 +406,7 @@ return function(View)
 
 	---------------------------------------------------------------- FORKED BOLT: one thin bolt from the hand that splits; three shapes, then its core cools down
 	View.Charge.Lightning_Fork = function(d)
-		palm(d, 1.3, 1.1, function(host)
+		palm(d, { "boltCoil", 0.6, 1.1, 0.13, 0.04 }, 1.1, function(host)
 			local e = knots(host, 1.9, 0)
 			e.Enabled, e.LockedToPart, e.Rotation = true, true, NumberRange.new(-180, 180)
 			local heart = glow(host, key({ 0, 0.1 }, { 0.9, 0.6 }, { 1, 0 }), d.time, 1.2)
@@ -473,7 +478,14 @@ return function(View)
 		end
 		FX.flash(split, AIR, 18, 2, 0.2)
 		FX.shake(d.ends[1].at, 0.3, 0.2)
-		FX.sound(split, "boltHit", 0.65, 1.7)
+		FX.sound(split, "boltZap", 0.8, 1.5, 0.362, 0.17, 0.1)
+		-- one small thump, however many bodies it finds
+		for _, e in d.ends do
+			if e.hit then
+				FX.sound(e.at, "boltThunder", 0.4, 1.5, 0.574, 0.05, 0.2)
+				break
+			end
+		end
 	end
 
 	---------------------------------------------------------------- THUNDER NEEDLE: one straight, thin needle of light with tiny barbs, gone almost as soon as it is thrown
@@ -496,7 +508,7 @@ return function(View)
 		end
 	end
 	View.Charge.Lightning_Needle = function(d)
-		palm(d, 1.7, 0.7, function(host)
+		palm(d, { "boltCoil", 0.4, 1.3, 0.13, 0.03 }, 0.7, function(host)
 			-- it draws out to both sides of the fist, along the way he looks
 			local root = d.char:FindFirstChild("HumanoidRootPart")
 			local b, put = pin(host, 1)
@@ -515,7 +527,7 @@ return function(View)
 		local b, put, other = pin(host, d.size * 1.7)
 		put(d.from - d.dir * 2, d.from)
 		local next = 0
-		FX.sound(d.from, "boltIn", 0.5, 2)
+		FX.sound(d.from, "boltSnap", 1.8, 1.4, 0, 0.03, 0.07) -- one snap at the throw, nothing at the hit
 		return Kit.flight(d, life, function(at, t)
 			put(at - d.dir * math.min(long, (at - d.from).Magnitude + 2), at)
 			if t >= next then
@@ -529,7 +541,6 @@ return function(View)
 				host:Destroy()
 				land(at, { star = 2.7, life = 0.14, sparks = 5, speed = 24, hops = { { 0.2, 0.05, 1.7 } } })
 				FX.shake(at, 0.12, 0.12)
-				FX.sound(at, "boltHit", 0.45, 1.9)
 			end)
 		end)
 	end
@@ -542,7 +553,7 @@ return function(View)
 		return e
 	end
 	View.Charge.Lightning_Pearl = function(d)
-		palm(d, 1.35, 1.4, function(host)
+		palm(d, { "boltBuzz", 0.6, 0.8, 0.1, 0.03 }, 1.4, function(host)
 			local e = ball(host, 1, d.time)
 			e.Size = key({ 0, 0.1 }, { 0.7, 1.5 }, { 0.93, 2 }, { 1, 0 })
 			e:Emit(1)
@@ -570,7 +581,10 @@ return function(View)
 		local l = light(host, 10, 0.8)
 		l.Color = AIR
 		local next = 0
-		FX.sound(d.from, "boltIn", 0.55, 1.5)
+		local hum = Instance.new("Sound") -- KuraiThunderSound: flies along with the ball and ends in the hit
+		hum.SoundId, hum.Looped, hum.Volume, hum.PlaybackSpeed, hum.TimePosition = "rbxassetid://" .. FX.Sound.boltBuzz, true, 0.6, 0.8, 0.5
+		hum.RollOffMinDistance, hum.RollOffMaxDistance, hum.RollOffMode, hum.Parent = 18, 220, Enum.RollOffMode.InverseTapered, host
+		hum:Play()
 		return Kit.flight(d, life, function(at, t)
 			host.CFrame = CFrame.new(at)
 			l.Brightness = r(0.5, 0.9)
@@ -589,7 +603,8 @@ return function(View)
 			glow(at, key({ 0, size * 0.9 }, { 0.4, size * 0.6 }, { 1, 0 }), 0.2, 3.2):Emit(1)
 			FX.flash(pos, AIR, 18, 2.4, 0.2)
 			FX.shake(pos, 0.3, 0.2)
-			FX.sound(pos, "boltHit", 0.55, 1.45)
+			FX.sound(pos, "boltBurst", 0.45, 0.8, 0.13, 0.07, 0.2)
+			FX.sound(pos, "boltThunder", 0.45, 1.2, 0.574, 0.1, 0.3)
 		end)
 	end
 end

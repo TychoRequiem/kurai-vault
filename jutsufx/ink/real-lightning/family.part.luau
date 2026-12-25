@@ -31,8 +31,8 @@
 		return e
 	end
 
-	-- in the hand, while it gathers. each(cframe of the palm, share of the time) moves what belongs to the move itself
-	local function palm(d, pitch, lamp, make)
+	-- in the hand, while it gathers. hum: { sound, volume, speed, from, fade } (KuraiThunderSound), swells until it is let go. each(cframe of the palm, share of the time) moves what belongs to the move itself
+	local function palm(d, hum, lamp, make)
 		local hand = d.char:FindFirstChild("Right Arm") or d.char:FindFirstChild("RightHand")
 		if not hand then return end
 		local function at() return hand.CFrame * CFrame.new(0, -hand.Size.Y / 2 - 0.3, 0) end
@@ -40,7 +40,7 @@
 		local each = make(host)
 		local l = light(host, 8, 0)
 		l.Color = AIR
-		FX.sound(host.Position, "boltIn", 0.45, pitch)
+		FX.sound(host.Position, hum[1], hum[2], hum[3], hum[4], d.time - 0.02, hum[5], d.time - 0.02)
 		FX.run(d.time, 0, function(q)
 			host.CFrame = at()
 			l.Brightness = lamp * q * r(0.4, 1)
@@ -92,7 +92,7 @@
 
 	---------------------------------------------------------------- FORKED BOLT: one thin bolt from the hand that splits; three shapes, then its core cools down
 	View.Charge.Lightning_Fork = function(d)
-		palm(d, 1.3, 1.1, function(host)
+		palm(d, { "boltCoil", 0.6, 1.1, 0.13, 0.04 }, 1.1, function(host)
 			local e = knots(host, 1.9, 0)
 			e.Enabled, e.LockedToPart, e.Rotation = true, true, NumberRange.new(-180, 180)
 			local heart = glow(host, key({ 0, 0.1 }, { 0.9, 0.6 }, { 1, 0 }), d.time, 1.2)
@@ -164,7 +164,14 @@
 		end
 		FX.flash(split, AIR, 18, 2, 0.2)
 		FX.shake(d.ends[1].at, 0.3, 0.2)
-		FX.sound(split, "boltHit", 0.65, 1.7)
+		FX.sound(split, "boltZap", 0.8, 1.5, 0.362, 0.17, 0.1)
+		-- one small thump, however many bodies it finds
+		for _, e in d.ends do
+			if e.hit then
+				FX.sound(e.at, "boltThunder", 0.4, 1.5, 0.574, 0.05, 0.2)
+				break
+			end
+		end
 	end
 
 	---------------------------------------------------------------- THUNDER NEEDLE: one straight, thin needle of light with tiny barbs, gone almost as soon as it is thrown
@@ -187,7 +194,7 @@
 		end
 	end
 	View.Charge.Lightning_Needle = function(d)
-		palm(d, 1.7, 0.7, function(host)
+		palm(d, { "boltCoil", 0.4, 1.3, 0.13, 0.03 }, 0.7, function(host)
 			-- it draws out to both sides of the fist, along the way he looks
 			local root = d.char:FindFirstChild("HumanoidRootPart")
 			local b, put = pin(host, 1)
@@ -206,7 +213,7 @@
 		local b, put, other = pin(host, d.size * 1.7)
 		put(d.from - d.dir * 2, d.from)
 		local next = 0
-		FX.sound(d.from, "boltIn", 0.5, 2)
+		FX.sound(d.from, "boltSnap", 1.8, 1.4, 0, 0.03, 0.07) -- one snap at the throw, nothing at the hit
 		return Kit.flight(d, life, function(at, t)
 			put(at - d.dir * math.min(long, (at - d.from).Magnitude + 2), at)
 			if t >= next then
@@ -220,7 +227,6 @@
 				host:Destroy()
 				land(at, { star = 2.7, life = 0.14, sparks = 5, speed = 24, hops = { { 0.2, 0.05, 1.7 } } })
 				FX.shake(at, 0.12, 0.12)
-				FX.sound(at, "boltHit", 0.45, 1.9)
 			end)
 		end)
 	end
@@ -233,7 +239,7 @@
 		return e
 	end
 	View.Charge.Lightning_Pearl = function(d)
-		palm(d, 1.35, 1.4, function(host)
+		palm(d, { "boltBuzz", 0.6, 0.8, 0.1, 0.03 }, 1.4, function(host)
 			local e = ball(host, 1, d.time)
 			e.Size = key({ 0, 0.1 }, { 0.7, 1.5 }, { 0.93, 2 }, { 1, 0 })
 			e:Emit(1)
@@ -261,7 +267,10 @@
 		local l = light(host, 10, 0.8)
 		l.Color = AIR
 		local next = 0
-		FX.sound(d.from, "boltIn", 0.55, 1.5)
+		local hum = Instance.new("Sound") -- KuraiThunderSound: flies along with the ball and ends in the hit
+		hum.SoundId, hum.Looped, hum.Volume, hum.PlaybackSpeed, hum.TimePosition = "rbxassetid://" .. FX.Sound.boltBuzz, true, 0.6, 0.8, 0.5
+		hum.RollOffMinDistance, hum.RollOffMaxDistance, hum.RollOffMode, hum.Parent = 18, 220, Enum.RollOffMode.InverseTapered, host
+		hum:Play()
 		return Kit.flight(d, life, function(at, t)
 			host.CFrame = CFrame.new(at)
 			l.Brightness = r(0.5, 0.9)
@@ -280,7 +289,8 @@
 			glow(at, key({ 0, size * 0.9 }, { 0.4, size * 0.6 }, { 1, 0 }), 0.2, 3.2):Emit(1)
 			FX.flash(pos, AIR, 18, 2.4, 0.2)
 			FX.shake(pos, 0.3, 0.2)
-			FX.sound(pos, "boltHit", 0.55, 1.45)
+			FX.sound(pos, "boltBurst", 0.45, 0.8, 0.13, 0.07, 0.2)
+			FX.sound(pos, "boltThunder", 0.45, 1.2, 0.574, 0.1, 0.3)
 		end)
 	end
 end
