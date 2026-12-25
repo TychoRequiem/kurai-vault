@@ -23,7 +23,7 @@
 - **Lightning:** Thunder Step, Needle Rain (also PvP move 15).
 - **Fire:** Tongue of Flame, Scattering Sparks.
 - **Wind:** Coiled Wind, Cutting Gust, Passing Sickle, Long Gale.
-- **Water:** Water Ball, Rising Tide (moving wave), Wellspring, River Jet.
+- **Water:** Water Ball, River Jet, Wellspring and Rising Tide are redone and in main: `vault-inbox/2026-12-25-waffles-water.md`.
 - **Stone and plants:** Thrown Stone, Stone Spike, Rising Thorns.
 - **Clan jutsu**, and 41 older jutsu that still have the old effects.
 - **PvP moves:** 15 of the 16 are filmed on a dummy, none is in the game. Effects are yours; `vfx-models/pvp-moves/MOVES.md`, weakest particles per move in `vault-inbox/2026-12-25-helper-pvp-group-e.md`.

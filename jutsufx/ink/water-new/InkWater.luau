@@ -1,35 +1,18 @@
 -- KuraiInkJutsu 2026-12-23: WATER. The water ball (Water_Drop) and the wave (Water_Tide).
--- The ball is drawn from its own source clip, the splash from real crowns of water: vfx-models/elemental-3d/ww_src.py, ww_splash.py.
+-- All of it is solid water in the style of Water Lash: vfx-models/elemental-3d/water-new.
 -- Small and calm (owner): one glossy body, one splash at the hit, a few drops. Nothing stays on the floor.
 local Debris = game:GetService("Debris")
 return function(View)
 	local FX, Kit = View.FX, View.Kit
 	local ss, out, V3, C = FX.ss, FX.out, Vector3.new, Color3.fromRGB
-	FX.Sheet.waterSide = "rbxassetid://71728190457602"
-	FX.Sheet.waterQuarter = "rbxassetid://132097645484589"
-	FX.Sheet.waterFront = "rbxassetid://106954832146399"
-	FX.Sheet.waterBack = "rbxassetid://114974288450582"
-	FX.Sheet.waveBreak = "rbxassetid://84784887153203"
-	FX.Sheet.waterSpring = "rbxassetid://121982946623403"
-FX.Sheet.waterOpen = "rbxassetid://138652935674909"
-	FX.Sheet.waterOpenOut = "rbxassetid://102207132299397"
-	FX.Sheet.waterStream = "rbxassetid://127820611700612"
-	FX.Sheet.waterThread = "rbxassetid://79408447208583"
-	FX.Sheet.waterFoam = "rbxassetid://116833601276456"
 	local rng = Random.new()
 	local function r(a, b) return rng:NextNumber(a, b) end
 	local BALL = Enum.ParticleEmitterShape.Sphere
 	local WIDE, TAU = Vector2.new(180, 180), math.pi * 2
-	local GLOW = C(96, 190, 255)
-	local STREAM = ColorSequence.new(C(236, 250, 255), C(74, 170, 232))
-	local DROPS = ColorSequence.new(C(232, 249, 255), C(96, 184, 236))
-	local LAID = NumberRange.new(-90) -- pictures along the flight lie on their side
+	local GLOW = C(150, 196, 208)
+	local STREAM = ColorSequence.new(C(222, 234, 236), C(62, 124, 138))
+	local DROPS = ColorSequence.new(C(226, 238, 240), C(118, 164, 174))
 
-	local function key(...)
-		local list = {}
-		for _, k in { ... } do table.insert(list, NumberSequenceKeypoint.new(k[1], k[2])) end
-		return NumberSequence.new(list)
-	end
 	local function light(parent, range, bright)
 		local l = Instance.new("PointLight")
 		l.Color, l.Range, l.Brightness, l.Shadows, l.Parent = GLOW, range, bright, false, parent
@@ -39,25 +22,9 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		o.color, o.kind = DROPS, "drop" -- KuraiZonito 2026-12-25
 		return FX.flecks(host, o)
 	end
-	-- one big shape: kind, how wide its whole picture is, seconds, pictures a second (nil = the whole strip once over its life).
-	-- The pictures carry the clip's own colours, already turned back for the game's grading: only right at Brightness 1.5, LightEmission 0.
-	local function shape(host, kind, wide, life, rate, z)
-		local e = FX.dust(host, kind, { fire = 1, life = { life, life }, speed = { 0, 0 }, size = { wide / 2, wide / 2 }, turn = 0, roll = 0, drag = 0, spread = Vector2.zero, z = z })
-		e.LightEmission, e.Brightness, e.Transparency = 0, 1.5, NumberSequence.new(0)
-		e.Size, e.FlipbookBlendFrames = NumberSequence.new(wide / 2), true
-		-- one mode for both: Loop and OneShot run alike. Below about 15 frames a second the engine's picture clock falls behind and the last pictures don't show
-		e.FlipbookMode, e.FlipbookFramerate = Enum.ParticleFlipbookMode.Loop, NumberRange.new(rate or math.min(30, 14.4 / life))
-		-- turned like this and not in the plain way: the plain one fades out against a body it touches, and turns the body grey
-		e.Orientation = Enum.ParticleOrientation.FacingCameraWorldUp
-		return e
-	end
-	-- the picture stands up along the up axis of the attachment it sits in
-	local function along(e)
-		e.Orientation, e.Speed, e.Rotation, e.LockedToPart = Enum.ParticleOrientation.VelocityParallel, NumberRange.new(0.02), LAID, true
-	end
 
 	---------------------------------------------------------------- KuraiSolidWater 2026-12-25 (SmexyWaffles: "use water lash as inspiration for the style"): solid bodies of
-	-- water with torn edges and Water Lash's own paint, instead of pictures that turn to the camera. Shapes: vfx-models/elemental-3d/water-new/ball.py; one unit = the radius
+	-- water with torn edges, since KuraiRealWater with a realistic surface (water-new/real.py), instead of pictures that turn to the camera. Shapes: vfx-models/elemental-3d/water-new/ball.py; one unit = the radius
 	-- of the ball, flight along the look of the frame. The upload turned them half round: TURN puts that right.
 	local TURN = CFrame.Angles(0, math.pi, 0)
 	-- several shapes of one thing, one of them on screen at a time
@@ -285,53 +252,45 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		end }
 	end
 
-	---------------------------------------------------------------- THE WAVE: a rolling wall of water. 21 modelled moments in order: rise0-5, roll0-7 (goes round, the crest
-	-- runs along sideways), fall0-6. Pieces and paint: vfx-models/elemental-3d/ww_tide.py. Splashes come from the same water as the ball's.
+	---------------------------------------------------------------- THE WAVE, KuraiSolidTide 2026-12-25 (style of Water Lash, like the ball): a curling wall of water with a torn lip of foam. It rolls
+	-- in six shapes that go round, the crest running along sideways; then the lip comes down, the water leaps up in front of it, spreads, tears into patches and ends as drops.
+	-- Shapes and its own paint: vfx-models/elemental-3d/water-new/tide.py, as modelled 16 wide and 9 high.
+	local PACE = 0.085 -- seconds per rolling shape
+	local BREAKS = { 0, 0.08, 0.18, 0.3, 0.46, 0.66, 0.94 } -- when each of the six shapes of the crash begins, and the end
 
-	local RISE, ROLL, FALL = 0.058, 0.075, 0.075 -- seconds per moment
-	local AWAY = CFrame.new(0, -5000, 0)
-	-- the wave has two paintings, and one that nothing shows comes too late: the wave would be grey for a moment. So one tiny, all but clear
-	-- piece of each stays inside the own body (as InkView does for its own pictures)
+	-- a paint that nothing shows is thrown out of memory and comes too late: one tiny, all but clear piece of each stays inside the own body (as InkView does)
 	local kept = {}
 	local function keep(char)
 		local root = char:WaitForChild("HumanoidRootPart", 20)
 		if not root then return end
 		for _, p in kept do p:Destroy() end
 		kept = {}
-		local seen = {}
-		for _, set in { { "trise", 5 }, { "troll", 7 }, { "tfall", 6 }, { "wball", 0 } } do
-			for k = 0, set[2] do
-				local from = FX.Parts[set[1] .. k]
-				if not seen[from.TextureID] then
-					seen[from.TextureID] = true
-					local p = from:Clone()
-					p.Size *= 0.85 / math.max(p.Size.X, p.Size.Y, p.Size.Z)
-					p.Transparency, p.Anchored, p.Massless = 0.98, false, true
-					p.CanCollide, p.CanQuery, p.CanTouch, p.CastShadow = false, false, false, false
-					p.CFrame = root.CFrame
-					local w = Instance.new("WeldConstraint")
-					w.Part0, w.Part1, w.Parent = root, p, p
-					p.Parent = FX.Home
-					table.insert(kept, p)
-				end
-			end
+		for _, name in { "wball0", "wtide0" } do
+			local p = FX.stone(name)
+			p.Size *= 0.85 / math.max(p.Size.X, p.Size.Y, p.Size.Z)
+			p.Transparency, p.Anchored, p.Massless, p.CastShadow = 0.98, false, true, false
+			p.CFrame = root.CFrame
+			local w = Instance.new("WeldConstraint")
+			w.Part0, w.Part1, w.Parent = root, p, p
+			table.insert(kept, p)
 		end
 	end
-	-- a piece is missing for one frame the first time it is drawn: all of them once, all but clear, far off in front of the camera
+	-- a shape is missing for one frame the first time it is drawn: all of them once, all but clear, far off in front of the camera
 	local function once()
 		local cam = workspace.CurrentCamera
 		while cam.CameraType ~= Enum.CameraType.Custom do task.wait(1) end
 		task.wait(1)
 		local body = {}
-		for _, set in { { "trise", 5 }, { "troll", 7 }, { "tfall", 6 }, { "wball", 3 }, { "wsplash", 5 }, { "wjet", 3 }, { "wjethead", 3 }, { "wpool", 2 }, { "wspring", 5 } } do
+		for _, set in { { "wball", 3 }, { "wsplash", 5 }, { "wjet", 3 }, { "wjethead", 3 }, { "wpool", 2 }, { "wspring", 5 }, { "wtide", 5 }, { "wcrash", 5 } } do
 			for k = 0, set[2] do
 				local p = FX.stone(set[1] .. k)
-				p.Size, p.Transparency = p.Size * 6, 0.97
+				p.Size *= 7 / math.max(p.Size.X, p.Size.Y, p.Size.Z)
+				p.Transparency, p.CastShadow = 0.97, false
 				table.insert(body, p)
 			end
 		end
 		FX.run(2.4, 0, function()
-			for n, p in body do p.CFrame = cam.CFrame * CFrame.new((n % 7 - 3) * 9, (n // 7 - 3) * 9, -70) end
+			for n, p in body do p.CFrame = cam.CFrame * CFrame.new((n % 7 - 3) * 9, (n // 7 - 2.5) * 9, -70) end
 		end, function() for _, p in body do p:Destroy() end end)
 	end
 	local me = game:GetService("Players").LocalPlayer
@@ -340,37 +299,8 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		if me.Character then task.spawn(keep, me.Character) end
 		task.spawn(once)
 	end
-	-- the crest comes down: one splash as wide as the wave, nearly crest high from its first picture, standing on the ground, facing the camera
-	local function crash(at, wide, life)
-		local host = FX.host(CFrame.new(at + V3(0, wide * 0.28, 0)), Vector3.one * 0.2, life + 0.8)
-		local e = shape(host, "waveBreak", wide, life, nil, 2.5)
-		e.LockedToPart = true
-		e.Transparency = key({ 0, 0.15 }, { 0.06, 0 }, { 0.94, 0 }, { 1, 1 })
-		e:Emit(1)
-		return host
-	end
-	-- the moving water itself. show(name, cf, size) puts one moment on screen
-	local function water()
-		local parts, now, body = {}, nil, {}
-		for _, set in { { "rise", 5 }, { "roll", 7 }, { "fall", 6 } } do
-			for k = 0, set[2] do
-				local p = FX.stone("t" .. set[1] .. k)
-				parts[set[1] .. k] = { Part = p, Base = p.Size, Mid = p:GetAttribute("Mid") }
-				p.CFrame = AWAY
-			end
-		end
-		function body.show(name, cf, size, clear)
-			local it = parts[name]
-			if now and now ~= it then now.Part.CFrame = AWAY end
-			now = it
-			it.Part.Size, it.Part.Transparency = it.Base * size, clear or 0
-			it.Part.CFrame = cf * CFrame.new(it.Mid * size)
-		end
-		function body.destroy() for _, it in parts do it.Part:Destroy() end end
-		return body
-	end
 
-	-- water wells up out of the ground at the caster's feet, with a rim of foam round it, and gathers in front of them
+	-- water wells up out of the ground at the caster's feet and gathers into a low swell in front of them
 	local swells = {}
 	View.Charge.Water_Tide = function(d)
 		local root = d.char:FindFirstChild("HumanoidRootPart")
@@ -379,15 +309,13 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		look = look.Magnitude > 0.1 and look.Unit or -Vector3.zAxis
 		local ground = FX.ground(root.Position + look * 4.5)
 		local flat = CFrame.lookAt(ground, ground + look)
-		local body = water()
+		local body = solid("wtide", 6)
 		local swell = { at = ground }
 		swells[swell] = true
 		swell.run = FX.run(d.time + 0.3, 0, function(_, t)
 			local q = math.min(1, t / math.max(0.1, d.time))
 			local wide, fade = out(q, 1.6), 1 - ss(d.time + 0.04, d.time + 0.28, t)
-			local puls = 1 + 0.05 * math.sin(t * 16)
-			-- first a thin round pool under the feet, then a low swell that slides forward
-			body.show(q < 0.6 and "rise0" or "rise1", flat * CFrame.new(0, -0.1, 3.6 * (1 - ss(0.25, 1, q))), V3(1.6 + 5 * wide, 9 * (0.12 + 0.72 * q * q) * fade + 0.02, (2.2 + 3.6 * wide) * puls))
+			body.show(math.floor(t / PACE) % 6, flat * CFrame.new(0, 0, 3.6 * (1 - ss(0.25, 1, q))), V3(0.12 + 0.53 * wide, (0.03 + 0.31 * q * q) * fade + 0.005, 0.15 + 0.45 * wide))
 		end, function()
 			swells[swell] = nil
 			body.destroy()
@@ -399,47 +327,53 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 		for swell in swells do
 			if (swell.at - d.from).Magnitude < 9 then FX.stop(swell.run) end
 		end
-		local w, h = d.width, d.height
-		local s, long = w / 16, h * 0.68
+		local s, h = d.width / 16, d.height / 9
 		local turn = CFrame.lookAt(Vector3.zero, d.dir)
-		local body = water()
+		local wave, fall = solid("wtide", 6), solid("wcrash", 6)
 		local life = d.range / d.speed + 2.5
-		local crest = FX.host(CFrame.new(d.from), V3(w * 0.7, 0.6, 1), life)
-		local spray = drops(crest, { life = { 0.35, 0.7 }, speed = { 5, 13 }, size = 0.17 * s, spread = Vector2.new(60, 60), pull = V3(0, -40, 0) })
-		spray.Rate, spray.Enabled = 26, true
+		local crest = FX.host(CFrame.new(d.from), V3(11 * s, 0.6, 1), life)
+		local spray = drops(crest, { life = { 0.35, 0.7 }, speed = { 6, 15 }, size = 0.2 * s, spread = Vector2.new(60, 60), pull = V3(0, -40, 0) })
+		spray.Rate, spray.Enabled = 34, true
 		local y = d.from.Y
-		local endAt, endT, slide = nil, nil, 0
+		local endAt, endT, slide, last = nil, nil, 0, #BREAKS - 2
 		local function where(t) return math.min(d.speed * t, d.range) end
 		FX.sound(d.from, "waterGo", 0.9, 0.75)
 		FX.shake(d.from, 0.35, 0.35)
 
-		local moving
-		moving = FX.run(life, 0, function(_, t, dt)
+		local function draw(t, dt)
 			local far = where(t)
 			if endT then
-				slide += dt * 12 * (1 - math.min(1, (t - endT) / 0.5))
+				slide += dt * 9 * (1 - math.min(1, (t - endT) / 0.45))
 				far = endAt + slide
 			end
 			local at = d.from + d.dir * far
 			local ground = FX.ground(V3(at.X, y, at.Z), 7)
 			y += (ground.Y - y) * math.min(1, dt * 16)
-			local cf = CFrame.new(at.X, y - 0.12, at.Z) * turn
-			local name, sink = nil, 0
-			local grow = 0.78 + 0.22 * out(t / 0.35, 2)
-			local tall = h * (1 + 0.025 * math.sin(t * 7))
-			if endT then
-				name = "fall" .. math.min(6, math.floor((t - endT) / FALL))
-				sink = ss(0.24, 0.42, t - endT)
-			elseif t < 6 * RISE then
-				name = "rise" .. math.floor(t / RISE)
+			local cf = CFrame.new(at.X, y, at.Z) * turn
+			if not endT then
+				local q = out(t / 0.4, 2)
+				local size = V3(s * (0.65 + 0.35 * q), h * (0.34 + 0.66 * q) * (1 + 0.02 * math.sin(t * 7)), s * (0.6 + 0.4 * q))
+				wave.show(math.floor(t / PACE) % 6, cf, size)
+				crest.CFrame = cf * CFrame.new(0, 8 * size.Y, -4 * size.Z)
 			else
-				name = "roll" .. math.floor((t - 6 * RISE) / ROLL) % 8
+				local x = t - endT
+				local k = last
+				while x < BREAKS[k + 1] do k -= 1 end
+				local q = math.clamp((x - BREAKS[k + 1]) / (BREAKS[k + 2] - BREAKS[k + 1]), 0, 1)
+				-- it sinks towards the next shape, the drops of the last one fall
+				local sink = k == last and 1.2 * q + 2.6 * q * q or 0
+				fall.show(k, cf - V3(0, sink, 0), V3(s, h * (k == 4 and 1 - 0.55 * q or k < last and 1 - 0.12 * q or 1), s), k == last and ss(0.55, 1, q) or 0)
 			end
-			-- at the end it goes down into the ground behind the splash; fading would turn it grey
-			body.show(name, cf * CFrame.new(0, -h * 0.4 * sink, 0), V3(w / 2 * grow, tall * (1 - 0.7 * sink), long))
-			crest.CFrame = cf * CFrame.new(0, tall * 0.92, -long * 0.45)
-			if endT and t - endT > 0.43 then FX.stop(moving) end
-		end, body.destroy)
+		end
+		draw(0, 0)
+		local moving
+		moving = FX.run(life, 0, function(_, t, dt)
+			draw(t, dt)
+			if endT and t - endT > BREAKS[#BREAKS] then FX.stop(moving) end
+		end, function()
+			wave.destroy()
+			fall.destroy()
+		end)
 
 		return { stop = function()
 			if endT then return end
@@ -447,21 +381,20 @@ FX.Sheet.waterOpen = "rbxassetid://138652935674909"
 			endT, endAt = t, where(t)
 			spray.Enabled = false
 			Debris:AddItem(crest, 1.2)
-			-- the crest comes down: one splash along the whole lip
-			task.delay(FALL * 1.2, function()
-				local at = d.from + d.dir * (endAt + 2.5 * s + long * 0.4)
+			wave.destroy()
+			draw(t, 0)
+			-- the lip meets the ground
+			task.delay(BREAKS[2], function()
+				local at = d.from + d.dir * (endAt + 5 * s)
 				local p = V3(at.X, y, at.Z)
-				local see = p - workspace.CurrentCamera.CFrame.Position
-				local across = see.Magnitude > 0.1 and math.abs(see.Unit:Dot(d.dir)) or 1
-				local host = crash(p, w * (1.05 + 0.4 * across), 0.75)
-				drops(host, { life = { 0.4, 0.75 }, speed = { 12, 24 }, size = 0.24 * s, spread = Vector2.new(50, 50), pull = V3(0, -52, 0) }):Emit(8)
+				local host = FX.host(CFrame.new(p + V3(0, 1, 0)) * turn, V3(13 * s, 0.6, 1.5), 1.4)
+				drops(host, { life = { 0.4, 0.8 }, speed = { 14, 28 }, size = 0.26 * s, spread = Vector2.new(40, 40), pull = V3(0, -56, 0) }):Emit(16)
 				FX.sound(p, "waterHit", 1, 0.8)
 				FX.shake(p, 0.5, 0.4)
 			end)
 		end }
 	end
 
-	-- somebody is caught by it
 	---------------------------------------------------------------- WELLSPRING, KuraiSolidSpring 2026-12-25 (style of Water Lash, like the ball): a swirling pool spreads as far as it hits, heaves,
 	-- and one twisting column shoots up out of it, throws off lumps, sinks back and falls as drops; the pool drains away. Shapes: vfx-models/elemental-3d/water-new/spring.py.
 	local RISES = { 0, 0.05, 0.12, 0.24, 0.4, 0.54, 0.84 } -- when each of the six shapes begins, and the end
