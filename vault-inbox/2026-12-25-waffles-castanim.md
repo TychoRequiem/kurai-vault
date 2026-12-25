@@ -1,4 +1,4 @@
-# Smooth cast animations for all jutsu (25 December 2026, for SmexyWaffles: "smooth all jutsu animations please"). IN MAIN, tested, not yet approved
+# Smooth cast animations for all jutsu (25 December 2026, for SmexyWaffles: "smooth all jutsu animations please"). IN MAIN, tested, approved by SmexyWaffles
 Film `progress/jutsu/casts-smooth.mp4` (SmexyWaffles' PC): all 22 new jutsu one after the other.
 - **Changed in main:** `ServerScriptService.Kurai.Abilities.Jutsu` (57,098 -> 57,272, only `playAnim`) and its `InkJutsu` (20,958 -> 22,318, tag KuraiSmoothCast, all ten Moves). Made by `jutsufx/ink/storm-new/SmoothCasts.luau` out of the live texts.
 - **Undo, both together:** `ServerStorage.KuraiCombatOld.Jutsu_smoothcast_2026-12-25` and `InkJutsu_smoothcast_2026-12-25` (text only; the first one was saved without its children).
