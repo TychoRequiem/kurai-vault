@@ -968,3 +968,5 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 - **25 December, 22:05.** OWNER on clothing set 6: "yes" -> **SET 6 APPROVED** (Sand 10, 11, 12), 18 of 60. Set 7 (Sand 48, 49, 50) in main, looked at, saved and sent (`progress/clothing/set-7.jpg`); waits for the owner's yes. Started: set 8 = Sand 51, 52, 53.
 
 - **25 December, 22:27.** Clothing set 8 (Sand 51, 52, 53) in main; ALL TWELVE SAND OUTFITS in the game, looked at, saved and sent (`progress/clothing/sand-village.jpg`). Sets 7 and 8 wait for the owner's yes. Loose clothing pieces repaired. Started: moving skirts of Leaf 43 and 44 into main.
+
+- **25 December, 22:32.** OWNER on clothing sets 7 and 8: "yes" -> **SETS 7 AND 8 APPROVED, SAND COMPLETE**, 24 of 60. Handoff rewritten for a new chat; next is Mist.
