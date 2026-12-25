@@ -45,8 +45,8 @@ ClothMotion.Garments = {
 	SplitSkirtFront = { Bones = "F_c%d_r%d", Side = -1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1 },
 	SplitSkirtBack = { Bones = "B_c%d_r%d", Side = 1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Air = 0.95 },
 	-- Sand 10: short hem of the vest
-	ToggleFront = { Bones = "VF_c%d_r%d", Side = -1, Rows = 2, Follow = 1 },
-	ToggleBack = { Bones = "VB_c%d_r%d", Side = 1, Rows = 2, Follow = 1 },
+	ToggleFront = { Bones = "VF_c%d_r%d", Side = -1, Rows = 2, Follow = 1, Edge = 0.15 },
+	ToggleBack = { Bones = "VB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Edge = 0.15 },
 	-- Sand 11: slanted drape
 	DrapeFront = { Bones = "F_c%d_r%d", Side = -1, Follow = 1 },
 	DrapeBack = { Bones = "B_c%d_r%d", Side = 1, Follow = 1, Air = 0.95 },
