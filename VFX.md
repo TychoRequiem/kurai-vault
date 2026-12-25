@@ -21,7 +21,7 @@
 
 ## Open, pick what you like
 - **Lightning:** Thunder Step, Needle Rain (also PvP move 15).
-- **Fire:** Tongue of Flame, Scattering Sparks and the flames on a burning body are redone with filmed fire and in main: `vault-inbox/2026-12-25-waffles-fire.md`.
+- **Fire:** Tongue of Flame, Scattering Sparks and the flames on a burning body are redone with filmed fire, approved by SmexyWaffles and in main; night still to be looked at: `vault-inbox/2026-12-25-waffles-fire.md`.
 - **Wind:** Coiled Wind, Cutting Gust, Passing Sickle, Long Gale.
 - **Water:** Water Ball, River Jet, Wellspring and Rising Tide are redone, approved by SmexyWaffles and in main; the bar for all water: `vault-inbox/2026-12-25-waffles-water.md`.
 - **Stone and plants:** Thrown Stone, Stone Spike, Rising Thorns.
