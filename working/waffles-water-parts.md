@@ -1,5 +1,0 @@
-- works for: SmexyWaffles, on PC BIGDADDYPC
-- where: main place 18519811112: ReplicatedStorage.Kurai.InkParts (wball, wburst, wsplash pieces)
-- doing: shapes of the water moves
-- started: 2026-12-25 20:01 UTC
-- last sign of life: 2026-12-25 20:01 UTC
