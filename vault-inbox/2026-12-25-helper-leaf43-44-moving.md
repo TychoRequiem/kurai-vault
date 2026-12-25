@@ -1,5 +1,32 @@
 # Leaf 43 and 44: skirt, dress and apron as moving cloth, 2026-12-25
-**Modelled offline, not in Studio, nothing uploaded.** Picture: `progress/clothing/leaf-43-44-moving-wip.jpg` (before and now: standing, sprint; dress alone, apron over Leaf 2, slide).
+**IN main's Edit since 22:40 (tag KuraiLeafCloth). Not saved by me, not published, no play test.** Pictures: `progress/clothing/leaf-43-44-moving.jpg` (before and after, standing and sprint), film `leaf-43-44-moving.mp4` (12.5 s). Offline stage: `leaf-43-44-moving-wip.jpg`.
+
+## In main
+| Part | Model | Bones | | Part | Model | Bones |
+|---|---|---|---|---|---|---|
+| SkirtFrontR | 112216088048720 | 8 | | WrapSkirtFront | 94013557711586 | 11 |
+| SkirtFrontL | 124342513455128 | 8 | | WrapSkirtBack | 110750552493711 | 8 |
+| SkirtBack | 126843210053870 | 14 | | LinenApron | 130888758664930 | 11 |
+| SkirtVeil | 99349090565240 | 0 | | DressVeil | 78284381232664 | 0 |
+
+- No bone missing, all panels attached. Maps are the ones already in use, no new pictures.
+- **Catalog:** the three item lists as below; 461 ids before and after, dyes and names the same, no look loses a part (196 looks compared). Hide rules as below. Difference: whoever hides one part of the skirt of 43 now hides all four. The rule that takes off the dress of 50 under whole skirts is a fixed list now, or every coat tail would have taken it off too. The apron still leaves the shirt of Sand 53 on.
+- **KuraiClothFar:** the five new names in LARGE; SkirtTail and LinenFlap out.
+- **ClothMotion, changed:** `Edge = 0.05` (was .3) for SkirtFrontR/L, WrapSkirtFront, LinenApron. With .3 the top edge rode over the belt in a sprint and half the belt was gone. Now belt and sash stay whole, no leg through in the sprint pictures, high kick no worse. Same change in `cloth-motion/ClothMotion.luau`.
+- **Triangles counted in Studio:** 43 11,810 with the neck headband (was 11,616), 44 8,582 (was 8,954).
+- **Motion check, 312 moments each:** skin 0 for both, the same numbers as before the change (it sees panels standing still).
+- **Undo:** `KuraiCombatOld.<Name>_leaf4344cloth_2026-12-25`: KuraiClothingCatalog, KuraiClothMotionModule, KuraiClothFar (switched off: switch on). Put the 11 old parts of `KuraiKit_leaf4344cloth_2026-12-25` back in the Kit, each with the tag `KuraiCloth`, and remove the 5 new names and the new SkirtVeil, DressVeil, LinenApron. If somebody edited the scripts later, take out only what is listed here.
+
+## Faults seen in Studio
+- **Sweep kick:** the body turns so fast that skirt, dress and apron fly up over the chest for a moment (seen at .35 and .5 of the clip; the dress of 44 up to the face). Sand 7 does the same, so it is in the cloth script, not in these models. Not changed.
+- Slide: front cloth flies up, dark trousers show (44, and the apron over other clothes).
+- High kick: 44 shows trousers at the belly, cloth crumples.
+- Sprint: more trousers at the side than before, because the cloth opens there.
+- Apron over Leaf 2 and over Sand 53 (shirt and trousers): right in standing, walk, sprint.
+
+**Not checked:** real players and play test, clothing screen, other dyes, small body, thigh gear under the skirt of 43 (only two pouches are hidden, as before), far version, hide rules by eye.
+
+# The models (offline stage)
 Standing look kept: same length, distance from the body, painting and stitches, read from the present sheets l43, v44, s44. No new sheet.
 
 | Part (all on the Torso) | Triangles | Bones | Sheet | Part centre (offset) |
@@ -44,31 +71,21 @@ Item ids, dyes, `Fixed` and looks stay. ApronBow, belts, WrapDress and sleeves a
 
 The back of 44 has only 2 rows, to stay within 30 bones. A third row makes it hang softer: `rows=3, step=.51` in `SPEC` of `moving_4344.py` and build again (33 bones).
 
-## MUST change in ClothMotion.luau (not mine, not edited)
-The entries for all six panels are already in it. **Add `Tail = 0.54` to both `WrapSkirtFront` and `LinenApron`.** Without it the script reads the tail from each part's own hem; the apron is shorter, so its last bone turns differently. Measured: apron through the dress at 3 points in the sprint, 7 in the slide, 11 in the high kick. With it: none in any of the six poses, least room .005 (high kick), .019 or more in the others.
+## Tail .54 for WrapSkirtFront and LinenApron: is in main
+Without it the script reads the tail from each part's own hem; the apron is shorter, so its last bone turns differently and the apron went through the dress.
 
-## Left for Studio
-1. **Backups first.** Upload `models/hq_m43.glb` and `hq_m44.glb` (veils) and the six panels as `hq_m43_<part>.fbx`, `hq_m44_<part>.fbx`; check bones and places. Use the image ids in the notes of 43 (l43) and 44 (v44, s44).
-2. **Kit:** add the five new parts, replace SkirtVeil, DressVeil and LinenApron. Panels need attribute `Part` = the full name, with R or L.
-3. **Take out of the item lists:** LongSkirt, SkirtTailR/L, DressHip, DressTailR/L, LinenFlapR/L. Leave the old parts in the backup.
-4. **Catalog.Hides** (search main for every old name; my list comes from the copies on disk):
-   - What hides LongSkirt or SkirtTailR/L must hide SkirtFrontR, SkirtFrontL, SkirtBack and SkirtVeil together: WrapDress, DressTail, the list of Leaf 46, and the loop for Trouser / SplitSkirtLeg.
-   - SkirtFrontR gets the lists of SkirtTailR and SkirtTailL together; SkirtTail lists go.
-   - WrapSkirtFront gets the lists of DressTailR and DressTailL together, with the four names of 43 for SkirtTail.
-   - LinenApron gets the lists of LinenFlapR and L, and keeps WideTail. The `apron` list becomes LinenApron, ApronBow.
-5. **KuraiClothFar, LARGE:** SkirtFrontR, SkirtFrontL, SkirtBack, WrapSkirtFront, WrapSkirtBack instead of SkirtTail, DressTail, LinenFlap. LinenApron stays.
-6. Look once at sprint, slide and kick, motion check once.
-
-## Checked
+## Hide rules, now in main
+- SkirtFrontR has the lists of SkirtTailR, SkirtTailL and LongSkirt together; WrapSkirtFront those of DressTailR and L; LinenApron those of LinenFlapR and L.
+- Old parts out of the Kit: LongSkirt, SkirtTailR/L, DressHip, DressTailR/L, LinenFlapR/L (in the backup folder).
+## Checked offline
 - FBX and GLB loaded again in Blender: all bones there, right parents, places within .0001, at most 4 bones a point.
 - Poses: the sums of the cloth script copied by hand to Python (`sim_4344.py`, version of the end of this job) with **my own leg angles**, not the real animations. In walk and sprint: no trousers or skin seen through the cloth in the pictures. Against the bare leg box a few points dip in at the hinge or side, at most .06.
 
-## Small faults
+## Small faults seen offline
 - **Slide with a leg turned outwards, 44:** the dark trousers cut through the apron in a line. With the leg straight ahead it is clean in the pictures.
 - High kick: front cloth runs into the thigh at the hinge (up to .49); on 43 this hardly shows, same colour as the trousers.
 - Standing: front and back sway a little apart, so a thin line can show at the side.
 - In a sprint more of the trousers shows at the side than before, because the cloth now opens there.
 
-**Not checked:** everything in Studio, other dyes, small body, thigh gear, belts other than these, mixes except the apron over Leaf 2.
 
 **Files** (`world-art/clothing/src/`): `moving_4344.py` (build), `sim_4344.py` (poses), `gap_4344.py` (room apron to dress), `fbx_4344.py`, `look_4344.py`, `look_m43*.json`, `look_m44*.json`, `shot_4344.ps1`, `pic_4344.py`. Old sources and models unchanged. Order: moving, sim, fbx (Blender), shot, pic.
