@@ -9,11 +9,24 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 ## 0. LATEST STATE (25 December 2026): read this first
 
-**START HERE, 25 December, 13:35 (newest; beats everything below). Everything is paused, no helper is running, main is clean and saved (v1277), only main's Studio is open.** Owner: "have everything pause and prepare a handoff to implement the new plugin for improvement".
+**START HERE, 25 December, 19:14 (newest; beats every block below).**
+- **Place open in Studio: Mist** (118521070278340), only one Studio (memory is short, about 2 GB free). Main is saved (v1325) and closed on this PC. The friend SmexyWaffles works in main from his own PC: first `tools/working.ps1 list`.
+- **Running helpers (if this chat is closed they stop: start a fresh one from the note):**
+  1. **Mist, round 1** scan and clear fixes: note `helper-mist-check`. `StarterGui.ShowDevelopmentGui` must go back to on. Then: lighter models (3.19M triangles, limit 1.9M), quay gaps, three looking rounds, before and after pictures to the owner.
+  2. **Sand 7, moving skirt (mesh)**: note `helper-sand07`. Dress, paint and collar are good (`progress/clothing/sand-07-wip.jpg`); the stiff halves on the legs are rejected: "this is not it man it needs to be animated cloth then so it can move". Needed: whole front and back panel from the hip with bones F_c1_r1 to F_c3_r4 and B_ likewise.
+  3. **Moving cloth system**: note `helper-moving-cloth`, script in `world-art/clothing/src/studio/cloth-motion/`. One client update for all characters. After the dry test: test in main with Sand 7, film it, show the owner. Only after the yes: Leaf 43, 44 and other long clothes.
+- **Clothing: 12 of 60 approved**, all of Leaf (set 4: "yes its good"). Leaf 1 to 3 stay as they are. Next set 5 = Sand 7, 8, 9. Few checks (owner). Sand colour row is a proposal, show it with set 5.
+- **VFX belongs to SmexyWaffles** (`VFX.md`); he needs no permission from the owner for anything.
+- **Vault on GitHub**, private; sign rule in AGENTS.md. After every finished step: commit and push.
+- **After that:** HD drawings of Mist, Stone, Cloud (image credits back 26 December 01:00), the 90 s loading screen in Leaf, village updates by package. Agents of the owner never publish.
+
+**Older, 25 December, 13:35. Everything is paused, no helper is running, main is clean and saved (v1277), only main's Studio is open.** Owner: "have everything pause and prepare a handoff to implement the new plugin for improvement".
 
 **The vault is on GitHub (private, `TychoRequiem/kurai-vault`) and shared with a friend of the owner: fetch before editing shared notes (`git pull`), keep passwords and keys out, large files stay local. See `SHARED-VAULT.md`.**
 
 **VFX is no longer ours (owner: "i wont do more vfx, let him do that"): points 1, 2 and 15 Needle Rain below go to SmexyWaffles, see `VFX.md`. Next for the owner's agents: clothing after the yes on set 4, Mist, HD drawings, the loading screen in Leaf.**
+
+**Long clothing must be moving cloth (owner: "it needs to be animated cloth then so it can move"); no more stiff halves on the legs. Example Sand 7 first: notes `helper-sand07` and `helper-moving-cloth`.**
 
 **STATE 25 December, 15:45 (newest; beats the order below). No helper is running, the lock is free, main is saved.**
 1. **LIGHTNING APPROVED (16:02, "i like the new lightning"); Thunderbolt INSTALLED and tested in main (16:14), note `helper-lightning-install`; sounds and the other moves still to do. **Owner then: "make it smaller"**: 65% with the aftermath is ready (16:37), `progress/jutsu/thunderbolt-aftermath.mp4`, APPROVED ("i like it yes") and in main (16:58); tested and saved (v1315); the other three moves plus a slope fix are ready as a test (17:42, `progress/jutsu/lightning-family.mp4`, note `helper-lightning-family`), wait for the owner's yes (undo `KuraiCombatOld.InkLightning_aftermath_2026-12-25`). Next for Thunderbolt: the aftermath from the owner's video, note `lightning-aftermath-reference`, shown before the other moves. The steps under 'After the yes' now apply. Film: `progress/jutsu/lightning-both.mp4`** (picture `lightning-both-studio.jpg`). Owner's words, in order: Ink thunder rejected ("i dont like the current style of lightning at all and it doesnt resemble the other jutsus in realism"), then "rather than more realism more anime like quality", then "or a bit of both". So: natural paths and fine branches from a simulated discharge, with a thick white core, bright blue edge, sharp points, another bolt per flash. **Not installed, not uploaded, no play test.** Pictures: `vfx-models/elemental-3d/real-lightning/both.py` (bolt.py = simulation, output `both/`). Code: `jutsufx/ink/real-lightning/thunder.part.luau`; `build.py <n>` = local test version, film with `../lightning-new/film.luau` + `tools/film.ps1`, cut with `tofilm.py`. The ground discharge is no wider than the hit area (7 studs). Purely realistic version kept: `progress/jutsu/real-lightning.mp4`, `thunder.realistic.luau`, `game/`.
