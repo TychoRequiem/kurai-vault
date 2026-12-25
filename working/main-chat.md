@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: AGENTS.md
-- doing: rule: fetch updates more often
-- started: 2026-12-25 18:38 UTC
-- last sign of life: 2026-12-25 18:38 UTC
