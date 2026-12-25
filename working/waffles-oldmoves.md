@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main: ReplicatedStorage.Kurai.Ink*, InkParts and JutsuBook, ServerScriptService.Kurai.Abilities.Jutsu (InkJutsu, InkForms), ServerStorage.KuraiCombatOld (backups); vault jutsufx/ink/, progress/jutsu/, VFX.md
+- doing: The eight old wind jutsu
+- started: 2026-12-25 23:39 UTC
+- last sign of life: 2026-12-25 23:39 UTC
