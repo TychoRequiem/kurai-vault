@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: SHARED-VAULT.md
-- doing: steps for starting in the Claude app
-- started: 2026-12-25 18:24 UTC
-- last sign of life: 2026-12-25 18:24 UTC
