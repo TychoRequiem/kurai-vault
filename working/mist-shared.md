@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/mist_shared.py, build_mshared.ps1, look_mshared.py, look_ms*.json, pic_ms.py, models/hq_mistshared*, models/mistshared_parts.json, progress/clothing/mist-shared-wip.jpg, vault-inbox/2026-12-25-helper-mist-shared.md
+- doing: Shared Mist clothing pieces
+- started: 2026-12-25 23:53 UTC
+- last sign of life: 2026-12-25 23:53 UTC
