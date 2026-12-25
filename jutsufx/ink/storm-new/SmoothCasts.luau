@@ -27,7 +27,8 @@ return function(ink, core)
 -- KuraiSmoothCast 2026-12-25 (SmexyWaffles: "smooth all jutsu animations please"): nothing jumps into the middle of a clip any more. The arm draws back slowly, swings through and is at
 -- the clip's own release pose the moment the jutsu leaves the hand, stays there for as long as it lasts, and sinks back softly.
 -- reach = seconds until the release (the move's own wind-up)
-local RELEASE = { ReleaseThrow = 0.16, ReleasePush = 0.2, ReleaseRaise = 0.25, ReleaseGroundSlam = 0.3 }
+-- where in the clip the swing begins, where the release is, and which part of the wind-up goes to drawing back: the clips swing in a few hundredths of a second, here the swing gets the rest of the time
+local RELEASE = { ReleaseThrow = { 0.11, 0.16, 0.55 }, ReleasePush = { 0.165, 0.205, 0.5 }, ReleaseRaise = { 0.21, 0.26, 0.55 }, ReleaseGroundSlam = { 0.2, 0.31, 0.42 } }
 local clips = setmetatable({}, { __mode = "k" })
 local function strike(char, name, reach, fade)
 	local none = { hold = function() end, go = function() end, stop = function() end }
@@ -51,8 +52,8 @@ local function strike(char, name, reach, fade)
 	local function later(time, fn) task.delay(time, function() if c.turn == turn then fn() end end) end
 	local function out(time) if t.IsPlaying then t:Stop(time) end end
 	if pose then
-		t:Play(fade or math.min(0.16, reach * 0.6), 1, 0.5 * pose / (0.62 * reach))
-		later(0.62 * reach, function() if busy then t:AdjustSpeed(0.5 * pose / (0.38 * reach)) end end)
+		t:Play(fade or math.min(0.16, reach * 0.6), 1, pose[1] / (pose[3] * reach))
+		later(pose[3] * reach, function() if busy then t:AdjustSpeed((pose[2] - pose[1]) / ((1 - pose[3]) * reach)) end end)
 	else
 		t:Play(fade or 0.18)
 	end
