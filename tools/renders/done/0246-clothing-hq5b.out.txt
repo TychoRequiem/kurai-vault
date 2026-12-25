@@ -1,0 +1,1 @@
+{'ShortCoat': 1152, 'RobeSleeve': 782, 'LeatherApron': 752, 'LeatherLegR': 182, 'LeatherLegL': 182, 'HeadTie': 658, 'PlainSandal': 319, 'Waistband': 664}

@@ -1,0 +1,15 @@
+# PvP moves, group E (helper, 25 December 2026): paused by the owner, a new helper goes on from here
+How it works: [[2026-12-24-helper-pvp-moves]]. Films in `progress/pvp-moves/`. Studio clean, lock free, nothing saved or uploaded, no game scripts changed.
+- **14 Straw Double: done**, `14-straw-double.mp4` (with the enemy's view). They go for the copy when you run at them from 12 to 30 studs, or throw a stone at it; your punch then lands 0.24 to 0.28 s before they can block. Chased: they run after the copy. Beaten by a block, or from 36 studs by looking for the shadow. Weak: pressed within about 11 studs you are hit yourself (8 tested); sideways they swing at the copy but hit air, your punch comes just in time or too late; no use against who runs away. My choices: you brake and come out from behind the copy, a fist in the straw is stuck 0.18 s longer, straw man for 0.06 s before the burst, the dummy keeps following the copy for 0.25 s.
+- **16 Breaker Palm: works, numbers tested, NOT filmed.** `studio/BreakerPalm.luau`, `src/breaker.py`, `roblox/breaker_palm/` (bell0-2, ring, wall, `dust.png`), `build.md`. I looked at test pictures, before the lunge out of a run was made longer.
+- 16 hits: still 3 to 10 (running 20, 26, 28), sideways 6, 14, 20 running, away 4 to 8, who runs at you from 24; breaks a block (26 studs, half damage). Misses still 11, away 10, sideways 6 when the caster stands still. Beaten 0.25 s after the press by a dash, sidestep, jump or turn; dash past from 6, then a punch lands 0.74 s before the caster is free; two punches break the held palm 0.13 s before it lands, one does not. A stop does not help against a running caster. Weak: 0.13 s is little with lag.
+- **16, next step:** film (still 7, sideways 14, away 6, block, one punch taken, two punches break it at 4 studs with hold 1, dash past, slow side view), look, `cut.py` as `16-breaker-palm`, finish `build.md`. The game's own time between two punches was not found; I used 0.40 s.
+- `cut.py`: a shot may have a sixth number, seconds to skip at its start. Not tested, both moves: real playtest, two players, lag, slopes, walls.
+
+**Weakest particles for ZonitoVisuals** (all dust is one shared sheet, `Harness.luau` `H.Dust`, all chips one picture, `H.Fleck`). Seen in pictures: 6, 12, 14, 16; the rest judged from the code only.
+- `Harness.luau` `H.dust` / `H.chips`: better pictures here improve every move at once.
+- 6 `HeelDrop.luau` `f.ring`, `f.puff`; 16 `BreakerPalm.luau` `f.dLane`, `f.dStamp`, `f.dSkid`: round soft balls instead of torn dust.
+- 14 `StrawDouble.luau` `f.puff`, `f.chaff`: a cloud and flecks, no real chaff.
+- 10 `TagKick.luau` `f.dSmoke`; 13 `BurningWheel.luau` `f.dSmoke`: blast smoke made with the dust sheet.
+- 5 `WaterLash.luau` `f.mist` and the `H.chips` drops; 11 `Mire.luau` the `H.chips` drops: splashes made of flecks.
+- 8 `StoneKickup.luau` `f.dUp`, `f.chips`; 2 `ShoulderCheck.luau` `f.dPush`, `f.chips` (wood).

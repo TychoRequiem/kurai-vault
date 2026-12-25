@@ -1,0 +1,9 @@
+# PvP moves, group C (helper, 25 December 2026)
+Moves 6, 9, 10 on the dummy in main's Studio editor. Films and strips in `progress/pvp-moves/`. How it works: [[2026-12-24-helper-pvp-moves]].
+
+- **6 Heel Drop: done.** `06-heel-drop.mp4`. Hits still 2 to 16 (running 25), sideways 4 to 14, away 4 to 7, launched enemies, jumpers; breaks a block for 1.2 s. Beaten by a dash, sidestep, stop or turn within 0.25 s after the flip starts; the miss leaves the caster stuck 0.56 s. Weak: away from 11 studs out of reach; jumping does not help against it.
+- **9 Hook Wind: done.** `09-hook-wind.mp4`. Hits still 6 to 36, sideways 8 to 28, away 8 to 14, and round a block towards the caster from about 14 studs. Beaten by turning into it and blocking, dashing at the caster inside the curve, any dash, stop or turn 0.25 s after the start, a jump when standing. Weak: closer than 10 studs a normal block stops it; away from 20 out of reach. In the game the guard check must look at the wind, not at the caster.
+- **10 Tag Kick: done.** `10-tag-kick.mp4`. Kick hits still to 9, sideways 3 to 9, away 3 to 9; misses from 10 (still) and 12 (running). Blast hits who stands or sprints on with the tag. Beaten by a dash up to about 0.3 s before the blast (the tag falls off), by a block held before the kick, or by hugging the caster: hurts both. Weak: the kick itself comes faster (0.18 s) than anyone can react; close up the caster half hides it.
+- **To know:** `09` and `10` keep Studio's picture memory in mind: a changed picture needs a new file name. If Studio is minimised the film is black: look at one frame first.
+- `Harness.luau`: one line added, `W.low` (part of a jump the camera does not follow; other moves unchanged). Backup `studio/Harness_before-group-c_2026-12-25.luau.bak`.
+- Nothing saved, uploaded or left in the place; no game scripts changed. Not tested: real playtest, two players, slopes, walls.

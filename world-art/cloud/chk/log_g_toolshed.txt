@@ -1,0 +1,28 @@
+00:03.797  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_toolshed_0.jpg'
+00:04.360  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_toolshed_1.jpg'
+00:04.860  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_toolshed_2.jpg'
+00:05.297  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_toolshed_3.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI toolshed 2274 {'stone': 18, 'timber': 570, 'board': 132, 'tileb': 218, 'logb': 784, 'iron': 88, 'rope': 80, 'vegg': 72, 'veg': 144, 'trim': 96, 'straw': 72}
+CHECK toolshed: shells 71, floating 21, doubled faces 3, open shells 3
+   FLOAT logb [-4.2, 0.4, 1.5] [0.7, 4.0, 0.7]
+   FLOAT logb [-3.4, 0.4, 1.5] [0.7, 4.0, 0.7]
+   FLOAT logb [-2.6, 0.4, 1.5] [0.7, 4.0, 0.7]
+   FLOAT logb [-1.9, 0.4, 1.5] [0.7, 4.0, 0.7]
+   FLOAT logb [-1.1, 0.4, 1.5] [0.7, 4.0, 0.7]
+   FLOAT logb [-3.8, 0.4, 2.2] [0.7, 4.0, 0.7]
+   FLOAT logb [-3.0, 0.4, 2.2] [0.7, 4.0, 0.7]
+   FLOAT logb [-2.2, 0.4, 2.2] [0.7, 4.0, 0.7]
+   FLOAT logb [-1.5, 0.4, 2.2] [0.7, 4.0, 0.7]
+   FLOAT logb [-0.7, 0.4, 2.2] [0.7, 4.0, 0.7]
+   FLOAT logb [-4.2, 0.4, 2.8] [0.7, 4.0, 0.7]
+   FLOAT logb [-3.4, 0.4, 2.8] [0.7, 4.0, 0.7]
+   FLOAT logb [-2.6, 0.4, 2.8] [0.7, 4.0, 0.7]
+   FLOAT logb [-1.9, 0.4, 2.8] [0.7, 4.0, 0.7]
+   DOUBLE timber board [-5.0, 2.7, 5.6] 0.1
+   DOUBLE board timber [0.0, 2.9, 5.6] 0.3
+   DOUBLE board timber [0.0, 2.8, 5.6] 2.0
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,161 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI graveyard 10480 {'stone': 4458, 'cutd': 1250, 'veg': 512, 'cloth2': 834, 'fruit_b': 216, 'bloomr': 108, 'bronze': 360, 'trimcloth': 192, 'veg2': 1008, 'rope': 142, 'paper': 176, 'timber': 764, 'tile': 44, 'trim': 44, 'water': 44, 'iron': 192, 'pane': 96, 'bamboo': 40}
+TRI cwall 718 {'stone': 44, 'plaster': 12, 'timber': 176, 'trim': 12, 'tile': 474}
+TRI cgate 2472 {'stone': 132, 'timber': 1220, 'trim': 132, 'tile': 552, 'plaster': 2, 'cloth2': 26, 'iron': 216, 'paper': 192}
+TRI shrineyard 2652 {'stone': 1092, 'trimcloth': 714, 'cutd': 124, 'bronze': 12, 'rope': 90, 'cloth2': 24, 'timber': 308, 'tile': 44, 'cutl': 108, 'water': 44, 'bamboo': 92}
+TRI zen 5000 {'gravel': 12, 'gravel2': 1776, 'stone': 2372, 'veg2': 432, 'timber': 264, 'water': 48, 'bamboo': 96}
+TRI inlay 412 {'stone': 160, 'plinth': 160, 'trimstone': 40, 'plaster': 52}
+TRI climb 2904 {'timber': 792, 'trim': 324, 'stone': 560, 'rope': 980, 'cutd': 40, 'cutl': 40, 'straw': 132, 'cloth2': 12, 'trimcloth': 24}
+TRI play 2478 {'timber': 744, 'iron': 124, 'trim': 56, 'sand': 152, 'rope': 50, 'bark': 480, 'cutl': 480, 'cutd': 320, 'trimcloth': 72}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+02:07:04 | INFO: Starting glTF 2.0 export
+02:07:04 | INFO: Extracting primitive: cgate__cloth2
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cgate__iron
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cgate__paper
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cgate__plaster
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cgate__stone
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cgate__tile
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cgate__timber
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cgate__trim
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: climb__cloth2
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: climb__cutd
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: climb__cutl
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: climb__rope
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: climb__stone
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: climb__straw
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: climb__timber
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: climb__trim
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: climb__trimcloth
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cwall__plaster
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cwall__stone
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cwall__tile
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cwall__timber
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: cwall__trim
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__bamboo
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__bloomr
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__bronze
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__cloth2
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__cutd
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__fruit_b
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__iron
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__pane
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__paper
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__rope
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__stone
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__tile
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__timber
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__trim
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__trimcloth
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__veg
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__veg2
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: graveyard__water
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: inlay__plaster
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: inlay__plinth
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: inlay__stone
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: inlay__trimstone
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: play__bark
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: play__cutd
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: play__cutl
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: play__iron
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: play__rope
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: play__sand
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: play__timber
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: play__trim
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: play__trimcloth
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__bamboo
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__bronze
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__cloth2
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__cutd
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__cutl
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__rope
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__stone
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__tile
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__timber
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__trimcloth
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: shrineyard__water
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: zen__bamboo
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: zen__gravel
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: zen__gravel2
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: zen__stone
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: zen__timber
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: zen__veg2
+02:07:04 | INFO: Primitives created: 1
+02:07:04 | INFO: Extracting primitive: zen__water
+02:07:04 | INFO: Primitives created: 1
+02:07:05 | INFO: Finished glTF 2.0 export in 0.29805970191955566 s
+
+EXPORT C:\Users\matvo\Documents\Claude Game\world-art\leaf/groundkit.glb 2065 KB
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

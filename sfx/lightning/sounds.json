@@ -1,0 +1,22 @@
+{
+ "note": "Proposal, not installed. at = seconds after the cast starts (hand begins to glow). from/to = seconds inside the recording. volume, speed = Sound.Volume, Sound.PlaybackSpeed. rise = volume grows from 0 in that time, hold = at full volume until then, fade = linear to 0. distance = RollOffMin/MaxDistance, InverseTapered.",
+ "moves": {
+  "Thunderbolt": { "strike": 0.6, "sounds": [
+   {"part": "hand", "assetId": 9119992547, "name": "Tesla Coil 1 (SFX)", "at": 0.0, "from": 0.13, "to": 0.688, "volume": 0.8, "speed": 0.9, "rise": 0.58, "hold": 0.58, "fade": 0.04, "distance": [18, 220], "sound": "TC1"},
+   {"part": "crack", "assetId": 9116279146, "name": "Lightning Flashes Quick Electrical Bursts 48 (SFX)", "at": 0.6, "from": 0.03, "to": 0.165, "volume": 0.68, "speed": 0.75, "rise": 0, "hold": 0.05, "fade": 0.13, "distance": [18, 220], "sound": "LF48"},
+   {"part": "thunder", "assetId": 9120016241, "name": "Thunder Cracks Big Rumbling Blasts Booming 4 (SFX)", "at": 0.6, "from": 0.574, "to": 1.764, "volume": 0.75, "speed": 0.85, "rise": 0, "hold": 0.22, "fade": 1.18, "distance": [18, 220], "sound": "TH4"},
+   {"part": "arcs", "assetId": 9119992547, "name": "Tesla Coil 1 (SFX)", "at": 0.8, "from": 0.95, "to": 1.9, "volume": 0.26, "speed": 1.0, "rise": 0.05, "hold": 0.4, "fade": 0.55, "distance": [18, 220], "sound": "TC1"} ] },
+  "Forked Bolt": { "strike": 0.42, "sounds": [
+   {"part": "hand", "assetId": 9119992547, "name": "Tesla Coil 1 (SFX)", "at": 0.02, "from": 0.13, "to": 0.592, "volume": 0.6, "speed": 1.1, "rise": 0.38, "hold": 0.38, "fade": 0.04, "distance": [18, 220], "sound": "TC1"},
+   {"part": "zap", "assetId": 9116275293, "name": "Lightning Flashes Quick Electrical Bursts 3 (SFX)", "at": 0.42, "from": 0.362, "to": 0.767, "volume": 0.8, "speed": 1.5, "rise": 0, "hold": 0.17, "fade": 0.1, "distance": [18, 220], "sound": "LF3"},
+   {"part": "hits", "assetId": 9120016241, "name": "Thunder Cracks Big Rumbling Blasts Booming 4 (SFX)", "at": 0.42, "from": 0.574, "to": 0.949, "volume": 0.4, "speed": 1.5, "rise": 0, "hold": 0.05, "fade": 0.2, "distance": [18, 220], "sound": "TH4"} ] },
+  "Thunder Needle": { "strike": 0.3, "sounds": [
+   {"part": "hand", "assetId": 9119992547, "name": "Tesla Coil 1 (SFX)", "at": 0.0, "from": 0.13, "to": 0.533, "volume": 0.4, "speed": 1.3, "rise": 0.28, "hold": 0.28, "fade": 0.03, "distance": [18, 220], "sound": "TC1"},
+   {"part": "snap", "assetId": 9116279339, "name": "Lightning Flashes Quick Electrical Bursts 52 (SFX)", "at": 0.3, "from": 0.0, "to": 0.14, "volume": 1.8, "speed": 1.4, "rise": 0, "hold": 0.03, "fade": 0.07, "distance": [18, 220], "sound": "LF52"} ] },
+  "Storm Pearl": { "strike": 0.62, "sounds": [
+   {"part": "hand", "assetId": 9119993024, "name": "Tesla Coil 2 (SFX), stuttered buzzing", "at": 0.0, "from": 0.1, "to": 0.396, "volume": 0.6, "speed": 0.8, "rise": 0.34, "hold": 0.34, "fade": 0.03, "distance": [18, 220], "sound": "TB2"},
+   {"part": "flight", "assetId": 9119993024, "name": "Tesla Coil 2 (SFX), stuttered buzzing", "at": 0.36, "from": 0.5, "to": 0.748, "volume": 0.6, "speed": 0.8, "rise": 0, "hold": 0.26, "fade": 0.05, "distance": [18, 220], "sound": "TB2"},
+   {"part": "burst", "assetId": 9116274241, "name": "Lightning Flashes Quick Electrical Bursts 33 (SFX)", "at": 0.62, "from": 0.13, "to": 0.346, "volume": 0.45, "speed": 0.8, "rise": 0, "hold": 0.07, "fade": 0.2, "distance": [18, 220], "sound": "LF33"},
+   {"part": "body", "assetId": 9120016241, "name": "Thunder Cracks Big Rumbling Blasts Booming 4 (SFX)", "at": 0.62, "from": 0.574, "to": 1.054, "volume": 0.45, "speed": 1.2, "rise": 0, "hold": 0.1, "fade": 0.3, "distance": [18, 220], "sound": "TH4"} ] }
+ }
+}

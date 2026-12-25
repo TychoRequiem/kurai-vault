@@ -1,0 +1,20 @@
+type,name_or_xz,items,fault,fixed,looked_at_again,pictures_or_verdict
+model,smithy,1,"blocks and balls: anvils, tools, trough, wood, coal",modelled in Blender and placed,yes,1798076454428-qxsm7x
+model,smithy forge bellows,1,old bellows were plain shapes,removed; no room for a new one,yes,1798076448439-ivlwvj
+model,market tables and tubs,12,plain ice and fish shapes,modelled fish and ice; tub water dark,yes,1798077225999-jnkrx3
+model,stall_a,2,plain fish,modelled fish on ice,yes,1798076442452-wsie14
+model,stall_b,3,plain vegetables,modelled vegetables,yes,1798076471027-9ip6y3
+model,baskets,7,plain fish,modelled fish,yes,1798075802663-72n5n5
+model,crates,14,plain fish,modelled fish,yes,1798075803919-7mkvfd
+model,dock,4,plain fish and rope ring,modelled fish and coil,yes,1798075805102-h85xne
+model,fishboat,5,deck boards through the hull,boards follow the hull,yes (1 of 5),1798076058730-c7htu9
+model,rowboat,20,floor boards through the hull,boards follow the hull,yes (1 of 20),1798076144623-262ues
+prop,"laundry 5940,23830",1,inside the tower balcony,moved,yes,1798074637663-1xyq81
+prop,"fish rack 6126,23764",1,in front of a window,moved,yes,1798074839077-eve57h
+prop,"fish rack 6192,24202",1,in front of a window,moved,yes,1798076351645-cgdcwc
+prop,"nets 6226,24128 / 6232,24232 / 5688,24066",3,in front of windows and a door,moved,yes (2 of 3),1798076248065-omb5y0 1798076246872-0j50yd
+terrain,"gorge 6008,24645",1,light seam in the cliff,closed with 3 cliff rocks,yes (3 angles),1798076729393-1g3jv3 1798076779738-ehov0u 1798076789716-ebmb4k
+prop,"gorge lantern 6005,24648",1,floating,on the ground,yes,1798076779738-ehov0u
+check,floating,1241,19 candidates,none needed,yes (3 types seen; cliff-top shrubs measured),0 floating
+check,walk,7,cells lost only under moved props and on fishboat decks,none needed,,reachable
+check,texture packs,3463,0 without a pack,none needed,,12 material variants also fine

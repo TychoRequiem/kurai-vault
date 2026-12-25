@@ -1,0 +1,1147 @@
+{
+"kinds": {
+"hall": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "flat windows; two loose lamps at the porch",
+"fixed": "y",
+"again": "y"
+},
+"hallin": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "bare room",
+"fixed": "y",
+"again": "y"
+},
+"mark": {
+"looked": "y",
+"verdict": "KEEP",
+"again": "y"
+},
+"sshop": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows; hairlines at window cuts",
+"fixed": "y",
+"again": "y"
+},
+"sshopin": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "orange light, floor short of the wall, double jars",
+"fixed": "y",
+"again": "y"
+},
+"terrace": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows; hairlines above windows",
+"fixed": "y",
+"again": "y"
+},
+"drum_big": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows; sand disc on roof",
+"fixed": "y",
+"again": "y"
+},
+"tower_a": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows; sand disc on roof",
+"fixed": "y",
+"again": "y"
+},
+"tower_b": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows",
+"fixed": "y",
+"again": "y"
+},
+"twin": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows",
+"fixed": "y",
+"again": "y"
+},
+"jar": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows; sand disc on roof",
+"fixed": "y",
+"again": "y"
+},
+"ringwall": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",
+"fixed": "y",
+"again": "y"
+},
+"wallpost": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "rippled sand disc with hard edge (owner find)",
+"fixed": "y",
+"again": "y"
+},
+"dais": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "rippled sand disc at the foot",
+"fixed": "y",
+"again": "y"
+},
+"poolrim": {
+"looked": "y",
+"verdict": "RESTYLED",
+"fault": "dark slate with broken texture",
+"fixed": "y",
+"again": "y"
+},
+"sandtools": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "beam without posts",
+"fixed": "y",
+"again": "y"
+},
+"jars": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "angular",
+"fixed": "y",
+"again": "y"
+},
+"arcade": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"nobori": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "cloth too bright",
+"fixed": "y",
+"again": "y"
+},
+"lampost": {
+"looked": "y",
+"verdict": "KEEP",
+"again": "y"
+},
+"stepped": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"fort": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"vaults": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"windtower": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"granary": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"beehives": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"courthouse": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"claybridge": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"plankbridge": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"lowwall_a": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"lowwall_b": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"waterstore": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"oven": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"potrack": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"dyeyard": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"clothline": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"windfence": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"bricks": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"seat": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"roofset": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface",
+"fixed": "y",
+"again": "y"
+},
+"shutters": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"slatawn": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"crag_a": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"crag_b": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows / wood grain on clay / hairlines",
+"fixed": "y",
+"again": "y"
+},
+"dojo": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "dark notch behind the round portal -> spandrel closes the wall opening",
+"fixed": "y",
+"again": "y"
+},
+"dojoin": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "wall panel stretched, floor joints",
+"fixed": "y",
+"again": "y"
+},
+"tea": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "fan above the door cut by the balcony; dark notch behind the round portal -> y; spandrel closes the wall opening",
+"fixed": "y",
+"again": "y"
+},
+"teain": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "light too orange",
+"fixed": "y",
+"again": "y"
+},
+"clinic": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "low wall and lamp in front of the door; sign; dark notch behind the round portal -> y; spandrel closes the wall opening",
+"fixed": "y",
+"again": "y"
+},
+"clinicin": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "light too orange",
+"fixed": "y",
+"again": "y"
+},
+"puppet": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "floor too bright",
+"fixed": "y",
+"again": "y"
+},
+"glass": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "furnace light too strong",
+"fixed": "y",
+"again": "y"
+},
+"shrine": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"ringyard": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "rope black",
+"fixed": "y",
+"again": "y"
+},
+"bazaar_a": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "through the shade cloth",
+"fixed": "y",
+"again": "y"
+},
+"bazaar_b": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "through the shade cloth; glass",
+"fixed": "y",
+"again": "y"
+},
+"bazaar_c": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "through the shade cloth",
+"fixed": "y",
+"again": "y"
+},
+"pile_a": {
+"looked": "y",
+"verdict": "KEEP: replaces crates",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"pile_b": {
+"looked": "y",
+"verdict": "KEEP: replaces barrels",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"pile_c": {
+"looked": "y",
+"verdict": "KEEP: replaces crates",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"dummy": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "dark knitted cloth",
+"fixed": "y",
+"again": "y"
+},
+"target": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "dark cloth, faced the wall",
+"fixed": "y",
+"again": "y"
+},
+"goods_a": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"goods_b": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "black cloth bowls",
+"fixed": "y",
+"again": "y"
+},
+"goods_c": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "black cloth",
+"fixed": "y",
+"again": "y"
+},
+"goods_d": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "black cloth",
+"fixed": "y",
+"again": "y"
+},
+"cart": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "black knitted load",
+"fixed": "y",
+"again": "y"
+},
+"paving_a": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "8 lay too high or low",
+"fixed": "y",
+"again": "y"
+},
+"paving_b": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "lay too high or low",
+"fixed": "y",
+"again": "y"
+},
+"winshade": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"annex": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "sand through the closed door -> raised 0.45-0.65",
+"fixed": "y",
+"again": "y"
+},
+"stairs": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"ladder": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"rugrack": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "one stood before an arch",
+"fixed": "y",
+"again": "y"
+},
+"baskets": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"rock_s": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wallstair": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"basin": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"board": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "2.5 studs into the lamp post",
+"fixed": "y",
+"again": "y"
+},
+"rack": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "stood in the stair",
+"fixed": "y",
+"again": "y"
+},
+"shade": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "hung in the air (owner find)",
+"fixed": "y",
+"again": "y"
+},
+"ringwall_g": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",
+"fixed": "y",
+"again": "y"
+},
+"ringwall_e": {
+"looked": "y",
+"verdict": "REPLACED",
+"fault": "flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",
+"fixed": "y",
+"again": "y"
+},
+"wall00": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall01": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall02": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall03": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall04": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall05": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall06": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall07": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall08": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall09": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall10": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall11": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall12": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall13": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall14": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall15": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall16": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall17": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall18": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall19": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall20": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall21": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall22": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall23": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall24": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall25": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall26": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall27": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall28": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall29": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall30": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall31": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall32": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"wall33": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"scree_a": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"scree_b": {
+"looked": "y",
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"light": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Spawn_Sand": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Leader": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"TrainingBoard": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Training_Yard": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"MissionBoard": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Exit_East": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Shop_1": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Shop_2": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Shop_3": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Shop_4": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Shop_5": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Shop_6": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Shop_7": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Shop_8": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Shop_9": {
+"looked": "y",
+"verdict": "KEEP (invisible, position measured)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"NoClimb": {
+"looked": "y",
+"verdict": "KEEP (invisible edge, measured: closed all round)",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"tarpa": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"tarpb": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"tarpc": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"tarpd": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"pena": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"penb": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"penc": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"pend": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"pene": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"penf": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"peng": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+},
+"penh": {
+"verdict": "KEEP",
+"fault": "",
+"fixed": "",
+"looked": "y",
+"again": "y"
+}
+},
+"copies": {},
+"outside": {
+"Outside/gate": {
+"looked": "y",
+"verdict": "KEEP: same clay, colours and mark as the hall; closes the canyon",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Cliffs/span_a": {
+"looked": "y",
+"verdict": "KEEP: natural arch grown into both walls",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Cliffs/span_b": {
+"looked": "y",
+"verdict": "KEEP: natural arch, marks the way out",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"Outside/camp_a": {
+"looked": "y",
+"verdict": "KEEP: water traders on the trade road",
+"fault": "cloth too bright",
+"fixed": "y",
+"again": "y"
+},
+"Outside/camp_b": {
+"looked": "y",
+"verdict": "KEEP: other layout than camp_a, with trough and wool rail",
+"fault": "cloth too bright",
+"fixed": "y",
+"again": "y"
+},
+"BeyondExit/mesa_a": {
+"looked": "y",
+"verdict": "KEEP: landscape on the horizon, closed mesh",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"BeyondExit/mesa_b": {
+"looked": "y",
+"verdict": "KEEP: landscape on the horizon, closed mesh",
+"fault": "",
+"fixed": "",
+"again": "y"
+},
+"BeyondExit/mesa_c": {
+"looked": "y",
+"verdict": "KEEP: landscape on the horizon, closed mesh",
+"fault": "",
+"fixed": "",
+"again": "y"
+}
+},
+"removed": [
+{
+"name": "Props/shade (4 large cloths)",
+"verdict": "REMOVE",
+"fault": "hung in the air (owner find)"
+},
+{
+"name": "Lines/8 flag lines",
+"verdict": "REPLACED",
+"fault": "ends tied to nothing, through walls (owner find)"
+},
+{
+"name": "Cliffs/47 hollow blocks",
+"verdict": "REPLACED",
+"fault": "hollow, climbable gaps (owner find)"
+},
+{
+"name": "RoofSand (33 discs)",
+"verdict": "REMOVE",
+"fault": "flat rippled discs with hard edge on walkway posts and roofs (owner find)"
+},
+{
+"name": "Details/jars (9 in shops)",
+"verdict": "REMOVE",
+"fault": "stood inside the new shop interior"
+},
+{
+"name": "Collision (8 blocks)",
+"verdict": "REMOVE",
+"fault": "invisible blocks left from removed plants"
+},
+{
+"name": "Details3/sandtools",
+"at": [
+288,
+0,
+-25
+],
+"verdict": "REMOVE",
+"fault": "blocked a shop counter"
+},
+{
+"name": "Props/jars",
+"at": [
+104,
+0,
+29
+],
+"verdict": "REMOVE",
+"fault": "stuck in the walkway post"
+}
+]
+}

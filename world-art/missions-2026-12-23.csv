@@ -1,0 +1,20 @@
+﻿mission,rank,offered,script,points in Workspace.KuraiMissionSpots,positions before (parts in Workspace.Missions): Sand,Mist,Leaf,now Sand,now Mist,now Leaf,pays,note
+Litter,F,"village board, own village",Litter,Litter,ok,ok,ok,yes,yes,yes,60,
+Antenna (signal mast),E,"board, 2 squads",Antenna,Team1 Team2 Antenna,void,void,"ground, some reused",yes,yes,yes,130,modern dish replaced by a wooden mast
+Forest (old tree),E,"board, 2 squads",Forest,Team1 Team2 Tree,void,void,"ground, some reused",yes,yes,yes,130,"Sand: old sail mast, own words"
+Dojo,D,"board, 2 squads",Dojo,Team1 Team2,void,void,"ground, some reused",yes,yes,yes,145,Leaf: training field
+Subdue (ninja outside the gate),C,"board, 2 squads",Subdue,Team1 Team2 Area,void,void,"ground, some reused",yes,yes,yes,200,winner was not paid before: fixed
+Trash,-,not on the board,Trash,Bags Dumpsters,void,"ok, modern bins","ok, modern bins",yes,yes,yes,yes,spots ready
+Water,-,not on the board,Water,Plants,void,ok,ok,yes,yes,yes,yes,spots ready; Sand: fills the water stores
+Letter,-,not on the board,Letter,Team1 Team2 Letter Drop,void,void,"ground, some reused",yes,yes,yes,no: pay line is commented out,spots ready
+Pizza,-,not on the board,Pizza,Team1 Team2 Pizza Drop,void,void,"ground, some reused",yes,yes,yes,no: pay line is commented out,spots ready
+Pig,-,not on the board,Pig,Team1 Team2 Spawn Drop,void,void,none,yes,yes,yes,no: pay line is commented out,spots ready
+Cart,-,not on the board,Cart,Team1 Team2 Cart,void,void,"ground, some reused",yes,yes,yes,no: pay line is commented out,"spots ready, 150 studs straight"
+Escort,-,not on the board,Escort,Team1 Team2 Spawn 1-9,void,void,"ground, some reused",yes,yes,yes,as Antenna (old script),spots ready
+Scroll,-,not on the board,Scroll,Team1 Team2 Spawn Drop,void,void,"ground, some reused",yes,yes,yes,yes,spots ready
+Headband,-,not on the board,Headband,Team1 Team2 Drop,void,void,"ground, some reused",yes,yes,yes,yes,spots ready
+Bomb,-,not on the board,Bomb,Team1 Team2 Spawn,void,void,"ground, some reused",yes,yes,yes,yes,spots ready
+Crate event,-,only when the event is fired,ServerEvents.Events,Spawn DropOff,void,void,"ground, some reused",yes,yes,yes,event,spots ready
+Supplies,-,Kage economy button,Supplies,Spawns Dropoff,void,void,"ground, some reused",no,no,no,event,needs two villages in one place: button refuses
+"Rats, Pixel",-,never,"Rats, Pixel",none exist,none,none,none,no,no,no,-,no spots in any version of the map
+Assassinate,-,never,Assassinate,none,none,none,none,no,no,no,-,not touched

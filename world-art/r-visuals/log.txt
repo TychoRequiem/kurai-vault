@@ -1,0 +1,14 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+MATS ['log', 'fresh'] fresh faces 2
+TRIS 632 VERTS 355
+SIZE xyz [2.122, 1.772, 4.598] MID [0.133, 0.077, 0.027]
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+15:02:37 | INFO: Starting glTF 2.0 export
+15:02:37 | INFO: Extracting primitive: KuraiSubLog
+15:02:37 | INFO: Primitives created: 1
+15:02:37 | INFO: Finished glTF 2.0 export in 0.16808724403381348 s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+EXPORTED

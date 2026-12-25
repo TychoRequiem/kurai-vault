@@ -1,0 +1,249 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI rnd_a 6282 {'stone': 360, 'plaster': 1098, 'pane': 74, 'timber': 1116, 'paper': 292, 'board': 12, 'iron': 312, 'tileb': 1036, 'navy': 1104, 'blue': 768, 'bronze': 110}
+TRI rnd_b 7628 {'stone': 300, 'plaster': 2254, 'pane': 76, 'timber': 2236, 'paper': 306, 'board': 12, 'iron': 192, 'tileb': 44, 'blue': 960, 'navy': 1104, 'moss': 144}
+TRI rnd_c 7006 {'stone': 448, 'plaster': 654, 'paper': 64, 'timber': 1400, 'pane': 76, 'board': 12, 'iron': 132, 'tile': 2, 'moss': 128, 'navy': 1680, 'blue': 480, 'plum': 1820, 'bronze': 110}
+TRI rnd_d 5706 {'stone': 300, 'plasterb': 1292, 'pane': 22, 'timber': 864, 'paper': 310, 'board': 12, 'iron': 192, 'tileb': 44, 'plaster': 952, 'navy': 720, 'blue': 336, 'tile': 552, 'bronze': 110}
+TRI twin 8774 {'stone': 556, 'plaster': 764, 'paper': 306, 'timber': 1644, 'pane': 64, 'board': 12, 'iron': 192, 'tileb': 1556, 'navy': 1104, 'blue': 888, 'bronze': 220, 'plasterg': 916, 'tile': 552}
+TRI box_a 4908 {'stone': 348, 'plaster': 500, 'paper': 10, 'timber': 3436, 'pane': 24, 'board': 100, 'iron': 324, 'tile': 2, 'trim': 12, 'tileb': 44, 'blue': 44, 'moss': 64}
+TRI box_b 8000 {'stone': 184, 'plaster': 542, 'paper': 40, 'timber': 3906, 'pane': 54, 'board': 100, 'iron': 516, 'tile': 186, 'plasterg': 94, 'trim': 112, 'navy': 672, 'blue': 336, 'teal': 1148, 'bronze': 110}
+TRI box_c 7810 {'stone': 166, 'plasterg': 144, 'paper': 26, 'timber': 6152, 'pane': 44, 'board': 364, 'iron': 132, 'tile': 2, 'plaster': 456, 'tileb': 280, 'trim': 44}
+TRI pod 3406 {'plaster': 416, 'blue': 576, 'paper': 40, 'navy': 1056, 'pane': 40, 'tileb': 992, 'bronze': 110, 'timber': 132, 'stone': 44}
+CHECK rnd_a: shells 176, floating 0, doubled faces 0, open shells 34
+CHECK rnd_b: shells 242, floating 0, doubled faces 0, open shells 45
+CHECK rnd_c: shells 212, floating 0, doubled faces 0, open shells 41
+CHECK rnd_d: shells 126, floating 0, doubled faces 0, open shells 25
+CHECK twin: shells 219, floating 0, doubled faces 0, open shells 45
+CHECK box_a: shells 260, floating 0, doubled faces 0, open shells 24
+CHECK box_b: shells 350, floating 0, doubled faces 0, open shells 45
+CHECK box_c: shells 429, floating 0, doubled faces 6, open shells 42
+   DOUBLE timber timber [-9.0, -9.0, 23.4] 0.1
+   DOUBLE timber timber [9.0, -9.0, 23.4] 0.1
+   DOUBLE timber timber [-9.0, 9.0, 23.4] 0.1
+   DOUBLE timber timber [9.0, 9.0, 23.4] 0.1
+   DOUBLE timber timber [-8.4, -8.4, 14.0] 0.1
+   DOUBLE timber timber [8.4, 8.4, 14.0] 0.1
+CHECK pod: shells 64, floating 0, doubled faces 0, open shells 20
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+23:25:32 | INFO: Starting glTF 2.0 export
+23:25:32 | INFO: Extracting primitive: box_a__blue
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__board
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__iron
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__moss
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__pane
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__paper
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__plaster
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__stone
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__tile
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__tileb
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__timber
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_a__trim
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__blue
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__board
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__bronze
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__iron
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__navy
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__pane
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__paper
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__plaster
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__plasterg
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__stone
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__teal
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__tile
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__timber
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_b__trim
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__board
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__iron
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__pane
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__paper
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__plaster
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__plasterg
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__stone
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__tile
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__tileb
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__timber
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: box_c__trim
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: pod__blue
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: pod__bronze
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: pod__navy
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: pod__pane
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: pod__paper
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: pod__plaster
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: pod__stone
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: pod__tileb
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: pod__timber
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__blue
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__board
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__bronze
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__iron
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__navy
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__pane
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__paper
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__plaster
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__stone
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__tileb
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_a__timber
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__blue
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__board
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__iron
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__moss
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__navy
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__pane
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__paper
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__plaster
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__stone
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__tileb
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_b__timber
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__blue
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__board
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__bronze
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__iron
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__moss
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__navy
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__pane
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__paper
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__plaster
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__plum
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__stone
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__tile
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_c__timber
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__blue
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__board
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__bronze
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__iron
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__navy
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__pane
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__paper
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__plaster
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__plasterb
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__stone
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__tile
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__tileb
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: rnd_d__timber
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__blue
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__board
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__bronze
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__iron
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__navy
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__pane
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__paper
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__plaster
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__plasterg
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__stone
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__tile
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__tileb
+23:25:32 | INFO: Primitives created: 1
+23:25:32 | INFO: Extracting primitive: twin__timber
+23:25:32 | INFO: Primitives created: 1
+23:25:33 | INFO: Finished glTF 2.0 export in 0.5054123401641846 s
+
+EXPORT C:\Users\matvo\Documents\Claude Game\world-art\cloud/exp/homes.glb 3810 KB
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,12 @@
+00:03.735  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampc_0.jpg'
+00:04.282  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampc_1.jpg'
+00:04.688  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampc_2.jpg'
+00:05.094  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampc_3.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI lampc 604 {'stone': 60, 'red': 132, 'gold': 24, 'iron': 20, 'timber': 112, 'paper': 256}
+CHECK lampc: shells 9, floating 1, doubled faces 0, open shells 3
+   FLOAT gold [0.0, 0.0, 13.9] [1.4, 1.4, 1.2]
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,5 @@
+C:\Users\matvo\Documents\Claude Game\tools\gentle_blender.ps1 : Cannot process command because of one or more missing 
+mandatory parameters: Log.
+    + CategoryInfo          : InvalidArgument: (:) [gentle_blender.ps1], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingMandatoryParameter,gentle_blender.ps1
+ 

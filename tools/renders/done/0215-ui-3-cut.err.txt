@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\matvo\Documents\Claude Game\ui-v3\menu3d\cut.py", line 5, in <module>
+    a=Image.open(D+'/menu_wide.png').convert('RGB')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\matvo\AppData\Local\Programs\Python\Python312\Lib\site-packages\PIL\Image.py", line 3654, in open
+    fp = builtins.open(filename, "rb")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\matvo\\Documents\\Claude Game\\ui-v3\\menu3d/menu_wide.png'

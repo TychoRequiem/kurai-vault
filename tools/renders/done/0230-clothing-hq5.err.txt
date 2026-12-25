@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\matvo\Documents\Claude Game\world-art\clothing\src\hq5.py", line 66, in <module>
+    paint_r(); [ms.__setitem__(n, f()) for n, (f, s) in B5.items() if s == 'r']; paint_f(); [ms.__setitem__(n, f()) for n, (f, s) in B5.items() if s == 'f']; ST['r'].save() if paint and SC == 1 else None
+                                  ^^^
+  File "C:\Users\matvo\Documents\Claude Game\world-art\clothing\src\hq5.py", line 53, in leatherapron
+    keep = {k: P[k] for k in ('bib', 'hang', 'knot')}; P['bib'] = P['bibL']; P['hang'] = P['strapL']; M = apron(); M.name = 'LeatherApron'; P.update({k: v for k, v in keep.items() if v is not None}); return M
+               ~^^^
+KeyError: 'bib'

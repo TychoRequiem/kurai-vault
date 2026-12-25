@@ -1,0 +1,17 @@
+00:04.391  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_box_c_0.jpg'
+00:04.906  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_box_c_1.jpg'
+00:05.375  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_box_c_2.jpg'
+00:05.844  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_box_c_3.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI box_c 7810 {'stone': 166, 'plasterg': 144, 'paper': 26, 'timber': 6152, 'pane': 44, 'board': 364, 'iron': 132, 'tile': 2, 'plaster': 456, 'tileb': 280, 'trim': 44}
+CHECK box_c: shells 429, floating 0, doubled faces 6, open shells 42
+   DOUBLE timber timber [-9.0, -9.0, 23.4] 0.1
+   DOUBLE timber timber [9.0, -9.0, 23.4] 0.1
+   DOUBLE timber timber [-9.0, 9.0, 23.4] 0.1
+   DOUBLE timber timber [9.0, 9.0, 23.4] 0.1
+   DOUBLE timber timber [-8.4, -8.4, 14.0] 0.1
+   DOUBLE timber timber [8.4, 8.4, 14.0] 0.1
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

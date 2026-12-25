@@ -1,0 +1,1 @@
+Outfits 1-3 rebuilt to the quality gate (review round 2 running); 4-6 modelled in src/w_b.py, not baked yet. Resume: python clothing-3d/src/w_go.py <res 1024|2048> close <name> <outfits>; one atlas per outfit (1=A..).

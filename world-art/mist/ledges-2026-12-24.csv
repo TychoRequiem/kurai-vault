@@ -1,0 +1,118 @@
+nr,area,junction,x,z,y,world_x,world_z,fault,fix,status
+1,old,ladder,-152.3,71.4,6.0,5847.7,24071.4,kerb stopped raw at the opening,end stone each side,fixed
+2,old,way training,-173.6,74.4,6.0,5826.4,24074.4,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+3,old,water stair or jetty,-189.2,69.2,6.0,5810.8,24069.2,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+4,old,timber bridge,-211.3,40.0,6.0,5788.7,24040.0,kerb ran raw into the bridge,end stones,fixed
+5,old,water stair or jetty,-217.9,18.0,6.0,5782.1,24018.0,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+6,old,way brs,-222.0,-15.5,6.0,5778.0,23984.5,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+7,old,water stair or jetty,-220.9,-46.0,6.0,5779.1,23954.0,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+8,old,timber bridge,-201.5,-92.0,6.0,5798.5,23908.0,kerb ran raw into the bridge,end stones,fixed
+9,old,water stair or jetty,-194.8,-107.2,6.0,5805.2,23892.8,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+10,old,water stair or jetty,-173.8,-161.4,6.0,5826.2,23838.6,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+11,old,big stair,-128.5,-151.8,6.0,5871.5,23848.2,"no kerb on the terrace beside the stair, raw side walls","kerb, posts, walls run into them",fixed
+12,old,water stair or jetty,-94.8,-101.8,6.0,5905.2,23898.2,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+13,old,water stair or jetty,-118.8,-45.7,6.0,5881.2,23954.3,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+14,old,way west,-125.1,-12.6,6.0,5874.9,23987.4,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+15,old,ladder,-125.5,2.8,6.0,5874.5,24002.8,kerb stopped raw at the opening,end stone each side,fixed
+16,old,ladder,-127.3,41.0,6.0,5872.7,24041.0,kerb stopped raw at the opening,end stone each side,fixed
+17,high,way up,-48.6,-152.6,22.0,5951.4,23847.4,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+18,high,big stair,-128.5,-151.8,22.0,5871.5,23848.2,"no kerb on the terrace beside the stair, raw side walls","kerb, posts, walls run into them",fixed
+19,isle,water stair or jetty,92.3,-275.6,6.0,6092.3,23724.4,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+20,isle,water stair or jetty,141.0,-230.7,6.0,6141.0,23769.3,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+21,isle,ladder,140.4,-192.1,6.0,6140.4,23807.9,kerb stopped raw at the opening,end stone each side,fixed
+22,isle,way ferry,125.4,-169.4,6.0,6125.4,23830.6,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+23,isle,ladder,117.3,-162.0,6.0,6117.3,23838.0,kerb stopped raw at the opening,end stone each side,fixed
+24,isle,ladder,80.1,-151.9,6.0,6080.1,23848.1,kerb stopped raw at the opening,end stone each side,fixed
+25,isle,way isle,49.8,-163.2,6.0,6049.8,23836.8,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+26,isle,water stair or jetty,38.0,-179.1,6.0,6038.0,23820.9,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+27,isle,water stair or jetty,37.0,-250.2,6.0,6037.0,23749.8,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+28,harbour,way east,119.8,11.9,6.0,6119.8,24011.9,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+29,harbour,water stair or jetty,119.2,-18.6,6.0,6119.2,23981.4,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+30,harbour,water stair or jetty,132.0,-77.4,6.0,6132.0,23922.6,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+31,harbour,way ferry,158.8,-117.7,6.0,6158.8,23882.3,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+32,harbour,water stair or jetty,171.3,-126.4,6.0,6171.3,23873.6,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+33,harbour,water stair or jetty,228.1,-147.6,6.0,6228.1,23852.4,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+34,harbour,water stair or jetty,287.4,-136.8,6.0,6287.4,23863.2,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+35,harbour,pier,306,-112,6.0,6306,23888,"raw kerb ends, no threshold","end stones, threshold",fixed
+36,harbour,ladder,299.7,-99.7,6.0,6299.7,23900.3,kerb stopped raw at the opening,end stone each side,fixed
+37,harbour,water stair or jetty,241.7,-63.2,6.0,6241.7,23936.8,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+38,harbour,water stair or jetty,224.0,8.6,6.0,6224.0,24008.6,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+39,harbour,ladder,241.9,41.0,6.0,6241.9,24041.0,kerb stopped raw at the opening,end stone each side,fixed
+40,harbour,ladder,266.7,71.0,6.0,6266.7,24071.0,kerb stopped raw at the opening,end stone each side,fixed
+41,harbour,timber bridge,215.0,92.0,6.0,6215.0,24092.0,kerb ran raw into the bridge,end stones,fixed
+42,harbour,water stair or jetty,199.5,92.2,6.0,6199.5,24092.2,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+43,harbour,water stair or jetty,144.1,74.7,6.0,6144.1,24074.7,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+44,harbour,ladder,122.0,35.3,6.0,6122.0,24035.3,kerb stopped raw at the opening,end stone each side,fixed
+45,yard,ladder,144.4,128.0,6.0,6144.4,24128.0,kerb stopped raw at the opening,end stone each side,fixed
+46,yard,timber bridge,213.2,117.5,6.0,6213.2,24117.5,kerb ran raw into the bridge,end stones,fixed
+47,yard,water stair or jetty,255.8,107.0,6.0,6255.8,24107.0,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+48,yard,water stair or jetty,320.0,131.5,6.0,6320.0,24131.5,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+49,yard,ladder,333.7,173.0,6.0,6333.7,24173.0,kerb stopped raw at the opening,end stone each side,fixed
+50,yard,water stair or jetty,320.2,210.6,6.0,6320.2,24210.6,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+51,yard,ladder,290.5,232.8,6.0,6290.5,24232.8,kerb stopped raw at the opening,end stone each side,fixed
+52,yard,water stair or jetty,246.6,246.7,6.0,6246.6,24246.7,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+53,yard,water stair or jetty,174.6,240.4,6.0,6174.6,24240.4,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+54,yard,ladder,135.4,203.9,6.0,6135.4,24203.9,kerb stopped raw at the opening,end stone each side,fixed
+55,yard,way smith,129.4,190.9,6.0,6129.4,24190.9,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+56,yard,water stair or jetty,129.9,167.2,6.0,6129.9,24167.2,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+57,plaza,water stair or jetty,-18.4,136.7,6.0,5981.6,24136.7,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+58,plaza,way south,13.1,136.3,6.0,6013.1,24136.3,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+59,plaza,water stair or jetty,46.9,141.5,6.0,6046.9,24141.5,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+60,plaza,ladder,78.7,160.8,6.0,6078.7,24160.8,kerb stopped raw at the opening,end stone each side,fixed
+61,plaza,way smith,93.0,197.7,6.0,6093.0,24197.7,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+62,plaza,ladder,93.1,208.8,6.0,6093.1,24208.8,kerb stopped raw at the opening,end stone each side,fixed
+63,plaza,water stair or jetty,67.2,263.6,6.0,6067.2,24263.6,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+64,plaza,ladder,34.4,284.0,6.0,6034.4,24284.0,kerb stopped raw at the opening,end stone each side,fixed
+65,plaza,way gate,1.5,289.8,6.0,6001.5,24289.8,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+66,plaza,water stair or jetty,-36.9,281.9,6.0,5963.1,24281.9,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+67,plaza,ladder,-65.0,256.2,6.0,5935.0,24256.2,kerb stopped raw at the opening,end stone each side,fixed
+68,plaza,ladder,-78.5,219.8,6.0,5921.5,24219.8,kerb stopped raw at the opening,end stone each side,fixed
+69,plaza,way field,-79.5,205.9,6.0,5920.5,24205.9,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+70,plaza,water stair or jetty,-68.7,167.4,6.0,5931.3,24167.4,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+71,terrace,ladder,-110.2,173.4,6.0,5889.8,24173.4,kerb stopped raw at the opening,end stone each side,fixed
+72,terrace,way field,-113.0,198.4,6.0,5887.0,24198.4,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+73,terrace,water stair or jetty,-118.0,213.6,6.0,5882.0,24213.6,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+74,terrace,water stair or jetty,-162.8,252.5,6.0,5837.2,24252.5,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+75,terrace,ladder,-202.1,251.8,6.0,5797.9,24251.8,kerb stopped raw at the opening,end stone each side,fixed
+76,terrace,water stair or jetty,-248.7,221.5,6.0,5751.3,24221.5,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+77,terrace,water stair or jetty,-264.2,162.8,6.0,5735.8,24162.8,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+78,terrace,ladder,-246.0,129.5,6.0,5754.0,24129.5,kerb stopped raw at the opening,end stone each side,fixed
+79,terrace,ladder,-207.9,109.7,6.0,5792.1,24109.7,kerb stopped raw at the opening,end stone each side,fixed
+80,terrace,way training,-183.2,106.9,6.0,5816.8,24106.9,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+81,terrace,water stair or jetty,-153.0,116.1,6.0,5847.0,24116.1,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+82,terrace,ladder,-122.3,138.1,6.0,5877.7,24138.1,kerb stopped raw at the opening,end stone each side,fixed
+83,west,ladder,-230.1,-114.5,6.0,5769.9,23885.5,kerb stopped raw at the opening,end stone each side,fixed
+84,west,timber bridge,-234.8,-106.8,6.0,5765.2,23893.2,kerb ran raw into the bridge,end stones,fixed
+85,west,ladder,-253.3,-30.0,6.0,5746.7,23970.0,kerb stopped raw at the opening,end stone each side,fixed
+86,west,way brs,-253.9,-17.8,6.0,5746.1,23982.2,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+87,west,ladder,-253.1,8.2,6.0,5746.9,24008.2,kerb stopped raw at the opening,end stone each side,fixed
+88,west,timber bridge,-244.3,48.2,6.0,5755.7,24048.2,kerb ran raw into the bridge,end stones,fixed
+89,west,water stair or jetty,-243.4,92.5,6.0,5756.6,24092.5,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+90,west,water stair or jetty,-302.0,89.9,6.0,5698.0,24089.9,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+91,west,water stair or jetty,-335.7,28.6,6.0,5664.3,24028.6,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+92,west,way shore,-341.8,-23.1,6.0,5658.2,23976.9,"deck lay as a loose sheet over the paving, loose post boxes, wall ends open","flush deck, threshold, one post per corner with both walls running into it",fixed
+93,west,water stair or jetty,-339.1,-39.1,6.0,5660.9,23960.9,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+94,west,ladder,-331.5,-75.2,6.0,5668.5,23924.8,kerb stopped raw at the opening,end stone each side,fixed
+95,west,water stair or jetty,-304.8,-133.5,6.0,5695.2,23866.5,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+96,west,ladder,-275.8,-159.7,6.0,5724.2,23840.3,kerb stopped raw at the opening,end stone each side,fixed
+97,west,water stair or jetty,-239.1,-162.7,6.0,5760.9,23837.3,kerb stopped raw at the opening,"end stone each side, flat threshold",fixed
+98,bridge,wood landing,-200.6,-91.6,6.0,5799.4,23908.4,planks lay straight on the paving edge,stone threshold,fixed
+99,bridge,wood landing,-236.2,-107.4,6.0,5763.8,23892.6,planks lay straight on the paving edge,stone threshold,fixed
+100,bridge,roof landing,-209.6,39.6,6.0,5790.4,24039.6,planks lay straight on the paving edge,stone threshold and post bases,fixed
+101,bridge,roof landing,-245.9,48.6,6.0,5754.1,24048.6,planks lay straight on the paving edge,stone threshold and post bases,fixed
+102,bridge,roof landing,215.0,91.6,6.0,6215.0,24091.6,planks lay straight on the paving edge,stone threshold and post bases,fixed
+103,bridge,roof landing,213.0,121.4,6.0,6213.0,24121.4,planks lay straight on the paving edge,stone threshold and post bases,fixed
+104,old,big stair foot,-128.5,-151.8,6.0,5871.5,23848.2,lowest step ended loose,threshold and posts,fixed
+105,hall,hall mouth south,0,83.1,18,6000,24083.1,"deck overlapped the hall edge 2 studs as a slanted sheet, caps in mid-air, doubled stones","flush deck, threshold, one corner post, new hall edge stone",fixed
+106,hall,hall mouth west,-83.1,0,18,5916.9,24000,"deck overlapped the hall edge 2 studs as a slanted sheet, caps in mid-air, doubled stones","flush deck, threshold, one corner post, new hall edge stone",fixed
+107,hall,hall mouth north,0,-83.1,18,6000,23916.9,"deck overlapped the hall edge 2 studs as a slanted sheet, caps in mid-air, doubled stones","flush deck, threshold, one corner post, new hall edge stone",fixed
+108,hall,hall mouth east,83.1,0,18,6083.1,24000,"deck overlapped the hall edge 2 studs as a slanted sheet, caps in mid-air, doubled stones","flush deck, threshold, one corner post, new hall edge stone",fixed
+109,fork,fork mouth north,-4,-104,18,5996,23896,three decks overlapped,"own paved landing, posts shared by both walls",fixed
+110,fork,fork mouth up,-14.4,-125.8,18,5985.6,23874.2,three decks overlapped,"own paved landing, posts shared by both walls",fixed
+111,fork,fork mouth isle,6.4,-125.8,18,6006.4,23874.2,three decks overlapped,"own paved landing, posts shared by both walls",fixed
+112,street,ramp foot south,19,171,6,6019,24171,deck ended as a thin loose edge,threshold and end posts,fixed
+113,street,ramp foot west,-156,-22,6,5844,23978,deck ended as a thin loose edge,"threshold and end posts, props moved off the foot",fixed
+114,street,ramp foot east,158,33,6,6158,24033,deck ended as a thin loose edge,"threshold and end posts, props moved off the foot",fixed
+115,street,ramp foot isle,62,-183,6,6062,23817,deck ended as a thin loose edge,"threshold and end posts, props moved off the foot",fixed
+116,shore,land end gate,4,345,6,6004,24345,"raw deck end, grass through the deck","threshold, end posts, ground instead of grass under the deck",fixed
+117,shore,land end shore,-398,-27,6,5602,23973,raw deck end,"threshold, end posts, ground instead of grass under the deck",fixed

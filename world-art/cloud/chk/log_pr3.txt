@@ -1,0 +1,11 @@
+00:09.516  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_planter_0.jpg'
+00:14.922  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_planter_1.jpg'
+00:19.969  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_planter_2.jpg'
+00:24.516  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_planter_3.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI planter 644 {'stone': 140, 'moss': 36, 'leaf4': 468}
+CHECK planter: shells 83, floating 0, doubled faces 0, open shells 79
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

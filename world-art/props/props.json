@@ -1,0 +1,134 @@
+{
+ "awning": {
+  "tris": 780,
+  "nodes": [
+   "awning_cloth",
+   "awning_hard"
+  ]
+ },
+ "barrel": {
+  "tris": 1368,
+  "nodes": [
+   "barrel_hard"
+  ]
+ },
+ "beam_end": {
+  "tris": 224,
+  "nodes": [
+   "beam_end_hard"
+  ]
+ },
+ "crate": {
+  "tris": 1068,
+  "nodes": [
+   "crate_hard"
+  ]
+ },
+ "door_curtain": {
+  "tris": 356,
+  "nodes": [
+   "door_curtain_cloth",
+   "door_curtain_soft",
+   "door_curtain_hard"
+  ]
+ },
+ "eave_trim": {
+  "tris": 740,
+  "nodes": [
+   "eave_trim_hard"
+  ]
+ },
+ "fence": {
+  "tris": 1080,
+  "nodes": [
+   "fence_soft",
+   "fence_hard"
+  ]
+ },
+ "lantern": {
+  "tris": 876,
+  "nodes": [
+   "lantern_soft",
+   "lantern_hard",
+   "lantern_glow"
+  ]
+ },
+ "ridge_end": {
+  "tris": 408,
+  "nodes": [
+   "ridge_end_hard"
+  ]
+ },
+ "roof_ridge": {
+  "tris": 396,
+  "nodes": [
+   "roof_ridge_hard"
+  ]
+ },
+ "rope_coil": {
+  "tris": 980,
+  "nodes": [
+   "rope_coil_soft"
+  ]
+ },
+ "rope_span": {
+  "tris": 516,
+  "nodes": [
+   "rope_span_soft"
+  ]
+ },
+ "rubble": {
+  "tris": 808,
+  "nodes": [
+   "rubble_hard"
+  ]
+ },
+ "sign_board_a": {
+  "tris": 704,
+  "nodes": [
+   "sign_board_a_hard",
+   "sign_board_a_soft"
+  ]
+ },
+ "sign_board_b": {
+  "tris": 704,
+  "nodes": [
+   "sign_board_b_hard",
+   "sign_board_b_soft"
+  ]
+ },
+ "sign_board_c": {
+  "tris": 704,
+  "nodes": [
+   "sign_board_c_hard",
+   "sign_board_c_soft"
+  ]
+ },
+ "sign_board_d": {
+  "tris": 704,
+  "nodes": [
+   "sign_board_d_hard",
+   "sign_board_d_soft"
+  ]
+ },
+ "stone_lantern": {
+  "tris": 624,
+  "nodes": [
+   "stone_lantern_glow",
+   "stone_lantern_hard"
+  ]
+ },
+ "weeds": {
+  "tris": 680,
+  "nodes": [
+   "weeds_soft"
+  ]
+ },
+ "window_lattice": {
+  "tris": 540,
+  "nodes": [
+   "window_lattice_glow",
+   "window_lattice_hard"
+  ]
+ }
+}

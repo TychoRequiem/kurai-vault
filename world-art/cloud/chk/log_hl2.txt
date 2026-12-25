@@ -1,0 +1,92 @@
+00:12.969  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_academy_0.jpg'
+00:20.032  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_academy_1.jpg'
+00:26.953  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_academy_2.jpg'
+00:34.078  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_academy_3.jpg'
+00:41.891  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_academy_4.jpg'
+00:48.078  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_tea_0.jpg'
+00:53.813  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_tea_1.jpg'
+01:00.313  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_tea_2.jpg'
+01:06.953  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_tea_3.jpg'
+01:13.938  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_tea_4.jpg'
+01:20.094  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shop_0.jpg'
+01:26.157  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shop_1.jpg'
+01:33.453  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shop_2.jpg'
+01:40.469  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shop_3.jpg'
+01:48.141  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shop_4.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI academy 30577 {'stone': 938, 'trim': 1410, 'plaster': 890, 'paper': 298, 'timber': 11250, 'pane': 174, 'dusk': 4, 'warm': 174, 'board': 148, 'tile': 3016, 'iron': 232, 'navy': 3180, 'blue': 1536, 'gold': 1608, 'bronze': 410, 'plasterb': 1176, 'sail': 2745, 'cloth': 236, 'rust': 824, 'green': 176, 'verdi': 80, 'rope': 48, 'ink': 12, 'golds': 12}
+TRI tea 15774 {'stone': 1152, 'plaster': 606, 'clay': 484, 'trim': 1306, 'paper': 358, 'timber': 4714, 'pane': 42, 'dusk': 6, 'tileb': 768, 'navy': 1392, 'blue': 480, 'plum': 1820, 'bronze': 350, 'iron': 726, 'board': 144, 'coal': 12, 'ember': 144, 'verdi': 996, 'sail': 60, 'rope': 120, 'ink': 30, 'cloth': 24, 'rust': 24, 'gold': 16}
+TRI shop 24370 {'stone': 1858, 'trim': 2470, 'plaster': 664, 'paper': 204, 'timber': 8810, 'pane': 76, 'dusk': 6, 'warm': 152, 'board': 872, 'tile': 186, 'iron': 692, 'navy': 888, 'blue': 336, 'tileb': 756, 'bronze': 1350, 'sail': 3072, 'rust': 788, 'verdi': 520, 'cloth': 152, 'gold': 48, 'green': 80, 'golds': 56, 'rope': 328, 'ink': 6}
+CHECK academy: shells 1093, floating 262, doubled faces 82, open shells 116
+   FLOAT trim [0.0, 0.0, 24.3] [37.8, 27.8, 0.3]
+   FLOAT plaster [0.0, 0.0, 19.6] [39.0, 29.0, 9.0]
+   FLOAT plaster [0.0, 0.0, 25.5] [39.0, 29.0, 2.6]
+   FLOAT plaster [0.0, 0.0, 25.5] [18.8, 18.8, 3.6]
+   FLOAT paper [-7.0, -13.9, 19.9] [3.1, 0.0, 4.5]
+   FLOAT paper [0.0, -13.9, 19.9] [6.1, 0.0, 4.5]
+   FLOAT paper [14.0, -13.9, 19.9] [3.1, 0.0, 4.5]
+   FLOAT paper [2.7, 8.3, 30.3] [5.4, 1.7, 5.6]
+   FLOAT paper [-8.1, 4.1, 30.3] [1.3, 2.6, 5.6]
+   FLOAT paper [-8.9, -1.4, 30.3] [0.4, 2.8, 5.6]
+   FLOAT paper [4.1, -8.1, 30.3] [2.6, 1.3, 5.6]
+   FLOAT paper [8.9, -1.4, 30.3] [0.4, 2.8, 5.6]
+   FLOAT paper [-10.0, -2.0, 11.5] [2.8, 2.7, 3.0]
+   FLOAT paper [10.0, -2.0, 11.5] [2.8, 2.7, 3.0]
+   DOUBLE plaster plasterb [-20.3, 3.8, 27.0] 2.0
+   DOUBLE plaster plasterb [-20.6, 5.4, 27.0] 2.0
+   DOUBLE plaster plasterb [-21.2, 6.9, 27.0] 2.0
+   DOUBLE plaster plasterb [-22.1, 8.3, 27.0] 2.0
+   DOUBLE plaster plasterb [-23.3, 9.5, 27.0] 2.0
+   DOUBLE plaster plasterb [-24.7, 10.4, 27.0] 2.0
+   DOUBLE plaster plasterb [-26.2, 11.0, 27.0] 2.0
+   DOUBLE plaster plasterb [-31.0, 11.0, 27.0] 2.0
+   DOUBLE plaster plasterb [-32.5, 10.4, 27.0] 2.0
+   DOUBLE plaster plasterb [-33.9, 9.5, 27.0] 2.0
+CHECK tea: shells 517, floating 111, doubled faces 4, open shells 87
+   FLOAT stone [9.0, 6.0, 29.5] [2.7, 2.6, 7.5]
+   FLOAT plaster [0.0, 0.0, 17.9] [29.2, 29.2, 2.2]
+   FLOAT paper [14.2, 1.6, 22.0] [0.4, 3.2, 5.6]
+   FLOAT paper [12.1, 7.6, 22.0] [1.7, 2.7, 5.6]
+   FLOAT paper [6.1, 12.6, 22.0] [5.8, 2.8, 5.6]
+   FLOAT paper [-1.6, 14.2, 22.0] [3.2, 0.4, 5.6]
+   FLOAT paper [-10.1, 8.1, 22.0] [7.8, 9.7, 5.6]
+   FLOAT paper [-10.3, -6.5, 22.0] [8.1, 12.9, 5.6]
+   FLOAT paper [1.5, -13.6, 22.0] [9.4, 1.4, 5.6]
+   FLOAT paper [10.1, -10.1, 22.0] [2.3, 2.3, 5.6]
+   FLOAT paper [13.5, -4.7, 22.0] [1.1, 3.0, 5.6]
+   FLOAT paper [9.5, 5.5, 9.9] [2.6, 2.5, 2.8]
+   FLOAT paper [-9.5, 5.5, 9.9] [2.6, 2.5, 2.8]
+   FLOAT timber [9.5, 5.5, 11.4] [1.1, 1.1, 0.2]
+   DOUBLE ink sail [-0.0, 17.5, 7.4] 0.4
+   DOUBLE ink sail [16.1, -6.8, 7.3] 2.9
+   DOUBLE ink sail [16.2, -6.6, 5.7] 0.2
+   DOUBLE ink sail [16.4, -6.2, 6.9] 1.1
+CHECK shop: shells 835, floating 242, doubled faces 31, open shells 72
+   FLOAT stone [10.0, 7.0, 23.9] [2.6, 2.5, 7.0]
+   FLOAT trim [0.0, 0.0, 22.9] [29.8, 23.8, 0.3]
+   FLOAT plaster [0.0, 0.0, 18.2] [31.0, 25.0, 9.0]
+   FLOAT plaster [0.0, 0.0, 24.1] [31.0, 25.0, 2.6]
+   FLOAT plaster [-6.5, 2.5, 23.8] [14.8, 14.8, 3.0]
+   FLOAT paper [-3.0, -11.9, 18.4] [5.5, 0.0, 4.3]
+   FLOAT paper [14.9, -5.0, 18.4] [0.0, 3.1, 4.3]
+   FLOAT paper [-12.3, 6.4, 27.8] [1.5, 2.3, 4.6]
+   FLOAT paper [-7.9, -4.4, 27.8] [2.7, 0.5, 4.6]
+   FLOAT paper [-2.6, -3.3, 27.8] [2.3, 1.5, 4.6]
+   FLOAT paper [6.0, -3.0, 10.5] [2.4, 2.3, 2.5]
+   FLOAT paper [-7.0, -2.0, 10.5] [2.4, 2.3, 2.5]
+   FLOAT timber [0.0, 0.0, 14.2] [37.0, 31.0, 1.5]
+   FLOAT timber [-15.4, -14.0, 13.8] [0.3, 2.4, 1.2]
+   DOUBLE timber board [-15.2, 12.3, 1.4] 0.1
+   DOUBLE timber board [-15.2, 0.0, 1.2] 6.9
+   DOUBLE timber board [-15.2, -12.3, 1.4] 0.1
+   DOUBLE timber board [-15.3, 0.0, 1.4] 10.8
+   DOUBLE timber board [-15.2, -12.3, 1.4] 0.1
+   DOUBLE timber board [-15.2, 12.3, 1.4] 0.1
+   DOUBLE board board [-15.2, -12.3, 2.5] 0.5
+   DOUBLE board board [-15.2, 12.3, 2.5] 0.5
+   DOUBLE timber board [-15.3, -12.2, 1.4] 0.1
+   DOUBLE timber board [-5.6, -12.2, 1.2] 5.4
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,11 @@
+00:06.421  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_wbin_0.jpg'
+00:09.687  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_wbin_1.jpg'
+00:12.921  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_wbin_2.jpg'
+00:15.843  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_wbin_3.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI wbin 608 {'trim': 120, 'iron': 144, 'board': 56, 'timber': 88, 'rope': 200}
+CHECK wbin: shells 9, floating 0, doubled faces 0, open shells 3
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

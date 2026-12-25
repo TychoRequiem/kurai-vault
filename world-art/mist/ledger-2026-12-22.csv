@@ -1,0 +1,597 @@
+type,name_or_xz,items,fault,fixed,looked_at_again,pictures_or_verdict
+model,bamboo,30,stone ring round 2 groups in the forest,rings removed,yes,
+model,barrels,13,none found,,yes,
+model,baskets,7,none found,,yes,
+model,bed,8,none found,,yes,
+model,bench_,17,none found,,yes,
+model,boatshed,1,moss through the open roof,moss off this roof,yes,
+model,bollard,97,none found,,yes,
+model,bould_a,46,"pebble texture, smeared tops","cliff rock, flat mapping",yes,
+model,bould_b,28,"pebble texture, smeared tops","cliff rock, flat mapping",yes,
+model,bould_c,16,"pebble texture, smeared tops","cliff rock, flat mapping",yes,
+model,br_roof,2,west one 5 studs short of the quay,"lengthened, rests on both quays",yes,
+model,br_stone,1,none found,,yes,
+model,br_wood,1,both ends 3 and 5 studs short of the quay,"lengthened, rests on both quays",yes,
+model,cart,5,none found,,yes,
+model,cliff_a,15,thin green slivers on hidden ledges,moss only on wide open tops,yes,
+model,cliff_b,21,thin green slivers on hidden ledges,moss only on wide open tops,yes,
+model,cliff_c,22,thin green slivers on hidden ledges,moss only on wide open tops,yes,
+model,clinic,1,none found,,yes,
+model,coil,8,none found,,yes,
+model,crates,14,upper crate .05 above the lower,touching,yes,
+model,cyp_a,56,none found,,yes,
+model,cyp_b,50,none found,,yes,
+model,dojo,1,moss through the open roof,moss off this roof,yes,
+model,drift_,12,none found,,yes,
+model,fern_,90,none found,,yes,
+model,fishboat,5,none found,,yes,
+model,fishrack,7,none found,,yes,
+model,gate,1,none found,,yes,
+model,hall,1,"open strip between wall and roof inside, rafters through the wall; all 4 doors sealed by a coarse collision shape (playtest 1)","closed, rays from inside: only the 4 doors are open; precise shape",yes,
+model,house_a,5,none found,,yes,
+model,house_b,14,none found,,yes,
+model,house_c,6,none found,,yes,
+model,house_d,2,none found,,yes,
+model,house_e,7,none found,,yes,
+model,house_f,6,none found,,yes,
+outside building,hut,1,none found,,yes,KEEP: fisher hut on a path at the west shore
+model,ladder,29,none found,,yes,
+outside building,landing,1,none found,,yes,KEEP: shelter at the end of the pier
+model,laundry,4,none found,,yes,
+model,lpost,11,none found,,yes,
+model,lstone,27,none found,,yes,
+outside building,ltower,1,none found,,yes,"KEEP: lighthouse on the east shore, same slate and teal as the village, marks the landing"
+model,market,1,moss through the open roof,moss off this roof,yes,
+model,mount_a,6,none found,,yes,
+model,mount_b,3,none found,,yes,
+model,mount_c,3,none found,,yes,
+model,netrack,8,none found,,yes,
+model,octbase,1,none found,,yes,
+model,pier,6,first section 5 studs short of the quay,lengthened,yes,
+model,pil_a,4,thin green slivers on hidden ledges,moss only on wide open tops,yes,
+model,pil_b,2,thin green slivers on hidden ledges,moss only on wide open tops,yes,
+model,pil_c,5,thin green slivers on hidden ledges,moss only on wide open tops,yes,
+model,pine_a,24,none found,,yes,
+model,pine_b,37,none found,,yes,
+model,pine_c,45,roots through the planter wall,12 trees smaller,yes,
+model,planter,12,none found,,yes,
+model,qsteps,21,none found,,yes,
+model,reeds,123,none found,,yes,
+model,rowboat,18,one inside the longer pier,moored alongside,yes,
+model,shop,1,none found,,yes,
+outside building,shrine,3,none found,,yes,"KEEP: small, beside road or quay; the forest one was sunk 3 studs, raised"
+model,shrub,90,none found,,yes,
+model,sign_,3,none found,,yes,
+model,smithy,1,22 blades and handles .03 off rack and table,touching,yes,
+model,tea,1,none found,,yes,
+model,tower_a,3,none found,,yes,
+model,tower_b,2,none found,,yes,
+model,tower_c,1,none found,,yes,
+model,tower_d,1,none found,,yes,
+model,umb_a,7,none found,,yes,
+model,umb_b,12,none found,,yes,
+model,ware,2,hoist rope ended in front of the door,tied to a cleat above the door,yes,
+model,well,4,none found,,yes,
+cell 40,"-520,-120",0,,,yes,d3
+cell 40,"-520,-80",0,,,yes,d3
+cell 40,"-520,-40",5,,,yes,d3
+cell 40,"-520,0",10,,,yes,v1
+cell 40,"-520,40",3,,,yes,z4
+cell 40,"-520,80",0,,,yes,z4
+cell 40,"-520,120",0,,,yes,z4
+cell 40,"-520,160",4,,,yes,z4
+cell 40,"-520,200",2,,,yes,z4
+cell 40,"-520,240",0,,,yes,z4 z5
+cell 40,"-480,-200",0,,,yes,d3
+cell 40,"-480,-160",0,,,yes,d3
+cell 40,"-480,-120",0,,,yes,u1
+cell 40,"-480,-80",1,,,yes,d3
+cell 40,"-480,-40",0,,,yes,d3
+cell 40,"-480,0",5,,,yes,v1
+cell 40,"-480,40",5,,,yes,z4
+cell 40,"-480,80",0,,,yes,z4
+cell 40,"-480,120",0,,,yes,z4
+cell 40,"-480,160",0,,,yes,z4
+cell 40,"-480,200",1,,,yes,z4
+cell 40,"-480,240",1,,,yes,z4 z5
+cell 40,"-480,280",2,,,yes,e1 z4 z5
+cell 40,"-480,320",1,,,yes,e1 c6 z5
+cell 40,"-440,-240",4,,,yes,d3
+cell 40,"-440,-200",0,,,yes,d3
+cell 40,"-440,-160",1,,,yes,d3
+cell 40,"-440,-120",7,,,yes,d3
+cell 40,"-440,-80",3,,,yes,d3
+cell 40,"-440,-40",1,,,yes,d3
+cell 40,"-440,0",1,,,yes,v1
+cell 40,"-440,40",6,,,yes,z4
+cell 40,"-440,80",10,,,yes,z4
+cell 40,"-440,120",2,,,yes,z4
+cell 40,"-440,160",4,,,yes,z4
+cell 40,"-440,200",3,,,yes,z4
+cell 40,"-440,240",12,,,yes,z4 z5
+cell 40,"-440,280",2,,,yes,z4 z5
+cell 40,"-440,320",5,,,yes,e1 c6 z5
+cell 40,"-440,360",1,,,yes,e1 c6 z5
+cell 40,"-400,-280",3,,,yes,d3 z2
+cell 40,"-400,-240",1,,,yes,d3 z2
+cell 40,"-400,-200",0,,,yes,d3 z2
+cell 40,"-400,-160",0,,,yes,d3 z2
+cell 40,"-400,-120",1,,,yes,d3
+cell 40,"-400,-80",0,,,yes,d3
+cell 40,"-400,-40",1,,,yes,d3
+cell 40,"-400,0",2,,,yes,v1
+cell 40,"-400,40",0,,,yes,z4
+cell 40,"-400,80",2,,,yes,z4
+cell 40,"-400,120",1,,,yes,z4
+cell 40,"-400,160",12,,,yes,z4
+cell 40,"-400,200",19,,,yes,z4
+cell 40,"-400,240",2,,,yes,z4
+cell 40,"-400,280",0,,,yes,e1 z4 z5
+cell 40,"-400,320",1,,,yes,e1 c6 z4
+cell 40,"-400,360",3,,,yes,e1 c6 z5
+cell 40,"-400,400",8,,,yes,e1 c6 z5
+cell 40,"-400,440",6,,,yes,e1 c6 z5
+cell 40,"-360,-320",1,,,yes,z2
+cell 40,"-360,-280",2,,,yes,d3 z2
+cell 40,"-360,-240",1,,,yes,d3 z2
+cell 40,"-360,-200",0,,,yes,d3 z2
+cell 40,"-360,-160",0,,,yes,d3 z2
+cell 40,"-360,-120",0,,,yes,u1 q4
+cell 40,"-360,-80",0,,,yes,u1 q4
+cell 40,"-360,-40",0,,,yes,v1
+cell 40,"-360,0",1,,,yes,v1
+cell 40,"-360,40",0,,,yes,t2
+cell 40,"-360,80",0,,,yes,t2 z4
+cell 40,"-360,120",0,,,yes,t2 z4
+cell 40,"-360,160",5,,,yes,t2 z4
+cell 40,"-360,200",15,,,yes,z4
+cell 40,"-360,240",12,,,yes,z4
+cell 40,"-360,280",1,,,yes,a1 z4 z5
+cell 40,"-360,320",2,,,yes,e1 z4 z5
+cell 40,"-360,360",1,,,yes,e1 c6 z5
+cell 40,"-360,400",6,,,yes,e1 c6 z5
+cell 40,"-360,440",5,,,yes,e1 c6 z5
+cell 40,"-320,-320",3,,,yes,z2
+cell 40,"-320,-280",0,,,yes,z2
+cell 40,"-320,-240",1,,,yes,u1
+cell 40,"-320,-200",0,,,yes,z2
+cell 40,"-320,-160",0,,,yes,z2
+cell 40,"-320,-120",0,,,yes,u1 q4
+cell 40,"-320,-80",2,,,yes,u1 q4
+cell 40,"-320,-40",3,,,yes,t2
+cell 40,"-320,0",4,,,yes,t2
+cell 40,"-320,40",1,,,yes,t2
+cell 40,"-320,80",3,,,yes,t2
+cell 40,"-320,120",0,,,yes,t2
+cell 40,"-320,160",0,,,yes,t2
+cell 40,"-320,200",10,,,yes,z4
+cell 40,"-320,240",2,,,yes,z4
+cell 40,"-320,280",0,,,yes,a1 z4
+cell 40,"-320,320",1,,,yes,e1 a1 z4 z5
+cell 40,"-320,360",1,,,yes,e1 a1 c6 z5
+cell 40,"-320,400",4,,,yes,e1 c6 z5
+cell 40,"-320,440",0,,,yes,e1 c6 z5
+cell 40,"-320,480",5,,,yes,e1 z5
+cell 40,"-280,-320",1,,,yes,z2
+cell 40,"-280,-280",0,,,yes,z2
+cell 40,"-280,-240",2,,,yes,j3 z2
+cell 40,"-280,-200",0,,,yes,z2
+cell 40,"-280,-160",5,,,yes,z2
+cell 40,"-280,-120",5,,,yes,a5
+cell 40,"-280,-80",1,,,yes,f2 a5
+cell 40,"-280,-40",3,,,yes,f2 t2 a5
+cell 40,"-280,0",4,,,yes,f2 t2 a5
+cell 40,"-280,40",4,,,yes,f2 t2 a5
+cell 40,"-280,80",5,,,yes,e7 t2
+cell 40,"-280,120",1,,,yes,f2 t2
+cell 40,"-280,160",3,,,yes,t2 a1
+cell 40,"-280,200",0,,,yes,u5
+cell 40,"-280,240",0,,,yes,v4 v5
+cell 40,"-280,280",0,,,yes,a1
+cell 40,"-280,320",0,,,yes,e1 a1
+cell 40,"-280,360",0,,,yes,e1 a1
+cell 40,"-280,400",0,,,yes,e1 c6 j4
+cell 40,"-280,440",2,,,yes,e1 c6
+cell 40,"-280,480",1,,,yes,e1 c6
+cell 40,"-280,520",2,,,yes,c6
+cell 40,"-240,-320",2,,,yes,z2
+cell 40,"-240,-280",0,,,yes,z2
+cell 40,"-240,-240",1,,,yes,z2
+cell 40,"-240,-200",0,,,yes,z2
+cell 40,"-240,-160",2,,,yes,k1 z2
+cell 40,"-240,-120",3,,,yes,k1
+cell 40,"-240,-80",1,,,yes,a4
+cell 40,"-240,-40",3,,,yes,f2 a4
+cell 40,"-240,0",3,,,yes,f2 t2
+cell 40,"-240,40",3,,,yes,e5 f2 t2 a1
+cell 40,"-240,80",2,,,yes,e7 f2 t2 a1
+cell 40,"-240,120",3,,,yes,e7 t2
+cell 40,"-240,160",3,,,yes,f2 t2 a1
+cell 40,"-240,200",3,,,yes,f2 j4
+cell 40,"-240,240",2,,,yes,j4
+cell 40,"-240,280",0,,,yes,a1 j4
+cell 40,"-240,320",0,,,yes,e1 j4
+cell 40,"-240,360",3,,,yes,e1 j4
+cell 40,"-240,400",4,,,yes,e1 c6 j4
+cell 40,"-240,440",11,,,yes,e1 c6 j4
+cell 40,"-240,480",0,,,yes,e1 c6
+cell 40,"-240,520",2,,,yes,c6
+cell 40,"-240,560",3,,,yes,c5
+cell 40,"-200,-360",2,,,yes,v2
+cell 40,"-200,-320",3,,,yes,u6
+cell 40,"-200,-280",1,,,yes,z2
+cell 40,"-200,-240",0,,,yes,z2
+cell 40,"-200,-200",0,,,yes,z2
+cell 40,"-200,-160",0,,,yes,x2
+cell 40,"-200,-120",1,,,yes,a4 k1
+cell 40,"-200,-80",5,,,yes,a4 k1
+cell 40,"-200,-40",3,,,yes,e7 f2 t2 k1
+cell 40,"-200,0",3,,,yes,e7 f2 t2 a5
+cell 40,"-200,40",2,,,yes,t2 k1
+cell 40,"-200,80",2,,,yes,t2
+cell 40,"-200,120",2,,,yes,e5 e7 t2 a1
+cell 40,"-200,160",5,,,yes,t2 a1
+cell 40,"-200,200",2,,,yes,j4
+cell 40,"-200,240",6,,,yes,a1 j4
+cell 40,"-200,280",0,,,yes,j4
+cell 40,"-200,320",0,,,yes,j4
+cell 40,"-200,360",6,,,yes,j4
+cell 40,"-200,400",0,,,yes,j4
+cell 40,"-200,440",6,,,yes,j4
+cell 40,"-200,480",0,,,yes,x4 v4 v5
+cell 40,"-200,520",0,,,yes,x4 v4 v5
+cell 40,"-200,560",2,,,yes,c5
+cell 40,"-200,600",0,,,yes,c5
+cell 40,"-160,-360",0,,,yes,v2
+cell 40,"-160,-320",0,,,yes,j3
+cell 40,"-160,-280",0,,,yes,z2
+cell 40,"-160,-240",4,,,yes,j3
+cell 40,"-160,-200",3,,,yes,x2
+cell 40,"-160,-160",6,,,yes,x2
+cell 40,"-160,-120",3,,,yes,w1
+cell 40,"-160,-80",2,,,yes,a4
+cell 40,"-160,-40",6,,,yes,e7 a4
+cell 40,"-160,0",1,,,yes,e7 t2
+cell 40,"-160,40",3,,,yes,e5 e7 t2 plaza
+cell 40,"-160,80",2,,,yes,e5 e7 t2
+cell 40,"-160,120",3,,,yes,e5 t2 a1
+cell 40,"-160,160",2,,,yes,e5 e7 t2 a1
+cell 40,"-160,200",3,,,yes,e5 a1 j4
+cell 40,"-160,240",3,,,yes,a1 j4
+cell 40,"-160,280",0,,,yes,v5
+cell 40,"-160,320",0,,,yes,j4
+cell 40,"-160,360",1,,,yes,j4
+cell 40,"-160,400",0,,,yes,j4
+cell 40,"-160,440",1,,,yes,j4
+cell 40,"-160,480",2,,,yes,x4 v4 v5
+cell 40,"-160,520",8,,,yes,x4 v4 v5
+cell 40,"-160,560",7,,,yes,c5
+cell 40,"-160,600",0,,,yes,c5
+cell 40,"-120,-400",1,,,yes,z1
+cell 40,"-120,-360",0,,,yes,z1
+cell 40,"-120,-320",0,,,yes,v2
+cell 40,"-120,-280",6,,,yes,a2 j3
+cell 40,"-120,-240",2,,,yes,a2 j3
+cell 40,"-120,-200",1,,,yes,a2
+cell 40,"-120,-160",4,,,yes,a2
+cell 40,"-120,-120",4,,,yes,x2
+cell 40,"-120,-80",4,,,yes,x2
+cell 40,"-120,-40",1,,,yes,w1
+cell 40,"-120,0",1,,,yes,t2
+cell 40,"-120,40",2,,,yes,e7 t2 plaza
+cell 40,"-120,80",0,,,yes,e7 t2 plaza
+cell 40,"-120,120",3,,,yes,e7 t2
+cell 40,"-120,160",5,,,yes,e5 e7 t2 a1
+cell 40,"-120,200",1,,,yes,e5 a1
+cell 40,"-120,240",1,,,yes,e5 j4
+cell 40,"-120,280",0,,,yes,v5
+cell 40,"-120,320",0,,,yes,v5
+cell 40,"-120,360",4,,,yes,j4
+cell 40,"-120,400",6,,,yes,j4
+cell 40,"-120,440",2,,,yes,j4
+cell 40,"-120,480",0,,,yes,x4 v5
+cell 40,"-120,520",0,,,yes,c5
+cell 40,"-120,560",2,,,yes,c5
+cell 40,"-120,600",10,,,yes,c5
+cell 40,"-80,-400",0,,,yes,z1
+cell 40,"-80,-360",1,,,yes,z1
+cell 40,"-80,-320",0,,,yes,z1
+cell 40,"-80,-280",3,,,yes,a2
+cell 40,"-80,-240",4,,,yes,a2 j3
+cell 40,"-80,-200",2,,,yes,a2
+cell 40,"-80,-160",3,,,yes,k2
+cell 40,"-80,-120",3,,,yes,x2
+cell 40,"-80,-80",2,,,yes,hall roof: f2 v6 g3
+cell 40,"-80,-40",0,,,yes,hall roof: f2 v6 g3
+cell 40,"-80,0",0,,,yes,hall roof: f2 v6 g3
+cell 40,"-80,40",0,,,yes,e5
+cell 40,"-80,80",0,,,yes,plaza
+cell 40,"-80,120",0,,,yes,e7
+cell 40,"-80,160",3,,,yes,e5 e7 t2
+cell 40,"-80,200",1,,,yes,e5
+cell 40,"-80,240",3,,,yes,e5
+cell 40,"-80,280",0,,,yes,j4
+cell 40,"-80,320",0,,,yes,j4
+cell 40,"-80,360",1,,,yes,j4
+cell 40,"-80,400",1,,,yes,x4 v5
+cell 40,"-80,440",3,,,yes,x4 v5
+cell 40,"-80,480",0,,,yes,x4 v5
+cell 40,"-80,520",1,,,yes,c5
+cell 40,"-80,560",0,,,yes,c5
+cell 40,"-80,600",0,,,yes,c5
+cell 40,"-40,-400",3,,,yes,z1
+cell 40,"-40,-360",12,,,yes,z1
+cell 40,"-40,-320",2,,,yes,z1
+cell 40,"-40,-280",0,,,yes,x1
+cell 40,"-40,-240",4,,,yes,a2
+cell 40,"-40,-200",6,,,yes,a2
+cell 40,"-40,-160",1,,,yes,k2
+cell 40,"-40,-120",0,,,yes,x1 x2
+cell 40,"-40,-80",0,,,yes,hall roof: f2 v6 g3
+cell 40,"-40,-40",0,,,yes,hall roof: f2 v6 g3
+cell 40,"-40,0",0,,,yes,hall roof: f2 v6 g3
+cell 40,"-40,40",0,,,yes,e5 e7 plaza
+cell 40,"-40,80",0,,,yes,e5 e7 plaza
+cell 40,"-40,120",0,,,yes,e7
+cell 40,"-40,160",6,,,yes,plaza
+cell 40,"-40,200",2,,,yes,plaza
+cell 40,"-40,240",1,,,yes,j4
+cell 40,"-40,280",1,,,yes,j4
+cell 40,"-40,320",0,,,yes,v5
+cell 40,"-40,360",2,,,yes,x4 v5
+cell 40,"-40,400",0,,,yes,x4 v5
+cell 40,"-40,440",0,,,yes,x4 v5
+cell 40,"-40,480",1,,,yes,x4 v5
+cell 40,"-40,520",0,,,yes,c5
+cell 40,"-40,560",4,,,yes,c5
+cell 40,"-40,600",2,,,yes,c5
+cell 40,"0,-400",1,,,yes,z1
+cell 40,"0,-360",6,,,yes,z1
+cell 40,"0,-320",2,,,yes,z1
+cell 40,"0,-280",0,,,yes,x1
+cell 40,"0,-240",0,,,yes,x1
+cell 40,"0,-200",0,,,yes,x1
+cell 40,"0,-160",0,,,yes,x1
+cell 40,"0,-120",0,,,yes,x1
+cell 40,"0,-80",0,,,yes,hall roof: f2 v6 g3
+cell 40,"0,-40",0,,,yes,hall roof: f2 v6 g3
+cell 40,"0,0",2,,,yes,hall roof: f2 v6 g3
+cell 40,"0,40",0,,,yes,plaza
+cell 40,"0,80",0,,,yes,plaza
+cell 40,"0,120",1,,,yes,plaza
+cell 40,"0,160",0,,,yes,plaza
+cell 40,"0,200",1,,,yes,plaza
+cell 40,"0,240",0,,,yes,d1
+cell 40,"0,280",2,,,yes,d1
+cell 40,"0,320",2,,,yes,d1
+cell 40,"0,360",2,,,yes,d1
+cell 40,"0,400",1,,,yes,x4
+cell 40,"0,440",0,,,yes,x4
+cell 40,"0,480",1,,,yes,x4
+cell 40,"0,520",0,,,yes,c5
+cell 40,"0,560",5,,,yes,c5
+cell 40,"40,-360",1,,,yes,u2
+cell 40,"40,-320",3,,,yes,a2 z1
+cell 40,"40,-280",0,,,yes,x1
+cell 40,"40,-240",4,,,yes,x1
+cell 40,"40,-200",7,,,yes,a3 k2
+cell 40,"40,-160",0,,,yes,x1
+cell 40,"40,-120",0,,,yes,x1
+cell 40,"40,-80",0,,,yes,hall roof: f2 v6 g3
+cell 40,"40,-40",0,,,yes,hall roof: f2 v6 g3
+cell 40,"40,0",0,,,yes,w2
+cell 40,"40,40",0,,,yes,plaza
+cell 40,"40,80",0,,,yes,plaza
+cell 40,"40,120",0,,,yes,v6
+cell 40,"40,160",3,,,yes,t1 plaza
+cell 40,"40,200",4,,,yes,plaza
+cell 40,"40,240",4,,,yes,d1
+cell 40,"40,280",5,,,yes,d1
+cell 40,"40,320",8,,,yes,d1
+cell 40,"40,360",2,,,yes,d1
+cell 40,"40,400",0,,,yes,d1
+cell 40,"40,440",1,,,yes,d1
+cell 40,"40,480",1,,,yes,d1
+cell 40,"40,520",0,,,yes,x4
+cell 40,"40,560",0,,,yes,c5
+cell 40,"80,-360",1,,,yes,x1
+cell 40,"80,-320",5,,,yes,x1
+cell 40,"80,-280",3,,,yes,x5
+cell 40,"80,-240",3,,,yes,a2 a3
+cell 40,"80,-200",3,,,yes,a3 k2
+cell 40,"80,-160",3,,,yes,a3
+cell 40,"80,-120",0,,,yes,x1
+cell 40,"80,-80",0,,,yes,hall roof: f2 v6 g3
+cell 40,"80,-40",0,,,yes,hall roof: f2 v6 g3
+cell 40,"80,0",0,,,yes,hall roof: f2 v6 g3
+cell 40,"80,40",0,,,yes,t1 plaza
+cell 40,"80,80",0,,,yes,t1 plaza
+cell 40,"80,120",0,,,yes,e3 t1
+cell 40,"80,160",4,,,yes,e3 t1
+cell 40,"80,200",4,,,yes,e3
+cell 40,"80,240",4,,,yes,d1
+cell 40,"80,280",1,,,yes,c1
+cell 40,"80,320",1,,,yes,d1 c1
+cell 40,"80,360",2,,,yes,d1
+cell 40,"80,400",0,,,yes,d1
+cell 40,"80,440",1,,,yes,d1
+cell 40,"80,480",0,,,yes,d1
+cell 40,"80,520",4,,,yes,x4
+cell 40,"80,560",3,,,yes,x4
+cell 40,"80,600",1,,,NOT in a picture (inside cliff),
+cell 40,"120,-320",3,,,yes,k2
+cell 40,"120,-280",0,,,yes,k2
+cell 40,"120,-240",3,,,yes,k2
+cell 40,"120,-200",4,,,yes,a3
+cell 40,"120,-160",1,,,yes,x1 x5
+cell 40,"120,-120",0,,,yes,x5
+cell 40,"120,-80",2,,,yes,w2
+cell 40,"120,-40",2,,,yes,w2
+cell 40,"120,0",2,,,yes,t1
+cell 40,"120,40",3,,,yes,t1 plaza
+cell 40,"120,80",1,,,yes,t1
+cell 40,"120,120",2,,,yes,e3 t1 c1 plaza
+cell 40,"120,160",1,,,yes,e3 t1
+cell 40,"120,200",1,,,yes,e3 j6
+cell 40,"120,240",0,,,yes,d1 e3
+cell 40,"120,280",0,,,yes,d1 e3 c1
+cell 40,"120,320",0,,,yes,u4
+cell 40,"120,360",6,,,yes,d1
+cell 40,"120,400",3,,,yes,d1
+cell 40,"120,440",0,,,yes,d1
+cell 40,"120,480",1,,,yes,d1
+cell 40,"120,520",8,,,yes,z7
+cell 40,"120,560",0,,,yes,z7
+cell 40,"160,-320",0,,,yes,x5 v3
+cell 40,"160,-280",0,,,yes,x1 v3
+cell 40,"160,-240",1,,,yes,v3
+cell 40,"160,-200",5,,,yes,x5 v3
+cell 40,"160,-160",0,,,yes,x5 v3
+cell 40,"160,-120",2,,,yes,x5 v3
+cell 40,"160,-80",3,,,yes,k3
+cell 40,"160,-40",2,,,yes,w2 t1
+cell 40,"160,0",3,,,yes,t1
+cell 40,"160,40",1,,,yes,t1
+cell 40,"160,80",3,,,yes,f1 t1
+cell 40,"160,120",3,,,yes,t1
+cell 40,"160,160",4,,,yes,e3 t1
+cell 40,"160,200",2,,,yes,e3
+cell 40,"160,240",3,,,yes,d1 e3
+cell 40,"160,280",0,,,yes,d1 e3 c1
+cell 40,"160,320",0,,,yes,e3
+cell 40,"160,360",10,,,yes,d1 e2
+cell 40,"160,400",1,,,yes,d1 z7
+cell 40,"160,440",0,,,yes,d1 z7
+cell 40,"160,480",0,,,yes,d1 z7
+cell 40,"160,520",0,,,yes,z7
+cell 40,"200,-360",4,,,NOT in a picture (inside cliff),
+cell 40,"200,-320",0,,,yes,z3
+cell 40,"200,-280",0,,,yes,a3 k3 z3
+cell 40,"200,-240",0,,,yes,z3
+cell 40,"200,-200",0,,,yes,x5 v3
+cell 40,"200,-160",1,,,yes,x5 v3
+cell 40,"200,-120",3,,,yes,k3
+cell 40,"200,-80",6,,,yes,k3
+cell 40,"200,-40",3,,,yes,w2 t1 k3
+cell 40,"200,0",5,,,yes,t1
+cell 40,"200,40",1,,,yes,w2 t1
+cell 40,"200,80",1,,,yes,f1 t1
+cell 40,"200,120",3,,,yes,f1 t1
+cell 40,"200,160",5,,,yes,e3 t1 c1
+cell 40,"200,200",5,,,yes,e3
+cell 40,"200,240",3,,,yes,e3
+cell 40,"200,280",0,,,yes,e3
+cell 40,"200,320",0,,,yes,e2 e3
+cell 40,"200,360",3,,,yes,d1 e2 z7
+cell 40,"200,400",9,,,yes,d1 e2 z7
+cell 40,"200,440",7,,,yes,d1 e2 z7
+cell 40,"200,480",6,,,yes,d1 z7
+cell 40,"200,520",0,,,yes,z7
+cell 40,"240,-360",2,,,yes,z3
+cell 40,"240,-320",0,,,yes,a3 z3
+cell 40,"240,-280",1,,,yes,z3
+cell 40,"240,-240",0,,,yes,a3 z3
+cell 40,"240,-200",0,,,yes,z3
+cell 40,"240,-160",3,,,yes,x5 v3
+cell 40,"240,-120",1,,,yes,k3
+cell 40,"240,-80",2,,,yes,k3
+cell 40,"240,-40",2,,,yes,k3
+cell 40,"240,0",0,,,yes,t1
+cell 40,"240,40",4,,,yes,w2 t1
+cell 40,"240,80",3,,,yes,w2 t1
+cell 40,"240,120",4,,,yes,f1 w4 t1 c1
+cell 40,"240,160",4,,,yes,e3 w4 t1 c1
+cell 40,"240,200",1,,,yes,e3 w4 c1 j6
+cell 40,"240,240",4,,,yes,e3 c1
+cell 40,"240,280",0,,,yes,e2 e3
+cell 40,"240,320",0,,,yes,e2 e3 z7
+cell 40,"240,360",3,,,yes,e2 z7
+cell 40,"240,400",1,,,yes,d1 e2 z7
+cell 40,"240,440",6,,,yes,d1 e2 z7
+cell 40,"240,480",3,,,yes,d1 e2 z7
+cell 40,"280,-320",0,,,yes,z3
+cell 40,"280,-280",3,,,yes,z3
+cell 40,"280,-240",1,,,yes,a3 z3
+cell 40,"280,-200",0,,,yes,z3
+cell 40,"280,-160",0,,,yes,z3
+cell 40,"280,-120",5,,,yes,u3
+cell 40,"280,-80",4,,,yes,k3
+cell 40,"280,-40",0,,,yes,k3 j6
+cell 40,"280,0",0,,,yes,t1 j6
+cell 40,"280,40",0,,,yes,t1 j6
+cell 40,"280,80",1,,,yes,t1
+cell 40,"280,120",2,,,yes,e3 f1 w2 w4 t1
+cell 40,"280,160",1,,,yes,w4 t1 c1
+cell 40,"280,200",5,,,yes,e3 w4 c1 j6
+cell 40,"280,240",5,,,yes,e3 w4 c1
+cell 40,"280,280",0,,,yes,e2 e3
+cell 40,"280,320",2,,,yes,e2 e3 z6 z7
+cell 40,"280,360",2,,,yes,e2 z6 z7
+cell 40,"280,400",5,,,yes,d1 e2 z6 z7
+cell 40,"280,440",6,,,yes,d1 e2 z7
+cell 40,"320,-280",12,,,yes,z3
+cell 40,"320,-240",3,,,yes,z3
+cell 40,"320,-200",0,,,yes,k3 z3
+cell 40,"320,-160",0,,,yes,z3
+cell 40,"320,-120",3,,,yes,k3
+cell 40,"320,-80",0,,,yes,k3
+cell 40,"320,-40",0,,,yes,k3 j6
+cell 40,"320,0",0,,,yes,f1 j6
+cell 40,"320,40",0,,,yes,t1 j6
+cell 40,"320,80",0,,,yes,f1 w4 t1 j6
+cell 40,"320,120",1,,,yes,w4 t1 j6
+cell 40,"320,160",4,,,yes,t1 c1 j6
+cell 40,"320,200",3,,,yes,e3 w4 c1 j6 z6
+cell 40,"320,240",0,,,yes,e2 e3 w4 c1 z6
+cell 40,"320,280",13,,,yes,e2 e3 w4 z6
+cell 40,"320,320",4,,,yes,e2 w4 z6 z7
+cell 40,"320,360",3,,,yes,e2 z6 z7
+cell 40,"320,400",1,,,yes,e2 z6 z7
+cell 40,"360,-240",0,,,yes,u3
+cell 40,"360,-200",0,,,yes,k3 z3
+cell 40,"360,-160",0,,,yes,z3
+cell 40,"360,-120",3,,,yes,d2 k3
+cell 40,"360,-80",0,,,yes,j2 k3
+cell 40,"360,-40",0,,,yes,j2 k3
+cell 40,"360,0",0,,,yes,f1 j2
+cell 40,"360,40",0,,,yes,f1 j2
+cell 40,"360,80",0,,,yes,f1 w4 t1 j2
+cell 40,"360,120",0,,,yes,f1 w4 t1
+cell 40,"360,160",0,,,yes,t1
+cell 40,"360,200",0,,,yes,e3 z6
+cell 40,"360,240",3,,,yes,e2 e3 w4 z6
+cell 40,"400,-120",3,,,yes,j2 k3
+cell 40,"400,-80",1,,,yes,d2 j2 k3
+cell 40,"400,-40",1,,,yes,j2 k3
+cell 40,"400,0",0,,,yes,j2 k3
+cell 40,"400,40",6,,,yes,w4 j2
+cell 40,"400,80",0,,,yes,f1 w4 j2
+cell 40,"400,120",1,,,yes,f1 w4 j2
+cell 40,"400,160",8,,,yes,w4 z6
+cell 40,"440,-80",0,,,NOT in a picture (inside cliff),
+cell 40,"440,-40",2,,,yes,j2
+cell 40,"440,0",2,,,yes,j2
+cell 40,"440,40",0,,,yes,w4
+cell 40,"440,80",2,,,yes,w4 j2
+cell 40,"480,0",2,,,NOT in a picture (inside cliff),
+r2 cliffs,edge+pillars,34,flat slabs / moss on walls,"new slate rock and textures, moss on ledges",yes,round2 sheet: cliffs + from above
+r2 gorge,"5995,24640",3,rock and NoClimb ring closed the way out and both arrival points,"rock moved 36-44, ring rerouted round the gorge",yes,path test ok to gate + arrivals
+r2 ring,"6317,24440",1,17-stud gap in NoClimb ring,closed,yes,1440 directions x 4 heights 0 gaps
+r2 shop,"6196,23888",1,bare,"wares, lamps, ochre wall, trade bench",yes,round2 sheet
+r2 tea room,"6176,24064",1,bare,"furnished, red-brown wall, stove = kitchen",yes,round2 sheet
+r2 clinic,"6150,23938",1,blank yellow wall,"rebuilt clinic2, green-white wall",yes,round2 sheet
+r2 training hall,"5810,24186",1,bare,"mat, dummies, racks, scrolls",yes,round2 sheet
+r2 smithy,"6158,24150",1,bare,"hood, bellows, anvil, tools",yes,round2 sheet
+r2 great hall,"6000,24000",1,bare,"desk wall, screens, lamps, runner",yes,round2 sheet
+r2 plaza,"6006,24212",20,empty at eye level,"stalls, tables, lamp line, mission board",yes,round2 sheet
+r2 harbour,"6211,23971",20,empty,"stalls, racks, laundry, trade benches",yes,round2 sheet
+r2 yard,"6231,24178",18,empty,"racks, nets, furnace, weapon and craft benches",yes,round2 sheet
+r2 old+west,"5841,23946",18,empty,"stall, barrels, racks, seals bench",yes,old street in sheet; west only from above
+r2 high+isle,"5900,23798",12,empty,"lamp line, laundry, planters, tables",yes,round2 sheet
+r2 terrace,"5813,24181",12,empty,"training board, racks, logs",yes,round2 sheet
+r2 water,shore,46,empty,"4 landings, 4 traps, 6 pile groups, 20 lily beds, 12 rocks, 8 mist emitters",yes,round2 sheet
+r2 forest,path,55,thin,"11 jump cedars, 38 undergrowth beds, 4 logs, 2 open spots",yes,forest path in sheet
+r2 function parts,village,90,at old-map coordinates,"moved, old places in KuraiMistReplaced_2026-12-23.OldPlaces",yes,boards + benches seen
+outside,shrine 6044 24452,1,,,yes,KEEP
+outside,hut 5564 23926,1,,,yes,KEEP
+outside,ltower 6408 24054,1,,,yes,KEEP

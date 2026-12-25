@@ -1,0 +1,8 @@
+# Friends test: Leaf spawns, village marks, game page
+
+**Spawns:** every part in `Workspace.ClanSpawn` now stands on the Leaf main street (old spot in attribute `KR_OldCFrame`; 8 missing names added, attribute `KR_Added`). `KuraiFlags.NewLeafSpawn` = true makes `SpawnResolver` ignore saved spots on the old map. Undo: flag false, set each part's CFrame back from its attribute. Backup: `KuraiCombatOld.SpawnResolver_newleaf_2026-12-22`.
+**Area names:** Leaf Village, Leafwood, Eastern Lowlands (parts in `Areas.KuraiMapFix_Zones`, attribute `KuraiLeafZone`; text in `ReplicatedStorage.Location`, backup `Location_leafzones_2026-12-22`).
+**Marks:** `world-art/leaf/marks_villages.py`; Leaf image 71410360573921. A changed ColorMap on an imported SurfaceAppearance shows blank: use a Decal on a thin part.
+**Game page:** owner chose the play screen still: icon 79559916616931, thumbnails 135358167103301, 80085503897157, 79260486398685, plus description (first set, not used: icon 88478014990418, shinobi 101711911421542). Sources: `branding/work/icon_face.py`, `face_maps.py`, `tiles.py` (sharp in-game shots from 2x2 tiles), `page_v2.py`. Old values: `branding/roblox/page-before-2026-12-22.json`.
+**Tested:** join three times, die once: always the Leaf street, 150 HP, no life lost, name shows. **Not tested:** two or more players, a brand-new player, phone.
+**Open:** missions, shops and quest people still stand on the old map. `TestGrantOpen` is on. Roblox shows the game as private and unrated.

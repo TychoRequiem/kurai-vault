@@ -1,0 +1,5 @@
+# Basic jutsu VFX v1 verification
+Supersedes [[codex-basic-jutsu-vfx]] (previous blocked attempt).
+- Studio 18519811112, unpublished. ServerScriptService.Kurai.Abilities.Jutsu and new child BasicVFX. StarterPlayer.StarterPlayerScripts.BasicVFX listens to runtime ReplicatedStorage.Kurai.BasicVFX.RemoteEvent and tagged carriers. Hand charge overlaps release to preserve timing.
+- ServerStorage.KuraiCombatOld backup names (each ends _2026-12-20) Jutsu_preBasicVFX, Jutsu_preStream, BasicVFX_preStream, BasicVFX_preRockPath, Jutsu_preScope.
+- Edit Ball then Stream construction checks all styles. One Play session, Load spawn and CastMode/Sign/Sign/Release succeeded 10/10 after correcting runtime Rock Gun path and local declaration scope via hot reload. Client movement and hand beams verified, no new VFX errors. One residual carrier after early failed impact, count stable through retries, zero in Edit after stop. Cold start and visual review still due. No grants, stat edits, dummies or uploads.

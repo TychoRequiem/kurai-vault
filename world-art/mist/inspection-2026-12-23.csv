@@ -1,0 +1,23 @@
+nr,position,severity,what,fixed
+1,"6269,306,24190",high,"Sell Ore: bright yellow plastic plate lying loose on the paving, half under a rope coil",yes: wooden plate on a stone bench
+2,"6261,310,24190",high,"Furnace: orange-red brick bottle shape, looks modern and like nothing else in the village",yes: stone kiln with a fire mouth (script parts kept)
+3,"whole village",high,"Timber and boards nearly black: posts close to the camera are black silhouettes, lower floors read as holes",yes: timber, boards, trim, bark and slate roofs lighter; contrast .15 to .07
+4,"5990,316,24640 and 5936,318,24701",high,"Both arrival points: gorge rock almost black and another rock than the cliffs beside it",yes: same slate as the cliffs, four stone lanterns
+5,"shop, clinic, tea room, dojo, smithy, hall",medium,"Rooms overlit and yellow against the blue outside; closed windows white",yes: lamps .78 to .50 and less yellow; panes dusk blue-grey
+6,"6397,412,23798 / 6400,430,24231 / 6198,386,23658 / 5773,419,23651",medium,"The four waterfalls start with a straight cut edge in the open (these are the white pillars seen from above)",yes: rock lips at both sides and behind
+7,"5645-6375,301,23655-24345",medium,"Water mist: pale rectangles on the water seen from above (particles cut off by the water)",yes: smaller and higher
+8,"6480,390,24060-24150 / 6400,390,24270 / 6370,390,24360 / 6150,380,24570 / 5460,390,24360",medium,"Dark brown domes of terrain behind the cliffs",yes: tops removed (copies in the backup)
+9,"6191-6297,308-318,24400-24514",medium,"Six ores are the same grey lump, iron and coal cannot be told apart",yes: rust brown and coal black layered rock with a small glint
+10,"6000,323,23960",medium,"KageChair still at the old map",yes: its seat is in the great chair of the hall (chair collision opened for it)
+11,"6237,318,24240",low,"Signal mast (mission) nearly black",yes: lighter wood
+12,"many views",none,"Thin loose white lines and light blue outlines",not a fault: Studio draws them at the mouse pointer in Edit
+13,"shop, dojo, hall, smithy",none,"Rooms dark for a few seconds after a camera jump",not a fault in the map: light is recalculated after a jump
+14,"5670-5890,308,23960-24190",none,"house_a (5x): open strip of 0.8 stud between the floors in the collision",left: far too narrow to enter
+15,"6298,303,23880 and 6200,303,24110",low,"Quay wall: blocks change size at the water course",left: only visible while swimming
+16,"6000,323,23945",low,"Gold ring behind the desk has small notches in its edge",left: part of one large mesh
+17,"KuraiMist",low,"1,670 invisible parts",left: checked one by one; only 2 lie inside others and 2 pairs could be joined. They are the collision of walls and stairs
+18,"6184,310,23887; 6200,309,24130; 5845,309,23930; 6184,309,24030; 6229,309,23896 (seen in play)",high,"Shop counters in play: price plates bright yellow, sold out bright red; they cover most of each counter",no: colour comes from EconomyManager and MineHandler (ShopTemplate + line 374); patch_shop_plates.luau is ready but not run in Mist
+19,"6183,310,24085 (seen in play)",high,"Kitchen stove does not react to a click",no: script fault, ApartmentHandler line 57-61 puts the ClickDetector on the Model; on the part itself it works
+20,"5704,309,23953 (seen in play)",medium,"Barber plate half under the kettle on the table, the click hits the kettle",yes: plate moved to the free end of the table (not clicked again in play)
+21,"6221-6227,309,23889-23893; 5846,309,23930",medium,"Headband plates and scarf plate bright yellow, one headband plate half over the table edge",yes: wood, all five on the table
+22,"6041,312,24262 and 5984,312,24392",low,"Mission boards say Chunnin",yes: Chunin

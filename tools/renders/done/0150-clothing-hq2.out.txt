@@ -1,0 +1,1 @@
+{'Collar': 372, 'Coat': 1256, 'Cloak': 1204, 'CoatTailR': 480, 'CoatTailL': 480, 'Scarf': 588, 'Sash': 674, 'ChestArmor': 936, 'ArmWrap': 598, 'SleeveShort': 690, 'SleeveLong': 690}

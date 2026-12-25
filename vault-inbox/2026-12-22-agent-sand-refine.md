@@ -1,0 +1,51 @@
+# Sand village refined (agent, 2026-12-22)
+
+Picture: `world-art/sand/sand-village-refined-2026-12-22.jpg`. Saved as version 19 of the Sand place (98054327347819), not published. **Undo: restore version 5** (everything below goes back at once; no backup inside the place).
+
+**Changed**
+- 20 repeated houses swapped for 8 new kinds, 6 more added; the replaced ones and 29 details fixed to them are gone (only in version 5)
+- 47 cliff and arch models swapped in place; new adobe and cliff textures everywhere
+- Ground rewritten: drifts at walls, trodden paths, winding canyon track, softer dunes at the exit
+- 10 roof bridges, 1 clay and 9 plank; round stone pool with market arcade; fallen blocks under cliffs
+- Work corners, dye yards, cloth lines, wind fences, low walls, side street paving, lamps, stalls, roof clutter; green stall goods made brown
+
+**Kit** (`ServerStorage.KuraiSandKit`): `Refine`, `Ground`, `Dress3`, `Dress4` (the last two can be run again). Sources: `world-art/sand/sand2.py`, `tex_sand2.py`.
+
+**Asset ids**: models 70545126591096, 130263639109299, 112051905177960, 132536724076866. Adobe 76919637255611 / 121481410709519, cliff 130916477384258 / 72113524364348 (colour / normal).
+
+**Checks (Edit only)**: 61 doors, spawns, exit and arrival clear; no floor holes at 20 stud steps; new ground items not floating; 6,634 objects, 19 lights.
+
+**Open**
+- Not walked: bridge ends, stairs, stuck spots
+- Some wide side yards are still plain; most doors are closed fronts; cliff bands a bit strong up close
+## Night run 22-23 December (all-out round; newest state here)
+Undo of everything below: restore version 20. Tests and tools: `world-art/sand/check/` (glb.py, prep.py, shells.js, world.py). Ledger: `world-art/sand/ledger-2026-12-22.csv`.
+- 23:45 **v24**: 4 shade cloths and 8 flag lines rebuilt with real anchors (`Sand.Lines`, kit `sand3.py` + `anchors3.json`, model 131941508715562). 124 unused old-map objects (404 parts) in `ServerStorage.KuraiOldMapObjects_2026-12-22`. Baseline before: 158 floating groups, 78 bad lines/cloths, 5 cliff kinds open.
+- ORDER: 1 cliffs closed + higher + NoClimb; 2 **outside buildings** (owner: "any outside buildings that are not strictly for the village need to be appraised for whether they fit with the build"): list all, picture each, KEEP / RESTYLE / REMOVE in the ledger, save first, check spawns/gates/scripts, output `world-art/sand/outside-buildings-2026-12-22.jpg`; 3 floating groups (`seat` pass at the source); 4 collision; 5 playtest 1 (WORKBOARD rules); 6 part by part; 7 retest, playtest 2.
+- At the end: `StarterGui.ShowDevelopmentGui` back to true, delete own helpers and unused kit parts, camera Fixed.- 00:20 **v27**: old hollow cliff blocks (47) replaced by one continuous canyon wall, 34 segments x 2 meshes, 0 open edges (`sand4.py`, models 112951049865956 108763194327052 137569293370478, collision 90872820633063, rock texture `strata3` 115297960799906/125586298350939/78859586698033). Height 191-260 above ground (was 144-227 with gaps down to the ground). `Sand.Edge`: 272 solid faces + 68 cores + gate wall, all `NoClimb`, to y 900. Edge test: 22,477 rays, 0 gaps, 0 climbable. Canyon now closed up to the travel gate.
+- TODO from here: two arches, two inner rocks and 7 far rocks still old/open (`sand5.py`), canyon gate, camp; then the list above.
+- **v30**: two clay-lived-in rocks (crag_a/b), two natural rock bridges, canyon gate, caravan camp, 7 closed far mesas (sand5.py; models 85474136242419 140683669914989 83307912494769); all rock meshes 0 open edges; old arches, inner rocks, far rocks gone. New parts use exact collision (R.solid). Next: windows with depth + seat pass + regenerate house kinds.
+
+- **v38** (23:55): real window depth on 35 houses, ring wall and hall; new hall interior; calmer light and cloth (backup `ServerStorage.KuraiLightingBackup_2026-12-22`); six clay tints. 33 sand discs gone (walkway patch), no loose square post left.
+- Same version: 39 floating ground items seated, 8 invisible blocks and 9 double jar groups removed, 94 crates/barrels + carts, racks, lines solid, pool rim in sandstone. Colliders 1,084 -> about 640 (exact mesh instead).
+- Waiting in the render queue as ONE job (`world-art/sand/batch.json`): sand_r, sand_s, sand_t (hairlines closed), sand_u/v (training hall, tea house, clinic, puppet and glass workshops, stalls). Ledger: `check/ledger.py` + `check/verdicts.json`.
+
+- **v40-v43** (23:58): 265 models swapped for versions without hairlines (sand_r/s/t), exact collision, clay tints, canyon-mouth dunes smoothed.
+- **v44-v48** (00:13): new: training hall, tea house, clinic (all three with interior), puppet workshop, glass workshop, shrine, training ring, 12 market stalls; new hall with an open door; smooth jars (104 swapped). Inside of every room reachable, map closed for a body-sized walker (x -375..897).
+- Fixed in the same round: 7 crates hidden in shop walls, 3 roof jars sunk into the roofs, stacked crates pushed apart, stalls no longer through the shade cloth. Open: `0006-sand-interior` (halls, tea house, clinic: floor joints, fans).
+- **v49-v53** (00:23): own goods piles (32, against walls) replace the 87 borrowed crates and barrels; own straw dummies and targets; rope straw-coloured (rendered black), iron matt, counter goods and cart loads recoloured; 7 things removed from arches and shop doors, 17 loose yard walls gone, 8 invisible blocks gone, shop floors 2.6 deep so no gap shows.
+- Round beam ends rendered black when they faced sideways (cap map had no area). Fixed in `world-art/sand/sand.py` (`_tube`), all models exported again as `sand_*2.glb`. The same fault is in the shared `world-art/leaf/lib.py` (`Kit.tube`, caps): Leaf and Mist can copy the fix.
+- White boxes in captures right after a swap = meshes still loading, not a fault in the map.
+- **v55-v57** (00:33): all buildings, props, posts swapped once more (round beam ends no longer black, 430 copies), hall and interiors included; walk test 131,137 cells, every interior open. Laundry, banners and rugs were visible from one side only: 659 cloths now double sided. 11 loose low walls and 3 jars over roof edges removed, 12 roof baskets moved out of walls, lamp moved from a front door, cone house door cleared, boulders solid and deeper, 20 piles lowered onto the sand, 8 leftover invisible blocks removed.
+- Counts now: 3,511 parts (was 3,814), 2,720 visible, 25 lights.- **v58-v60** (00:47): floating test on the whole map: 32,028 mesh pieces, 21 left with a gap, all fixed after that. 10 of 38 roof sets were sunk into the roof, raised. Light seam under every wall arch closed. Wall stairs and 4 wall spurs were nearly shut by the rail: opened, all 39 walkway pieces now reachable on foot (layered walk test). Dark notches behind the round portals of training hall, tea house, clinic closed. Exit canyon walkable to the arrival point and past the exit marker.
+- **v62-v65** (00:53): sand at the cliff foot smoothed (15,839 columns, peaks up to 4), side-room doors and bread ovens no longer have clay poking through, last gap in the edge closed (behind the exit, 110 high and up; now 0 open of 14,420 rays).
+- **Playtest 1** (00:54-01:17, on v65). Passed: spawn at the village point, 2,365 route points (all streets, 9 shops, hall, clinic, training hall, tea house, wall walkways) with 0 stuck, 141 walks into house walls with 0 through, 25 edge spots and 18 highest points (hall, towers, gate, rock arches) with 0 outside, travel gate brings you to Leaf. Not tested: frame rate (Studio in the background is capped at 12; the graphics card needed 5-7 ms a frame), dash, wall jump by key, roof bridges.
+- **Watch out in every village place:** in Studio the travel gate really opens the other village, and there saving is on. I put the player data back before stopping; stored data identical (5,216 characters, same sum). The session lock stayed set, it expires after 30 minutes. In Sand saving in Studio was off during the test and is on again.
+- **v68** (01:23): floating test again: 32,042 pieces, 7 gaps (max .6) lowered. 6 roof sets that stood half inside a tower removed, 8 moved. Pool kerb got a solid ring (water showed in the joints), boulder moved off the water store, 2 banners moved off a rope and a pillar.
+
+- **v69-v71** (01:29): 36 props at blank walls, 8 loose jar groups set against a wall, 21 rock groups pushed into the cliff foot and half buried. Gate banner had a broken mark (flat pieces cut into the cloth): now the drawn sand mark on both sides (gate = asset 115853505688666).
+- **Playtest 2** (01:29-01:40, v71 + spawn plate, saved as v74, saving off). Passed: first spawn, 3 deaths and respawns, all 10 roof bridges both ways, 21 jump runs at the cliff (furthest r 373, highest 14), night view. Errors: only one sound that isn't approved (6670282148, not from the map). Found and fixed: after Play the player fell 78 studs because the terrain had not loaded yet; an always-loaded invisible plate under the 3 spawn points (`Markers.SpawnGround`) stops that. Not tested: frame rate, dash, wall jump by key.
+- **Correction on playtest 1:** the walk through the gate did get saved, later on: position (PlayerCF1, KamuiCF1, SharkCF) stood at the Leaf pass. Those three fields were put back at 01:32 straight in the data store from the 00:53 version; the record is identical again (5216/74731064). Undo: version `08DF5DEE75BFF404.0000000196.08DF609426EE3FB3.01`.
+- **v75-v76** (01:44): all 9 shops furnished (rug racks or pot racks, barrels, sacks, jars), still reachable in the walk test (131,295 cells); this came after playtest 2, so not walked in play. Edge retest: 11,520 rays, 0 open; 341 `NoClimb` parts solid. Helpers and own unused models deleted (build kit is still in version 75).
+- **End count:** 3,772 parts (was 3,814), 2,976 visible (was 2,600, +14%), 25 lights. Old-map leftovers: 124 objects, 404 parts in `ServerStorage.KuraiOldMapObjects_2026-12-22`.
+- **Open:** shop walls share one clay colour (same mesh as the outside), `Shops.Sand` and `MissionBoard.Sand` still have old coordinates, `ServerStorage.KuraiLeafKit` in this place isn't from this task and was left.

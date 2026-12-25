@@ -1,0 +1,96 @@
+﻿23:56 0000-claude-test ok 1.3 min 
+23:57 2357-mist-homes-export ok 1 min 
+23:58 2357-mist-halls-export ok 0.2 min 
+23:58 2357-mist-infra-export ok 0.1 min 
+23:58 2357-mist-late1 ok 1 min 
+23:59 2357-mist-late2 ok 1.7 min 
+00:01 2357-mist-late3 ok 2.3 min 
+00:03 0003-sand-batch2 ok 1.3 min 
+00:05 0000-leaf-boulders ok 0.1 min 
+00:05 0005-clothing-hq-leaf-chunin ok 2.8 min 
+00:08 0010-mist-nature-export failed 0.2 min exit 1
+00:08 0011-mist-nat7 ok 2.7 min 
+00:10 0004-sand-jars ok 0.1 min 
+00:11 0006-sand-interior ok 3.5 min 
+00:14 0014-mist-nature-export failed 0.1 min exit 1
+00:15 0015-sand-piles ok 0.4 min 
+00:16 0016-mist-nature-export ok 0.1 min 
+00:19 0021-sand-caps ok 5.1 min 
+00:26 0028-sand-rest ok 0.2 min 
+00:32 0033-sand-float ok 0.6 min 
+00:34 0035-sand-float2 ok 0.6 min 
+00:34 0036-sand-arches ok 0.1 min 
+00:37 0038-sand-railgap failed 0.1 min result file missing
+00:37 0039-sand-railgap ok 1.8 min 
+00:42 0043-sand-railend ok 0.1 min 
+00:43 0044-sand-portals ok 0.1 min 
+00:45 0046-sand-portals2 ok 0.1 min 
+00:46 0050-mist-fix_h ok 0.1 min 
+00:46 0050-mist-fix_i ok 0.1 min 
+00:48 0052-mist-fix_h2 ok 0.1 min 
+00:49 0056-mist-fix_h3 ok 0.1 min 
+00:51 0052-sand-annex ok 0.1 min 
+00:52 0053-sand-oven ok 0.1 min 
+00:56 0101-sand-floattest ok 1.3 min 
+01:05 0106-clothing-hq-geo ok 1.5 min 
+01:06 0107-clothing-masks ok 1.4 min 
+01:10 0112-mist-fix_w ok 0.1 min 
+01:10 0112-clothing-masks-ears ok 0.5 min 
+01:11 0120-clothing-hq-calm ok 2.7 min 
+01:17 0128-clothing-hq-geo2 ok 1.4 min 
+01:19 0131-clothing-hq-geo3 ok 1.7 min 
+01:21 0123-sand-poolrim ok 0.1 min 
+01:21 0133-clothing-hq-geo4 ok 1.4 min 
+01:24 0145-clothing-hq-volume ok 1.5 min 
+01:26 0148-clothing-hq-geo5 ok 1.4 min 
+01:27 0127-sand-gate ok 0.1 min 
+01:32 0140-clothing-hq-shared ok 1.9 min 
+01:35 0144-clothing-hq-shared2 ok 1.5 min 
+01:40 0150-clothing-hq2 ok 1 min 
+01:42 0153-clothing-hq2-geo ok 0.8 min 
+01:52 0152-leaf-interiors ok 0.4 min 
+01:53 0153-leaf-inkit ok 0.1 min 
+01:54 0156-clothing-hq3 ok 1.4 min 
+01:56 0157-clothing-hq3-geo ok 1.2 min 
+01:58 0158-leaf-interiors2 ok 0.4 min 
+01:58 0158-leaf-inkit2 ok 0.1 min 
+02:00 0200-leaf-inkit3 ok 0.1 min 
+02:00 0200-leaf-inkit4 ok 0.1 min 
+02:00 0200-leaf-inkit5 ok 0.1 min 
+02:02 0203-ui-wide_low ok 0.6 min 
+02:03 0203-ui-feet_low ok 0.4 min 
+02:06 0206-leaf-grounds ok 0.5 min 
+02:07 0206-leaf-groundkit ok 0.1 min 
+02:08 0210-clothing-hq4 ok 2.1 min 
+02:10 0211-clothing-hq-geo ok 1.5 min 
+02:11 0212-clothing-hq3 ok 1.4 min 
+02:13 0215-ui-1-wide failed 0.1 min exit 1
+02:13 0215-ui-2-feet failed 0.2 min exit 1
+02:13 0215-ui-3-cut failed 0 min exit 1
+02:13 0214-clothing-hq4b ok 1.5 min 
+02:15 0219-ui-1-wide failed 5.2 min exit -1
+02:20 0201-mist2-slate ok 0.2 min 
+02:20 0220-clothing-hq4c ok 1.6 min 
+02:22 0228-ui-1-part2 ok 0.3 min 
+02:23 0230-ui-1-part0 ok 0.7 min 
+02:24 0230-ui-2-part1 ok 0.4 min 
+02:24 0230-ui-3-part2 ok 0.4 min 
+02:24 0230-ui-4-part3 ok 0.4 min 
+02:25 0230-ui-5-feet ok 0.4 min 
+02:25 0230-ui-6-cut ok 0.1 min 
+02:25 0202-mist2-check ok 1.8 min 
+02:27 0203-mist2-slate2 ok 0.6 min 
+02:28 0230-clothing-hq5 failed 0.5 min exit 1
+02:28 0204-mist2-export ok 4.2 min 
+02:33 0205-mist2-pack ok 0.8 min 
+02:33 0231-clothing-hq5 ok 10.9 min 
+02:44 0240-ui-1-part2 ok 0.4 min 
+02:45 0246-clothing-hq5b ok 0.7 min 
+02:46 0241-ui-2-feet ok 0.4 min 
+02:46 0242-ui-3-cut ok 0.1 min 
+02:49 0255-clothing-hq5c ok 0.8 min 
+02:50 0256-clothing-hq-band ok 1.8 min 
+02:51 0257-clothing-hq5d ok 0.8 min 
+02:56 0256-clothing-hq5e ok 1.3 min 
+03:39 0339-clothing-trim failed 0 min exit 1
+03:39 0341-clothing-trimb ok 0.1 min 

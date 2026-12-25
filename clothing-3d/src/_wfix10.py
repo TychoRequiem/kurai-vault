@@ -1,0 +1,3 @@
+﻿S=r"C:\Users\matvo\Documents\Claude Game\clothing-3d\src"
+s=open(S+'/w_looks.py',encoding='utf-8').read();i=s.index("'herb_pack:willow']}");s=s[:i]+"'herb_pack:willow'],\n10:['scholar_cap:ink','scholar_robe:jade','scholar_skirt:jade','sleeve_scholar:jade','great_scroll:cream','scroll_belt:brown','cloth_shoes:ink'],\n11:['night_hood:plum','night_wrap:plum','night_shoulder:teal','sleeve_bound:plum','night_trousers:plum','night_tabi:ink','trail_scarf:mustard','tool_sash:rust'],\n12:['court_hat:black','noble_robe:crimson','wing_mantle:gold','sleeve_noble:crimson','noble_skirt:peacock','lacquer_clogs:black','festival_fan:cream']}"+s[i+len("'herb_pack:willow']}"):]
+s=s.replace("HAIR={","HAIR={12:('hair_a',(.13,.11,.12)),");open(S+'/w_looks.py','w',encoding='utf-8').write(s)

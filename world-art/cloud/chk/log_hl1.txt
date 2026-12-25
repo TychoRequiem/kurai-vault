@@ -1,0 +1,46 @@
+00:27.703  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lordtower_0.jpg'
+00:39.500  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lordtower_1.jpg'
+01:12.172  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lordtower_2.jpg'
+01:55.406  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lordtower_3.jpg'
+03:14.516  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lordtower_4.jpg'
+03:30.797  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lordtower_5.jpg'
+03:36.516  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_gate_0.jpg'
+03:42.391  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_gate_1.jpg'
+03:48.734  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_gate_2.jpg'
+03:53.656  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_gate_3.jpg'
+03:59.156  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pavil_0.jpg'
+04:04.625  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pavil_1.jpg'
+04:09.687  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pavil_2.jpg'
+04:14.594  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pavil_3.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI lordtower 53530 {'stone': 1684, 'bigblue': 5044, 'gold': 10450, 'timber': 5724, 'red': 7848, 'tile': 46, 'navy': 9080, 'paper': 1020, 'pane': 244, 'trim': 838, 'plaster': 1140, 'warm': 592, 'dusk': 12, 'iron': 852, 'rust': 1248, 'golds': 24, 'board': 276, 'sail': 4154, 'cloth': 184, 'green': 36, 'bronze': 1048, 'verdi': 320, 'rope': 24, 'ink': 6, 'moss': 64, 'fern': 36, 'blue': 1536}
+TRI gate 14572 {'stone': 548, 'plaster': 2240, 'pane': 84, 'timber': 3184, 'paper': 296, 'blue': 1152, 'navy': 2304, 'tile': 3252, 'bronze': 220, 'tileb': 88, 'iron': 528, 'red': 484, 'gold': 192}
+TRI pavil 2514 {'stone': 432, 'flag': 30, 'red': 528, 'timber': 328, 'tile': 976, 'bronze': 110, 'iron': 20, 'paper': 90}
+CHECK lordtower: shells 1603, floating 1515, doubled faces 4, open shells 212
+   FLOAT stone [-17.1, 31.0, 53.0] [0.8, 0.8, 0.9]
+   FLOAT stone [-14.2, 32.6, 53.0] [0.7, 0.7, 0.9]
+   FLOAT stone [-13.3, 33.1, 53.0] [0.7, 0.7, 0.8]
+   FLOAT stone [-18.1, 30.5, 59.8] [0.7, 0.7, 0.8]
+   FLOAT stone [-15.5, 31.9, 59.9] [0.9, 0.9, 1.0]
+   FLOAT stone [1.5, 0.8, 55.6] [1.5, 1.4, 1.5]
+   FLOAT bigblue [-18.5, -23.6, 53.0] [3.1, 3.0, 2.0]
+   FLOAT bigblue [18.5, -23.6, 53.0] [3.1, 3.0, 2.0]
+   FLOAT bigblue [29.9, -2.1, 53.0] [3.1, 3.0, 2.0]
+   FLOAT bigblue [0.0, 0.0, 78.2] [84.4, 84.4, 13.6]
+   FLOAT bigblue [0.0, 0.0, 109.1] [59.6, 59.6, 33.8]
+   FLOAT bigblue [0.0, 0.0, 142.6] [53.7, 53.7, 14.6]
+   FLOAT bigblue [15.1, 2.6, 142.9] [17.5, 3.4, 13.9]
+   FLOAT bigblue [13.3, 7.6, 142.9] [15.5, 9.1, 13.9]
+   DOUBLE timber timber [0.0, 27.9, 54.0] 0.7
+   DOUBLE ink sail [0.0, 36.2, 58.7] 0.6
+   DOUBLE ink sail [-0.9, 36.2, 60.6] 3.8
+   DOUBLE ink sail [0.5, 36.2, 61.3] 9.8
+CHECK gate: shells 375, floating 0, doubled faces 0, open shells 59
+CHECK pavil: shells 45, floating 3, doubled faces 0, open shells 12
+   FLOAT timber [0.0, 0.0, 13.8] [1.3, 1.3, 0.2]
+   FLOAT bronze [0.0, 0.0, 21.4] [1.6, 1.5, 4.4]
+   FLOAT iron [0.0, 0.0, 14.9] [0.1, 0.1, 2.0]
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,527 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI lordtower 57082 {'stone': 2060, 'bigblue': 5204, 'gold': 11498, 'timber': 5814, 'red': 7804, 'tile': 46, 'navy': 8504, 'paper': 2958, 'pane': 244, 'trim': 892, 'plaster': 1140, 'warm': 592, 'dusk': 12, 'iron': 1140, 'rust': 1248, 'golds': 24, 'board': 276, 'sail': 4220, 'ink': 70, 'cloth': 208, 'green': 36, 'bronze': 1048, 'verdi': 320, 'rope': 24, 'moss': 128, 'fern': 36, 'blue': 1536}
+TRI gate 14700 {'stone': 548, 'plaster': 2240, 'pane': 84, 'timber': 2288, 'paper': 1128, 'blue': 1152, 'navy': 2304, 'tile': 3252, 'bronze': 220, 'tileb': 88, 'iron': 720, 'red': 484, 'gold': 192}
+TRI academy 29285 {'stone': 938, 'trim': 1412, 'plaster': 890, 'paper': 758, 'timber': 9436, 'pane': 174, 'dusk': 4, 'warm': 174, 'board': 148, 'tile': 3016, 'iron': 232, 'navy': 3180, 'blue': 1536, 'gold': 1608, 'bronze': 410, 'plasterb': 1176, 'sail': 2709, 'cloth': 236, 'rust': 824, 'ink': 108, 'green': 176, 'verdi': 80, 'rope': 48, 'golds': 12}
+TRI clinic 18528 {'stone': 1370, 'trim': 2504, 'plaster': 574, 'paper': 704, 'timber': 4924, 'pane': 44, 'dusk': 8, 'sage': 240, 'teal': 2762, 'iron': 324, 'navy': 1056, 'blue': 384, 'bronze': 1374, 'plasterg': 48, 'sail': 684, 'green': 168, 'verdi': 894, 'rust': 72, 'board': 68, 'fern': 24, 'straw': 168, 'leafy': 126, 'gold': 8}
+TRI tea 19014 {'stone': 1152, 'plaster': 606, 'clay': 484, 'trim': 1344, 'paper': 1048, 'timber': 4436, 'pane': 42, 'dusk': 6, 'red': 128, 'gold': 208, 'tileb': 768, 'navy': 1392, 'blue': 480, 'plum': 1820, 'bronze': 1022, 'iron': 1342, 'board': 144, 'coal': 348, 'ember': 336, 'verdi': 1432, 'rust': 242, 'sail': 60, 'rope': 120, 'ink': 30, 'cloth': 24}
+TRI shop 23914 {'stone': 1858, 'trim': 2472, 'plaster': 664, 'paper': 664, 'timber': 7892, 'pane': 76, 'dusk': 6, 'warm': 152, 'board': 872, 'tile': 186, 'iron': 692, 'navy': 888, 'blue': 336, 'tileb': 756, 'bronze': 1350, 'sail': 3072, 'rust': 788, 'verdi': 520, 'cloth': 152, 'gold': 48, 'green': 80, 'golds': 56, 'rope': 328, 'ink': 6}
+TRI smithy 7264 {'stone': 1390, 'pane': 4, 'timber': 2496, 'dusk': 2, 'red': 176, 'trim': 266, 'tileb': 184, 'iron': 1352, 'coal': 480, 'ember': 472, 'bronze': 84, 'paper': 320, 'board': 24, 'gold': 14}
+TRI dojo 20362 {'stone': 370, 'trim': 716, 'plaster': 974, 'pane': 92, 'timber': 10470, 'dusk': 14, 'paper': 728, 'warm': 306, 'board': 60, 'tile': 2006, 'iron': 232, 'navy': 1392, 'blue': 480, 'bronze': 260, 'red': 308, 'gold': 96, 'cloth': 36, 'golds': 24, 'sail': 160, 'rope': 1620, 'ink': 18}
+TRI pavil 2792 {'stone': 432, 'flag': 30, 'red': 528, 'timber': 376, 'tile': 976, 'bronze': 110, 'iron': 20, 'paper': 320}
+CHECK lordtower: shells 1656, floating 75, doubled faces 4, open shells 211
+   FLOAT gold [33.7, -18.9, 65.4] [6.0, 10.1, 0.5]
+   FLOAT gold [-38.7, -1.0, 65.4] [0.8, 11.4, 0.5]
+   FLOAT gold [27.1, 27.7, 65.4] [8.4, 8.2, 0.5]
+   FLOAT timber [30.7, -24.8, 62.8] [2.0, 1.3, 0.5]
+   FLOAT timber [37.2, -13.3, 62.8] [2.0, 1.3, 0.5]
+   FLOAT timber [-39.1, 5.6, 62.8] [2.1, 0.5, 0.5]
+   FLOAT timber [-38.8, -7.6, 62.8] [2.1, 0.5, 0.5]
+   FLOAT timber [32.0, 23.2, 62.8] [1.7, 1.7, 0.5]
+   FLOAT timber [22.5, 32.4, 62.8] [1.7, 1.7, 0.5]
+   FLOAT timber [0.0, 36.2, 56.8] [4.8, 0.2, 0.2]
+   FLOAT timber [0.0, 36.2, 66.2] [4.8, 0.2, 0.2]
+   FLOAT timber [14.7, 8.5, 67.5] [1.8, 1.8, 0.2]
+   FLOAT timber [14.7, 8.5, 62.5] [1.8, 1.8, 0.5]
+   FLOAT timber [-14.7, 8.5, 67.5] [1.8, 1.8, 0.2]
+   DOUBLE timber timber [0.0, 27.9, 54.0] 0.7
+   DOUBLE ink sail [0.0, 36.2, 58.7] 0.6
+   DOUBLE ink sail [-0.9, 36.2, 60.6] 3.8
+   DOUBLE ink sail [0.5, 36.2, 61.3] 9.8
+CHECK gate: shells 375, floating 0, doubled faces 0, open shells 63
+CHECK academy: shells 1148, floating 168, doubled faces 46, open shells 182
+   FLOAT plaster [-28.6, 3.0, 27.0] [17.0, 17.0, 1.2]
+   FLOAT plaster [28.6, 3.0, 27.0] [17.0, 17.0, 1.2]
+   FLOAT paper [-24.7, 9.7, 30.3] [4.9, 2.8, 5.0]
+   FLOAT paper [-35.6, 7.1, 30.3] [1.4, 2.5, 5.0]
+   FLOAT paper [-33.8, -3.2, 30.3] [2.2, 1.8, 5.0]
+   FLOAT paper [-28.6, -5.2, 30.3] [2.9, 0.1, 5.0]
+   FLOAT paper [32.0, 7.1, 30.3] [9.7, 8.2, 5.0]
+   FLOAT paper [20.6, 1.6, 30.3] [0.5, 2.8, 5.0]
+   FLOAT paper [27.5, -3.8, 30.3] [10.4, 2.9, 5.0]
+   FLOAT paper [-10.0, -2.0, 11.5] [2.8, 2.8, 2.9]
+   FLOAT paper [10.0, -2.0, 11.5] [2.8, 2.8, 2.9]
+   FLOAT timber [-16.8, -16.0, 15.2] [0.3, 2.4, 1.2]
+   FLOAT timber [-14.2, -16.0, 15.2] [0.3, 2.4, 1.2]
+   FLOAT timber [-11.6, -16.0, 15.2] [0.3, 2.4, 1.2]
+   DOUBLE plaster plaster [-19.3, 3.0, 7.6] 84.0
+   DOUBLE plaster plaster [19.3, 3.0, 7.6] 84.0
+   DOUBLE timber board [-19.2, 14.3, 1.8] 0.1
+   DOUBLE timber board [-19.2, 0.0, 1.6] 8.0
+   DOUBLE timber board [-19.2, -14.3, 1.8] 0.1
+   DOUBLE timber board [-19.3, 0.0, 1.8] 12.6
+   DOUBLE timber board [-19.2, -14.3, 1.8] 0.1
+   DOUBLE timber board [-19.2, 14.3, 1.8] 0.1
+   DOUBLE board board [-19.2, -14.3, 3.1] 0.6
+   DOUBLE board board [-19.2, 14.3, 3.1] 0.6
+CHECK clinic: shells 609, floating 8, doubled faces 22, open shells 69
+   FLOAT paper [-9.0, -3.0, 10.6] [2.4, 2.4, 2.5]
+   FLOAT paper [6.0, -3.0, 10.6] [2.4, 2.4, 2.5]
+   FLOAT timber [-9.0, -3.0, 11.9] [1.0, 1.0, 0.2]
+   FLOAT timber [-9.0, -3.0, 9.2] [1.0, 1.0, 0.3]
+   FLOAT timber [6.0, -3.0, 11.9] [1.0, 1.0, 0.2]
+   FLOAT timber [6.0, -3.0, 9.2] [1.0, 1.0, 0.3]
+   FLOAT iron [-9.0, -3.0, 12.4] [0.1, 0.1, 0.8]
+   FLOAT iron [6.0, -3.0, 12.4] [0.1, 0.1, 0.8]
+   DOUBLE timber trim [0.0, 0.0, 13.8] 968.9
+   DOUBLE timber trim [-18.2, 12.3, 1.4] 0.1
+   DOUBLE timber trim [-18.2, 0.0, 1.2] 6.9
+   DOUBLE timber trim [-18.2, -12.3, 1.4] 0.1
+   DOUBLE timber trim [-18.3, 0.0, 1.4] 10.8
+   DOUBLE timber trim [-18.2, -12.3, 1.4] 0.1
+   DOUBLE timber trim [-18.2, 12.3, 1.4] 0.1
+   DOUBLE trim trim [-18.2, -12.3, 2.5] 0.5
+   DOUBLE trim trim [-18.2, 12.3, 2.5] 0.5
+   DOUBLE trim timber [-18.1, 0.0, 2.5] 64.0
+CHECK tea: shells 554, floating 23, doubled faces 4, open shells 104
+   FLOAT paper [9.5, 5.5, 9.9] [2.6, 2.6, 2.7]
+   FLOAT paper [-9.5, 5.5, 9.9] [2.6, 2.6, 2.7]
+   FLOAT timber [9.5, 5.5, 11.4] [1.1, 1.1, 0.2]
+   FLOAT timber [9.5, 5.5, 8.5] [1.1, 1.1, 0.3]
+   FLOAT timber [-9.5, 5.5, 11.4] [1.1, 1.1, 0.2]
+   FLOAT timber [-9.5, 5.5, 8.5] [1.1, 1.1, 0.3]
+   FLOAT iron [9.5, 5.5, 11.9] [0.1, 0.1, 0.8]
+   FLOAT iron [-9.5, 5.5, 11.9] [0.1, 0.1, 0.8]
+   FLOAT coal [0.0, 0.0, 4.1] [3.4, 3.4, 0.2]
+   FLOAT coal [0.3, 0.0, 4.1] [0.4, 0.4, 0.4]
+   FLOAT coal [-0.0, 0.8, 4.1] [0.7, 0.6, 0.4]
+   FLOAT coal [-0.4, -0.0, 4.1] [0.5, 0.5, 0.4]
+   FLOAT coal [0.1, -0.8, 4.1] [0.5, 0.4, 0.4]
+   FLOAT coal [0.4, 0.1, 4.1] [0.7, 0.6, 0.4]
+   DOUBLE ink sail [-0.0, 17.5, 7.4] 0.4
+   DOUBLE ink sail [16.1, -6.8, 7.3] 2.9
+   DOUBLE ink sail [16.2, -6.6, 5.7] 0.2
+   DOUBLE ink sail [16.4, -6.2, 6.9] 1.1
+CHECK shop: shells 836, floating 52, doubled faces 31, open shells 72
+   FLOAT paper [6.0, -3.0, 10.6] [2.4, 2.4, 2.5]
+   FLOAT paper [-7.0, -2.0, 10.6] [2.4, 2.4, 2.5]
+   FLOAT timber [0.0, 0.0, 14.2] [37.0, 31.0, 1.5]
+   FLOAT timber [-12.8, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [-10.3, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [-7.7, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [-5.1, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [-2.6, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [0.0, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [2.6, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [5.1, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [7.7, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [10.3, -14.0, 13.8] [0.3, 2.4, 1.2]
+   FLOAT timber [12.8, -14.0, 13.8] [0.3, 2.4, 1.2]
+   DOUBLE timber board [-15.2, 12.3, 1.4] 0.1
+   DOUBLE timber board [-15.2, 0.0, 1.2] 6.9
+   DOUBLE timber board [-15.2, -12.3, 1.4] 0.1
+   DOUBLE timber board [-15.3, 0.0, 1.4] 10.8
+   DOUBLE timber board [-15.2, -12.3, 1.4] 0.1
+   DOUBLE timber board [-15.2, 12.3, 1.4] 0.1
+   DOUBLE board board [-15.2, -12.3, 2.5] 0.5
+   DOUBLE board board [-15.2, 12.3, 2.5] 0.5
+   DOUBLE timber board [-15.3, -12.2, 1.4] 0.1
+   DOUBLE timber board [-5.6, -12.2, 1.2] 5.4
+CHECK smithy: shells 222, floating 4, doubled faces 52, open shells 20
+   FLOAT timber [6.0, 1.0, 11.4] [1.0, 1.0, 0.2]
+   FLOAT timber [6.0, 1.0, 8.7] [1.0, 1.0, 0.3]
+   FLOAT iron [6.0, 1.0, 11.9] [0.1, 0.1, 0.8]
+   FLOAT paper [6.0, 1.0, 10.1] [2.4, 2.4, 2.5]
+   DOUBLE stone red [-16.4, -11.4, 0.4] 2.4
+   DOUBLE coal coal [-7.7, 1.6, 5.0] 12.6
+   DOUBLE coal coal [-7.7, 1.8, 3.2] 1.8
+   DOUBLE coal ember [-7.7, 1.8, 3.2] 1.8
+   DOUBLE coal coal [-8.0, 1.6, 3.2] 0.3
+   DOUBLE coal coal [-8.3, 1.0, 3.2] 0.3
+   DOUBLE coal coal [-8.6, 1.2, 3.2] 0.3
+   DOUBLE coal coal [-8.6, 1.5, 3.2] 0.2
+   DOUBLE coal coal [-8.3, 1.7, 3.2] 0.3
+   DOUBLE coal coal [-8.0, 1.2, 3.2] 0.3
+CHECK dojo: shells 946, floating 70, doubled faces 38, open shells 97
+   FLOAT timber [0.0, 0.0, 18.3] [63.0, 43.0, 2.4]
+   FLOAT timber [-24.8, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [-19.6, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [-17.0, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [-14.4, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [-11.7, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [-9.1, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [-6.5, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [-3.9, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [-1.3, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [1.3, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [3.9, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [6.5, -19.5, 17.5] [0.3, 3.4, 1.2]
+   FLOAT timber [9.1, -19.5, 17.5] [0.3, 3.4, 1.2]
+   DOUBLE timber board [-27.2, 17.3, 1.8] 0.1
+   DOUBLE timber board [-27.2, 0.0, 1.6] 9.7
+   DOUBLE timber board [-27.2, -17.3, 1.8] 0.1
+   DOUBLE timber board [-27.3, 0.0, 1.8] 15.2
+   DOUBLE timber board [-27.2, -17.3, 1.8] 0.1
+   DOUBLE timber board [-27.2, 17.3, 1.8] 0.1
+   DOUBLE board board [-27.2, -17.3, 3.3] 0.7
+   DOUBLE board board [-27.2, 17.3, 3.3] 0.7
+   DOUBLE timber board [-27.3, -17.2, 1.8] 0.1
+   DOUBLE timber board [-16.7, -17.2, 1.6] 5.9
+CHECK pavil: shells 45, floating 0, doubled faces 0, open shells 12
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+23:45:01 | INFO: Starting glTF 2.0 export
+23:45:01 | INFO: Extracting primitive: academy__blue
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__board
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__bronze
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__cloth
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__dusk
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__gold
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__golds
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__green
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__ink
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__iron
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__navy
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__pane
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__paper
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__plaster
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__plasterb
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__rope
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__rust
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__sail
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__stone
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__tile
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__timber
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__trim
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__verdi
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: academy__warm
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__blue
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__board
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__bronze
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__dusk
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__fern
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__gold
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__green
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__iron
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__leafy
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__navy
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__pane
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__paper
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__plaster
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__plasterg
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__rust
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__sage
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__sail
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__stone
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__straw
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__teal
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__timber
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__trim
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: clinic__verdi
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__blue
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__board
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__bronze
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__cloth
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__dusk
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__gold
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__golds
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__ink
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__iron
+23:45:01 | INFO: Primitives created: 1
+23:45:01 | INFO: Extracting primitive: dojo__navy
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__pane
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__paper
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__plaster
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__red
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__rope
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__sail
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__stone
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__tile
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__timber
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__trim
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: dojo__warm
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__blue
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__bronze
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__gold
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__iron
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__navy
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__pane
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__paper
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__plaster
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__red
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__stone
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__tile
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__tileb
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: gate__timber
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__bigblue
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__blue
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__board
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__bronze
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__cloth
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__dusk
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__fern
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__gold
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__golds
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__green
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__ink
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__iron
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__moss
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__navy
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__pane
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__paper
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__plaster
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__red
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__rope
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__rust
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__sail
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__stone
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__tile
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__timber
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__trim
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__verdi
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: lordtower__warm
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: pavil__bronze
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: pavil__flag
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: pavil__iron
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: pavil__paper
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: pavil__red
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: pavil__stone
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: pavil__tile
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: pavil__timber
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__blue
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__board
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__bronze
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__cloth
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__dusk
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__gold
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__golds
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__green
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__ink
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__iron
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__navy
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__pane
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__paper
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__plaster
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__rope
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__rust
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__sail
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__stone
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__tile
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__tileb
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__timber
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__trim
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__verdi
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: shop__warm
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__board
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__bronze
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__coal
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__dusk
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__ember
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__gold
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__iron
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__pane
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__paper
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__red
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__stone
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__tileb
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__timber
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: smithy__trim
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__blue
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__board
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__bronze
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__clay
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__cloth
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__coal
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__dusk
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__ember
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__gold
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__ink
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__iron
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__navy
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__pane
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__paper
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__plaster
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__plum
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__red
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__rope
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__rust
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__sail
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__stone
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__tileb
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__timber
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__trim
+23:45:02 | INFO: Primitives created: 1
+23:45:02 | INFO: Extracting primitive: tea__verdi
+23:45:02 | INFO: Primitives created: 1
+23:45:03 | INFO: Finished glTF 2.0 export in 1.6916139125823975 s
+
+EXPORT C:\Users\matvo\Documents\Claude Game\world-art\cloud/exp/halls.glb 12668 KB
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

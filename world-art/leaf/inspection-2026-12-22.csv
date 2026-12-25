@@ -1,0 +1,6 @@
+number,area,path,position,fault,severity,how confirmed,status
+# PAUSED until after 02:00. No faults confirmed yet: this file is empty because nothing was inspected and it does NOT mean Leaf is clean.
+# Inspected: no area.
+# Not inspected (all of Workspace.KuraiRegions): Leaf (Buildings; Walls; Ground; Nature; Props; Lights; Collision; Markers; Plots; Landmarks; Dressing; Greenery; HouseDetail; Outskirts; Forest; Paths; AcademySeats; Life; GateYard; Squares), East, WildEast, WildGorge, TrainingFields, WildStump, WildMarsh, WildFalls, WildShrine, WildGateRoads, WildFaces, MapEdge
+# Only counted so far: 17,584 parts, 841 unique meshes, 809,171 unique triangles (11.2 million placed), all parts anchored. 6,817 parts have CanQuery off, so raycasts and overlap checks in Workspace miss them.
+# Method for the next run: AssetService:CreateEditableMeshAsync reads the real triangles of all 841 meshes (all of them takes 8 minutes, so go per district). One call returns at most 100,000 characters.

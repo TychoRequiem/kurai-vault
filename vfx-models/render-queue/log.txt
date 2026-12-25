@@ -1,0 +1,159 @@
+21:19:43 tai-ken waited 0s ran 3s exit 0
+21:23:52 nin-med waited 0s ran 15s exit 0
+21:24:44 tai-ken waited 0s ran 30s exit 0
+21:25:47 tai-ken waited 0s ran 26s exit 0
+21:26:42 fuin-gen waited 11s ran 54s exit 0
+21:27:30 tai-ken waited 29s ran 46s exit 0
+21:27:38 nin-med waited 26s ran 8s exit 0
+21:28:06 nin-med waited 0s ran 21s exit 0
+21:31:47 tai-ken waited 18s ran 221s exit 0
+21:35:21 tai-ken waited 0s ran 215s exit 0
+21:36:24 fuin-gen waited 455s ran 62s exit 0
+21:36:57 nin-med waited 477s ran 32s exit 0
+21:37:38 fuin-gen waited 242s ran 41s exit 0
+21:40:15 tai-ken waited 320s ran 157s exit 0
+21:40:27 nin-med waited 452s ran 11s exit 0
+21:41:18 nin-med waited 110s ran 51s exit 0
+21:41:23 fuin-gen waited 201s ran 5s exit 0
+21:41:43 nin-med waited 23s ran 19s exit 0
+21:41:50 earth waited 399s ran 7s exit 0
+21:44:50 tai-ken waited 95s ran 180s exit 0
+21:48:06 tai-ken waited 0s ran 196s exit 0
+21:51:04 tai-ken waited 0s ran 177s exit 0
+21:52:59 earth waited 554s ran 116s exit 0
+21:55:19 tai-ken waited 255s ran 140s exit 0
+21:56:27 tai-ken waited 0s ran 68s exit 0
+21:57:37 fuin-gen waited 875s ran 69s exit 0
+21:58:35 earth waited 30s ran 57s exit 0
+21:58:46 nin-med waited 987s ran 11s exit 0
+22:00:04 fuin-gen waited 36s ran 77s exit 0
+22:00:23 tai-ken waited 1564s ran 19s exit 0
+22:00:30 nin-med waited 9s ran 7s exit 0
+22:00:45 nin-med waited 1128s ran 15s exit 0
+22:02:12 earth waited 27s ran 86s exit 0
+22:02:26 tai-ken waited 71s ran 14s exit 0
+22:02:37 nin-med waited 81s ran 10s exit 0
+22:02:44 nin-med waited 0s ran 5s exit 0
+22:03:36 earth waited 0s ran 48s exit 0
+22:04:38 earth waited 0s ran 62s exit 0
+22:06:28 earth waited 0s ran 110s exit 0
+22:07:57 earth waited 0s ran 89s exit 0
+22:08:08 fuin-gen slot 2 waited 5s ran 11s exit 0
+22:09:48 nin-med slot 1 waited 24s ran 7s exit 0
+22:16:00 fuin-gen slot 1 waited 85s ran 372s exit 0
+22:16:04 fuin-gen slot 2 waited 85s ran 377s exit 0
+22:24:17 earth slot 1 waited 365s ran 497s exit 0
+22:25:07 earth slot 2 waited 371s ran 542s exit 0
+22:25:33 nin-med slot 1 waited 856s ran 76s exit 0
+22:26:23 nin-med slot 1 waited 932s ran 50s exit 0
+22:27:50 clothing slot 2 waited 775s ran 130s exit 0
+22:32:02 clothing slot 2 waited 0s ran 201s exit 0
+22:32:27 ui slot 1 waited 115s ran 363s exit 0
+22:34:12 ui slot 1 waited 0s ran 53s exit 0
+22:36:33 earth slot 1 waited 23s ran 141s exit 0
+22:38:07 ui slot 1 waited 126s ran 94s exit 0
+22:38:52 earth slot 1 waited 30s ran 45s exit 0
+22:38:56 ui slot 1 waited 45s ran 4s exit 0
+22:39:54 ui slot 1 waited 0s ran 10s exit 0
+22:40:13 clothing slot 2 waited 0s ran 490s exit 0
+22:40:20 earth slot 1 waited 9s ran 26s exit 0
+22:40:27 ui slot 2 waited 23s ran 8s exit 0
+22:42:04 ui slot 1 waited 0s ran 92s exit 0
+22:50:56 earth slot 2 waited 60s ran 533s exit 0
+22:51:27 earth slot 1 waited 61s ran 563s exit 0
+22:53:15 ui slot 1 waited 541s ran 108s exit 0
+22:54:03 ui slot 2 waited 350s ran 166s exit 0
+22:54:21 earth slot 1 waited 46s ran 66s exit 0
+22:54:41 ui slot 1 waited 8s ran 20s exit 0
+22:55:44 clothing slot 2 waited 489s ran 76s exit 0
+22:57:20 ui slot 1 waited 0s ran 158s exit 0
+22:58:07 clothing slot 2 waited 23s ran 119s exit 0
+22:58:23 world slot 2 waited 48s ran 9s exit 0
+22:59:04 ui slot 2 waited 230s ran 39s exit 0
+23:01:04 ui slot 2 waited 23s ran 68s exit 0
+23:01:22 ui slot 2 waited 32s ran 16s exit 0
+23:04:29 ui slot 2 waited 0s ran 186s exit 0
+23:04:38 clothing slot 1 waited 48s ran 439s exit 0
+23:06:13 world slot 1 waited 289s ran 94s exit 0
+23:06:47 ui slot 2 waited 9s ran 129s exit 0
+23:07:31 clothing slot 1 waited 56s ran 78s exit 0
+23:08:00 ui slot 1 waited 173s ran 29s exit 0
+23:08:14 world slot 1 waited 27s ran 13s exit 0
+23:09:17 clothing slot 2 waited 128s ran 150s exit 0
+23:12:39 ui slot 1 waited 6s ran 264s exit 0
+23:13:36 clothing slot 2 waited 31s ran 227s exit 0
+23:14:47 world slot 1 waited 213s ran 128s exit 0
+23:17:23 world slot 2 waited 0s ran 24s exit 0
+23:18:37 world slot 2 waited 0s ran 42s exit 0
+23:19:16 world slot 2 waited 61s ran 33s exit 0
+23:20:19 world slot 2 waited 0s ran 24s exit 0
+23:21:09 world slot 1 waited 2s ran 12s exit 0
+23:21:29 world slot 1 waited 0s ran 20s exit 0
+23:23:02 world slot 2 waited 9s ran 37s exit 0
+23:24:23 world slot 2 waited 0s ran 25s exit 0
+23:24:35 clothing slot 1 waited 0s ran 165s exit 0
+23:25:07 world slot 2 waited 5s ran 12s exit 0
+23:31:13 clothing slot 1 waited 0s ran 385s exit 0
+00:01:48 clothing slot 1 waited 0s ran 80s exit 0
+00:04:01 clothing slot 1 waited 0s ran 93s exit 0
+00:04:25 ui slot 1 waited 85s ran 24s exit 0
+00:05:52 ui slot 1 waited 0s ran 4s exit 0
+00:06:48 ui slot 1 waited 0s ran 46s exit 0
+00:07:57 ui slot 2 waited 9s ran 44s exit 0
+00:08:22 ui slot 2 waited 0s ran 24s exit 0
+00:09:40 clothing slot 1 waited 23s ran 172s exit 0
+00:10:42 ui slot 1 waited 36s ran 62s exit 0
+00:11:15 ui slot 2 waited 23s ran 113s exit 0
+00:12:16 ui slot 2 waited 0s ran 34s exit 0
+00:18:00 ui slot 1 waited 0s ran 382s exit 0
+00:18:26 ui slot 2 waited 147s ran 221s exit 0
+00:27:49 ui slot 1 waited 129s ran 590s exit 0
+00:28:58 ui slot 2 waited 154s ran 631s exit 0
+00:29:51 ui slot 2 waited 56s ran 51s exit 0
+00:30:07 clothing slot 1 waited 402s ran 138s exit 0
+00:32:15 clothing slot 1 waited 0s ran 128s exit 0
+00:32:31 clothing slot 1 waited 120s ran 16s exit 0
+00:33:18 ui slot 2 waited 9s ran 198s exit 0
+00:33:57 clothing slot 1 waited 17s ran 85s exit 0
+00:35:25 world slot 2 waited 123s ran 12s exit 0
+00:35:42 clothing slot 1 waited 0s ran 104s exit 0
+00:35:47 world slot 1 waited 6s ran 5s exit 0
+00:36:00 world slot 1 waited 0s ran 13s exit 0
+00:36:32 ui slot 1 waited 351s ran 32s exit 0
+00:36:49 world slot 1 waited 32s ran 17s exit 0
+00:37:02 world slot 1 waited 0s ran 12s exit 0
+00:37:13 ui slot 1 waited 28s ran 10s exit 0
+00:39:02 clothing slot 1 waited 2s ran 108s exit 0
+00:39:35 ui slot 2 waited 377s ran 240s exit 0
+00:40:24 clothing slot 1 waited 0s ran 82s exit 0
+00:40:27 world slot 1 waited 42s ran 3s exit 0
+00:41:43 ui slot 2 waited 107s ran 127s exit 0
+00:42:01 world slot 2 waited 80s ran 14s exit 0
+00:42:12 world slot 2 waited 5s ran 7s exit 0
+00:42:18 world slot 2 waited 0s ran 6s exit 0
+00:42:22 clothing slot 1 waited 3s ran 115s exit 0
+00:42:24 world slot 2 waited 0s ran 5s exit 0
+00:43:08 world slot 2 waited 27s ran 10s exit 0
+00:44:30 clothing slot 1 waited 0s ran 127s exit 0
+00:44:43 ui slot 2 waited 186s ran 94s exit 0
+00:48:03 clothing slot 1 waited 0s ran 63s exit 0
+00:50:10 clothing slot 1 waited 0s ran 127s exit 0
+00:50:13 ui slot 2 waited 33s ran 123s exit 0
+00:51:33 clothing slot 1 waited 0s ran 82s exit 0
+00:52:36 clothing slot 1 waited 0s ran 63s exit 0
+00:53:48 clothing slot 1 waited 0s ran 72s exit 0
+00:56:45 clothing slot 1 waited 0s ran 177s exit 0
+00:59:38 clothing slot 1 waited 0s ran 72s exit 0
+01:00:33 clothing slot 1 waited 0s ran 54s exit 0
+01:01:10 clothing slot 1 waited 0s ran 37s exit 0
+01:02:21 clothing slot 1 waited 0s ran 70s exit 0
+01:03:31 clothing slot 1 waited 0s ran 54s exit 0
+01:04:26 clothing slot 1 waited 0s ran 55s exit 0
+01:05:20 clothing slot 1 waited 0s ran 53s exit 0
+01:06:14 clothing slot 1 waited 0s ran 54s exit 0
+01:07:13 clothing slot 1 waited 0s ran 59s exit 0
+01:08:18 clothing slot 1 waited 0s ran 64s exit 0
+01:08:54 world slot 2 waited 120s ran 9s exit 0
+01:09:29 world slot 2 waited 0s ran 7s exit 0
+01:09:37 world slot 2 waited 0s ran 8s exit 0
+01:11:40 clothing slot 1 waited 0s ran 201s exit 0

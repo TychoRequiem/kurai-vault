@@ -1,0 +1,12 @@
+---
+tags: [hair, npc, creator]
+---
+# 14 new hairstyles (Main 947, 2026-12-23)
+Pictures: `world-art/hair/hair-2026-12-23.jpg`, `world-art/leaf/npc-people-round3-2026-12-23.jpg`. Source: `world-art/hair/src/` (`hair.py` kit, `styles.py` styles).
+
+**How it works:** saved value = asset id (`Stats.Hair`, key Hair3). List: `KuraiCreator.Options.Hair`; parts: `KuraiCreator.Hair.<id>`. Only add at the end: people use the place in the list. The old six ids and places are unchanged.
+**New (place = id, triangles):** 7 long loose 84923751110315 (1,844) · 8 long fringe 103761088453049 (1,948) · 9 low ponytail 115747064282314 (2,380) · 10 high ponytail 137689438117344 (2,280) · 11 two braids 106874449156611 (3,460) · 12 bob 78256212543209 (1,696) · 13 side parting 73376224551155 (1,784) · 14 short spiky 82179059276090 (2,560) · 15 locs 89106182230472 (2,702) · 16 undercut 105344708456878 (1,588) · 17 curls 103018461321608 (2,716) · 18 slicked back 89512084615726 (1,756) · 19 old topknot 98758213555087 (1,960) · 20 receding 86344286054293 (1,638). Old: 1,708 and 1,026 (buns); three could not be measured. One shared strand texture 72214429751020. No far version (the old six have none).
+**Changed scripts** (tag `KuraiHair`, backups `ServerStorage.KuraiCombatOld.*_hair_2026-12-23`): Options, NamePicker.Figure, KuraiNPC.Looks, KuraiNPC.LeafPlan (table `LeafPlan.Hair`), AppearanceHandler (StarterCharacterScripts + StoredBodyTemplate), Baldify x2, Wipe Tool, HAIRCUT x6 (they knew hair by the old texture; now also by `IsHair`).
+**Packages to publish and update in Leaf/Sand/Mist:** PlayerInteraction (113682680489328), AppearanceHandler (80940281787999). KuraiNPC goes with `npc-into-leaf.luau`; update PlayerInteraction there first, else places 7-20 fall back to the old six.
+**Tests (Edit, stand-ins):** value > stand-in save > load > the real AppearanceHandler lines: 20/20. NPC looks: 20 hairs x all outfits x band on forehead/shoulder: 560, 0 errors. By eye: 20 with headband, the 14 new with all 6 masks, 8 long/tied ones with the head turned 38 degrees, all 37 people.
+**Open:** not play-tested (running, creator screen). Old six with masks not looked at. Hawk mask feathers stick out through the sides of longer hair. Base people file in the Leaf not touched; the 23 base people were tested with a copy of their values. Unused first spiky upload: 126966602248208.

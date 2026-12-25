@@ -1,0 +1,8 @@
+# 5 Water Lash (D)
+**Numbers:** press 0; water winds round the arm, sweep from 0.28 s, 0.22 s long, through the half circle in front; free at 0.84 s. Reach 16 studs, nothing within 5 (somebody at 4.5 is just touched). Height 0.7 to 3.9 studs. Damage 9, hit stop 0.05 s. Hit: feet swept away, 3 studs up, 6 to 8 studs along with the whip, down on the feet 0.50 s after the hit (`H.landing`).
+**New: it starts on the side you hold** (right without a key; left = left arm, mirrored meshes). From one fixed side it missed everybody who ran or dashed the other way from 10 studs, and that is its job.
+**Tested (8 times slower):** hits still 4.5, 7, 11, 12, 14; away 7, 9, 10, 13; running to the side it starts on 7, 10; a dash to that side from 11. Misses still 3.2, 17.5, 20; away 15; sideways 14; running the other way from 10; a jump 0.25 s after the wind-up starts. Stop or turn does not help. Block: no damage, pushed along a little.
+**Meshes (15, about.json):** whip `lash0-5` and mirrored `lashL0-5` 2,584 to 3,564 triangles, one shown at a time for about 0.05 s, `coil` 1,680, `splash0-1` 1,536 / 2,096. Source `src/water_lash.py` (plain Python, no Blender needed). Material SmoothPlastic, Reflectance 0.04.
+**Pictures:** `water.png` 1024 x 512, own painted picture, **in colour, not grey**: a see-through picture on a MeshPart shows the ground instead of the part's colour. Four colours in one line of the script: deep 8 44 84, water 24 112 168, light 96 186 214, foam 244 251 253. `drop.png` 128. Mist = `smoke_step/smoke.png`. Nothing uploaded.
+**Emitters (4):** drops along the whip 75 a second for 0.23 s, drops at the hit 12, mist 4, dust 4 + 4.
+**For the game:** `AGE = 1` and `smoke.png` (see smoke_step).

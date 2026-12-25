@@ -1,0 +1,1 @@
+{'OpenCoat': 1100, 'LapelVest': 1156, 'HighCoat': 1156, 'HalfWrap': 808, 'Shawl': 696, 'Hood': 504, 'PanelR': 364, 'PanelL': 364, 'SkirtR': 476, 'SkirtL': 476, 'ApronTop': 752, 'ApronLegR': 182, 'ApronLegL': 182, 'WideSash': 758, 'LongLeg': 690, 'ShinTape': 1363, 'Sandal': 1041}

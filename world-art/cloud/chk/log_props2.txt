@@ -1,0 +1,19 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI planter 644 {'stone': 140, 'moss': 36, 'leaf4': 468}
+CHECK planter: shells 83, floating 0, doubled faces 0, open shells 79
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+17:51:35 | INFO: Starting glTF 2.0 export
+17:51:35 | INFO: Extracting primitive: planter__leaf4
+17:51:35 | INFO: Primitives created: 1
+17:51:35 | INFO: Extracting primitive: planter__moss
+17:51:35 | INFO: Primitives created: 1
+17:51:35 | INFO: Extracting primitive: planter__stone
+17:51:35 | INFO: Primitives created: 1
+17:51:35 | INFO: Finished glTF 2.0 export in 0.09745502471923828 s
+
+EXPORT C:\Users\matvo\Documents\Claude Game\world-art\cloud/exp/props2.glb 39 KB
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

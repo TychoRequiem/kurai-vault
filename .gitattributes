@@ -1,0 +1,5 @@
+# Keep files exactly as they are, no change of line endings
+* -text
+# Logs where everyone only adds lines: keep the lines of both sides
+WORKBOARD.md merge=union
+vault-inbox/_inbox-index.md merge=union

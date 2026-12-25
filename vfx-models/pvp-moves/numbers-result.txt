@@ -1,0 +1,88 @@
+﻿OLD numbers = as first written, NEW = what the concepts use
+
+1 Skipping Stone OLD .15/95/60 r1
+   at/lead side10  -- /0.29  away10 0.40/0.40  to10 0.16/0.16  side20  -- /0.40  away20 0.59/0.59  to20 0.24/0.24  side30  -- /0.51  away30 0.77/0.77  to30 0.31/0.31
+   counter jump: side10 HIT +0.04  away10 escapes  to10 HIT -0.09  side20 escapes  away20 escapes  to20 HIT -0.01  side30 escapes  away30 escapes  to30 escapes
+
+1 NEW .20/95/60 r1.5, you keep running
+   at/lead side10  -- /0.36  away10 0.33/0.33  to10 0.20/0.20  side20  -- /0.46  away20 0.52/0.52  to20 0.27/0.27  side30  -- /0.57  away30 0.70/0.70  to30 0.34/0.34
+   counter jump: side10 escapes  away10 HIT +0.08  to10 HIT -0.05  side20 escapes  away20 escapes  to20 HIT +0.02  side30 escapes  away30 escapes  to30 escapes
+
+2 Shoulder Check OLD .18, 13 studs at 65
+   at/lead side10  -- / --   away10  -- / --   to10 0.18/0.18  side20  -- / --   away20  -- / --   to20 0.27/0.27  side30  -- / --   away30  -- / --   to30 0.37/0.37
+   counter dashside: to10 HIT -0.07  to20 escapes  to30 escapes
+
+2 NEW .20, 16 studs at 80 r2
+   at/lead side10  -- /0.40  away10 0.37/0.37  to10 0.20/0.20  side20  -- / --   away20  -- / --   to20 0.27/0.27  side30  -- / --   away30  -- / --   to30 0.35/0.35
+   counter dashside: side10 escapes  away10 escapes  to10 HIT -0.05  to20 escapes  to30 escapes
+
+3 Wire Snap OLD .2/120/35 r1
+   at/lead side10  -- /0.32  away10 0.40/0.40  to10 0.20/0.20  side20  -- /0.40  away20  -- / --   to20 0.26/0.26  side30  -- /0.48  away30  -- / --   to30 0.32/0.32
+   counter dashside: side10 escapes  away10 escapes  to10 HIT -0.05  side20 escapes  to20 HIT +0.01  side30 escapes  to30 escapes
+
+3 NEW .24/140/42 r1.5, you keep running
+   at/lead side10  -- /0.34  away10 0.31/0.31  to10 0.24/0.24  side20  -- /0.41  away20 0.41/0.41  to20 0.28/0.28  side30  -- /0.48  away30 0.51/0.51  to30 0.34/0.34
+   counter dashside: side10 escapes  away10 escapes  to10 HIT -0.01  side20 escapes  away20 escapes  to20 escapes  side30 escapes  away30 escapes  to30 escapes
+
+7 Thunder Step .2, line 25 r2.5 (hit .25 later)
+   at/lead side10 0.23/0.23  away10 0.25/0.25  to10 0.20/0.20  side20 0.26/0.26  away20  -- / --   to20 0.23/0.23  side30  -- / --   away30  -- / --   to30 0.25/0.25
+
+7 NEW reach 30, hit .34 later
+   at/lead side10 0.23/0.23  away10 0.23/0.23  to10 0.20/0.20  side20 0.26/0.26  away20 0.26/0.26  to20 0.23/0.23  side30  -- /0.29  away30 0.30/0.30  to30 0.25/0.25
+
+8 Stone Kick-up OLD lock .08 hit .28 r3.5 reach 22
+   at/lead side10  -- /0.28  away10  -- /0.28  to10  -- /0.28  side20  -- /0.28  away20  -- / --   to20  -- /0.28  side30  -- / --   away30  -- / --   to30 0.28/0.28
+   counter stop: side10 HIT -0.05  away10 HIT -0.05  to10 HIT -0.05  side20 HIT -0.05  to20 HIT -0.05  to30 HIT -0.05
+
+8 NEW lock .18 hit .58 r3 reach 32
+   at/lead side10  -- /0.58  away10  -- /0.58  to10  -- /0.58  side20  -- /0.58  away20  -- /0.58  to20  -- /0.58  side30  -- / --   away30  -- / --   to30  -- /0.58
+   counter stop: side10 escapes  away10 escapes  to10 escapes  side20 escapes  away20 HIT +0.15  to20 escapes  to30 escapes
+
+8 NEW, dash back instead of stopping
+   at/lead side10  -- /0.58  away10  -- /0.58  to10  -- /0.58  side20  -- /0.58  away20  -- /0.58  to20  -- /0.58  side30  -- / --   away30  -- / --   to30  -- /0.58
+   counter dashside: side10 escapes  away10 escapes  to10 escapes  side20 escapes  away20 escapes  to20 escapes  to30 escapes
+
+9 Hook Wind OLD .2/70/40 curve 1.25 r1.5
+   at/lead side10  -- /0.70  away10  -- / --   to10 0.20/0.20  side20  -- / --   away20  -- / --   to20 0.29/0.29  side30  -- / --   away30  -- / --   to30 0.40/0.40
+   counter stop: side10 escapes  to10 HIT -0.05  to20 HIT +0.04  to30 HIT +0.15
+
+9 NEW .22/105/56 r2, no homing
+   at/lead side10  -- /0.42  away10 0.37/0.37  to10 0.22/0.22  side20  -- /0.54  away20 0.61/0.61  to20 0.28/0.28  side30  -- /0.67  away30 0.84/0.84  to30 0.36/0.36
+   counter dashside: side10 escapes  away10 escapes  to10 HIT -0.03  side20 escapes  away20 escapes  to20 escapes  side30 escapes  away30 escapes  to30 escapes
+
+13 Burning Wheel OLD .22, 20 studs at 55 r2
+   at/lead side10  -- / --   away10  -- / --   to10 0.22/0.22  side20  -- / --   away20  -- / --   to20 0.30/0.30  side30  -- / --   away30  -- / --   to30 0.40/0.40
+   counter dashside: to10 HIT -0.03  to20 escapes  to30 escapes
+
+13 NEW .24, 30 studs at 78 r2.2
+   at/lead side10  -- /0.48  away10 0.41/0.41  to10 0.24/0.24  side20  -- /0.61  away20  -- / --   to20 0.30/0.30  side30  -- / --   away30  -- / --   to30 0.38/0.38
+   counter dashside: side10 escapes  away10 escapes  to10 HIT -0.01  side20 escapes  to20 escapes  to30 escapes
+
+11 Mire OLD .3, 30 studs at 90, half width 4
+   at/lead side10  -- /0.49  away10  -- / --   to10 0.30/0.30  side20  -- /0.60  away20  -- / --   to20 0.32/0.32  side30  -- / --   away30  -- / --   to30 0.40/0.40
+
+11 NEW .3, 36 studs at 110
+   at/lead side10 0.46/0.44  away10 0.37/0.37  to10 0.30/0.30  side20  -- /0.52  away20 0.51/0.51  to20 0.32/0.32  side30  -- /0.61  away30  -- / --   to30 0.38/0.38
+
+15 Needle Rain OLD each needle .35 ahead r4
+   at/lead side10  -- /0.35  away10  -- /0.35  to10  -- /0.35  side20  -- /0.35  away20  -- /0.35  to20  -- /0.35  side30  -- /0.35  away30  -- /0.35  to30  -- /0.35
+   counter stop: side10 HIT +0.10  away10 HIT +0.10  to10 HIT +0.10  side20 HIT +0.10  away20 HIT +0.10  to20 HIT +0.10  side30 HIT +0.10  away30 HIT +0.10  to30 HIT +0.10
+
+15 NEW .45 ahead r3.5
+   at/lead side10  -- /0.45  away10  -- /0.45  to10  -- /0.45  side20  -- /0.45  away20  -- /0.45  to20  -- /0.45  side30  -- /0.45  away30  -- /0.45  to30  -- /0.45
+   counter stop: side10 escapes  away10 escapes  to10 escapes  side20 escapes  away20 escapes  to20 escapes  side30 escapes  away30 escapes  to30 escapes
+
+moves at arm's length: seconds between the first sign and the hit, minus 0.25 reaction and the time the counter needs
+   5 Water Lash OLD hit .25-.45, jump .05                         +0.05
+   5 NEW start .28, sweep .22                                     +0.09
+   6 Heel Drop OLD .30, dash 6.5 studs                            -0.04
+   6 NEW .38                                                      +0.04
+   7 Thunder Step OLD second beat .25 after passing, block .05    -0.05
+   7 NEW .34 after passing                                        +0.04
+   10 Tag Kick fuse 1.5, dash 8 studs                             +1.14
+   12 Throat Catch OLD .33, M1 lands after .12                    -0.04
+   12 NEW .40                                                     +0.03
+   16 Breaker Palm OLD .5, dash past .10                          +0.15
+   16 OLD .5, two M1 (.12 + .30)                                  -0.17
+   16 NEW .55 quick, up to 1.0 held: two M1 against the held one  +0.33
+   16 NEW .55, dash past                                          +0.20

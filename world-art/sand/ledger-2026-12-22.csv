@@ -1,0 +1,1074 @@
+﻿name,type,x,y,z,size,parts,collision,looked at,measured,verdict,fault,fixed,looked at again
+Landmarks/mark,landmarks,47,49.0,-0,12x12x0,1,soft,y,y,KEEP,,,y
+Landmarks/mark,landmarks,44,34.0,14,5x5x0,1,soft,y,y,KEEP,,,y
+Landmarks/mark,landmarks,44,34.0,-14,5x5x0,1,soft,y,y,KEEP,,,y
+Landmarks/hallin,landmarks,-1,9.5,0,80x19x79,12,hard,y,y,REPLACED,bare room,y,y
+Landmarks/hall,landmarks,8,64.9,1,110x133x122,11,hard,y,y,KEEP,flat windows; two loose lamps at the porch,y,y
+Buildings/sshopin,buildings,218,6.1,36,34x17x34,8,hard,y,y,REPLACED,"orange light, floor short of the wall, double jars",y,y
+Buildings/shrine,buildings,-318,11.3,71,29x25x27,13,hard,y,y,KEEP,,,y
+Buildings/sshop,buildings,314,15.4,69,32x34x37,7,hard,y,y,REPLACED,flat windows; hairlines at window cuts,y,y
+Buildings/sshop,buildings,-119,15.4,-89,32x34x37,7,hard,y,y,REPLACED,flat windows; hairlines at window cuts,y,y
+Buildings/sshop,buildings,285,15.4,38,32x34x37,7,hard,y,y,REPLACED,flat windows; hairlines at window cuts,y,y
+Buildings/sshopin,buildings,128,6.1,-37,34x17x34,8,hard,y,y,REPLACED,"orange light, floor short of the wall, double jars",y,y
+Buildings/terrace,buildings,-34,23.3,281,43x50x41,10,hard,y,y,REPLACED,flat windows; hairlines above windows,y,y
+Buildings/twin,buildings,-214,24.0,34,65x51x47,10,hard,y,y,REPLACED,flat windows,y,y
+Buildings/tower_a,buildings,75,35.3,263,35x74x41,7,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/sshopin,buildings,218,6.1,-36,34x17x34,8,hard,y,y,REPLACED,"orange light, floor short of the wall, double jars",y,y
+Buildings/twin,buildings,5,24.0,208,65x51x47,10,hard,y,y,REPLACED,flat windows,y,y
+Buildings/terrace,buildings,-275,23.3,66,43x50x41,10,hard,y,y,REPLACED,flat windows; hairlines above windows,y,y
+Buildings/sshopin,buildings,303,6.1,-36,34x17x34,8,hard,y,y,REPLACED,"orange light, floor short of the wall, double jars",y,y
+Buildings/tower_a,buildings,179,35.3,-135,35x74x41,7,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/twin,buildings,109,24.0,177,65x51x47,10,hard,y,y,REPLACED,flat windows,y,y
+Buildings/drum_big,buildings,237,30.8,156,50x65x55,9,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/terrace,buildings,191,23.3,78,43x50x41,10,hard,y,y,REPLACED,flat windows; hairlines above windows,y,y
+Buildings/tower_a,buildings,-135,35.3,238,35x74x41,7,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/sshop,buildings,218,15.4,-38,32x34x37,7,hard,y,y,REPLACED,flat windows; hairlines at window cuts,y,y
+Buildings/sshopin,buildings,301,6.1,-78,41x17x41,8,hard,y,y,REPLACED,"orange light, floor short of the wall, double jars",y,y
+Buildings/tower_b,buildings,-87,32.8,201,36x69x34,7,hard,y,y,REPLACED,flat windows,y,y
+Buildings/sshopin,buildings,285,6.1,36,34x17x34,8,hard,y,y,REPLACED,"orange light, floor short of the wall, double jars",y,y
+Buildings/tower_b,buildings,269,32.8,-163,36x69x34,7,hard,y,y,REPLACED,flat windows,y,y
+Buildings/terrace,buildings,96,23.3,-193,43x50x41,10,hard,y,y,REPLACED,flat windows; hairlines above windows,y,y
+Buildings/sshop,buildings,128,15.4,-39,32x34x37,7,hard,y,y,REPLACED,flat windows; hairlines at window cuts,y,y
+Buildings/drum_big,buildings,-128,30.8,67,50x65x55,9,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/jar,buildings,-314,33.8,28,44x71x44,8,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/beehives,buildings,-91,8.7,318,33x20x29,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/tower_a,buildings,-316,35.3,-17,35x74x41,7,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/tower_b,buildings,-278,32.8,147,36x69x34,7,hard,y,y,REPLACED,flat windows,y,y
+Buildings/terrace,buildings,267,23.3,94,43x50x41,10,hard,y,y,REPLACED,flat windows; hairlines above windows,y,y
+Buildings/sshop,buildings,-184,15.4,-62,32x34x37,7,hard,y,y,REPLACED,flat windows; hairlines at window cuts,y,y
+Buildings/sshopin,buildings,-117,6.1,-88,48x17x48,8,hard,y,y,REPLACED,"orange light, floor short of the wall, double jars",y,y
+Buildings/sshopin,buildings,312,6.1,69,41x17x41,8,hard,y,y,REPLACED,"orange light, floor short of the wall, double jars",y,y
+Buildings/sshopin,buildings,-186,6.1,-63,43x17x43,8,hard,y,y,REPLACED,"orange light, floor short of the wall, double jars",y,y
+Buildings/drum_big,buildings,197,30.8,-87,50x65x55,9,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/jar,buildings,222,33.8,-180,44x71x44,8,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/tower_b,buildings,176,32.8,-38,36x69x34,7,hard,y,y,REPLACED,flat windows,y,y
+Buildings/sshop,buildings,303,15.4,-38,32x34x37,7,hard,y,y,REPLACED,flat windows; hairlines at window cuts,y,y
+Buildings/terrace,buildings,-113,23.3,-182,43x50x41,10,hard,y,y,REPLACED,flat windows; hairlines above windows,y,y
+Buildings/jar,buildings,-68,33.8,-120,44x71x44,8,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/sshop,buildings,303,15.4,-79,32x34x37,7,hard,y,y,REPLACED,flat windows; hairlines at window cuts,y,y
+Buildings/drum_big,buildings,-72,30.8,118,50x65x55,9,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/sshop,buildings,218,15.4,38,32x34x37,7,hard,y,y,REPLACED,flat windows; hairlines at window cuts,y,y
+Buildings/twin,buildings,11,24.0,-146,65x51x47,10,hard,y,y,REPLACED,flat windows,y,y
+Buildings/jar,buildings,152,33.8,38,44x71x44,8,hard,y,y,REPLACED,flat windows; sand disc on roof,y,y
+Buildings/courthouse,buildings,-267,11.6,-99,51x26x46,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/vaults,buildings,65,12.9,122,45x28x38,8,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/granary,buildings,167,26.6,224,43x56x52,8,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/beehives,buildings,-322,8.2,-91,31x19x28,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/stepped,buildings,38,18.8,-208,49x41x41,10,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/fort,buildings,-229,25.7,211,51x54x35,8,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/fort,buildings,125,25.7,263,51x54x35,8,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/windtower,buildings,193,28.2,-223,32x59x34,9,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/windtower,buildings,288,28.2,139,32x59x34,9,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/windtower,buildings,-298,28.2,110,32x59x34,9,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/windtower,buildings,52,28.2,170,32x59x34,9,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/stepped,buildings,176,18.8,131,49x41x41,10,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/vaults,buildings,137,12.9,-88,45x28x38,8,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/beehives,buildings,84,10.3,-279,39x24x35,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/granary,buildings,-270,26.6,-37,43x56x52,8,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/windtower,buildings,-116,28.2,-281,32x59x34,9,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/courthouse,buildings,-189,12.2,252,54x27x48,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/stepped,buildings,260,18.8,-112,49x41x41,10,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/beehives,buildings,69,10.3,-143,39x24x35,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/vaults,buildings,224,12.9,213,45x28x38,8,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/fort,buildings,-37,25.7,-292,51x54x35,8,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/beehives,buildings,-99,10.3,276,39x24x35,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/courthouse,buildings,20,12.2,-274,54x27x48,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/courthouse,buildings,30,12.2,306,54x27x48,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/clinicin,buildings,-0,6.8,152,33x13x32,12,hard,y,y,KEEP,light too orange,y,y
+Buildings/ringyard,buildings,151,3.6,-205,39x9x33,5,hard,y,y,KEEP,rope black,y,y
+Buildings/clinic,buildings,5,16.0,153,45x35x51,9,hard,y,y,KEEP,low wall and lamp in front of the door; sign; dark notch behind the round portal -> y; spandrel closes the wall opening,y,y
+Buildings/dojoin,buildings,156,8.0,-276,45x16x45,12,hard,y,y,KEEP,"wall panel stretched, floor joints",y,y
+Buildings/dojo,buildings,156,22.6,-272,56x48x66,9,hard,y,y,KEEP,dark notch behind the round portal -> spandrel closes the wall opening,y,y
+Buildings/teain,buildings,-138,6.8,174,35x13x35,11,hard,y,y,KEEP,light too orange,y,y
+Buildings/puppet,buildings,-18,13.3,-216,44x29x30,10,hard,y,y,KEEP,floor too bright,y,y
+Buildings/arcade,buildings,-140,7.7,-228,58x18x23,13,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Buildings/glass,buildings,-148,8.0,295,38x18x26,10,hard,y,y,KEEP,furnace light too strong,y,y
+Buildings/tea,buildings,-139,21.8,181,46x47x59,11,hard,y,y,KEEP,fan above the door cut by the balcony; dark notch behind the round portal -> y; spandrel closes the wall opening,y,y
+Props/shade,props,19,5.6,-71,19x13x13,2,soft,y,y,REPLACED,hung in the air (owner find),y,y
+Props/goods_b,props,289,5.2,27,14x2x5,6,soft,y,y,KEEP,black cloth bowls,y,y
+Props/shade,props,-13,5.6,-73,19x13x13,2,soft,y,y,REPLACED,hung in the air (owner find),y,y
+Props/goods_c,props,124,5.5,-28,14x2x5,6,soft,y,y,KEEP,black cloth,y,y
+Props/target,props,-140,3.0,27,4x8x5,4,soft,y,y,REPLACED,"dark cloth, faced the wall",y,y
+Props/goods_a,props,214,5.0,-27,14x1x5,4,soft,y,y,KEEP,,,y
+Props/target,props,-152,3.0,27,4x8x5,4,soft,y,y,REPLACED,"dark cloth, faced the wall",y,y
+Props/lampost,props,365,5.5,-15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/lampost,props,189,5.5,15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/lampost,props,210,5.5,-15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/dummy,props,-168,3.3,5,5x9x2,3,soft,y,y,REPLACED,dark knitted cloth,y,y
+Props/dummy,props,-168,3.3,-5,5x9x2,3,soft,y,y,REPLACED,dark knitted cloth,y,y
+Props/lampost,props,148,5.5,-15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/goods_d,props,291,5.4,-79,13x2x5,6,soft,y,y,KEEP,black cloth,y,y
+Props/lampost,props,241,5.5,-15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/lampost,props,272,5.5,-15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/jars,props,113,2.1,-19,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Props/jars,props,321,2.1,-24,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Props/lampost,props,275,5.5,15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/shade,props,19,5.6,71,19x13x13,2,soft,y,y,REPLACED,hung in the air (owner find),y,y
+Props/lampost,props,158,5.5,15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/goods_b,props,222,5.2,27,14x2x5,6,soft,y,y,KEEP,black cloth bowls,y,y
+Props/lampost,props,251,5.5,15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/dummy,props,-168,3.3,-25,5x9x2,3,soft,y,y,REPLACED,dark knitted cloth,y,y
+Props/lampost,props,127,5.5,15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/basin,props,78,5.6,-30,15x13x15,4,soft,y,y,KEEP,,,y
+Props/goods_a,props,-112,5.0,-80,14x1x5,4,soft,y,y,KEEP,,,y
+Props/lampost,props,313,5.5,15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/lampost,props,375,5.5,15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/lampost,props,334,5.5,-15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/lampost,props,117,5.5,-15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/goods_a,props,304,5.0,64,14x1x5,4,soft,y,y,KEEP,,,y
+Props/basin,props,78,5.6,30,15x13x15,4,soft,y,y,KEEP,,,y
+Props/goods_c,props,299,5.5,-27,14x2x5,6,soft,y,y,KEEP,black cloth,y,y
+Props/lampost,props,296,5.5,-15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/board,props,100,4.9,-12,12x11x5,3,soft,y,y,KEEP,2.5 studs into the lamp post,y,y
+Props/cart,props,332,2.8,25,12x6x6,3,hard,y,y,KEEP,black knitted load,y,y
+Props/jars,props,188,2.1,21,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Props/lampost,props,206,5.5,15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/lampost,props,179,5.5,-15,4x12x3,4,soft,y,y,KEEP,,,y
+Props/bazaar_a,props,-13,4.1,-75,12x10x8,8,hard,y,y,KEEP,through the shade cloth,y,y
+Props/bazaar_b,props,20,4.1,-74,13x10x8,9,hard,y,y,KEEP,through the shade cloth; glass,y,y
+Props/cart,props,264,2.8,-27,12x6x6,3,hard,y,y,KEEP,black knitted load,y,y
+Props/goods_d,props,-193,5.4,-69,13x2x5,6,soft,y,y,KEEP,black cloth,y,y
+Props/dummy,props,-168,3.3,-15,5x9x2,3,soft,y,y,REPLACED,dark knitted cloth,y,y
+Props/rack,props,-141,3.0,-29,8x7x3,1,soft,y,y,KEEP,stood in the stair,y,y
+Props/bazaar_a,props,20,4.1,74,12x10x8,8,hard,y,y,KEEP,through the shade cloth,y,y
+Props/dummy,props,-168,3.3,15,5x9x2,3,soft,y,y,REPLACED,dark knitted cloth,y,y
+Props/target,props,-128,3.0,27,4x8x5,4,soft,y,y,REPLACED,"dark cloth, faced the wall",y,y
+Props/bazaar_c,props,-13,4.1,75,11x10x7,6,hard,y,y,KEEP,through the shade cloth,y,y
+Props/shade,props,-13,5.6,73,19x13x13,2,soft,y,y,REPLACED,hung in the air (owner find),y,y
+Props/lampost,props,344,5.5,15,4x12x3,4,soft,y,y,KEEP,,,y
+Walls/wallpost,walls,-100,8.8,27,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,169,8.8,169,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,-100,8.8,-27,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,-73,8.8,-73,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,-27,8.8,-100,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/ringwall,walls,-36,10.2,133,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/wallpost,walls,27,8.8,-100,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/ringwall,walls,-53,10.2,198,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/wallpost,walls,27,8.8,100,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/ringwall,walls,145,10.2,145,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/wallpost,walls,-44,8.8,-165,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,100,8.8,27,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,73,8.8,73,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/ringwall,walls,-36,10.2,-133,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/wallpost,walls,-73,8.8,73,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,73,8.8,-73,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/ringwall,walls,87,10.2,-50,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/ringwall_g,walls,-100,10.2,0,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/ringwall_e,walls,87,10.2,50,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/wallpost,walls,-27,8.8,100,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/ringwall,walls,-50,10.2,87,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/ringwall_e,walls,50,10.2,-87,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/wallpost,walls,121,8.8,-121,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/ringwall,walls,50,10.2,87,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/ringwall,walls,145,10.2,-145,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/ringwall,walls,-87,10.2,50,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/ringwall,walls,-0,10.2,-100,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/ringwall,walls,97,10.2,-97,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/wallpost,walls,-62,8.8,-231,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,121,8.8,121,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/ringwall,walls,-53,10.2,-198,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/ringwall,walls,97,10.2,97,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/wallpost,walls,100,8.8,-27,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,169,8.8,-169,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallstair,walls,-123,9.8,-31,32x24x8,1,soft,y,y,KEEP,,,y
+Walls/ringwall,walls,-87,10.2,-50,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/wallstair,walls,-123,9.7,31,32x24x8,1,soft,y,y,KEEP,,,y
+Walls/wallpost,walls,-44,8.8,165,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/wallpost,walls,-62,8.8,231,20x21x20,2,hard,y,y,REPLACED,rippled sand disc with hard edge (owner find),y,y
+Walls/ringwall_e,walls,0,10.2,100,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Walls/ringwall_e,walls,-50,10.2,-87,54x23x15,3,hard,y,y,REPLACED,"flat windows; light seam under the arches; rail closed off the wall stairs and spurs -> y; side walls reach the vault; rail opened at the 6 junctions (ringwall_g, ringwall_e)",y,y
+Cliffs/wall33,cliffs,947,122.2,-221,116x272x122,2,soft,y,y,KEEP,,,y
+Cliffs/wall32,cliffs,930,124.0,-125,97x276x125,2,soft,y,y,KEEP,,,y
+Cliffs/wall31,cliffs,882,125.3,-82,95x279x89,2,soft,y,y,KEEP,,,y
+Cliffs/wall30,cliffs,799,125.3,-134,157x279x134,2,soft,y,y,KEEP,,,y
+Cliffs/wall29,cliffs,670,109.7,-134,129x247x122,2,soft,y,y,KEEP,,,y
+Cliffs/wall28,cliffs,573,120.3,-105,111x269x112,2,soft,y,y,KEEP,,,y
+Cliffs/wall27,cliffs,466,119.7,-100,109x267x100,2,soft,y,y,KEEP,,,y
+Cliffs/wall26,cliffs,382,111.2,-106,118x251x88,2,soft,y,y,KEEP,,,y
+Cliffs/wall25,cliffs,323,106.7,-203,102x241x156,2,soft,y,y,KEEP,,,y
+Cliffs/wall24,cliffs,276,113.8,-300,142x256x162,2,soft,y,y,KEEP,,,y
+Cliffs/wall23,cliffs,183,104.9,-367,156x238x119,2,soft,y,y,KEEP,,,y
+Cliffs/wall22,cliffs,58,109.2,-393,132x246x89,2,soft,y,y,KEEP,,,y
+Cliffs/wall21,cliffs,-72,105.5,-390,137x239x104,2,soft,y,y,KEEP,,,y
+Cliffs/wall20,cliffs,-191,110.5,-356,155x249x133,2,soft,y,y,KEEP,,,y
+Cliffs/scree_b,cliffs,564,3.1,60,24x6x15,1,soft,y,y,KEEP,,,y
+Cliffs/wall19,cliffs,-272,98.7,-289,124x225x154,2,soft,y,y,KEEP,,,y
+Cliffs/scree_a,cliffs,547,2.5,-52,27x6x12,1,soft,y,y,KEEP,,,y
+Cliffs/wall18,cliffs,-355,117.1,-183,132x262x110,2,soft,y,y,KEEP,,,y
+Cliffs/wall17,cliffs,-403,118.6,-78,104x265x154,2,soft,y,y,KEEP,,,y
+Cliffs/wall16,cliffs,-394,117.3,46,116x263x129,2,soft,y,y,KEEP,,,y
+Cliffs/wall15,cliffs,-367,120.0,166,129x268x154,2,soft,y,y,KEEP,,,y
+Cliffs/scree_b,cliffs,521,2.7,56,29x8x19,1,soft,y,y,KEEP,,,y
+Cliffs/wall14,cliffs,-311,120.6,269,151x269x154,2,soft,y,y,KEEP,,,y
+Cliffs/wall13,cliffs,-216,109.6,350,156x247x142,2,soft,y,y,KEEP,,,y
+Cliffs/wall12,cliffs,-104,109.8,393,140x248x124,2,soft,y,y,KEEP,,,y
+Cliffs/wall11,cliffs,27,107.8,404,129x244x104,2,soft,y,y,KEEP,,,y
+Cliffs/wall10,cliffs,150,109.7,375,147x247x133,2,soft,y,y,KEEP,,,y
+Cliffs/wall09,cliffs,255,107.0,309,155x242x144,2,soft,y,y,KEEP,,,y
+Cliffs/wall08,cliffs,334,120.6,221,145x269x156,2,soft,y,y,KEEP,,,y
+Cliffs/scree_a,cliffs,505,4.5,-50,33x7x15,1,soft,y,y,KEEP,,,y
+Cliffs/wall07,cliffs,374,120.3,129,114x269x119,2,soft,y,y,KEEP,,,y
+Cliffs/wall06,cliffs,451,116.3,106,109x261x104,2,soft,y,y,KEEP,,,y
+Cliffs/wall05,cliffs,557,113.0,105,107x254x112,2,soft,y,y,KEEP,,,y
+Cliffs/wall04,cliffs,653,109.3,140,132x247x113,2,soft,y,y,KEEP,,,y
+Cliffs/wall03,cliffs,788,114.8,140,163x258x121,2,soft,y,y,KEEP,,,y
+Cliffs/wall02,cliffs,873,116.5,91,98x261x110,2,soft,y,y,KEEP,,,y
+Cliffs/wall01,cliffs,927,116.4,111,88x261x130,2,soft,y,y,KEEP,,,y
+Cliffs/wall00,cliffs,944,112.2,205,119x252x120,2,soft,y,y,KEEP,,,y
+Cliffs/scree_b,cliffs,480,2.4,55,24x6x15,1,soft,y,y,KEEP,,,y
+Cliffs/scree_a,cliffs,463,3.5,-50,27x6x12,1,soft,y,y,KEEP,,,y
+Cliffs/scree_b,cliffs,-281,3.0,-209,28x7x18,1,soft,y,y,KEEP,,,y
+Cliffs/scree_a,cliffs,-220,3.3,-277,30x6x13,1,soft,y,y,KEEP,,,y
+Cliffs/scree_b,cliffs,160,2.2,-321,20x5x13,1,soft,y,y,KEEP,,,y
+Cliffs/scree_a,cliffs,379,3.1,-73,27x6x12,1,soft,y,y,KEEP,,,y
+Cliffs/scree_b,cliffs,437,2.0,58,29x8x19,1,soft,y,y,KEEP,,,y
+Cliffs/scree_a,cliffs,421,2.4,-56,33x7x15,1,soft,y,y,KEEP,,,y
+Cliffs/span_b,outside building,845,54.8,0,184x51x55,1,hard,y,y,"KEEP: natural arch, marks the way out",,,y
+Cliffs/crag_a,cliffs,-223,39.1,-150,86x107x76,11,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Cliffs/span_a,outside building,552,61.4,0,168x56x53,1,hard,y,y,KEEP: natural arch grown into both walls,,,y
+Cliffs/crag_b,cliffs,-193,38.5,128,75x105x71,9,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Lights/light,lights,299,10.3,-30,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,-115,10.3,-82,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,214,10.3,-30,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,289,10.3,30,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,124,10.3,-32,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,210,9.0,-12,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,117,9.0,-12,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,158,9.0,12,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,-27,14.0,0,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,251,9.0,12,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,307,10.3,64,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,295,10.3,-80,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,344,9.0,12,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,296,9.0,-12,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,-190,10.3,-68,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,0,12.0,-22,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,0,12.0,22,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,222,10.3,30,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,0,12.0,0,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,156,11.0,-276,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,-138,9.0,174,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,0,9.0,152,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,-27,8.5,-216,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,-9,8.5,-216,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Lights/light,lights,-148,4.0,301,0x0x0,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Nature/rock_s,nature,658,2.2,45,14x9x13,1,hard,y,y,KEEP,,,y
+Nature/jars,nature,-158,2.0,-206,6x4x5,3,soft,y,y,REPLACED,angular,y,y
+Nature/jars,nature,-75,2.1,222,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Nature/jars,nature,-310,1.7,-116,6x4x4,3,soft,y,y,REPLACED,angular,y,y
+Nature/jars,nature,108,2.1,-313,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Nature/jars,nature,-216,2.3,-36,8x5x5,3,soft,y,y,REPLACED,angular,y,y
+Nature/jars,nature,-80,2.2,-161,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Nature/jars,nature,-297,1.8,134,6x4x4,3,soft,y,y,REPLACED,angular,y,y
+Nature/jars,nature,324,1.7,-68,6x4x4,3,soft,y,y,REPLACED,angular,y,y
+Markers/Leader,markers,-26,3.3,0,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/TrainingBoard,markers,-138,3.3,-31,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Training_Yard,markers,-150,3.3,-5,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Shop_5,markers,214,3.3,-30,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Shop_6,markers,289,3.3,30,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Shop_7,markers,124,3.3,-32,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Shop_4,markers,295,3.3,-80,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Shop_8,markers,-190,3.3,-68,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Shop_9,markers,-115,3.3,-82,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Spawn_Sand,markers,150,3.3,-3,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Spawn_Sand,markers,180,3.3,-3,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Spawn_Sand,markers,180,3.3,3,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Shop_2,markers,222,3.3,30,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Shop_1,markers,307,3.3,64,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Shop_3,markers,299,3.3,-30,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/MissionBoard,markers,104,3.3,-14,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Spawn_Sand,markers,120,3.3,0,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Exit_East,markers,866,3.3,0,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Markers/Spawn_Sand,markers,150,3.3,3,4x6x4,1,soft,y,y,"KEEP (invisible, position measured)",,,y
+Details/rock_s,details,-166,1.1,-262,11x8x10,1,hard,y,y,KEEP,,,y
+Details/nobori,details,234,8.5,17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/stairs,details,115,8.2,-182,23x18x7,6,soft,y,y,KEEP,,,y
+Details/paving_a,details,165,-0.3,-0,25x1x26,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details/winshade,details,-48,9.9,121,11x4x6,3,soft,y,y,KEEP,,,y
+Details/baskets,details,311,20.4,-42,4x2x4,7,soft,y,y,KEEP,,,y
+Details/paving_b,details,295,-0.3,0,24x1x26,1,soft,y,y,KEEP,lay too high or low,y,y
+Details/winshade,details,216,9.9,-71,11x4x6,3,soft,y,y,KEEP,,,y
+Details/ladder,details,-123,6.6,253,3x14x3,1,soft,y,y,KEEP,,,y
+Details/winshade,details,241,9.9,133,11x4x6,3,soft,y,y,KEEP,,,y
+Details/annex,details,-326,8.7,-39,18x19x20,7,soft,y,y,KEEP,sand through the closed door -> raised 0.45-0.65,y,y
+Details/stairs,details,-271,8.2,87,23x18x7,6,soft,y,y,KEEP,,,y
+Details/nobori,details,194,8.5,-17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/ladder,details,-102,6.6,190,3x14x3,1,soft,y,y,KEEP,,,y
+Details/paving_b,details,243,-0.3,-0,24x1x26,1,soft,y,y,KEEP,lay too high or low,y,y
+Details/baskets,details,136,20.4,-44,4x2x4,7,soft,y,y,KEEP,,,y
+Details/winshade,details,216,9.9,169,11x4x6,3,soft,y,y,KEEP,,,y
+Details/baskets,details,226,20.5,-42,4x2x4,7,soft,y,y,KEEP,,,y
+Details/paving_a,details,269,-0.3,-0,25x1x26,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details/winshade,details,198,9.9,-111,11x4x6,3,soft,y,y,KEEP,,,y
+Details/nobori,details,256,8.5,-17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/baskets,details,278,1.4,-80,7x3x7,7,soft,y,y,KEEP,,,y
+Details/baskets,details,309,20.5,-72,4x2x4,7,soft,y,y,KEEP,,,y
+Details/baskets,details,277,20.4,43,4x2x4,7,soft,y,y,KEEP,,,y
+Details/annex,details,128,8.1,48,17x18x19,7,soft,y,y,KEEP,sand through the closed door -> raised 0.45-0.65,y,y
+Details/baskets,details,-118,20.6,-98,4x2x4,7,soft,y,y,KEEP,,,y
+Details/nobori,details,141,8.5,17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/paving_a,details,217,-0.3,0,25x1x26,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details/baskets,details,193,18.9,93,4x2x4,7,soft,y,y,KEEP,,,y
+Details/stairs,details,-94,8.2,-192,23x18x7,6,soft,y,y,KEEP,,,y
+Details/dais,details,84,8.2,0,39x18x39,4,soft,y,y,KEEP,rippled sand disc at the foot,y,y
+Details/nobori,details,140,8.5,-17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/baskets,details,289,1.2,72,6x3x6,7,soft,y,y,KEEP,,,y
+Details/stairs,details,-13,8.2,285,23x18x7,6,soft,y,y,KEEP,,,y
+Details/baskets,details,210,20.4,43,4x2x4,7,soft,y,y,KEEP,,,y
+Details/jars,details,311,1.7,-15,6x4x4,3,soft,y,y,REPLACED,angular,y,y
+Details/baskets,details,317,20.4,78,4x2x4,7,soft,y,y,KEEP,,,y
+Details/paving_b,details,139,-0.3,0,24x1x26,1,soft,y,y,KEEP,lay too high or low,y,y
+Details/nobori,details,318,8.5,-17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/paving_b,details,191,-0.3,-0,24x1x26,1,soft,y,y,KEEP,lay too high or low,y,y
+Details/baskets,details,-264,18.9,78,4x2x4,7,soft,y,y,KEEP,,,y
+Details/ladder,details,-323,6.6,1,3x14x3,1,soft,y,y,KEEP,,,y
+Details/baskets,details,-182,20.5,-54,4x2x4,7,soft,y,y,KEEP,,,y
+Details/nobori,details,296,8.5,17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/paving_b,details,347,-0.3,-0,24x1x26,1,soft,y,y,KEEP,lay too high or low,y,y
+Details/annex,details,57,7.7,279,16x17x18,7,soft,y,y,KEEP,sand through the closed door -> raised 0.45-0.65,y,y
+Details/ladder,details,-317,6.6,48,3x14x3,1,soft,y,y,KEEP,,,y
+Details/stairs,details,275,8.2,75,23x18x7,6,soft,y,y,KEEP,,,y
+Details/baskets,details,-18,18.9,275,4x2x4,7,soft,y,y,KEEP,,,y
+Details/stairs,details,182,8.2,97,23x18x7,6,soft,y,y,KEEP,,,y
+Details/baskets,details,226,1.4,-14,7x3x7,7,soft,y,y,KEEP,,,y
+Details/winshade,details,-129,9.9,43,11x4x6,3,soft,y,y,KEEP,,,y
+Details/nobori,details,69,8.5,21,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/baskets,details,-204,1.5,-78,8x3x7,7,soft,y,y,KEEP,,,y
+Details/rock_s,details,-172,1.1,-205,11x8x10,1,hard,y,y,KEEP,,,y
+Details/nobori,details,359,8.5,17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/jars,details,292,1.8,14,6x4x4,3,soft,y,y,REPLACED,angular,y,y
+Details/annex,details,-93,7.3,-117,16x18x18,7,soft,y,y,KEEP,sand through the closed door -> raised 0.45-0.65,y,y
+Details/paving_a,details,113,-0.3,-0,25x1x26,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details/paving_a,details,321,-0.3,-0,25x1x26,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details/nobori,details,69,8.5,-21,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/winshade,details,-109,9.9,82,11x4x6,3,soft,y,y,KEEP,,,y
+Details/ladder,details,185,6.6,-117,3x14x3,1,soft,y,y,KEEP,,,y
+Details/nobori,details,172,8.5,17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/rock_s,details,-214,1.1,-262,11x8x10,1,hard,y,y,KEEP,,,y
+Details/nobori,details,351,8.5,-17,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details/rugrack,details,345,4.0,-25,18x9x5,6,hard,y,y,KEEP,one stood before an arch,y,y
+Details/winshade,details,-85,9.9,98,11x4x6,3,soft,y,y,KEEP,,,y
+Details/rugrack,details,61,4.0,54,18x9x5,6,hard,y,y,KEEP,one stood before an arch,y,y
+Details/jars,details,-95,2.1,-80,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details/ladder,details,213,6.6,-199,3x14x3,1,soft,y,y,KEEP,,,y
+Details/baskets,details,226,1.3,14,7x3x6,7,soft,y,y,KEEP,,,y
+BeyondExit/mesa_a,outside building,1199,81.4,-419,268x227x160,1,soft,y,y,"KEEP: landscape on the horizon, closed mesh",,,y
+BeyondExit/mesa_b,outside building,1223,68.3,430,192x198x151,1,soft,y,y,"KEEP: landscape on the horizon, closed mesh",,,y
+BeyondExit/mesa_b,outside building,1551,75.2,203,208x215x163,1,soft,y,y,"KEEP: landscape on the horizon, closed mesh",,,y
+BeyondExit/mesa_a,outside building,1501,74.1,361,247x210x148,1,soft,y,y,"KEEP: landscape on the horizon, closed mesh",,,y
+BeyondExit/mesa_a,outside building,1590,88.8,-119,288x245x173,1,soft,y,y,"KEEP: landscape on the horizon, closed mesh",,,y
+BeyondExit/mesa_b,outside building,1489,61.4,-312,176x182x138,1,soft,y,y,"KEEP: landscape on the horizon, closed mesh",,,y
+BeyondExit/mesa_a,outside building,1639,96.1,61,309x262x185,1,soft,y,y,"KEEP: landscape on the horizon, closed mesh",,,y
+Details2/poolrim,details2,-188,-2.3,-236,49x6x49,2,soft,y,y,RESTYLED,dark slate with broken texture,y,y
+Bridges/claybridge,bridges,252,16.6,36,39x12x10,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Bridges/plankbridge,bridges,277,20.9,65,25x5x5,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Bridges/plankbridge,bridges,-0,19.3,287,32x6x6,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Bridges/plankbridge,bridges,-206,21.6,244,37x7x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Bridges/plankbridge,bridges,5,21.7,-276,39x7x8,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Bridges/plankbridge,bridges,-246,23.5,45,42x8x8,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Bridges/plankbridge,bridges,181,18.8,-195,42x8x8,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Bridges/plankbridge,bridges,-82,22.0,-287,47x9x9,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Bridges/plankbridge,bridges,-21,23.7,246,47x9x9,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Bridges/plankbridge,bridges,300,18.8,104,50x9x10,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-111,17.0,-292,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,257,22.0,106,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/sandtools,details3,-50,3.6,-272,13x8x6,5,hard,y,y,REPLACED,beam without posts,y,y
+Details3/roofset,details3,113,27.0,274,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/waterstore,details3,-17,4.3,-275,15x9x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/seat,details3,241,2.2,-196,11x5x7,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/potrack,details3,287,4.9,-176,12x9x7,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/sandtools,details3,250,3.7,-92,13x8x6,5,hard,y,y,REPLACED,beam without posts,y,y
+Details3/oven,details3,-99,3.6,-94,11x8x8,3,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/seat,details3,-191,2.1,-81,11x4x7,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/waterstore,details3,-202,4.2,-51,15x9x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/sandtools,details3,148,3.8,-110,13x8x6,5,hard,y,y,REPLACED,beam without posts,y,y
+Details3/potrack,details3,150,4.4,-66,12x9x7,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/waterstore,details3,168,4.9,-74,15x9x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/seat,details3,-340,2.4,-18,11x4x7,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/potrack,details3,286,4.4,-92,12x9x7,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/oven,details3,144,3.7,-26,11x8x8,3,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-47,22.0,273,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/seat,details3,152,2.2,63,11x4x7,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/waterstore,details3,202,4.1,25,15x9x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/sandtools,details3,213,3.5,70,13x8x6,5,hard,y,y,REPLACED,beam without posts,y,y
+Details3/potrack,details3,-279,4.3,113,12x9x7,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/waterstore,details3,297,4.1,82,15x9x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/seat,details3,-295,2.3,159,11x5x7,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/potrack,details3,85,4.5,138,12x9x7,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/sandtools,details3,-204,3.5,210,13x8x6,5,hard,y,y,REPLACED,beam without posts,y,y
+Details3/oven,details3,-226,3.9,185,11x8x8,3,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/seat,details3,-81,2.2,182,11x5x7,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/waterstore,details3,-148,4.3,260,15x9x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/sandtools,details3,-217,3.7,256,13x8x6,5,hard,y,y,REPLACED,beam without posts,y,y
+Details3/potrack,details3,-175,4.5,222,12x9x7,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/waterstore,details3,232,4.4,236,15x9x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/seat,details3,247,2.4,220,11x5x7,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/potrack,details3,82,4.3,288,12x9x7,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/sandtools,details3,146,3.5,275,13x8x6,5,hard,y,y,REPLACED,beam without posts,y,y
+Details3/oven,details3,132,3.6,239,11x8x8,3,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,282,35.1,88,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/seat,details3,-163,1.1,-220,11x4x7,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,202,22.0,67,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/sandtools,details3,-203,3.7,-262,13x8x6,5,hard,y,y,REPLACED,beam without posts,y,y
+Details3/potrack,details3,-215,4.2,-231,12x9x7,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/lowwall_a,details3,-155,2.2,-251,21x7x3,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/seat,details3,-192,2.4,-265,11x5x7,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/waterstore,details3,-176,4.2,-262,15x9x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/dyeyard,details3,306,5.2,-109,21x11x10,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/dyeyard,details3,-189,5.5,-111,21x11x10,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/dyeyard,details3,-100,5.1,167,21x11x10,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/dyeyard,details3,-44,4.9,310,21x11x10,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/dyeyard,details3,-33,4.9,321,21x11x10,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/dyeyard,details3,288,5.0,-111,21x11x10,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/dyeyard,details3,-284,5.5,-153,21x11x10,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/bricks,details3,168,2.4,275,18x4x10,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/bricks,details3,-140,2.5,-166,18x4x10,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-7,25.5,213,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/bricks,details3,58,2.2,-306,18x4x10,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-222,27.0,225,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/bricks,details3,-3,2.3,-332,18x4x10,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,307,3.4,110,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,98,3.9,-143,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,98,3.2,297,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,-155,3.9,-55,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,-100,3.2,-143,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,263,3.3,209,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,197,3.6,-264,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,274,3.1,-55,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,131,3.9,-187,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/windfence,details3,230,3.5,-231,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-138,18.5,-216,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/windfence,details3,296,3.0,99,21x8x7,2,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-24,35.1,295,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,140,27.0,261,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/clothline,details3,77,4.6,-176,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/clothline,details3,-198,5.0,-275,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/clothline,details3,264,4.6,55,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,24,19.0,-198,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/clothline,details3,121,5.1,308,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-97,35.1,-178,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/clothline,details3,110,4.6,-154,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/clothline,details3,-154,4.6,-176,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/clothline,details3,-44,5.1,330,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/clothline,details3,-330,4.8,-66,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/clothline,details3,253,4.6,187,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/clothline,details3,-77,4.6,297,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/clothline,details3,-88,4.7,143,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/lowwall_a,details3,220,2.4,-209,21x7x3,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-138,18.5,-242,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/clothline,details3,88,4.7,154,17x10x2,5,hard,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-23,27.0,-299,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/lowwall_a,details3,143,2.5,187,21x7x3,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/lowwall_a,details3,187,2.4,-253,21x7x3,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/lowwall_a,details3,-22,2.4,176,21x7x3,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-53,27.0,-295,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,45,17.0,181,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,194,19.0,128,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/lowwall_a,details3,11,2.8,-187,21x7x3,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,175,35.1,83,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,-310,17.0,104,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,80,74.8,267,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,158,70.0,41,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,-273,22.0,51,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/slatawn,details3,259,11.0,175,8x4x5,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-284,35.1,79,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/shutters,details3,258,8.4,175,5x5x2,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-220,25.5,23,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,-317,70.0,34,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,-242,27.0,203,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,-321,74.8,-13,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/shutters,details3,227,8.4,180,5x5x2,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/lowwall_b,details3,-33,2.3,198,16x7x4,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/lowwall_b,details3,-88,2.3,-99,16x7x4,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,101,25.5,187,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/lowwall_b,details3,-11,2.3,-308,16x7x4,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,277,19.0,-105,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/shutters,details3,-89,8.4,140,5x5x2,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,100,35.1,-177,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/slatawn,details3,-97,11.0,108,8x4x5,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,177,74.8,-128,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/shutters,details3,-96,8.4,109,5x5x2,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-74,70.0,-121,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,-197,17.0,264,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,-1,25.5,-143,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/shutters,details3,-154,8.4,77,5x5x2,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,-135,74.8,245,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/roofset,details3,221,70.0,-187,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/lowwall_b,details3,99,2.3,-253,16x7x4,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/roofset,details3,86,22.0,-205,12x8x6,5,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines; 10 of 38 sunk into the roof (0.7-2.3) -> y; raised onto the roof surface,y,y
+Details3/shutters,details3,-144,8.4,47,5x5x2,6,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details3/slatawn,details3,-144,11.0,46,8x4x5,1,soft,y,y,REPLACED,flat windows / wood grain on clay / hairlines,y,y
+Details4/paving_a,details4,7,-0.1,232,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-204,-0.2,-69,12x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-224,-0.0,-77,13x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,105,-0.1,-212,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,174,-0.1,-18,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,246,-0.1,88,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,218,-0.2,17,11x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,67,-0.1,235,12x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-123,-0.1,214,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-255,-0.1,61,10x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-289,-0.2,25,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-269,-0.1,24,10x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-258,-0.2,22,13x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-238,-0.1,39,10x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,282,-0.2,-73,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,262,-0.2,-68,12x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-125,-0.1,-199,10x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,203,-0.1,-165,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,210,-0.1,86,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,231,-0.2,-102,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,293,-0.2,65,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,287,-1.1,46,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-95,-0.2,-71,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-98,-0.2,219,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,11,-0.2,-121,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,244,-0.2,-150,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,233,-0.1,-144,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,224,-0.1,-138,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,-31,-0.1,261,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,203,-0.2,-152,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-286,-0.1,-119,13x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,54,-0.1,102,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,78,-0.1,-251,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,44,-0.1,-229,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-213,-0.1,196,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,115,-0.2,244,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,175,-0.1,-202,11x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,167,-0.2,-193,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,271,-0.1,131,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,253,-0.0,122,11x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,242,-0.1,117,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,233,-0.2,112,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-280,-0.1,103,10x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-240,-0.2,87,12x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,162,-0.1,147,12x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,111,-0.2,-72,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-241,-0.1,-46,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-109,-0.1,-265,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-166,-0.1,235,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-146,-0.2,210,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-92,-0.1,249,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,201,-0.1,190,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,191,-0.0,183,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-34,-0.1,-270,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,20,-0.2,-303,11x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,19,-0.1,-288,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,10,-0.2,326,12x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-111,-0.2,321,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-141,-0.1,-115,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,70,0.1,157,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,82,-0.1,212,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,60,-0.2,-123,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,61,-0.1,-169,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,59,-0.0,-180,12x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,60,0.0,-228,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-67,-0.2,-158,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-69,-0.2,-168,12x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-71,-0.2,-180,11x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,-74,-0.1,-203,13x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,-75,-0.0,-215,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,-135,-0.1,0,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,161,0.1,-61,12x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,246,-0.2,29,13x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,241,-0.2,61,10x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,237,-0.2,71,13x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,232,-0.2,91,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,226,-0.2,100,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,212,-0.1,129,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,187,-0.1,164,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,146,-0.1,201,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,136,-0.2,208,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,119,-0.2,218,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,100,-0.1,228,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,80,-0.2,235,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,59,-0.2,242,10x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,14,-0.2,248,12x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-5,-0.2,249,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-16,-0.2,248,10x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-28,-0.1,246,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-89,-0.2,232,12x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-112,-0.2,223,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,-242,-0.2,57,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-249,-0.2,-6,12x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-241,-0.2,-60,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-171,-0.2,-180,12x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-119,-0.2,-218,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-109,-0.2,-222,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-80,-0.0,-235,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-38,-0.2,-246,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,-15,-0.2,-248,12x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,61,-0.2,-241,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,90,-0.2,-231,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,111,-0.2,-221,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,128,-0.2,-211,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/pile_c,details4,204,1.9,-26,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/paving_b,details4,219,-0.2,-119,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,222,-0.1,-108,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,235,-0.2,-79,11x0x11,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_b,details4,246,-0.2,-37,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,-44,-0.1,-235,11x0x11,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,3,0.1,-231,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_a,details4,14,0.6,-230,12x0x12,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,-155,0.0,-131,12x0x13,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/paving_a,details4,85,-0.2,224,12x0x13,1,soft,y,y,KEEP,8 lay too high or low,y,y
+Details4/paving_b,details4,42,0.2,208,11x0x12,1,soft,y,y,KEEP,lay too high or low,y,y
+Details4/pile_b,details4,236,1.5,-34,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/lampost,details4,69,5.3,-244,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/jars,details4,3,2.1,320,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/lampost,details4,196,5.3,173,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/bazaar_c,details4,-86,5.1,-212,12x11x8,6,hard,y,y,KEEP,through the shade cloth,y,y
+Details4/jars,details4,-109,2.0,233,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/nobori,details4,17,8.5,235,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/rugrack,details4,69,4.0,-215,18x9x5,6,hard,y,y,KEEP,one stood before an arch,y,y
+Details4/lampost,details4,-105,5.4,44,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/cart,details4,-268,3.2,122,12x6x6,3,hard,y,y,KEEP,black knitted load,y,y
+Details4/lampost,details4,-233,5.4,-69,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/bazaar_c,details4,-218,4.7,-63,12x11x8,6,hard,y,y,KEEP,through the shade cloth,y,y
+Details4/nobori,details4,-137,8.3,-216,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/jars,details4,7,2.0,258,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/rugrack,details4,-287,4.4,-3,18x9x5,6,hard,y,y,KEEP,one stood before an arch,y,y
+Details4/nobori,details4,237,8.8,35,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/nobori,details4,-151,8.7,-115,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/lampost,details4,-273,5.7,-5,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/lampost,details4,42,5.1,-231,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/lampost,details4,-42,5.3,-260,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/bazaar_b,details4,26,4.8,-284,14x11x9,9,hard,y,y,KEEP,through the shade cloth; glass,y,y
+Details4/nobori,details4,-264,8.9,12,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/cart,details4,-113,3.2,309,12x6x6,3,hard,y,y,KEEP,black knitted load,y,y
+Details4/bazaar_b,details4,224,5.0,80,14x11x9,9,hard,y,y,KEEP,through the shade cloth; glass,y,y
+Details4/lampost,details4,15,5.5,334,5x12x3,4,soft,y,y,KEEP,,,y
+Details4/lampost,details4,-288,5.4,16,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/cart,details4,304,3.1,25,12x6x6,3,hard,y,y,KEEP,black knitted load,y,y
+Details4/lampost,details4,279,5.5,57,5x12x3,4,soft,y,y,KEEP,,,y
+Details4/nobori,details4,63,8.7,230,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/lampost,details4,-144,5.5,-102,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/jars,details4,98,2.0,-218,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/jars,details4,-227,3.2,77,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/rugrack,details4,-182,4.4,192,18x9x5,6,hard,y,y,KEEP,one stood before an arch,y,y
+Details4/lampost,details4,-156,6.1,-162,5x12x3,4,soft,y,y,KEEP,,,y
+Details4/rugrack,details4,-136,4.2,-70,18x9x5,6,hard,y,y,KEEP,one stood before an arch,y,y
+Details4/bazaar_a,details4,-166,5.1,-123,14x11x9,8,hard,y,y,KEEP,through the shade cloth,y,y
+Details4/lampost,details4,106,5.4,245,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/nobori,details4,141,8.8,69,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/bazaar_b,details4,187,4.9,44,14x11x9,9,hard,y,y,KEEP,through the shade cloth; glass,y,y
+Details4/jars,details4,-102,2.1,252,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/jars,details4,158,2.2,179,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/nobori,details4,174,8.5,-215,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/lampost,details4,120,5.5,231,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/cart,details4,111,3.0,-84,12x6x6,3,hard,y,y,KEEP,black knitted load,y,y
+Details4/lampost,details4,34,5.4,144,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/jars,details4,247,2.0,69,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/nobori,details4,-55,8.7,157,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/jars,details4,304,2.2,40,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/rugrack,details4,49,4.4,-119,18x9x5,6,hard,y,y,KEEP,one stood before an arch,y,y
+Details4/lampost,details4,-141,5.8,-86,5x12x3,4,soft,y,y,KEEP,,,y
+Details4/nobori,details4,-68,8.4,248,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/jars,details4,-238,2.5,-21,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/lampost,details4,-238,5.5,-35,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/nobori,details4,-161,8.4,201,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/bazaar_a,details4,-246,4.7,80,14x11x9,8,hard,y,y,KEEP,through the shade cloth,y,y
+Details4/jars,details4,-190,2.5,-133,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/nobori,details4,-115,8.5,-252,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/nobori,details4,-241,8.5,23,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/lampost,details4,-118,5.4,-260,4x12x3,4,soft,y,y,KEEP,,,y
+Details4/cart,details4,-81,3.3,251,12x6x6,3,hard,y,y,KEEP,black knitted load,y,y
+Details4/jars,details4,-187,2.7,-180,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/lampost,details4,-157,5.4,210,5x12x3,4,soft,y,y,KEEP,,,y
+Details4/nobori,details4,-223,8.9,-87,5x18x2,5,hard,y,y,KEEP,cloth too bright,y,y
+Details4/jars,details4,26,2.1,116,7x5x5,3,soft,y,y,REPLACED,angular,y,y
+Details4/bazaar_c,details4,-90,5.2,-245,12x11x8,6,hard,y,y,KEEP,through the shade cloth,y,y
+Details4/pile_b,details4,-11,1.6,269,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/pile_c,details4,-102,2.1,64,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_b,details4,-260,1.4,151,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/pile_c,details4,-267,2.2,-13,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,-296,2.6,15,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_b,details4,202,1.5,99,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/pile_c,details4,-86,2.1,217,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,98,2.5,255,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_b,details4,193,1.7,-203,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/pile_a,details4,73,2.3,-121,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_b,details4,-99,1.5,-272,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/pile_c,details4,-98,2.1,-281,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,-127,2.2,-231,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_b,details4,200,1.8,212,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/pile_c,details4,-10,2.1,-260,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,-138,2.2,-231,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_b,details4,6,1.6,-268,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/pile_c,details4,-310,2.1,-76,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,-125,2.5,-109,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,58,2.4,-223,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,268,2.3,32,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_c,details4,-51,2.1,238,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,-223,2.6,1,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_b,details4,61,1.4,252,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/pile_c,details4,83,2.1,247,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,267,2.5,39,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_b,details4,246,1.5,98,6x3x5,4,soft,y,y,KEEP: replaces barrels,,,y
+Details4/pile_c,details4,146,2.1,222,5x4x5,5,soft,y,y,KEEP: replaces crates,,,y
+Details4/pile_a,details4,109,2.5,204,5x5x4,4,soft,y,y,KEEP: replaces crates,,,y
+Details4/rugrack,details4,182,4.5,186,18x9x5,6,hard,y,y,KEEP,one stood before an arch,y,y
+Lines/penh,lines,22,26.9,67,18x13x51,7,hard,y,y,KEEP,,,y
+Lines/pend,lines,55,27.0,-43,43x13x34,7,hard,y,y,KEEP,,,y
+Lines/tarpd,lines,301,9.7,1,13x23x59,7,hard,y,y,KEEP,,,y
+Lines/tarpc,lines,218,17.5,1,13x6x56,5,soft,y,y,KEEP,,,y
+Lines/tarpb,lines,165,19.2,-1,13x6x56,4,soft,y,y,KEEP,,,y
+Lines/tarpa,lines,140,10.5,-2,14x24x53,7,hard,y,y,KEEP,,,y
+Lines/penb,lines,-22,26.9,-67,18x13x51,6,hard,y,y,KEEP,,,y
+Lines/pene,lines,-55,27.0,43,43x13x34,6,hard,y,y,KEEP,,,y
+Lines/penc,lines,-24,26.5,73,14x13x38,6,hard,y,y,KEEP,,,y
+Lines/pena,lines,23,26.7,-71,15x13x43,7,hard,y,y,KEEP,,,y
+Lines/penf,lines,55,26.9,43,43x14x34,7,hard,y,y,KEEP,,,y
+Lines/peng,lines,-55,25.8,-43,41x11x33,6,hard,y,y,KEEP,,,y
+Edge/NoClimb,edge,575,3.4,-66,39x35x33,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,479,160.7,96,53x166x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-339,49.7,191,63x59x59,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,941,150.9,182,45x150x53,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,503,3.1,-62,37x34x24,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,487,50.3,78,36x60x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,417,3.5,79,40x35x33,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-380,159.6,71,41x166x58,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,589,48.3,94,43x57x62,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,986,2.9,234,35x34x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-367,3.6,-113,32x35x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,578,151.5,122,59x151x67,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,432,2.7,-78,40x33x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,59,3.3,367,41x35x27,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-152,152.6,-356,70x151x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,341,2.9,141,48x34x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,712,2.6,-116,44x33x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,852,49.9,89,47x59x57,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,487,3.5,71,37x35x34,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,398,2.7,-80,41x33x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,903,3.6,49,38x35x26,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-368,3.0,0,27x34x37,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,197,47.8,-328,46x57x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-365,3.1,40,27x34x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-56,2.7,374,44x33x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,695,49.1,125,47x59x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,539,49.2,-67,38x58x33,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,267,48.9,-239,41x58x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,298,162.9,232,63x174x67,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,443,154.8,-95,52x161x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,433,47.2,-82,39x56x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,870,169.0,-91,46x184x55,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,846,3.4,78,45x35x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,816,3.1,101,48x34x43,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,821,48.7,113,59x58x53,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,368,2.7,-97,42x33x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,336,3.3,-149,29x35x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-366,51.2,-155,75x60x51,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,365,49.4,114,41x59x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,826,158.6,141,83x167x75,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,954,3.3,129,34x35x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-404,161.1,-44,58x170x78,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-386,48.5,-34,40x58x49,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,955,50.1,-185,67x60x49,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-164,3.0,344,51x34x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,256,149.6,273,62x145x62,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,958,155.6,231,61x160x59,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,641,49.4,-93,39x59x34,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,678,153.2,137,74x154x68,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-352,3.4,111,41x35x43,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,861,48.9,-76,47x57x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-186,153.4,366,74x156x61,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-308,3.2,216,40x34x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-343,3.4,150,41x35x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,203,48.8,315,47x58x58,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,229,47.6,-303,47x56x49,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,56,149.7,409,68x148x73,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,168,3.1,330,49x34x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,546,163.3,-95,55x172x66,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-371,162.5,193,73x169x85,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-373,3.4,-75,35x35x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,923,167.8,-99,38x180x55,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-271,164.4,275,58x175x61,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,343,47.9,138,38x57x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,452,3.5,73,36x35x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-260,48.7,278,43x57x44,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-101,48.1,-364,48x58x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,318,3.3,-184,36x35x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-229,3.1,298,40x34x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-360,160.9,-165,96x163x47,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-301,49.7,-199,24x59x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,925,160.2,130,46x168x65,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-364,50.0,77,36x59x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,26,147.9,-402,68x148x49,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,648,151.7,-106,58x153x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-392,50.9,-122,71x60x60,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,872,50.1,60,34x59x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,63,49.4,388,45x59x55,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,857,3.1,-68,45x34x43,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,523,48.6,73,38x58x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-210,48.7,-319,49x58x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-202,48.7,330,52x58x51,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,708,46.6,-130,50x55x66,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,737,2.8,119,45x34x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,628,152.7,120,65x152x60,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,249,2.9,-271,38x34x44,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,401,47.3,-87,44x56x37,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,88,46.9,-369,49x56x28,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-298,142.3,-260,63x132x89,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-72,139.8,410,76x132x64,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,304,47.7,199,38x57x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,316,2.7,164,34x33x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,17,46.9,-387,48x56x57,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,927,3.6,65,33x35x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,921,156.1,84,43x155x54,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-60,2.7,-358,41x33x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-134,3.1,-342,42x34x37,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,837,49.3,-103,59x58x63,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,270,3.2,-242,39x34x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,769,167.1,-164,95x185x54,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,226,149.3,325,65x145x87,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,794,3.3,-109,46x35x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,784,47.6,133,55x56x70,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-320,153.3,246,77x153x65,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,942,49.3,136,58x59x50,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,944,51.1,-153,60x60x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-287,48.5,249,44x57x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-58,47.1,385,47x56x51,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,398,153.5,-103,64x158x50,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,237,157.0,-299,62x164x66,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,642,3.3,-93,41x35x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,324,47.2,170,45x56x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,387,163.1,105,53x171x52,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-207,154.5,-333,65x155x50,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,963,49.1,-219,65x58x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,334,49.4,-150,32x58x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,984,3.0,198,30x34x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,659,3.3,111,48x35x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,278,156.0,-257,72x160x71,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,418,50.6,82,39x59x29,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,129,47.4,-366,46x56x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,232,48.9,289,50x58x43,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,924,157.1,-202,61x160x61,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,346,48.5,-117,36x58x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-234,48.9,307,51x58x49,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,306,2.8,198,35x34x47,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,106,50.1,374,56x59x67,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,284,3.0,234,45x34x44,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-98,3.0,-353,43x34x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,179,153.1,366,73x151x64,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,163,47.5,-346,43x56x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-15,47.7,378,41x57x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,134,3.4,345,48x35x43,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,390,3.5,90,34x35x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-284,3.0,249,46x34x44,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-382,48.2,1,34x57x36,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,777,2.8,114,44x34x33,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-132,47.5,366,52x56x55,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-128,2.8,352,45x34x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,260,48.8,262,43x58x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,863,161.0,85,46x167x70,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-27,47.1,-385,45x56x61,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,913,49.0,-64,33x58x37,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-206,3.1,-310,42x34x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,257,3.1,260,43x34x44,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-322,3.3,183,39x35x43,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,22,2.9,366,40x34x28,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,623,49.1,103,42x58x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,967,3.0,165,36x34x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-393,49.7,-80,55x59x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,905,154.4,-71,29x154x22,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-378,164.6,127,58x171x66,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,146,146.8,-380,75x144x72,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,884,3.1,-53,37x34x32,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,428,161.8,88,53x164x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,342,3.1,-114,38x34x33,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,973,3.5,-180,37x35x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,198,3.1,306,41x34x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,503,48.4,-70,37x58x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-133,153.0,394,74x157x75,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-200,3.1,324,42x34x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,892,153.2,57,44x148x32,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,141,49.8,359,61x59x63,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,177,49.0,344,63x58x65,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,827,3.2,-87,43x34x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,941,3.6,-114,40x35x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,674,47.7,-110,48x57x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,870,3.4,56,37x35x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-171,3.1,-335,47x34x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-64,47.1,-379,46x56x64,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,966,48.6,-254,63x58x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,327,163.7,182,56x178x62,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,607,50.0,-83,41x59x50,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-294,48.9,-238,44x58x50,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-390,161.1,17,33x170x64,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-376,3.1,-35,39x34x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,928,50.9,-120,49x60x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-377,48.9,43,40x58x49,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-242,145.4,327,74x137x81,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-308,158.7,-197,30x161x59,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,336,150.2,-166,48x145x78,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,624,3.2,101,41x34x32,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,698,3.2,113,43x34x36,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-170,48.2,352,56x57x57,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,990,3.1,-250,29x34x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,316,49.7,-183,36x58x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,902,50.6,55,33x60x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,657,49.6,115,48x58x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,934,3.4,-81,35x35x37,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,753,3.0,-115,45x34x29,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,559,2.9,70,39x34x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,127,154.0,398,88x150x77,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-359,50.2,112,40x59x43,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,958,3.7,-148,39x35x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-266,2.9,-269,49x34x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,162,2.8,-346,45x34x37,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-102,148.1,-390,74x148x86,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,675,2.9,-105,47x34x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,195,147.1,-340,69x144x63,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-268,48.0,-270,47x57x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,24,48.1,380,42x57x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,885,48.8,-61,32x57x32,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,802,49.3,-129,60x59x72,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,89,151.9,-389,66x156x54,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,51,2.6,-369,34x33x33,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,913,3.1,-58,32x34x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,737,47.8,136,53x56x58,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,453,50.6,83,37x60x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,51,46.8,-377,34x55x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,951,48.3,170,65x57x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,596,153.7,-106,60x150x64,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-6,141.7,390,61x133x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-299,3.3,-197,21x35x45,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,390,50.4,93,38x60x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,99,3.4,357,45x35x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,977,48.1,235,43x57x43,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-267,142.4,-311,84x133x87,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,197,2.9,-327,44x34x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,923,50.6,70,35x60x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,968,48.2,200,52x57x44,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-294,3.2,-238,46x34x51,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-174,49.1,-343,50x58x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,290,48.4,237,53x57x54,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-258,3.1,275,44x34x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,88,2.6,-362,46x33x27,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,539,3.2,-62,38x34x27,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,987,3.2,-214,29x34x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-15,2.8,369,39x34x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,128,2.8,-363,47x34x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,369,47.3,-98,40x56x38,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-243,48.3,-301,55x57x56,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,938,166.1,-251,52x180x59,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,524,3.1,64,38x34x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,558,48.1,81,41x57x55,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-412,159.8,-115,52x164x75,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-24,2.7,-363,40x33x36,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,754,48.1,-140,58x58x64,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,574,49.9,-77,41x59x52,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,367,3.3,115,35x35x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,916,169.7,-149,55x180x68,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,294,49.6,-215,45x59x44,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-96,47.2,378,51x56x59,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-319,49.1,227,65x58x60,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,944,3.3,98,42x35x43,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,467,47.4,-74,36x56x28,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,839,169.0,-129,73x183x89,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,530,155.3,105,53x158x64,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,228,3.1,284,48x34x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,609,3.4,-78,40x35x36,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,689,150.9,-144,78x155x88,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,925,49.9,-86,35x59x47,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,315,150.4,-219,82x145x78,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-235,3.0,-292,50x34x47,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,298,3.3,-217,45x35x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-316,3.5,-171,46x35x29,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-136,48.9,-349,42x58x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,467,2.8,-68,36x34x27,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,16,2.6,-365,42x33x24,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,355,150.6,-112,53x151x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,248,47.9,-269,38x57x46,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,751,141.2,162,85x132x53,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,357,162.4,137,49x175x55,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-90,2.7,358,41x33x29,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,939,49.7,100,38x58x42,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-350,3.7,-154,46x35x52,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,229,2.8,-304,47x34x49,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-353,50.1,155,56x59x54,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,494,161.9,-82,54x173x34,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-319,50.4,-174,49x60x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-40,142.8,-413,66x137x51,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-356,3.4,76,40x35x41,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,591,3.0,82,38x34x37,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,926,295.0,236,87x610x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,916,295.0,189,87x610x34,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,916,295.0,138,87x610x20,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,913,295.0,88,73x610x9,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,892,295.0,75,70x610x9,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,862,295.0,86,73x610x8,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,822,295.0,147,87x610x25,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,751,295.0,173,87x610x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,675,295.0,165,87x610x33,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,614,295.0,147,87x610x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,572,295.0,135,87x610x29,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,527,295.0,128,87x610x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,480,295.0,125,87x610x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,437,295.0,122,87x610x52,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,407,295.0,134,87x610x53,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,385,295.0,153,87x610x58,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,355,295.0,198,87x610x63,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,325,295.0,249,87x610x57,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,280,295.0,299,87x610x58,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,233,295.0,350,87x610x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,187,295.0,378,87x610x29,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,125,295.0,407,87x610x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,59,295.0,424,87x610x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-1,295.0,420,87x610x52,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-75,295.0,424,87x610x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-137,295.0,410,87x610x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-197,295.0,383,87x610x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-252,295.0,351,87x610x29,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-293,295.0,296,87x610x59,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-341,295.0,255,87x610x40,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-381,295.0,199,87x610x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-400,295.0,132,87x610x39,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-408,295.0,81,87x610x50,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-419,295.0,15,87x610x51,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-431,295.0,-47,87x610x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-411,295.0,-115,87x610x25,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-344,295.0,-159,71x610x6,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-318,295.0,-198,70x610x7,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-295,295.0,-254,73x610x11,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-281,295.0,-326,87x610x29,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-219,295.0,-360,87x610x47,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-155,295.0,-386,87x610x47,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-101,295.0,-408,87x610x31,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,-40,295.0,-415,87x610x26,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,27,295.0,-392,87x610x16,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,75,295.0,-393,86x610x15,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,150,295.0,-393,87x610x21,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,209,295.0,-370,87x610x54,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,265,295.0,-322,87x610x59,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,306,295.0,-282,87x610x48,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,336,295.0,-230,87x610x24,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,337,295.0,-158,72x610x6,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,358,295.0,-125,72x610x7,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,406,295.0,-108,73x610x14,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,451,295.0,-125,87x610x35,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,494,295.0,-113,87x610x53,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,543,295.0,-124,87x610x34,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,588,295.0,-133,87x610x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,636,295.0,-134,87x610x55,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,691,295.0,-162,87x610x33,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,768,295.0,-170,86x610x30,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,837,295.0,-130,87x610x20,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,874,295.0,-78,73x610x7,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,899,295.0,-74,70x610x7,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,922,295.0,-98,73x610x8,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,912,295.0,-154,87x610x24,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,918,295.0,-204,87x610x34,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,927,295.0,-253,87x610x29,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Edge/NoClimb,edge,902,295.0,0,4x610x100,1,hard,y,y,"KEEP (invisible edge, measured: closed all round)",,,y
+Outside/gate,outside building,439,26.2,0,132x58x29,9,hard,y,y,"KEEP: same clay, colours and mark as the hall; closes the canyon",,,y
+Outside/camp_a,outside building,719,5.0,-69,34x12x31,11,hard,y,y,KEEP: water traders on the trade road,cloth too bright,y,y
+Outside/camp_b,outside building,774,3.7,-63,35x10x23,8,hard,y,y,"KEEP: other layout than camp_a, with trough and wool rail",cloth too bright,y,y
+Props/shade (4 large cloths),removed,,,,,,,y,y,REMOVE,hung in the air (owner find),y,y
+Lines/8 flag lines,removed,,,,,,,y,y,REPLACED,"ends tied to nothing, through walls (owner find)",y,y
+Cliffs/47 hollow blocks,removed,,,,,,,y,y,REPLACED,"hollow, climbable gaps (owner find)",y,y
+RoofSand (33 discs),removed,,,,,,,y,y,REMOVE,flat rippled discs with hard edge on walkway posts and roofs (owner find),y,y
+Details/jars (9 in shops),removed,,,,,,,y,y,REMOVE,stood inside the new shop interior,y,y
+Collision (8 blocks),removed,,,,,,,y,y,REMOVE,invisible blocks left from removed plants,y,y
+Details3/sandtools,removed,288,0,-25,,,,y,y,REMOVE,blocked a shop counter,y,y
+Props/jars,removed,104,0,29,,,,y,y,REMOVE,stuck in the walkway post,y,y

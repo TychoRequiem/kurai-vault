@@ -1,0 +1,29 @@
+﻿type,name_or_xz,items,fault,fixed,looked_at_again,pictures_or_verdict
+area,plaza (0 180),paving stalls well,hard cut at paving edge (2 230),1934 broken stones on the true edge,yes,235878-n7f9ar > 308156-eatr0a; g5-g7 ok
+area,gate (0 448),gate house towers lamps,4 windows above the road had glass behind the wall,new lit glass with bars (gatewin),yes,553463-5n0lo7 > 755592-g6zisx
+area,gorge road (0 520),rock rubble lamps,none,-,yes,356666 359391
+area,south square (0 350),paving benches boards,none,-,yes,387574 386442 388701
+area,southwest (-110 330),houses gravel path,gravel path with hard straight edge,1496 loose stones along all gravel paths,yes,389743 > 756641-1t4lxp 803189
+area,training ground (-235 345),rocks targets,gravel edge,loose stones,yes,454754 459272 463567 (training rocks + board still backlog)
+area,clinic (-90 240),clinic yard walls,none,-,yes,394289 390855 395386
+area,west lane (-95 20),houses path,none,-,yes,421037 419733
+area,tea house and arch (45 60),stairs bridge,none,-,yes,422362 423715
+area,lake shore (150 -20),path quay,none,-,yes,424801 427017 425859
+area,dojo island (240 74),dojo bridges,none,-,yes,428157 429294
+area,west terrace (-275 20),houses paving,none,-,yes,458088 460414 802168
+area,west terrace south (-280 240),houses walls,none,-,yes,455782 456932
+area,upper west terrace (-322 140),houses crates,crates pushed into a buttress,moved 6 studs with colliders,yes,160320-f0tlq0 > 453748-54h1n9
+area,quarry (-260 -170),cart rail crane kiln,path ended in a sharp point,loose stones,yes,715042-p6zuqt > 753212-utc42f
+area,leader hall (0 -280),hall bridge trees,stone buttress stood in front of a window,buttresses of all houses placed again beside the windows,yes,716062-11ulzd > 754383-pl6x56
+area,north terrace (-60 -160),academy lamps,buttress in front of a lit window,same,yes,490586-3xcust > 801156-2l3s86
+area,north terrace east (90 -160),houses path,buttress over a window,same,yes,516014 518943
+area,southeast terrace (270 300),houses shrine,none,-,yes,520099 516921 521237
+area,east high terrace (270 -170),houses well,none,-,yes,522188 517927 523220
+check,props without collider,all props higher than 1.6,only 11 leaf shrubs (walk through on purpose),-,yes,query
+area,interiors (7),academy hall dojo tea smithy clinic shop,shop and clinic roofs nearly black; tea pots flat grey discs,1 warm lamp each (r3_shop r3_clinic); glazed pots with spout and handle,yes,972723 > 1071010418; 957024 > 1071026689; 925159 > 1071650498
+area,buttresses (194),west terrace first,top slab stuck up loose and stones turned 1 degree,slab runs into the wall and stones straight,yes,1071041866 > 1071294070; 1071042787 > 1071395472
+area,shop doorway (58 191),buttress set there earlier this round,doorway blocked,buttress and collider removed; all other doors checked by calculation,yes,1071480588 > 1071648175
+area,southwest and southeast open ground,tracks to 18 doors; 2 stone yards; 59 pebble clumps; 34 dry tufts,empty grey,yes,yes,393130 > 1071397743; 1071072314 > 1071315644
+check,walk,43415 cells from the arrival spot,all 7 interiors reached; return tested from 4 spots plus shop,-,yes,ok
+check,floating,839 props,0 (2 displays stand on indoor floors),-,yes,ok
+check,edge,720 rays at 4 heights,0 gaps,-,yes,ok

@@ -1,0 +1,90 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI in_bath 7672 {'timber': 2876, 'trim': 192, 'iron': 760, 'paper': 192, 'pane2': 12, 'linen': 138, 'cloth2': 388, 'veg': 446, 'trimcloth': 72, 'cutd': 60, 'water': 54, 'stone': 44, 'bamboo': 666, 'ochre': 128, 'straw': 1152, 'cloth': 192, 'rope': 300}
+TRI in_herb 11684 {'trim': 2244, 'timber': 1948, 'bronze': 1988, 'cloth2': 904, 'rope': 522, 'veg': 1658, 'straw': 568, 'bloomr': 360, 'linen': 44, 'stone': 196, 'cloth': 580, 'foil': 448, 'iron': 176, 'pane': 48}
+TRI in_noodle 3168 {'timber': 848, 'cutl': 44, 'iron': 416, 'veg': 108, 'cloth2': 432, 'straw': 936, 'rope': 384}
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+02:00:59 | INFO: Starting glTF 2.0 export
+02:00:59 | INFO: Extracting primitive: in_bath__bamboo
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__cloth
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__cloth2
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__cutd
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__iron
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__linen
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__ochre
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__pane2
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__paper
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__rope
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__stone
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__straw
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__timber
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__trim
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__trimcloth
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__veg
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_bath__water
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__bloomr
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__bronze
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__cloth
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__cloth2
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__foil
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__iron
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__linen
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__pane
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__rope
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__stone
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__straw
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__timber
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__trim
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_herb__veg
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_noodle__cloth2
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_noodle__cutl
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_noodle__iron
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_noodle__rope
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_noodle__straw
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_noodle__timber
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Extracting primitive: in_noodle__veg
+02:00:59 | INFO: Primitives created: 1
+02:00:59 | INFO: Finished glTF 2.0 export in 0.19983983039855957 s
+
+EXPORT C:\Users\matvo\Documents\Claude Game\world-art\leaf/inkit.glb 1677 KB
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

@@ -1,0 +1,460 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+02:47:54 | INFO: Data are loaded, start creating Blender stuff
+02:47:54 | INFO: Blender create Mesh node wall0_2__bed
+02:47:54 | INFO: Blender create Mesh node wall0_2__dust
+02:47:54 | INFO: Blender create Mesh node wall0_2__col0
+02:47:54 | INFO: Blender create Mesh node wall0_2__col1
+02:47:54 | INFO: Blender create Mesh node wall0_2__col2
+02:47:54 | INFO: Blender create Mesh node wall0_2__col3
+02:47:54 | INFO: Blender create Mesh node wall0_2__col4
+02:47:54 | INFO: Blender create Mesh node wall0_2__col5
+02:47:54 | INFO: Blender create Mesh node wall0_3__bed
+02:47:54 | INFO: Blender create Mesh node wall0_3__dust
+02:47:54 | INFO: Blender create Mesh node wall0_3__col0
+02:47:54 | INFO: Blender create Mesh node wall0_3__col1
+02:47:54 | INFO: Blender create Mesh node wall0_3__col2
+02:47:54 | INFO: Blender create Mesh node wall0_3__col3
+02:47:54 | INFO: Blender create Mesh node wall0_3__col4
+02:47:54 | INFO: Blender create Mesh node wall0_3__col5
+02:47:54 | INFO: Blender create Mesh node wall0_3__col6
+02:47:54 | INFO: Blender create Mesh node wall0_3__col7
+02:47:54 | INFO: Blender create Mesh node wall0_8__bed
+02:47:54 | INFO: Blender create Mesh node wall0_8__dust
+02:47:54 | INFO: Blender create Mesh node wall0_8__col0
+02:47:54 | INFO: Blender create Mesh node wall0_8__col1
+02:47:54 | INFO: Blender create Mesh node wall0_8__col2
+02:47:54 | INFO: Blender create Mesh node wall0_8__col3
+02:47:54 | INFO: Blender create Mesh node wall0_8__col4
+02:47:54 | INFO: Blender create Mesh node wall0_8__col5
+02:47:54 | INFO: Blender create Mesh node wall0_8__col6
+02:47:54 | INFO: Blender create Mesh node wall0_8__col7
+02:47:54 | INFO: Blender create Mesh node wall0_11__bed
+02:47:54 | INFO: Blender create Mesh node wall0_11__dust
+02:47:54 | INFO: Blender create Mesh node wall0_11__col0
+02:47:54 | INFO: Blender create Mesh node wall0_11__col1
+02:47:54 | INFO: Blender create Mesh node wall0_11__col2
+02:47:54 | INFO: Blender create Mesh node wall0_11__col3
+02:47:54 | INFO: Blender create Mesh node wall0_11__col4
+02:47:54 | INFO: Blender create Mesh node wall0_11__col5
+02:47:54 | INFO: Blender create Mesh node wall1_0__bed
+02:47:54 | INFO: Blender create Mesh node wall1_0__dust
+02:47:54 | INFO: Blender create Mesh node wall1_2__bed
+02:47:54 | INFO: Blender create Mesh node wall1_2__dust
+02:47:54 | INFO: Blender create Mesh node wall1_7__bed
+02:47:54 | INFO: Blender create Mesh node wall1_7__dust
+02:47:54 | INFO: Blender create Mesh node wall2_1__bed
+02:47:54 | INFO: Blender create Mesh node wall2_1__dust
+02:47:54 | INFO: Blender create Mesh node gorge_high__bed
+02:47:54 | INFO: Blender create Mesh node gorge_high__bed_1
+02:47:55 | INFO: Blender create Mesh node gorge_high__dust
+02:47:55 | INFO: Blender create Mesh node feet_0__bed
+02:47:55 | INFO: Blender create Mesh node feet_0__col0
+02:47:55 | INFO: Blender create Mesh node feet_0__col1
+02:47:55 | INFO: Blender create Mesh node feet_0__dust
+02:47:55 | INFO: Blender create Mesh node feet_0__col2
+02:47:55 | INFO: Blender create Mesh node feet_0__col3
+02:47:55 | INFO: Blender create Mesh node feet_0__col4
+02:47:55 | INFO: Blender create Mesh node feet_0__col5
+02:47:55 | INFO: Blender create Mesh node feet_0__col6
+02:47:55 | INFO: Blender create Mesh node feet_0__col7
+02:47:55 | INFO: Blender create Mesh node feet_0__col8
+02:47:55 | INFO: Blender create Mesh node feet_0__col9
+02:47:55 | INFO: Blender create Mesh node feet_0__col10
+02:47:55 | INFO: Blender create Mesh node feet_0__col11
+02:47:55 | INFO: Blender create Mesh node feet_0__col12
+02:47:55 | INFO: Blender create Mesh node feet_0__col13
+02:47:55 | INFO: Blender create Mesh node feet_0__col14
+02:47:55 | INFO: Blender create Mesh node feet_0__col15
+02:47:55 | INFO: Blender create Mesh node feet_0__col16
+02:47:55 | INFO: Blender create Mesh node feet_0__col17
+02:47:55 | INFO: Blender create Mesh node feet_0__col18
+02:47:55 | INFO: Blender create Mesh node feet_4__bed
+02:47:55 | INFO: Blender create Mesh node feet_4__col0
+02:47:55 | INFO: Blender create Mesh node feet_4__col1
+02:47:55 | INFO: Blender create Mesh node feet_4__dust
+02:47:55 | INFO: Blender create Mesh node feet_4__col2
+02:47:55 | INFO: Blender create Mesh node feet_4__col3
+02:47:55 | INFO: Blender create Mesh node feet_4__col4
+02:47:55 | INFO: Blender create Mesh node feet_4__col5
+02:47:55 | INFO: Blender create Mesh node feet_4__col6
+02:47:55 | INFO: Blender create Mesh node feet_4__col7
+02:47:55 | INFO: Blender create Mesh node feet_4__col8
+02:47:55 | INFO: Blender create Mesh node feet_4__col9
+02:47:55 | INFO: Blender create Mesh node feet_4__col10
+02:47:55 | INFO: Blender create Mesh node feet_4__col11
+02:47:55 | INFO: Blender create Mesh node feet_4__col12
+02:47:55 | INFO: Blender create Mesh node feet_4__col13
+02:47:55 | INFO: Blender create Mesh node feet_4__col14
+02:47:55 | INFO: Blender create Mesh node feet_4__col15
+02:47:55 | INFO: Blender create Mesh node feet_4__col16
+02:47:55 | INFO: Blender create Mesh node feet_4__col17
+02:47:55 | INFO: Blender create Mesh node feet_4__col18
+02:47:55 | INFO: Blender create Mesh node feet_4__col19
+02:47:55 | INFO: Blender create Mesh node feet_4__col20
+02:47:55 | INFO: Blender create Mesh node feet_4__col21
+02:47:55 | INFO: Blender create Mesh node feet_4__col22
+02:47:55 | INFO: Blender create Mesh node feet_4__col23
+02:47:55 | INFO: Blender create Mesh node feet_4__col24
+02:47:55 | INFO: Blender create Mesh node feet_4__col25
+02:47:55 | INFO: Blender create Mesh node feet_4__col26
+02:47:55 | INFO: Blender create Mesh node feet_4__col27
+02:47:55 | INFO: Blender create Mesh node feet_4__col28
+02:47:55 | INFO: Blender create Mesh node feet_4__col29
+02:47:55 | INFO: Blender create Mesh node feet_4__col30
+02:47:55 | INFO: Blender create Mesh node feet_4__col31
+02:47:55 | INFO: Blender create Mesh node feet_4__col32
+02:47:55 | INFO: Blender create Mesh node feet_4__col33
+02:47:55 | INFO: Blender create Mesh node feet_4__col34
+02:47:55 | INFO: Blender create Mesh node feet_4__col35
+02:47:55 | INFO: Blender create Mesh node feet_4__col36
+02:47:55 | INFO: Blender create Mesh node feet_4__col37
+02:47:55 | INFO: glTF import finished in 0.67s
+02:47:55 | INFO: Data are loaded, start creating Blender stuff
+02:47:55 | INFO: Blender create Mesh node wall0_0__bed
+02:47:55 | INFO: Blender create Mesh node wall0_0__dust
+02:47:55 | INFO: Blender create Mesh node wall0_0__col0
+02:47:55 | INFO: Blender create Mesh node wall0_0__col1
+02:47:55 | INFO: Blender create Mesh node wall0_0__col2
+02:47:55 | INFO: Blender create Mesh node wall0_0__col3
+02:47:55 | INFO: Blender create Mesh node wall0_0__col4
+02:47:55 | INFO: Blender create Mesh node wall0_0__col5
+02:47:55 | INFO: Blender create Mesh node wall0_1__bed
+02:47:55 | INFO: Blender create Mesh node wall0_1__dust
+02:47:55 | INFO: Blender create Mesh node wall0_1__col0
+02:47:55 | INFO: Blender create Mesh node wall0_1__col1
+02:47:55 | INFO: Blender create Mesh node wall0_1__col2
+02:47:55 | INFO: Blender create Mesh node wall0_1__col3
+02:47:55 | INFO: Blender create Mesh node wall0_1__col4
+02:47:55 | INFO: Blender create Mesh node wall0_1__col5
+02:47:55 | INFO: Blender create Mesh node wall0_1__col6
+02:47:55 | INFO: Blender create Mesh node wall0_1__col7
+02:47:55 | INFO: Blender create Mesh node wall0_1__col8
+02:47:55 | INFO: Blender create Mesh node wall0_1__col9
+02:47:55 | INFO: Blender create Mesh node wall0_4__bed
+02:47:55 | INFO: Blender create Mesh node wall0_4__dust
+02:47:55 | INFO: Blender create Mesh node wall0_4__col0
+02:47:55 | INFO: Blender create Mesh node wall0_4__col1
+02:47:55 | INFO: Blender create Mesh node wall0_4__col2
+02:47:55 | INFO: Blender create Mesh node wall0_4__col3
+02:47:55 | INFO: Blender create Mesh node wall0_4__col4
+02:47:55 | INFO: Blender create Mesh node wall0_4__col5
+02:47:55 | INFO: Blender create Mesh node wall0_4__col6
+02:47:55 | INFO: Blender create Mesh node wall0_4__col7
+02:47:55 | INFO: Blender create Mesh node wall0_7__bed
+02:47:55 | INFO: Blender create Mesh node wall0_7__dust
+02:47:55 | INFO: Blender create Mesh node wall0_7__col0
+02:47:55 | INFO: Blender create Mesh node wall0_7__col1
+02:47:55 | INFO: Blender create Mesh node wall0_7__col2
+02:47:55 | INFO: Blender create Mesh node wall0_7__col3
+02:47:55 | INFO: Blender create Mesh node wall0_7__col4
+02:47:55 | INFO: Blender create Mesh node wall0_7__col5
+02:47:55 | INFO: Blender create Mesh node wall0_7__col6
+02:47:55 | INFO: Blender create Mesh node wall0_7__col7
+02:47:55 | INFO: Blender create Mesh node wall0_9__bed
+02:47:55 | INFO: Blender create Mesh node wall0_9__dust
+02:47:55 | INFO: Blender create Mesh node wall0_9__col0
+02:47:55 | INFO: Blender create Mesh node wall0_9__col1
+02:47:55 | INFO: Blender create Mesh node wall0_9__col2
+02:47:55 | INFO: Blender create Mesh node wall0_9__col3
+02:47:55 | INFO: Blender create Mesh node wall0_9__col4
+02:47:55 | INFO: Blender create Mesh node wall0_9__col5
+02:47:55 | INFO: Blender create Mesh node wall0_9__col6
+02:47:55 | INFO: Blender create Mesh node wall0_9__col7
+02:47:55 | INFO: Blender create Mesh node wall0_9__col8
+02:47:55 | INFO: Blender create Mesh node wall0_9__col9
+02:47:55 | INFO: Blender create Mesh node wall2_2__bed
+02:47:55 | INFO: Blender create Mesh node wall2_2__dust
+02:47:55 | INFO: Blender create Mesh node wall2_3__bed
+02:47:55 | INFO: Blender create Mesh node wall2_3__dust
+02:47:55 | INFO: Blender create Mesh node wall2_6__bed
+02:47:55 | INFO: Blender create Mesh node wall2_6__dust
+02:47:55 | INFO: Blender create Mesh node wall2_7__bed
+02:47:55 | INFO: Blender create Mesh node wall2_7__dust
+02:47:55 | INFO: Blender create Mesh node gorge__bed
+02:47:55 | INFO: Blender create Mesh node gorge__bed_1
+02:47:55 | INFO: Blender create Mesh node gorge__dust
+02:47:55 | INFO: Blender create Mesh node gorge__col0
+02:47:55 | INFO: Blender create Mesh node gorge__col1
+02:47:55 | INFO: Blender create Mesh node gorge__col2
+02:47:55 | INFO: Blender create Mesh node gorge__col3
+02:47:55 | INFO: Blender create Mesh node gorge__col4
+02:47:55 | INFO: Blender create Mesh node gorge__col5
+02:47:55 | INFO: Blender create Mesh node gorge__col6
+02:47:55 | INFO: Blender create Mesh node gorge__col7
+02:47:55 | INFO: Blender create Mesh node gorge__col8
+02:47:55 | INFO: Blender create Mesh node gorge__col9
+02:47:55 | INFO: Blender create Mesh node gorge__col10
+02:47:55 | INFO: Blender create Mesh node gorge__col11
+02:47:55 | INFO: Blender create Mesh node gorge__col12
+02:47:55 | INFO: Blender create Mesh node gorge__col13
+02:47:55 | INFO: Blender create Mesh node gorge__col14
+02:47:55 | INFO: Blender create Mesh node gorge__col15
+02:47:55 | INFO: Blender create Mesh node gorge__col16
+02:47:55 | INFO: Blender create Mesh node gorge__col17
+02:47:55 | INFO: Blender create Mesh node gorge__col18
+02:47:55 | INFO: Blender create Mesh node gorge__col19
+02:47:55 | INFO: Blender create Mesh node gorge__col20
+02:47:55 | INFO: Blender create Mesh node gorge__col21
+02:47:55 | INFO: Blender create Mesh node gorge__col22
+02:47:55 | INFO: Blender create Mesh node gorge__col23
+02:47:55 | INFO: Blender create Mesh node gorge__col24
+02:47:55 | INFO: Blender create Mesh node gorge__col25
+02:47:55 | INFO: Blender create Mesh node gorge__col26
+02:47:55 | INFO: Blender create Mesh node gorge__col27
+02:47:55 | INFO: Blender create Mesh node gorge__col28
+02:47:55 | INFO: Blender create Mesh node gorge__col29
+02:47:55 | INFO: Blender create Mesh node gorge__col30
+02:47:55 | INFO: Blender create Mesh node gorge__col31
+02:47:55 | INFO: Blender create Mesh node gorge__col32
+02:47:55 | INFO: Blender create Mesh node gorge__col33
+02:47:55 | INFO: Blender create Mesh node gorge__col34
+02:47:55 | INFO: Blender create Mesh node gorge__col35
+02:47:55 | INFO: Blender create Mesh node gorge__col36
+02:47:55 | INFO: Blender create Mesh node gorge__col37
+02:47:55 | INFO: Blender create Mesh node feet_2__bed
+02:47:55 | INFO: Blender create Mesh node feet_2__col0
+02:47:55 | INFO: Blender create Mesh node feet_2__col1
+02:47:55 | INFO: Blender create Mesh node feet_2__col2
+02:47:55 | INFO: Blender create Mesh node feet_2__col3
+02:47:55 | INFO: Blender create Mesh node feet_2__dust
+02:47:55 | INFO: Blender create Mesh node feet_2__col4
+02:47:55 | INFO: Blender create Mesh node feet_2__col5
+02:47:55 | INFO: Blender create Mesh node feet_2__col6
+02:47:55 | INFO: Blender create Mesh node feet_2__col7
+02:47:55 | INFO: Blender create Mesh node feet_2__col8
+02:47:55 | INFO: Blender create Mesh node feet_2__col9
+02:47:55 | INFO: Blender create Mesh node feet_2__col10
+02:47:55 | INFO: Blender create Mesh node feet_2__col11
+02:47:55 | INFO: Blender create Mesh node feet_2__col12
+02:47:55 | INFO: Blender create Mesh node feet_3__bed
+02:47:55 | INFO: Blender create Mesh node feet_3__dust
+02:47:55 | INFO: Blender create Mesh node feet_3__col0
+02:47:55 | INFO: Blender create Mesh node feet_3__col1
+02:47:55 | INFO: Blender create Mesh node feet_3__col2
+02:47:55 | INFO: Blender create Mesh node feet_3__col3
+02:47:55 | INFO: Blender create Mesh node feet_3__col4
+02:47:55 | INFO: Blender create Mesh node feet_3__col5
+02:47:55 | INFO: Blender create Mesh node feet_3__col6
+02:47:55 | INFO: Blender create Mesh node feet_3__col7
+02:47:55 | INFO: Blender create Mesh node feet_3__col8
+02:47:55 | INFO: Blender create Mesh node feet_3__col9
+02:47:55 | INFO: Blender create Mesh node feet_3__col10
+02:47:55 | INFO: Blender create Mesh node feet_3__col11
+02:47:55 | INFO: Blender create Mesh node feet_3__col12
+02:47:55 | INFO: Blender create Mesh node feet_3__col13
+02:47:55 | INFO: Blender create Mesh node feet_3__col14
+02:47:55 | INFO: Blender create Mesh node feet_3__col15
+02:47:55 | INFO: Blender create Mesh node feet_3__col16
+02:47:55 | INFO: Blender create Mesh node feet_3__col17
+02:47:55 | INFO: Blender create Mesh node feet_3__col18
+02:47:55 | INFO: Blender create Mesh node feet_3__col19
+02:47:55 | INFO: Blender create Mesh node feet_3__col20
+02:47:55 | INFO: Blender create Mesh node feet_3__col21
+02:47:55 | INFO: Blender create Mesh node feet_3__col22
+02:47:55 | INFO: Blender create Mesh node feet_3__col23
+02:47:55 | INFO: Blender create Mesh node feet_3__col24
+02:47:55 | INFO: Blender create Mesh node feet_3__col25
+02:47:55 | INFO: Blender create Mesh node feet_3__col26
+02:47:55 | INFO: Blender create Mesh node feet_3__col27
+02:47:55 | INFO: Blender create Mesh node feet_3__col28
+02:47:55 | INFO: Blender create Mesh node feet_3__col29
+02:47:55 | INFO: Blender create Mesh node feet_3__col30
+02:47:55 | INFO: Blender create Mesh node feet_3__col31
+02:47:55 | INFO: glTF import finished in 0.71s
+02:47:55 | INFO: Data are loaded, start creating Blender stuff
+02:47:55 | INFO: Blender create Mesh node wall0_5__bed
+02:47:56 | INFO: Blender create Mesh node wall0_5__dust
+02:47:56 | INFO: Blender create Mesh node wall0_5__col0
+02:47:56 | INFO: Blender create Mesh node wall0_5__col1
+02:47:56 | INFO: Blender create Mesh node wall0_5__col2
+02:47:56 | INFO: Blender create Mesh node wall0_5__col3
+02:47:56 | INFO: Blender create Mesh node wall0_5__col4
+02:47:56 | INFO: Blender create Mesh node wall0_5__col5
+02:47:56 | INFO: Blender create Mesh node wall0_5__col6
+02:47:56 | INFO: Blender create Mesh node wall0_5__col7
+02:47:56 | INFO: Blender create Mesh node wall0_6__bed
+02:47:56 | INFO: Blender create Mesh node wall0_6__dust
+02:47:56 | INFO: Blender create Mesh node wall0_6__col0
+02:47:56 | INFO: Blender create Mesh node wall0_6__col1
+02:47:56 | INFO: Blender create Mesh node wall0_6__col2
+02:47:56 | INFO: Blender create Mesh node wall0_6__col3
+02:47:56 | INFO: Blender create Mesh node wall0_6__col4
+02:47:56 | INFO: Blender create Mesh node wall0_6__col5
+02:47:56 | INFO: Blender create Mesh node wall0_10__bed
+02:47:56 | INFO: Blender create Mesh node wall0_10__dust
+02:47:56 | INFO: Blender create Mesh node wall0_10__col0
+02:47:56 | INFO: Blender create Mesh node wall0_10__col1
+02:47:56 | INFO: Blender create Mesh node wall0_10__col2
+02:47:56 | INFO: Blender create Mesh node wall0_10__col3
+02:47:56 | INFO: Blender create Mesh node wall0_10__col4
+02:47:56 | INFO: Blender create Mesh node wall0_10__col5
+02:47:56 | INFO: Blender create Mesh node wall0_10__col6
+02:47:56 | INFO: Blender create Mesh node wall0_10__col7
+02:47:56 | INFO: Blender create Mesh node wall1_1__bed
+02:47:56 | INFO: Blender create Mesh node wall1_1__dust
+02:47:56 | INFO: Blender create Mesh node wall1_3__bed
+02:47:56 | INFO: Blender create Mesh node wall1_3__dust
+02:47:56 | INFO: Blender create Mesh node wall1_4__bed
+02:47:56 | INFO: Blender create Mesh node wall1_4__dust
+02:47:56 | INFO: Blender create Mesh node wall1_5__bed
+02:47:56 | INFO: Blender create Mesh node wall1_5__dust
+02:47:56 | INFO: Blender create Mesh node wall1_6__bed
+02:47:56 | INFO: Blender create Mesh node wall1_6__dust
+02:47:56 | INFO: Blender create Mesh node wall2_0__bed
+02:47:56 | INFO: Blender create Mesh node wall2_0__dust
+02:47:56 | INFO: Blender create Mesh node wall2_4__bed
+02:47:56 | INFO: Blender create Mesh node wall2_4__dust
+02:47:56 | INFO: Blender create Mesh node wall2_5__bed
+02:47:56 | INFO: Blender create Mesh node wall2_5__dust
+02:47:56 | INFO: Blender create Mesh node feet_1__bed
+02:47:56 | INFO: Blender create Mesh node feet_1__col0
+02:47:56 | INFO: Blender create Mesh node feet_1__col1
+02:47:56 | INFO: Blender create Mesh node feet_1__col2
+02:47:56 | INFO: Blender create Mesh node feet_1__col3
+02:47:56 | INFO: Blender create Mesh node feet_1__col4
+02:47:56 | INFO: Blender create Mesh node feet_1__col5
+02:47:56 | INFO: Blender create Mesh node feet_1__col6
+02:47:56 | INFO: Blender create Mesh node feet_1__col7
+02:47:56 | INFO: Blender create Mesh node feet_1__col8
+02:47:56 | INFO: Blender create Mesh node feet_1__col9
+02:47:56 | INFO: Blender create Mesh node feet_1__dust
+02:47:56 | INFO: Blender create Mesh node feet_1__col10
+02:47:56 | INFO: Blender create Mesh node feet_1__col11
+02:47:56 | INFO: Blender create Mesh node feet_1__col12
+02:47:56 | INFO: Blender create Mesh node feet_1__col13
+02:47:56 | INFO: Blender create Mesh node feet_1__col14
+02:47:56 | INFO: Blender create Mesh node feet_1__col15
+02:47:56 | INFO: Blender create Mesh node feet_1__col16
+02:47:56 | INFO: Blender create Mesh node feet_1__col17
+02:47:56 | INFO: Blender create Mesh node feet_1__col18
+02:47:56 | INFO: Blender create Mesh node feet_1__col19
+02:47:56 | INFO: Blender create Mesh node feet_1__col20
+02:47:56 | INFO: Blender create Mesh node feet_1__col21
+02:47:56 | INFO: Blender create Mesh node feet_1__col22
+02:47:56 | INFO: Blender create Mesh node feet_1__col23
+02:47:56 | INFO: Blender create Mesh node feet_5__bed
+02:47:56 | INFO: Blender create Mesh node feet_5__dust
+02:47:56 | INFO: Blender create Mesh node feet_5__col0
+02:47:56 | INFO: Blender create Mesh node feet_5__col1
+02:47:56 | INFO: Blender create Mesh node feet_5__col2
+02:47:56 | INFO: Blender create Mesh node feet_5__col3
+02:47:56 | INFO: Blender create Mesh node feet_5__col4
+02:47:56 | INFO: Blender create Mesh node feet_5__col5
+02:47:56 | INFO: Blender create Mesh node feet_5__col6
+02:47:56 | INFO: Blender create Mesh node feet_5__col7
+02:47:56 | INFO: Blender create Mesh node feet_5__col8
+02:47:56 | INFO: Blender create Mesh node feet_5__col9
+02:47:56 | INFO: Blender create Mesh node feet_5__col10
+02:47:56 | INFO: Blender create Mesh node feet_5__col11
+02:47:56 | INFO: Blender create Mesh node feet_5__col12
+02:47:56 | INFO: Blender create Mesh node feet_5__col13
+02:47:56 | INFO: Blender create Mesh node feet_5__col14
+02:47:56 | INFO: Blender create Mesh node feet_5__col15
+02:47:56 | INFO: Blender create Mesh node feet_5__col16
+02:47:56 | INFO: Blender create Mesh node feet_5__col17
+02:47:56 | INFO: Blender create Mesh node feet_5__col18
+02:47:56 | INFO: Blender create Mesh node feet_5__col19
+02:47:56 | INFO: Blender create Mesh node arch_span__bed
+02:47:56 | INFO: Blender create Mesh node arch_span__dust
+02:47:56 | INFO: Blender create Mesh node arch_span__col0
+02:47:56 | INFO: Blender create Mesh node arch_span__col1
+02:47:56 | INFO: Blender create Mesh node arch_span__col2
+02:47:56 | INFO: Blender create Mesh node arch_span__col3
+02:47:56 | INFO: Blender create Mesh node arch_span__col4
+02:47:56 | INFO: Blender create Mesh node arch_span__col5
+02:47:56 | INFO: glTF import finished in 0.66s
+TRI wall0_0__bed 4073 -> 3461 dim [1.0, 1.0, 1.0]
+TRI wall0_10__bed 4911 -> 4174 dim [1.0, 1.0, 1.0]
+TRI wall0_11__bed 4183 -> 3552 dim [1.0, 1.0, 1.0]
+TRI wall0_1__bed 6967 -> 5920 dim [1.0, 1.0, 1.0]
+TRI wall0_2__bed 3573 -> 3034 dim [1.0, 1.0, 1.0]
+TRI wall0_3__bed 5051 -> 4292 dim [1.0, 1.0, 1.0]
+TRI wall0_4__bed 4924 -> 4185 dim [1.0, 1.0, 1.0]
+TRI wall0_5__bed 5515 -> 4686 dim [1.0, 1.0, 1.0]
+TRI wall0_6__bed 4148 -> 3524 dim [1.0, 1.0, 1.0]
+TRI wall0_7__bed 5543 -> 4710 dim [1.0, 1.0, 1.0]
+TRI wall0_8__bed 5487 -> 4663 dim [1.0, 1.0, 1.0]
+TRI wall0_9__bed 6627 -> 5631 dim [1.0, 1.0, 1.0]
+TRI wall1_0__bed 4894 -> 2201 dim [0.994, 0.997, 1.001]
+TRI wall1_1__bed 7450 -> 3351 dim [0.998, 0.999, 1.001]
+TRI wall1_2__bed 6428 -> 2892 dim [0.999, 0.996, 1.0]
+TRI wall1_3__bed 7540 -> 3393 dim [0.987, 0.998, 1.0]
+TRI wall1_4__bed 7344 -> 3304 dim [0.996, 0.998, 1.0]
+TRI wall1_5__bed 6886 -> 3098 dim [0.999, 0.996, 1.0]
+TRI wall1_6__bed 8166 -> 3673 dim [0.998, 0.997, 1.0]
+TRI wall1_7__bed 7142 -> 3213 dim [0.997, 0.996, 1.0]
+TRI wall2_0__bed 4064 -> 1544 dim [0.989, 0.998, 1.0]
+TRI wall2_1__bed 3610 -> 1370 dim [0.996, 0.995, 1.0]
+TRI wall2_2__bed 5762 -> 2189 dim [0.997, 0.998, 1.0]
+TRI wall2_3__bed 3628 -> 1378 dim [0.992, 0.993, 1.0]
+TRI wall2_4__bed 5534 -> 2101 dim [0.988, 0.997, 1.0]
+TRI wall2_5__bed 6320 -> 2401 dim [0.998, 0.999, 1.0]
+TRI wall2_6__bed 6496 -> 2468 dim [0.996, 0.998, 1.0]
+TRI wall2_7__bed 3874 -> 1472 dim [0.991, 0.995, 0.999]
+TRI total 156140 -> 91880
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+02:47:58 | INFO: Starting glTF 2.0 export
+02:47:58 | INFO: Extracting primitive: wall0_0__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_1__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_2__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_3__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_4__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_5__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_6__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_7__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_8__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_9__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_10__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall0_11__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall1_0__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall1_1__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall1_2__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall1_3__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall1_4__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall1_5__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall1_6__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall1_7__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall2_0__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall2_1__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall2_2__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall2_3__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall2_4__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall2_5__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall2_6__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Extracting primitive: wall2_7__bed
+02:47:58 | INFO: Primitives created: 1
+02:47:58 | INFO: Finished glTF 2.0 export in 0.29912734031677246 s
+
+EXPORT done 28
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

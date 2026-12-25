@@ -1,0 +1,1 @@
+{'Vest': 3050, 'Belt': 534, 'Sleeve': 690, 'Trouser': 598, 'ShirtBody': 420, 'Boots': 1403, 'ArmGuard': 820, 'Headband': 998, 'ThighPouch': 408} total 12432

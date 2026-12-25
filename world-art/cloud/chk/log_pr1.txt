@@ -1,0 +1,219 @@
+00:09.609  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampc_0.jpg'
+00:15.031  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampc_1.jpg'
+00:19.781  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampc_2.jpg'
+00:24.734  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampc_3.jpg'
+00:29.797  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_banner_0.jpg'
+00:34.984  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_banner_1.jpg'
+00:39.250  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_banner_2.jpg'
+00:43.890  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_banner_3.jpg'
+00:47.906  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_flowerbox_0.jpg'
+00:53.156  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_flowerbox_1.jpg'
+00:59.047  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_flowerbox_2.jpg'
+01:04.047  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_flowerbox_3.jpg'
+01:09.312  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_oretools_0.jpg'
+01:14.578  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_oretools_1.jpg'
+01:19.656  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_oretools_2.jpg'
+01:24.250  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_oretools_3.jpg'
+01:29.140  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_fence_0.jpg'
+01:34.281  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_fence_1.jpg'
+01:39.531  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_fence_2.jpg'
+01:44.219  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_fence_3.jpg'
+01:49.594  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_a_0.jpg'
+01:55.219  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_a_1.jpg'
+02:00.781  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_a_2.jpg'
+02:05.969  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_a_3.jpg'
+02:11.125  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_b_0.jpg'
+02:16.469  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_b_1.jpg'
+02:21.875  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_b_2.jpg'
+02:27.109  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_b_3.jpg'
+02:32.484  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_c_0.jpg'
+02:37.797  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_c_1.jpg'
+02:43.453  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_c_2.jpg'
+02:48.609  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_stall_c_3.jpg'
+02:53.750  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_sacks_0.jpg'
+02:58.859  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_sacks_1.jpg'
+03:04.031  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_sacks_2.jpg'
+03:08.969  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_sacks_3.jpg'
+03:14.453  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pots_0.jpg'
+03:19.984  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pots_1.jpg'
+03:25.125  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pots_2.jpg'
+03:29.875  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pots_3.jpg'
+03:35.156  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_tableout_0.jpg'
+03:40.531  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_tableout_1.jpg'
+03:46.297  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_tableout_2.jpg'
+03:51.015  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_tableout_3.jpg'
+03:56.031  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_notice_0.jpg'
+04:01.469  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_notice_1.jpg'
+04:06.812  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_notice_2.jpg'
+04:11.734  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_notice_3.jpg'
+04:17.437  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_woodpile_0.jpg'
+04:22.890  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_woodpile_1.jpg'
+04:28.469  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_woodpile_2.jpg'
+04:33.640  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_woodpile_3.jpg'
+04:39.187  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampline_0.jpg'
+04:44.578  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampline_1.jpg'
+04:49.515  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampline_2.jpg'
+04:55.203  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lampline_3.jpg'
+05:01.047  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_crates_0.jpg'
+05:06.781  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_crates_1.jpg'
+05:12.390  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_crates_2.jpg'
+05:17.469  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_crates_3.jpg'
+05:22.812  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_barrels_0.jpg'
+05:28.125  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_barrels_1.jpg'
+05:33.625  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_barrels_2.jpg'
+05:38.547  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_barrels_3.jpg'
+05:43.390  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_well_0.jpg'
+05:48.453  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_well_1.jpg'
+05:53.390  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_well_2.jpg'
+05:57.890  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_well_3.jpg'
+06:02.640  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_bench__0.jpg'
+06:07.656  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_bench__1.jpg'
+06:12.406  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_bench__2.jpg'
+06:16.937  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_bench__3.jpg'
+06:22.109  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cart_0.jpg'
+06:27.406  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cart_1.jpg'
+06:32.656  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cart_2.jpg'
+06:37.344  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cart_3.jpg'
+06:41.906  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_planter_0.jpg'
+06:46.953  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_planter_1.jpg'
+06:52.062  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_planter_2.jpg'
+06:56.437  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_planter_3.jpg'
+07:01.297  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_sign__0.jpg'
+07:06.359  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_sign__1.jpg'
+07:11.281  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_sign__2.jpg'
+07:15.765  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_sign__3.jpg'
+07:20.719  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shrine_0.jpg'
+07:25.890  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shrine_1.jpg'
+07:31.484  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shrine_2.jpg'
+07:36.140  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shrine_3.jpg'
+07:41.500  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lstone_0.jpg'
+07:46.687  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lstone_1.jpg'
+07:51.984  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lstone_2.jpg'
+07:56.703  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_lstone_3.jpg'
+08:01.890  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_rowboat_0.jpg'
+08:07.219  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_rowboat_1.jpg'
+08:12.562  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_rowboat_2.jpg'
+08:17.125  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_rowboat_3.jpg'
+08:22.125  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pier_0.jpg'
+08:27.578  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pier_1.jpg'
+08:32.359  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pier_2.jpg'
+08:37.047  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pier_3.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI lampc 402 {'stone': 72, 'red': 132, 'gold': 24, 'iron': 20, 'timber': 64, 'paper': 90}
+TRI banner 352 {'stone': 40, 'timber': 132, 'gold': 24, 'cloth': 16, 'sail': 44, 'rope': 96}
+TRI flowerbox 558 {'stone': 18, 'moss': 44, 'leaf4': 496}
+TRI oretools 1056 {'trim': 44, 'timber': 96, 'bronze': 96, 'coal': 480, 'straw': 160, 'vegg': 144, 'iron': 36}
+TRI fence 220 {'red': 132, 'timber': 88}
+TRI stall_a 4168 {'timber': 584, 'cloth': 72, 'sail': 72, 'trim': 188, 'board': 36, 'pale': 36, 'fishd': 2888, 'rope': 112, 'iron': 132, 'paper': 48}
+TRI stall_b 3628 {'timber': 584, 'green': 72, 'sail': 72, 'trim': 56, 'board': 36, 'straw': 800, 'vegg': 1188, 'veg': 432, 'rust': 144, 'rope': 64, 'iron': 132, 'paper': 48}
+TRI stall_c 2186 {'timber': 800, 'rust': 148, 'gold': 148, 'trim': 56, 'board': 36, 'cloth': 76, 'sail': 72, 'green': 40, 'verdi': 228, 'stone': 282, 'bronze': 120, 'iron': 132, 'paper': 48}
+TRI sacks 872 {'straw': 440, 'rope': 96, 'vegg': 72, 'veg': 144, 'stone': 120}
+TRI pots 480 {'stone': 240, 'verdi': 120, 'bronze': 120}
+TRI tableout 624 {'trim': 152, 'timber': 180, 'iron': 54, 'verdi': 162, 'bronze': 48, 'sail': 18, 'paper': 10}
+TRI notice 864 {'timber': 724, 'board': 44, 'sail': 60, 'tileb': 36}
+TRI woodpile 736 {'logb': 560, 'timber': 176}
+TRI lampline 1478 {'timber': 472, 'stone': 88, 'tileb': 88, 'rope': 170, 'iron': 120, 'paper': 540}
+TRI crates 1044 {'trim': 48, 'timber': 576, 'fish': 420}
+TRI barrels 792 {'trim': 360, 'iron': 432}
+TRI well 1314 {'stone': 220, 'pane': 16, 'timber': 852, 'rope': 52, 'trim': 80, 'iron': 30, 'tileb': 64}
+TRI bench_ 132 {'_trim': 44, '_stone': 88}
+TRI cart 1528 {'trim': 176, 'board': 132, 'timber': 1004, 'iron': 144, 'rope': 72}
+TRI planter 176 {'stone': 140, 'moss': 36}
+TRI sign_ 220 {'_timber': 44, '_stone': 44, '_trim': 88, '_tileb': 44}
+TRI shrine 1486 {'stone': 116, 'timber': 952, 'board': 52, 'trim': 44, 'tile': 64, 'bronze': 64, 'paper': 48, 'rope': 110, 'sail': 36}
+TRI lstone 568 {'stone': 464, 'paper': 40, 'moss': 64}
+TRI rowboat 1376 {'board': 336, 'trim': 616, 'timber': 424}
+TRI pier 1364 {'trim': 792, 'timber': 356, 'iron': 216}
+CHECK lampc: shells 9, floating 8, doubled faces 0, open shells 3
+   FLOAT red [0.0, 0.0, 7.0] [0.7, 0.7, 12.8]
+   FLOAT red [0.0, -1.3, 12.8] [0.5, 3.7, 0.9]
+   FLOAT red [0.0, -1.2, 11.7] [0.3, 2.2, 2.4]
+   FLOAT gold [0.0, 0.0, 13.9] [1.4, 1.4, 1.2]
+   FLOAT iron [0.0, -2.8, 12.6] [0.1, 0.1, 0.5]
+   FLOAT timber [0.0, -2.8, 12.2] [1.0, 1.0, 0.2]
+   FLOAT timber [0.0, -2.8, 9.4] [1.0, 1.0, 0.3]
+   FLOAT paper [0.0, -2.8, 10.8] [2.5, 2.4, 2.6]
+CHECK banner: shells 18, floating 17, doubled faces 0, open shells 8
+   FLOAT timber [0.0, 0.0, 12.7] [0.6, 0.6, 24.6]
+   FLOAT timber [2.2, 0.0, 24.0] [5.4, 0.3, 0.3]
+   FLOAT timber [2.2, 0.0, 10.2] [5.4, 0.3, 0.3]
+   FLOAT gold [0.0, 0.0, 25.6] [1.2, 1.2, 1.5]
+   FLOAT cloth [2.7, 0.1, 17.1] [3.7, 0.3, 13.6]
+   FLOAT cloth [2.7, 0.2, 17.1] [3.7, 0.3, 13.6]
+   FLOAT sail [1.0, 0.1, 17.1] [0.3, 0.3, 13.6]
+   FLOAT sail [4.3, 0.1, 17.1] [0.3, 0.3, 13.6]
+   FLOAT sail [1.0, 0.2, 17.1] [0.3, 0.3, 13.6]
+   FLOAT sail [4.3, 0.2, 17.1] [0.3, 0.3, 13.6]
+   FLOAT sail [2.7, 0.3, 17.2] [2.5, 0.1, 2.5]
+   FLOAT rope [0.9, 0.0, 23.9] [0.1, 0.1, 0.5]
+   FLOAT rope [0.9, 0.0, 10.1] [0.1, 0.1, 0.5]
+   FLOAT rope [2.7, 0.0, 23.9] [0.1, 0.1, 0.5]
+CHECK flowerbox: shells 86, floating 0, doubled faces 0, open shells 81
+CHECK oretools: shells 35, floating 0, doubled faces 0, open shells 0
+CHECK fence: shells 5, floating 0, doubled faces 0, open shells 0
+CHECK stall_a: shells 137, floating 0, doubled faces 0, open shells 32
+CHECK stall_b: shells 148, floating 0, doubled faces 0, open shells 34
+CHECK stall_c: shells 101, floating 0, doubled faces 0, open shells 40
+CHECK sacks: shells 17, floating 0, doubled faces 0, open shells 3
+CHECK pots: shells 4, floating 0, doubled faces 0, open shells 0
+CHECK tableout: shells 26, floating 0, doubled faces 0, open shells 1
+CHECK notice: shells 35, floating 25, doubled faces 0, open shells 6
+   FLOAT timber [0.0, 0.0, 8.9] [8.3, 3.0, 2.4]
+   FLOAT timber [-3.8, -1.2, 8.1] [0.7, 1.3, 1.3]
+   FLOAT timber [-4.0, -0.8, 8.7] [0.8, 1.4, 1.4]
+   FLOAT timber [-4.1, -0.2, 9.4] [0.8, 1.4, 1.4]
+   FLOAT timber [3.8, -1.2, 8.1] [0.7, 1.3, 1.3]
+   FLOAT timber [4.0, -0.8, 8.7] [0.8, 1.4, 1.4]
+   FLOAT timber [4.1, -0.2, 9.4] [0.8, 1.4, 1.4]
+   FLOAT timber [-3.8, 1.2, 8.1] [0.7, 1.3, 1.3]
+   FLOAT timber [-4.0, 0.8, 8.7] [0.8, 1.4, 1.4]
+   FLOAT timber [-4.1, 0.2, 9.4] [0.8, 1.4, 1.4]
+   FLOAT timber [3.8, 1.2, 8.1] [0.7, 1.3, 1.3]
+   FLOAT timber [4.0, 0.8, 8.7] [0.8, 1.4, 1.4]
+   FLOAT timber [4.1, 0.2, 9.4] [0.8, 1.4, 1.4]
+   FLOAT timber [0.0, -0.8, 7.8] [6.2, 0.0, 1.4]
+CHECK woodpile: shells 24, floating 0, doubled faces 0, open shells 0
+CHECK lampline: shells 31, floating 0, doubled faces 0, open shells 6
+CHECK crates: shells 62, floating 0, doubled faces 0, open shells 0
+CHECK barrels: shells 9, floating 0, doubled faces 0, open shells 6
+CHECK well: shells 40, floating 30, doubled faces 0, open shells 8
+   FLOAT timber [0.0, 0.0, 11.6] [10.3, 6.0, 4.1]
+   FLOAT timber [-4.5, -2.6, 10.2] [0.7, 1.6, 1.5]
+   FLOAT timber [-4.7, -1.9, 11.0] [0.7, 1.6, 1.6]
+   FLOAT timber [-4.9, -1.1, 11.9] [0.7, 1.7, 1.7]
+   FLOAT timber [-5.1, -0.4, 12.9] [0.8, 1.7, 1.7]
+   FLOAT timber [4.5, -2.6, 10.2] [0.7, 1.6, 1.5]
+   FLOAT timber [4.7, -1.9, 11.0] [0.7, 1.6, 1.6]
+   FLOAT timber [4.9, -1.1, 11.9] [0.7, 1.7, 1.7]
+   FLOAT timber [5.1, -0.4, 12.9] [0.8, 1.7, 1.7]
+   FLOAT timber [-4.5, 2.6, 10.2] [0.7, 1.6, 1.5]
+   FLOAT timber [-4.7, 1.9, 11.0] [0.7, 1.6, 1.6]
+   FLOAT timber [-4.9, 1.1, 11.9] [0.7, 1.7, 1.7]
+   FLOAT timber [-5.1, 0.4, 12.9] [0.8, 1.7, 1.7]
+   FLOAT timber [4.5, 2.6, 10.2] [0.7, 1.6, 1.5]
+CHECK bench_: shells 3, floating 0, doubled faces 0, open shells 0
+CHECK cart: shells 68, floating 24, doubled faces 0, open shells 2
+   FLOAT trim [0.0, 0.0, 2.6] [7.4, 4.0, 0.3]
+   FLOAT trim [-2.0, -0.5, 3.8] [2.0, 2.0, 2.4]
+   FLOAT trim [0.6, 0.4, 3.5] [2.1, 2.1, 1.6]
+   FLOAT board [0.0, -2.0, 3.4] [7.4, 0.2, 1.4]
+   FLOAT board [0.0, 2.0, 3.4] [7.4, 0.2, 1.4]
+   FLOAT board [-3.6, 0.0, 3.4] [0.2, 3.8, 1.4]
+   FLOAT timber [2.3, -1.4, 2.6] [11.8, 0.6, 0.9]
+   FLOAT timber [2.3, 1.4, 2.6] [11.8, 0.6, 0.9]
+   FLOAT timber [7.9, 0.0, 2.9] [0.3, 3.0, 0.3]
+   FLOAT timber [-0.2, -0.6, 3.6] [0.3, 0.3, 1.7]
+   FLOAT timber [-0.4, 1.2, 3.6] [0.3, 0.3, 1.7]
+   FLOAT timber [-0.4, 0.3, 3.0] [0.4, 1.9, 0.3]
+   FLOAT timber [0.7, -0.6, 3.0] [1.9, 0.4, 0.3]
+   FLOAT timber [-0.4, 0.3, 4.2] [0.4, 1.9, 0.3]
+CHECK planter: shells 2, floating 0, doubled faces 0, open shells 2
+CHECK sign_: shells 5, floating 0, doubled faces 0, open shells 0
+CHECK shrine: shells 53, floating 0, doubled faces 0, open shells 10
+CHECK lstone: shells 8, floating 0, doubled faces 0, open shells 0
+CHECK rowboat: shells 36, floating 0, doubled faces 0, open shells 2
+CHECK pier: shells 33, floating 0, doubled faces 0, open shells 4
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

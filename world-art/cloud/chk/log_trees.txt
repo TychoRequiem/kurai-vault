@@ -1,0 +1,124 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TREE pine_a: PASS | clumps 6, least hold 2.8, trunk in crown 2.8
+TRI pine_a 2564 {'bark': 1510, 'leaf4': 1054}
+TREE pine_b: PASS | clumps 6, least hold 3.2, trunk in crown 3.7
+TRI pine_b 2564 {'bark': 1510, 'leaf4': 1054}
+TREE pine_c: PASS | clumps 5, least hold 2.4, trunk in crown 2.4
+TRI pine_c 2248 {'bark': 1356, 'leaf4': 892}
+TREE umb_a: PASS | clumps 7, least hold 6.0, trunk in crown 6.0
+TRI umb_a 4438 {'bark': 2424, 'leaf4': 2014}
+TREE umb_b: PASS | clumps 6, least hold 4.0, trunk in crown 4.0
+TRI umb_b 3934 {'bark': 2168, 'leaf4': 1766}
+TREE cyp_a: PASS | clumps 7, least hold 5.7, trunk in crown 5.7
+TRI cyp_a 1922 {'bark': 312, 'leaf4': 1610}
+TREE cyp_b: PASS | clumps 6, least hold 3.8, trunk in crown 3.8
+TRI cyp_b 1676 {'bark': 312, 'leaf4': 1364}
+TREE shrub: PASS | clumps 3, least hold 2.0, trunk in crown 2.2
+TRI shrub 602 {'bark': 108, 'leaf4': 494}
+TREE cedar_a: PASS | clumps 14, least hold 3.0, trunk in crown 9.6
+TRI cedar_a 4704 {'bark': 816, 'branch': 1404, 'leaf4': 2484}
+TREE cedar_b: PASS | clumps 11, least hold 2.6, trunk in crown 7.7
+TRI cedar_b 3742 {'bark': 816, 'branch': 936, 'leaf4': 1990}
+TRI under_a 748 {'fern': 96, 'basalt': 192, 'moss': 192, 'leaf4': 268}
+TRI under_b 508 {'fern': 120, 'basalt': 128, 'moss': 128, 'leaf4': 132}
+TRI under_c 864 {'fern': 60, 'basalt': 128, 'moss': 128, 'leaf4': 548}
+TRI reeds 24 {'reed': 24}
+CHECK pine_a: shells 189, floating 0, doubled faces 1, open shells 172
+   DOUBLE leaf4 leaf4 [6.2, -8.1, 25.4] 2.1
+CHECK pine_b: shells 189, floating 0, doubled faces 1, open shells 172
+   DOUBLE leaf4 leaf4 [-3.5, -7.3, 18.1] 2.1
+CHECK pine_c: shells 161, floating 0, doubled faces 0, open shells 146
+CHECK umb_a: shells 347, floating 0, doubled faces 1, open shells 327
+   DOUBLE leaf4 leaf4 [18.9, -9.6, 49.2] 9.3
+CHECK umb_b: shells 307, floating 0, doubled faces 1, open shells 289
+   DOUBLE leaf4 leaf4 [3.2, 8.4, 30.2] 3.7
+CHECK cyp_a: shells 279, floating 0, doubled faces 0, open shells 266
+CHECK cyp_b: shells 237, floating 0, doubled faces 0, open shells 225
+CHECK shrub: shells 86, floating 0, doubled faces 0, open shells 80
+CHECK cedar_a: shells 433, floating 0, doubled faces 0, open shells 403
+CHECK cedar_b: shells 347, floating 0, doubled faces 1, open shells 323
+   DOUBLE leaf4 leaf4 [9.8, -5.2, 28.1] 2.5
+CHECK under_a: shells 99, floating 0, doubled faces 0, open shells 91
+CHECK under_b: shells 86, floating 0, doubled faces 0, open shells 81
+CHECK under_c: shells 127, floating 0, doubled faces 0, open shells 119
+CHECK reeds: shells 12, floating 0, doubled faces 0, open shells 12
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+17:53:16 | INFO: Starting glTF 2.0 export
+17:53:16 | INFO: Extracting primitive: cedar_a__bark
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: cedar_a__branch
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: cedar_a__leaf4
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: cedar_b__bark
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: cedar_b__branch
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: cedar_b__leaf4
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: cyp_a__bark
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: cyp_a__leaf4
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: cyp_b__bark
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: cyp_b__leaf4
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: pine_a__bark
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: pine_a__leaf4
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: pine_b__bark
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: pine_b__leaf4
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: pine_c__bark
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: pine_c__leaf4
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: reeds__reed
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: shrub__bark
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: shrub__leaf4
+17:53:16 | INFO: Primitives created: 1
+17:53:16 | INFO: Extracting primitive: umb_a__bark
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: umb_a__leaf4
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: umb_b__bark
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: umb_b__leaf4
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_a__basalt
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_a__fern
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_a__leaf4
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_a__moss
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_b__basalt
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_b__fern
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_b__leaf4
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_b__moss
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_c__basalt
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_c__fern
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_c__leaf4
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Extracting primitive: under_c__moss
+17:53:17 | INFO: Primitives created: 1
+17:53:17 | INFO: Finished glTF 2.0 export in 0.31267786026000977 s
+
+EXPORT C:\Users\matvo\Documents\Claude Game\world-art\cloud/exp/trees.glb 1595 KB
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

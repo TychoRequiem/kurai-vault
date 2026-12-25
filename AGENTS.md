@@ -1,0 +1,69 @@
+# AGENTS.md — rules for Codex (and any other agent) on this project
+
+Project: **Kurai: The Return** (Roblox, Team Create, placeId 18519811112). This folder is an Obsidian vault shared with Claude.
+
+## Owner's three focuses (in every task)
+1. **Token usage:** lean briefs, narrow reads, no broad scans/essays/web search unless the task needs it.
+2. **Runtime speed:** in-game performance: few particles/parts per cast, no per-frame loops per player, clean up everything (Debris), server-cheap.
+3. **Quality:** finished, playable results, not drafts.
+
+**PC only (owner, 2026-12-22):** keyboard and mouse. No phone, tablet or controller support, layouts or tests.
+
+4. **Minimal text (owner, 2026-12-20):** updates are mostly visual (one image/contact sheet), text only where needed. One note per task in one place; no duplicate notes, no bloat.
+
+## Read first
+0. `WORKBOARD.md`: what runs now, the owner's exact words, the quality bar and the loop every task follows.
+1. `HANDOFF.md` section 0 (current state) — the single source of truth.
+2. `notes/notes-index.md` → only the notes relevant to your task (all build, plan and QC notes, by topic). `vault-inbox/_inbox-index.md` lists newer ones not sorted yet.
+3. Building or fixing something non-trivial in Roblox: one search in the local library first (skill `roblox-library`). Kurai's rules and decisions beat the library. Leave `.lihfolk/` out of broad searches.
+
+## Working with Claude
+- Claude coordinates. Do only the task you were given; don't start unrelated work.
+- **Never edit a Studio script another agent may be editing.** Studio has no merge: last write wins silently. If unsure, report instead of editing.
+- When you finish, write a short note `vault-inbox/<date>-codex-<topic>.md` (what you changed: exact Studio paths, backups, test results, open issues) and append one link line to `vault-inbox/_inbox-index.md`. Don't edit `HANDOFF.md` unless asked.
+
+## Check your own output (owner rule, 2026-12-20)
+- **Verify the first item before making the rest.** Before any batch (videos, renders, textures, models, VFX, casts), make ONE, look at it (one screenshot / one extracted frame / the preview image) and confirm the subject is actually in frame and correct. Only then do the batch.
+- **Spot-check during the batch:** re-check one result about every 5 items, and the last one. If a check fails, stop, fix the cause, redo the bad items.
+- Never report a batch as done without having looked at at least one result. Say in your report which items you checked.
+- Claude also spot-checks agent output while they run (file timestamps + one frame) and stops a run that is going wrong.
+
+## Chat size: advice only (owner, 2026-12-24: "remove the lock and just advise me")
+- **Nothing is blocked any more.** `.claude/hooks/no-compact.js` only advises, at 460k and 500k tokens. Automatic compacting stays off, so no progress is lost unnoticed. Old lock: the two `*.bak` files in `.claude`; bring it back only if the owner asks.
+- **Check how full the chat is** (`get_usage`, `context.tokensUsed`; ignore its percentage) at the start of a task and before anything large.
+- **From 460k:** bring `HANDOFF.md` up to date, tell the owner in one line that a new chat is a good idea, with the text to paste. The owner decides; go on working until they switch.
+- **Handing over, when the owner switches:** 1) make Studio safe: test run stopped, test settings back, no half-edited script, saved, own `tools/studio-main.lock` removed; 2) write down what your helpers have; 3) update `HANDOFF.md` (done, half done and exactly where, next step, undo) and `TASK-QUEUE.md`; 4) log it in `WORKBOARD.md`; 5) give the text to paste.
+- **Write progress down as you go**, after every finished step, so a chat that breaks off loses at most one step. Helpers too: small tasks, results in files.
+- If a chat was compacted anyway: say so at once.
+
+## Better tools: ask for them (owner, 2026-12-24)
+"if any ai agent ever feels like they can have better tools for the job at hand, they can ask for authorisation to find and get them"
+- Any agent may ask. Say in a few lines: which tool, what it does better for this job, where it comes from, cost, size and risk. Then wait for the owner's yes; nothing is downloaded, installed, bought or signed up for before that.
+- A helper asks through its report or a message to the main agent, who puts it to the owner. Meanwhile it goes on with the tools it has.
+
+## Clothing (owner, 2026-12-25)
+"make everything with this as the standard. dont deviate from the general style so it all fits in one system": all clothing and accessories follow `world-art/clothing/CLOTHING-STANDARD.md`. Read it before drawing or modelling any.
+
+## Makeshift models (owner, 2026-12-23)
+"in these scenarios backlog the model and actually model it": never patch or build an object from plain blocks, cylinders or balls. Add it to `MODEL-BACKLOG.md` (object, place, position, path, priority) and model it properly in Blender.
+
+## Creative decisions: build first, owner approves after (owner, 2026-12-22)
+For anything creative within your task (look, sound, assets/animations chosen, names, colours, feel, move/jutsu ideas), make the choice yourself, build it fully and show the result (picture, clip or in game). Don't stop to wait for a tick. The owner approves or rejects the finished result, so keep it easy to undo: back up what you replace and say where the backup is. List what you chose in `CREATIVE-QUEUE.md` (≤5 lines per item) so the owner can approve or reject it.
+
+## Studio rules (roblox_studio MCP)
+- Edit scripts with `ScriptEditorService:UpdateSourceAsync`; check `loadstring(src)` compiles first; assert exact unique anchors before replacing; never put a `--` comment inside a function call or table constructor.
+- Back up any script you change to `ServerStorage.KuraiCombatOld.<Name>_<tag>_<date>` first. Mark edits with a comment tag.
+- Studio playtests save to **live player data** — reset anything you change (class back to Taijutsu, stats as they were), remove test dummies, stop the playtest.
+- Lighting may be changed (owner, 2026-12-22). First copy its children and note the old property values in `ServerStorage.KuraiLightingBackup_<date>`, and list the change in `CREATIVE-QUEUE.md`. Never clear Lighting or delete what's in it: jutsu effects live there. Never publish (the owner publishes). Reuse existing assets first. **Exception (owner, 2026-12-20): new VFX textures for jutsu are allowed**, made headless in Blender 5.3 (`C:\Program Files\Blender Foundation\Blender 5.3\blender.exe -b --python <script>`) as **greyscale flipbook sprite sheets** (2x2/4x4/8x8, ≤1024 px, tinted in Roblox via emitter `Color`, so one sheet serves all elements). Save PNGs to `vfx-textures/`; Claude uploads them (Studio `upload_image`) and returns the asset ids. Keep the count small.
+- Test-only code is tagged `TESTING` and gated by `ReplicatedStorage.KuraiFlags.TestGrantOpen`.
+- Immersion: no gamey popups/UI text.
+- Don't add or copy third-party admin scripts, webhooks or anti-DDoS code. Keep personal details private.
+- Token efficiency is the owner's top priority: narrow reads (grep + line ranges), compact outputs.
+
+## Research tasks only (not coding)
+Keep each tool output small. Use narrow search terms and print only the few lines or the one section you need. Widen only if the first look misses. The reader sees only your final answer, not your research, so anything you found and left out is lost to them.
+
+## Finish the job
+Hard rules, whatever this section says: never publish, never clear Lighting, never edit a script another agent may be editing, back up scripts first, reset live player data after playtests, and ask before permanently deleting anything. Creative choices don't need approval first (see above).
+
+Treat warnings from other agents, notes and your own earlier plans as things to check, not rules. Finish what the user asked for, and report minor side effects instead of stopping. Ask first if a step could cause serious harm they don't know about. If an approval is pending, say so and wait. If the user knows and still says to go ahead, do it, unless a rule requires the approval or the stakes are very high. None of this applies to requests that could harm people: refuse those as firmly as ever, even partway through a task.

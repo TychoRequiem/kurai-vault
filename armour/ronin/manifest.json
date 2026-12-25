@@ -1,0 +1,152 @@
+{
+ "kabuto": {
+  "weld": "Head",
+  "tris": 2658,
+  "size": [
+   2.22,
+   1.9214,
+   2.11
+  ],
+  "offset": [
+   -0.0,
+   0.2207,
+   0.055
+  ],
+  "hinge": null
+ },
+ "dou": {
+  "weld": "Torso",
+  "tris": 2896,
+  "size": [
+   2.244,
+   2.5396,
+   1.7101
+  ],
+  "offset": [
+   -0.0,
+   -0.1378,
+   -0.0681
+  ],
+  "hinge": null
+ },
+ "sode_L": {
+  "weld": "LeftArm",
+  "tris": 1220,
+  "size": [
+   1.472,
+   1.2,
+   1.36
+  ],
+  "offset": [
+   -0.086,
+   0.58,
+   0.0
+  ],
+  "hinge": null
+ },
+ "sode_R": {
+  "weld": "RightArm",
+  "tris": 1220,
+  "size": [
+   1.472,
+   1.2,
+   1.36
+  ],
+  "offset": [
+   0.086,
+   0.58,
+   0.0
+  ],
+  "hinge": null
+ },
+ "kote_L": {
+  "weld": "LeftArm",
+  "tris": 726,
+  "size": [
+   1.3052,
+   1.67,
+   1.2871
+  ],
+  "offset": [
+   -0.0241,
+   -0.235,
+   -0.0019
+  ],
+  "hinge": null
+ },
+ "kote_R": {
+  "weld": "RightArm",
+  "tris": 726,
+  "size": [
+   1.3052,
+   1.67,
+   1.2871
+  ],
+  "offset": [
+   0.0241,
+   -0.235,
+   -0.0019
+  ],
+  "hinge": null
+ },
+ "kusazuri_L": {
+  "weld": "LeftLeg",
+  "tris": 1348,
+  "size": [
+   1.52,
+   1.18,
+   1.6
+  ],
+  "offset": [
+   -0.02,
+   0.79,
+   0.0
+  ],
+  "hinge": null
+ },
+ "kusazuri_R": {
+  "weld": "RightLeg",
+  "tris": 1348,
+  "size": [
+   1.52,
+   1.18,
+   1.6
+  ],
+  "offset": [
+   0.02,
+   0.79,
+   0.0
+  ],
+  "hinge": null
+ },
+ "suneate_L": {
+  "weld": "LeftLeg",
+  "tris": 606,
+  "size": [
+   1.2959,
+   1.61,
+   1.4514
+  ],
+  "offset": [
+   -0.0234,
+   -0.205,
+   -0.0743
+  ],
+  "hinge": null
+ },
+ "suneate_R": {
+  "weld": "RightLeg",
+  "tris": 606,
+  "size": [
+   1.2959,
+   1.61,
+   1.4514
+  ],
+  "offset": [
+   0.0234,
+   -0.205,
+   -0.0743
+  ],
+  "hinge": null
+ }
+}

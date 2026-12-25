@@ -1,0 +1,190 @@
+{
+ "helm": {
+  "weld": "Head",
+  "tris": 1526,
+  "size": [
+   2.708,
+   2.2348,
+   1.9012
+  ],
+  "offset": [
+   -0.0,
+   0.3138,
+   -0.0636
+  ],
+  "hinge": null
+ },
+ "cuirass": {
+  "weld": "Torso",
+  "tris": 2176,
+  "size": [
+   2.17,
+   2.422,
+   1.785
+  ],
+  "offset": [
+   -0.0,
+   0.101,
+   -0.0675
+  ],
+  "hinge": null
+ },
+ "cape": {
+  "weld": "Torso",
+  "tris": 712,
+  "size": [
+   2.24,
+   3.6433,
+   0.4184
+  ],
+  "offset": [
+   -0.0,
+   -0.8917,
+   0.9601
+  ],
+  "hinge": [
+   0,
+   0.8,
+   3.92
+  ]
+ },
+ "loincloth": {
+  "weld": "Torso",
+  "tris": 268,
+  "size": [
+   0.68,
+   1.3582,
+   0.1377
+  ],
+  "offset": [
+   -0.0,
+   -1.6991,
+   -0.8482
+  ],
+  "hinge": [
+   0,
+   -0.8,
+   2.0
+  ]
+ },
+ "pauldron_L": {
+  "weld": "LeftArm",
+  "tris": 1384,
+  "size": [
+   1.8674,
+   1.6726,
+   1.57
+  ],
+  "offset": [
+   -0.2037,
+   0.6506,
+   0.0
+  ],
+  "hinge": null
+ },
+ "pauldron_R": {
+  "weld": "RightArm",
+  "tris": 1384,
+  "size": [
+   1.8674,
+   1.6726,
+   1.57
+  ],
+  "offset": [
+   0.2037,
+   0.6506,
+   0.0
+  ],
+  "hinge": null
+ },
+ "gauntlet_L": {
+  "weld": "LeftArm",
+  "tris": 908,
+  "size": [
+   1.39,
+   1.19,
+   1.38
+  ],
+  "offset": [
+   -0.045,
+   -0.475,
+   0.0
+  ],
+  "hinge": null
+ },
+ "gauntlet_R": {
+  "weld": "RightArm",
+  "tris": 908,
+  "size": [
+   1.39,
+   1.19,
+   1.38
+  ],
+  "offset": [
+   0.045,
+   -0.475,
+   0.0
+  ],
+  "hinge": null
+ },
+ "tasset_L": {
+  "weld": "LeftLeg",
+  "tris": 876,
+  "size": [
+   1.5139,
+   1.1743,
+   1.584
+  ],
+  "offset": [
+   -0.02,
+   0.7929,
+   0.0
+  ],
+  "hinge": null
+ },
+ "tasset_R": {
+  "weld": "RightLeg",
+  "tris": 876,
+  "size": [
+   1.5139,
+   1.1743,
+   1.584
+  ],
+  "offset": [
+   0.02,
+   0.7929,
+   0.0
+  ],
+  "hinge": null
+ },
+ "greave_L": {
+  "weld": "LeftLeg",
+  "tris": 1368,
+  "size": [
+   1.26,
+   1.76,
+   1.727
+  ],
+  "offset": [
+   -0.02,
+   -0.13,
+   -0.1765
+  ],
+  "hinge": null
+ },
+ "greave_R": {
+  "weld": "RightLeg",
+  "tris": 1368,
+  "size": [
+   1.26,
+   1.76,
+   1.727
+  ],
+  "offset": [
+   0.02,
+   -0.13,
+   -0.1765
+  ],
+  "hinge": null
+ }
+}

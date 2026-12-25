@@ -1,0 +1,17 @@
+00:08.094  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\leaf\chk_i_in_inn.jpg'
+00:12.188  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\leaf\chk_i_in_bath.jpg'
+00:14.985  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\leaf\chk_i_out_bath.jpg'
+00:17.688  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\leaf\chk_i_out_inn.jpg'
+00:20.656  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\leaf\chk_i_in_hall.jpg'
+00:23.813  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\leaf\chk_i_in_tea.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI in_inn 6426 {'timber': 2396, 'trim': 540, 'iron': 604, 'paper': 216, 'straw': 880, 'linen': 188, 'cloth2': 404, 'cloth': 400, 'cutl': 396, 'bronze': 114, 'cutd': 288}
+TRI in_bath 7676 {'timber': 2876, 'trim': 192, 'iron': 760, 'paper': 192, 'pane2': 12, 'linen': 142, 'cloth2': 388, 'veg': 446, 'trimcloth': 72, 'cutd': 60, 'water': 54, 'stone': 44, 'bamboo': 666, 'fruit_b': 128, 'straw': 1152, 'cloth': 192, 'rope': 300}
+TRI out_bath 3332 {'stone': 254, 'iron': 488, 'ember': 12, 'bark': 672, 'cutl': 672, 'cutd': 768, 'timber': 236, 'linen': 64, 'cloth2': 18, 'rope': 100, 'pane': 48}
+TRI out_inn 896 {'paper': 192, 'timber': 336, 'cloth2': 192, 'linen': 44, 'cloth': 44, 'trim': 88}
+TRI in_hall 6292 {'timber': 1404, 'trimcloth': 120, 'bronze': 168, 'rope': 400, 'cloth2': 332, 'cloth': 904, 'trim': 280, 'stone': 172, 'veg': 1848, 'iron': 48, 'linen': 168, 'straw': 176, 'soil': 96, 'bark': 176}
+TRI in_tea 7342 {'trim': 132, 'timber': 1420, 'straw': 446, 'linen': 96, 'cloth': 1028, 'cloth2': 1496, 'trimcloth': 24, 'veg': 114, 'bronze': 816, 'bloomr': 216, 'iron': 176, 'rope': 434, 'pane': 48, 'foil': 896}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

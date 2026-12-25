@@ -1,0 +1,27 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI lordtower 53530 {'stone': 1684, 'bigblue': 5044, 'gold': 10450, 'timber': 5724, 'red': 7848, 'tile': 46, 'navy': 9080, 'paper': 1020, 'pane': 244, 'trim': 838, 'plaster': 1140, 'warm': 592, 'dusk': 12, 'iron': 852, 'rust': 1248, 'golds': 24, 'board': 276, 'sail': 4154, 'cloth': 184, 'green': 36, 'bronze': 1048, 'verdi': 320, 'rope': 24, 'ink': 6, 'moss': 64, 'fern': 36, 'blue': 1536}
+TRI pavil 2514 {'stone': 432, 'flag': 30, 'red': 528, 'timber': 328, 'tile': 976, 'bronze': 110, 'iron': 20, 'paper': 90}
+CHECK lordtower: shells 1603, floating 148, doubled faces 4, open shells 212
+   FLOAT gold [-16.1, -16.1, 17.5] [3.4, 3.4, 6.0]
+   FLOAT gold [16.1, -16.1, 17.5] [3.4, 3.4, 6.0]
+   FLOAT gold [22.7, 0.0, 18.5] [1.2, 3.8, 6.0]
+   FLOAT gold [-22.7, 0.0, 18.5] [1.2, 3.8, 6.0]
+   FLOAT gold [50.6, 0.0, 56.7] [1.1, 1.1, 1.1]
+   FLOAT gold [50.3, 5.3, 56.7] [1.1, 1.1, 1.1]
+   FLOAT gold [49.5, 10.5, 56.7] [1.1, 1.1, 1.1]
+   FLOAT gold [48.1, 15.6, 56.7] [1.1, 1.1, 1.1]
+   FLOAT gold [46.2, 20.6, 56.7] [1.1, 1.1, 1.1]
+   FLOAT gold [43.8, 25.3, 56.7] [1.1, 1.1, 1.1]
+   FLOAT gold [40.9, 29.7, 56.7] [1.1, 1.1, 1.1]
+   FLOAT gold [29.7, 40.9, 56.7] [1.1, 1.1, 1.1]
+   FLOAT gold [25.3, 43.8, 56.7] [1.1, 1.1, 1.1]
+   FLOAT gold [20.6, 46.2, 56.7] [1.1, 1.1, 1.1]
+   DOUBLE timber timber [0.0, 27.9, 54.0] 0.7
+   DOUBLE ink sail [0.0, 36.2, 58.7] 0.6
+   DOUBLE ink sail [-0.9, 36.2, 60.6] 3.8
+   DOUBLE ink sail [0.5, 36.2, 61.3] 9.8
+CHECK pavil: shells 45, floating 0, doubled faces 0, open shells 12
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

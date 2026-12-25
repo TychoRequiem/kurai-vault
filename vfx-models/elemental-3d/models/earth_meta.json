@@ -1,0 +1,286 @@
+{
+"crags": [
+{
+"name": "main0",
+"x": -4.9,
+"y": 0.15,
+"h": 6.3,
+"w": 3.7,
+"frags": [
+"main0_f0",
+"main0_f1",
+"main0_f2",
+"main0_f3",
+"main0_f4",
+"main0_f5",
+"main0_f6",
+"main0_f7",
+"main0_f8",
+"main0_f9"
+]
+},
+{
+"name": "main1",
+"x": -2.9,
+"y": -0.3,
+"h": 8.3,
+"w": 4.3,
+"frags": [
+"main1_f0",
+"main1_f1",
+"main1_f2",
+"main1_f3",
+"main1_f4",
+"main1_f5",
+"main1_f6",
+"main1_f7",
+"main1_f8",
+"main1_f9"
+]
+},
+{
+"name": "main2",
+"x": -0.5,
+"y": 0.25,
+"h": 9.9,
+"w": 4.6,
+"frags": [
+"main2_f0",
+"main2_f1",
+"main2_f2",
+"main2_f3",
+"main2_f4",
+"main2_f5",
+"main2_f6",
+"main2_f7",
+"main2_f8",
+"main2_f9"
+]
+},
+{
+"name": "main3",
+"x": 1.9,
+"y": -0.25,
+"h": 8.9,
+"w": 4.2,
+"frags": [
+"main3_f0",
+"main3_f1",
+"main3_f2",
+"main3_f3",
+"main3_f4",
+"main3_f5",
+"main3_f6",
+"main3_f7",
+"main3_f8",
+"main3_f9"
+]
+},
+{
+"name": "main4",
+"x": 3.7,
+"y": 0.3,
+"h": 7.7,
+"w": 3.9,
+"frags": [
+"main4_f0",
+"main4_f1",
+"main4_f2",
+"main4_f3",
+"main4_f4",
+"main4_f5",
+"main4_f6",
+"main4_f7",
+"main4_f8",
+"main4_f9"
+]
+},
+{
+"name": "main5",
+"x": 5.2,
+"y": -0.05,
+"h": 5.2,
+"w": 3.2,
+"frags": [
+"main5_f0",
+"main5_f1",
+"main5_f2",
+"main5_f3",
+"main5_f4",
+"main5_f5",
+"main5_f6",
+"main5_f7",
+"main5_f8",
+"main5_f9"
+]
+},
+{
+"name": "butt0",
+"x": -5.3,
+"y": -1.5,
+"h": 3.2,
+"w": 2.6,
+"frags": [
+"butt0_f0",
+"butt0_f1",
+"butt0_f2",
+"butt0_f3",
+"butt0_f4"
+]
+},
+{
+"name": "butt1",
+"x": -3.3,
+"y": -1.75,
+"h": 5.1,
+"w": 3.4,
+"frags": [
+"butt1_f0",
+"butt1_f1",
+"butt1_f2",
+"butt1_f3",
+"butt1_f4"
+]
+},
+{
+"name": "butt2",
+"x": -1.1,
+"y": -1.95,
+"h": 3.1,
+"w": 2.2,
+"frags": [
+"butt2_f0",
+"butt2_f1",
+"butt2_f2",
+"butt2_f3",
+"butt2_f4"
+]
+},
+{
+"name": "butt3",
+"x": 0.9,
+"y": -1.75,
+"h": 6.1,
+"w": 3.3,
+"frags": [
+"butt3_f0",
+"butt3_f1",
+"butt3_f2",
+"butt3_f3",
+"butt3_f4"
+]
+},
+{
+"name": "butt4",
+"x": 3.0,
+"y": -1.85,
+"h": 3.7,
+"w": 2.5,
+"frags": [
+"butt4_f0",
+"butt4_f1",
+"butt4_f2",
+"butt4_f3",
+"butt4_f4"
+]
+},
+{
+"name": "butt5",
+"x": 4.9,
+"y": -1.5,
+"h": 4.3,
+"w": 2.7,
+"frags": [
+"butt5_f0",
+"butt5_f1",
+"butt5_f2",
+"butt5_f3",
+"butt5_f4"
+]
+},
+{
+"name": "butt6",
+"x": -4.4,
+"y": 1.6,
+"h": 4.4,
+"w": 3.2,
+"frags": [
+"butt6_f0",
+"butt6_f1",
+"butt6_f2",
+"butt6_f3",
+"butt6_f4"
+]
+},
+{
+"name": "butt7",
+"x": -1.6,
+"y": 1.8,
+"h": 6.2,
+"w": 3.3,
+"frags": [
+"butt7_f0",
+"butt7_f1",
+"butt7_f2",
+"butt7_f3",
+"butt7_f4"
+]
+},
+{
+"name": "butt8",
+"x": 1.4,
+"y": 1.85,
+"h": 4.1,
+"w": 3.0,
+"frags": [
+"butt8_f0",
+"butt8_f1",
+"butt8_f2",
+"butt8_f3",
+"butt8_f4"
+]
+},
+{
+"name": "butt9",
+"x": 4.2,
+"y": 1.6,
+"h": 5.3,
+"w": 3.3,
+"frags": [
+"butt9_f0",
+"butt9_f1",
+"butt9_f2",
+"butt9_f3",
+"butt9_f4"
+]
+}
+],
+"rubble": [
+"rubble0",
+"rubble1",
+"rubble2",
+"rubble3",
+"rubble4",
+"rubble5",
+"rubble6"
+],
+"chips": [
+"chip0",
+"chip1",
+"chip2",
+"chip3",
+"chip4",
+"chip5"
+],
+"plates": [
+"plate0",
+"plate1",
+"plate2",
+"plate3",
+"plate4",
+"plate5",
+"plate6",
+"plate7",
+"plate8"
+]
+}

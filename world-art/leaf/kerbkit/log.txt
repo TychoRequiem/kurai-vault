@@ -1,0 +1,56 @@
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+Run3_1 tris 78 dim [6.56, 1.426, 0.91]
+Run3_2 tris 78 dim [6.56, 1.425, 0.933]
+Run3_3 tris 78 dim [6.56, 1.433, 0.922]
+Run3_4 tris 78 dim [6.56, 1.43, 0.917]
+Run2_1 tris 52 dim [4.36, 1.435, 0.896]
+Run2_2 tris 52 dim [4.36, 1.42, 0.918]
+Run1_1 tris 26 dim [2.16, 1.412, 0.912]
+Corner_1 tris 26 dim [1.7, 1.72, 0.989]
+Corner_2 tris 26 dim [1.7, 1.713, 0.988]
+End_1 tris 26 dim [1.5, 1.616, 0.986]
+End_2 tris 26 dim [1.5, 1.615, 0.984]
+Band3_1 tris 78 dim [6.56, 1.23, 0.436]
+Band3_2 tris 78 dim [6.56, 1.214, 0.386]
+Band3_3 tris 78 dim [6.56, 1.233, 0.425]
+Band1_1 tris 26 dim [2.16, 1.236, 0.407]
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.3\blender.shared\bf_intern_meshopt_bridge.dll
+14:58:15 | INFO: Starting glTF 2.0 export
+14:58:15 | INFO: Extracting primitive: Band1_1
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Band3_1
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Band3_2
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Band3_3
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Corner_1
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Corner_2
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: End_1
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: End_2
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Run1_1
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Run2_1
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Run2_2
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Run3_1
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Run3_2
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Run3_3
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Extracting primitive: Run3_4
+14:58:15 | INFO: Primitives created: 1
+14:58:15 | INFO: Finished glTF 2.0 export in 0.05829620361328125 s
+00:14.031  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\leaf\kerbkit\kerbkit_preview.png'
+
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

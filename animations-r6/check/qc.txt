@@ -1,0 +1,109 @@
+﻿Kick             0.75s keys  39 slide 0.31 R@0.58 dig 0.00 fastest 79deg/f@0.20 CLIP THIGH:0.75 RA>Torso:0.19 RA>Right Leg:0.35 LA>Torso:0.28
+Charge           0.40s keys  25 slide 0.03 R@0.10 dig 0.00 fastest 51deg/f@0.30 loopgap 0.0 CLIP RA>Right Leg:0.17 RA>Left Leg:0.33 legs:0.25
+LaunchKick       0.75s keys  39 slide 0.29 R@0.60 dig 0.00 fastest 167deg/f@0.20 CLIP THIGH:0.72 RA>Torso:0.13 RA>Right Leg:0.14
+Sweep            0.80s keys  43 slide 0.36 R@0.57 dig 0.00 fastest 79deg/f@0.40 CLIP THIGH:0.56
+GrabThrow        1.10s keys  61 slide 0.12 R@0.58 dig 0.00 fastest 55deg/f@0.65 CLIP THIGH:0.33 RA>Torso:0.39 RA>Head:0.42
+GrabThrowVictim  1.10s keys  37 slide 0.35 L@0.15 dig 0.00 fastest 172deg/f@0.42
+CounterStance    0.75s keys  18 slide 0.06 L@0.62 dig 0.00 fastest 42deg/f@0.02 CLIP THIGH:0.32 RA>Torso:0.20
+AirStrike        0.60s keys  30 slide 0.00  dig 0.00 fastest 125deg/f@0.15 CLIP RA>Torso:0.36 RA>Head:0.21 LA>Torso:0.24 legs:0.35
+AirSpike         0.70s keys  32 slide 0.00  dig 0.00 fastest 143deg/f@0.18
+Flurry           0.40s keys  25 slide 0.01 R@0.40 dig 0.00 fastest 24deg/f@0.25 loopgap 0.0
+DrawCut          0.70s keys  34 slide 0.19 R@0.70 dig 0.00 fastest 151deg/f@0.15 CLIP THIGH:0.47 LA>Torso:0.19 LA>Right Arm:0.27 legs:0.14
+SpinSlash        0.85s keys  39 slide 0.14 R@0.13 dig 0.00 fastest 113deg/f@0.23 CLIP THIGH:0.28 LA>Right Arm:0.27
+RiposteStance    0.75s keys  22 slide 0.08 R@0.62 dig 0.01 fastest 59deg/f@0.02 CLIP THIGH:0.27 LA>Right Arm:0.27
+PlaceSeal        0.85s keys  35 slide 0.09 L@0.60 dig 0.01 fastest 78deg/f@0.25 CLIP THIGH:0.37
+PalmSeal         0.65s keys  30 slide 0.15 R@0.45 dig 0.00 fastest 53deg/f@0.15 CLIP THIGH:0.25 LA>Torso:0.41
+OpenScroll       1.00s keys  45 slide 0.07 L@0.73 dig 0.00 fastest 74deg/f@0.30 CLIP THIGH:0.25 RA>Torso:0.26 RA>Head:0.30 LA>Torso:0.15
+Glare            0.65s keys  27 slide 0.01 R@0.65 dig 0.00 fastest 30deg/f@0.02 CLIP THIGH:0.13
+IllusionCast     0.95s keys  36 slide 0.06 L@0.70 dig 0.01 fastest 25deg/f@0.25 CLIP LA>Torso:0.27 LA>Head:0.39
+Melody           2.40s keys  16 slide 0.00 L@2.40 dig 0.00 fastest 0deg/f@2.05 loopgap 0.0
+GenjutsuVictim   1.80s keys  28 slide 0.01 L@1.80 dig 0.01 fastest 2deg/f@1.60 loopgap 0.0
+HealTouch        1.60s keys   8 slide 0.00 R@1.60 dig 0.00 fastest 0deg/f@0.15 loopgap 0.0
+KneelHeal        1.60s keys   8 slide 0.00 L@1.60 dig 0.00 fastest 0deg/f@0.78 loopgap 0.0
+KatanaHeavy      1.00s keys  47 slide 0.19 L@0.38 dig 0.00 fastest 122deg/f@0.40 CLIP THIGH:0.20 RA>Torso:0.18 LA>Torso:0.28 LA>Head:0.44 LA>Right Arm:0.27
+KatanaBlock      0.80s keys   7 slide 0.00 R@0.80 dig 0.00 fastest 1deg/f@0.57 loopgap 0.0
+ParryCounter     0.45s keys  21 slide 0.04 L@0.45 dig 0.00 fastest 45deg/f@0.05
+KatanaParryCounter 0.45s keys  23 slide 0.04 L@0.45 dig 0.00 fastest 94deg/f@0.05 CLIP LA>Right Arm:0.27
+Recoil           0.90s keys  42 slide 0.05 R@0.68 dig 0.01 fastest 99deg/f@0.02 CLIP THIGH:0.15
+Push             0.80s keys  36 slide 0.15 R@0.80 dig 0.00 fastest 28deg/f@0.02 CLIP THIGH:0.12 RA>Torso:0.18
+GuardBreak       1.20s keys  51 slide 0.10 L@1.02 dig 0.01 fastest 119deg/f@0.02 CLIP THIGH:0.27 RA>Torso:0.14
+DashBack         0.50s keys  26 slide 0.01 R@0.42 dig 0.00 fastest 54deg/f@0.07 CLIP THIGH:0.19
+DashLeft         0.50s keys  27 slide 0.02 L@0.42 dig 0.00 fastest 51deg/f@0.02 CLIP THIGH:0.36
+DashRight        0.50s keys  27 slide 0.03 R@0.42 dig 0.00 fastest 55deg/f@0.02 CLIP THIGH:0.36
+Substitution     0.50s keys  22 slide 0.05 L@0.35 dig 0.00 fastest 69deg/f@0.12 CLIP THIGH:0.19 RA>Torso:0.16
+Throw            0.55s keys  28 slide 0.11 R@0.55 dig 0.00 fastest 117deg/f@0.15 CLIP THIGH:0.21
+HitReact2        0.60s keys  32 slide 0.10 R@0.43 dig 0.00 fastest 87deg/f@0.02 CLIP THIGH:0.25 RA>Torso:0.21
+HitReact3        0.60s keys  32 slide 0.06 L@0.45 dig 0.00 fastest 47deg/f@0.02
+HitHeavy         0.75s keys  40 slide 0.06 R@0.53 dig 0.00 fastest 64deg/f@0.02 CLIP THIGH:0.17
+BlockFlinch1     0.20s keys  10 slide 0.01 L@0.20 dig 0.00 fastest 14deg/f@0.02 CLIP THIGH:0.12
+BlockFlinch2     0.20s keys  12 slide 0.00 R@0.20 dig 0.00 fastest 30deg/f@0.02
+Knocked          2.40s keys   8 slide 0.00 L@2.40 dig 0.00 fastest 0deg/f@1.93 loopgap 0.0
+KnockedFall      0.65s keys  33 slide 0.86 R@0.27 dig 0.00 fastest 49deg/f@0.27
+GetUp            0.80s keys  39 slide 0.72 R@0.32 dig 0.01 fastest 57deg/f@0.15 CLIP RA>Torso:0.14
+GripFinisher     1.60s keys  67 slide 0.10 L@1.37 dig 0.01 fastest 70deg/f@0.88 CLIP THIGH:0.42 RA>Torso:0.17
+GripVictim       1.60s keys  67 slide 1.14 R@1.40 dig 0.01 fastest 47deg/f@1.42
+Carry            1.20s keys   3 slide 0.00  dig 0.00 fastest 0deg/f@0.90 loopgap 0.0
+Carried          1.20s keys   7 slide 0.00  dig 0.00 fastest 0deg/f@0.90 loopgap 0.0
+Fist1            0.67s keys  38 slide 0.08 L@0.43 dig 0.00 fastest 47deg/f@0.20 CLIP THIGH:0.24 RA>Torso:0.20
+Fist2            0.67s keys  39 slide 0.06 R@0.13 dig 0.00 fastest 67deg/f@0.20 CLIP THIGH:0.16
+Fist3            0.67s keys  38 slide 0.05 L@0.52 dig 0.00 fastest 71deg/f@0.22 CLIP THIGH:0.23 RA>Torso:0.40 RA>Head:0.13
+Fist4            0.67s keys  39 slide 0.32 L@0.13 dig 0.01 fastest 78deg/f@0.20 CLIP THIGH:0.22
+Fist5            0.82s keys  44 slide 0.26 R@0.82 dig 0.00 fastest 99deg/f@0.18 CLIP THIGH:0.70 RA>Torso:0.35
+Heavy            1.00s keys  53 slide 0.29 R@0.13 dig 0.00 fastest 70deg/f@0.45 CLIP THIGH:0.26 RA>Torso:0.15 LA>Torso:0.13
+Block            0.80s keys  11 slide 0.00 R@0.80 dig 0.00 fastest 0deg/f@0.77 loopgap 0.0
+HitReact1        0.60s keys  31 slide 0.12 R@0.33 dig 0.00 fastest 79deg/f@0.02 CLIP THIGH:0.13 RA>Torso:0.14
+Sign1            0.50s keys  10 slide 0.00  dig 0.00 fastest 47deg/f@0.02 CLIP RA>Head:0.22 LA>Head:0.26 LA>Right Arm:0.19
+Sign2            0.50s keys  10 slide 0.00  dig 0.00 fastest 27deg/f@0.02 CLIP RA>Torso:0.16
+Sign3            0.50s keys  10 slide 0.00  dig 0.00 fastest 60deg/f@0.02
+Sign4            0.50s keys  10 slide 0.00  dig 0.00 fastest 23deg/f@0.02
+Sign5            0.50s keys  10 slide 0.00  dig 0.00 fastest 76deg/f@0.02
+Sign6            0.50s keys  10 slide 0.00  dig 0.00 fastest 69deg/f@0.02
+ReleaseGroundSlam 1.00s keys  44 slide 0.10 R@0.92 dig 0.01 fastest 73deg/f@0.30 CLIP THIGH:0.33 RA>Torso:0.12
+KatanaIdle       1.60s keys  11 slide 0.00 L@1.60 dig 0.00 fastest 0deg/f@1.22 loopgap 0.0 CLIP RA>Torso:0.32 LA>Torso:0.18 LA>Right Arm:0.27
+Katana1          0.70s keys  38 slide 0.11 L@0.48 dig 0.00 fastest 96deg/f@0.20 CLIP THIGH:0.22 RA>Torso:0.25 LA>Right Arm:0.27
+Katana2          0.70s keys  40 slide 0.20 L@0.58 dig 0.00 fastest 81deg/f@0.20 CLIP THIGH:0.28 RA>Torso:0.18 LA>Torso:0.14 LA>Right Arm:0.27
+Katana3          0.70s keys  41 slide 0.18 R@0.57 dig 0.01 fastest 77deg/f@0.20 CLIP THIGH:0.23 LA>Right Arm:0.27
+Katana4          0.70s keys  41 slide 0.30 R@0.12 dig 0.00 fastest 80deg/f@0.20 CLIP THIGH:0.13 LA>Right Arm:0.27
+Katana5          0.90s keys  41 slide 0.12 R@0.90 dig 0.00 fastest 101deg/f@0.17 CLIP RA>Torso:0.31 RA>Head:0.18 LA>Torso:0.33 LA>Head:0.25 LA>Right Arm:0.38
+Idle             8.00s keys  43 slide 0.01 R@8.00 dig 0.00 fastest 3deg/f@1.48 loopgap 0.0
+CombatIdle       2.00s keys  20 slide 0.01 L@2.00 dig 0.00 fastest 1deg/f@1.82 loopgap 0.0 CLIP THIGH:0.13
+Walk             0.60s keys  35 slide 0.08 L@0.47 dig 0.00 fastest 19deg/f@0.37 loopgap 0.0
+Sprint           0.40s keys  25 slide 0.02 L@0.30 dig 0.00 fastest 33deg/f@0.25 loopgap 0.0 CLIP legs:0.15
+DashForward      0.50s keys  26 slide 0.13 L@0.42 dig 0.00 fastest 99deg/f@0.02 CLIP THIGH:0.12
+Jump             0.40s keys  16 slide 0.00  dig 0.00 fastest 78deg/f@0.02
+Fall             0.80s keys  10 slide 0.00  dig 0.00 fastest 2deg/f@0.12 loopgap 0.0
+Land             0.35s keys  18 slide 0.05 R@0.17 dig 0.00 fastest 62deg/f@0.02 CLIP THIGH:0.25
+TreeJump         0.60s keys  28 slide 0.00 R@0.07 dig 0.00 fastest 50deg/f@0.10
+WallRun          0.40s keys  25 slide 0.02 L@0.30 dig 0.00 fastest 28deg/f@0.25 loopgap 0.0 CLIP legs:0.17
+Swim             1.00s keys  37 slide 0.00  dig 0.00 fastest 8deg/f@0.62 loopgap 0.0
+SwimIdle         2.00s keys  46 slide 0.00  dig 0.00 fastest 4deg/f@1.02 loopgap 0.0
+Climb            0.80s keys  32 slide 0.00  dig 0.00 fastest 6deg/f@0.40 loopgap 0.0
+CampfireRest     6.00s keys  25 slide 0.00 R@6.00 dig 0.00 fastest 2deg/f@3.28 loopgap 0.0 CLIP RA>Right Leg:0.16 LA>Left Leg:0.25
+Meditate         5.00s keys   8 slide 0.00 R@5.00 dig 0.00 fastest 0deg/f@3.17 loopgap 0.0 CLIP RA>Left Leg:0.44 LA>Right Leg:0.25 LA>Left Leg:0.13 legs:0.32
+KatanaCarry      0.40s keys   6 slide 0.00  dig 0.00 fastest 1deg/f@0.03 loopgap 0.0
+ReleaseThrow     0.70s keys  30 slide 0.09 R@0.13 dig 0.00 fastest 105deg/f@0.15 CLIP THIGH:0.24
+ReleaseRaise     0.90s keys  40 slide 0.07 R@0.65 dig 0.00 fastest 65deg/f@0.25 CLIP THIGH:0.21
+ReleasePush      0.80s keys  33 slide 0.05 L@0.17 dig 0.00 fastest 100deg/f@0.20 CLIP THIGH:0.26 RA>Torso:0.13
+ChargeHold       0.80s keys   8 slide 0.00 R@0.80 dig 0.00 fastest 0deg/f@0.35 loopgap 0.0 CLIP THIGH:0.19
+HeavyBladeIdle   2.40s keys  13 slide 0.00 L@2.40 dig 0.00 fastest 0deg/f@1.77 loopgap 0.0 CLIP THIGH:0.15
+HeavyBlade1      0.92s keys  42 slide 0.10 L@0.92 dig 0.00 fastest 76deg/f@0.23 CLIP THIGH:0.23 RA>Torso:0.15 LA>Torso:0.39
+HeavyBlade2      0.92s keys  37 slide 1.00 R@0.55 dig 0.00 fastest 86deg/f@0.23 CLIP THIGH:0.27 LA>Torso:0.25
+HeavyBlade3      0.92s keys  43 slide 0.63 R@0.92 dig 0.00 fastest 123deg/f@0.25 CLIP THIGH:0.27 LA>Torso:0.31 LA>Head:0.29 LA>Right Arm:0.24
+HeavyBlade4      0.92s keys  42 slide 0.11 R@0.57 dig 0.00 fastest 59deg/f@0.25 CLIP THIGH:0.24 LA>Torso:0.23 LA>Head:0.26 LA>Right Arm:0.14
+HeavyBlade5      1.05s keys  45 slide 0.28 L@0.10 dig 0.01 fastest 102deg/f@0.25 CLIP THIGH:0.46
+HeavyBladeHeavy  1.40s keys  56 slide 0.16 R@1.40 dig 0.00 fastest 151deg/f@0.60 CLIP THIGH:0.23 LA>Torso:0.34 LA>Head:0.32 LA>Right Arm:0.24
+DualIdle         1.80s keys  11 slide 0.01 L@1.80 dig 0.00 fastest 2deg/f@1.05 loopgap 0.0
+Dual1            0.70s keys  37 slide 0.12 R@0.70 dig 0.01 fastest 109deg/f@0.20 CLIP THIGH:0.26
+Dual2            0.70s keys  39 slide 0.10 R@0.38 dig 0.00 fastest 98deg/f@0.20 CLIP THIGH:0.40
+Dual3            0.70s keys  32 slide 0.26 R@0.15 dig 0.00 fastest 101deg/f@0.20 CLIP THIGH:0.31
+Dual4            0.70s keys  33 slide 0.06 R@0.42 dig 0.00 fastest 99deg/f@0.20
+Dual5            0.90s keys  39 slide 0.30 R@0.90 dig 0.01 fastest 107deg/f@0.20 CLIP THIGH:0.30
+DualHeavy        1.00s keys  43 slide 0.23 R@1.00 dig 0.00 fastest 116deg/f@0.42 CLIP THIGH:0.16
+StaffIdle        2.00s keys   8 slide 0.00 L@2.00 dig 0.00 fastest 0deg/f@1.57 loopgap 0.0
+Staff1           0.70s keys  35 slide 0.07 R@0.70 dig 0.01 fastest 63deg/f@0.20 CLIP THIGH:0.20
+Staff2           0.70s keys  36 slide 0.05 L@0.38 dig 0.00 fastest 56deg/f@0.20 CLIP THIGH:0.28
+Staff3           0.70s keys  34 slide 1.13 R@0.38 dig 0.00 fastest 71deg/f@0.20 CLIP THIGH:0.23
+Staff4           0.70s keys  35 slide 0.20 R@0.17 dig 0.01 fastest 120deg/f@0.17 CLIP THIGH:0.13
+Staff5           0.90s keys  39 slide 0.20 L@0.07 dig 0.00 fastest 127deg/f@0.20 CLIP THIGH:0.56
+StaffHeavy       1.00s keys  50 slide 0.09 L@1.00 dig 0.00 fastest 76deg/f@0.40 CLIP THIGH:0.33
+90.6s

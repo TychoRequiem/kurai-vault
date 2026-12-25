@@ -1,0 +1,21 @@
+type,name_or_xz,items,fault,fixed,looked_at_again,pictures_or_verdict
+area,street east end (2950 24000),paving kerb,stopped in a hard straight line,rebuilt: worn end with loose sunken slabs (street_c),yes,139179-cf0m60 > 569215-blyay7
+area,square x street (2703 24000),paving kerb,street slabs lay over the round paving,street follows the ring; outer ring closed (street_a daisring),yes,138008-gwi6ug > 571680-yp1bmv; 265114-iz9vta > 865606-40u2zz
+batch,shop floor edge x9,rim,plain cylinder edge above the sand,modelled earth step (skirt); cylinder kept as floor under it,3 of 9 seen,159902-0ddrap > 690644-t4x0hf
+batch,spice heaps x108 in 27 basket sets,heap,flat faceted cones one with wood grain,new round heap,3 sets seen,191999-8hrs1a > 689315-dsuv92; 688025-0al3n7
+item,rock pass (3358 24085),dark,13 dark sheets gave visible bands,one lining with a soft gradient,yes near; far view can show a light strip while coarse sand loads,354978-teo83x > 863184-1ntr6k
+batch,water jar shades x8,hanger frame,16 loose black planks (plain blocks),back frame remodelled; planks removed,2 of 8 seen,902881-bbl6jg > 018017-dws61s
+batch,street lamps x37,iron,wall plate hung loose beside the beam,strap and hook round the beam,6 seen,840567-co9n2j > 992930-5i1oc7
+item,hall window frame (2636 24030),winframe,six plain blocks,modelled,yes,937348-ngvszr > 990628-7dwqiz
+item,White Scarf plate,Head,note said yellow and visible,was already transparent; nothing done,yes,Transparency 1
+check,cloth,awnings tarps sails bunting,-,-,street tarps + 4 roof or jar shades + clinic,all tied or on posts
+check,furnace coals; cart loads; dummies headbands,-,-,-,yes,ok
+check,rock (3150 23939),-,listed as floating,measured: sunk in the sand,yes,ok
+check,far rocks beyond the exit,-,-,-,from the road end,stand in the sand
+check,interiors,hall clinic dojo tea shrine 9 shops,-,-,walk calculation all reached; pictures of hall clinic dojo tea 1 shop,roofs not black
+check,floor,22089 points,-,-,no holes,ok
+check,roof bridges,10,-,measured,-,roof to roof: ends lie on a roof or step; 1 plank bridge reached without jumping
+check,shop interiors,6 more shops,-,-,pictures 087400-mfzpme to 093595-l8s7rd,furnished; ceiling visible; 2415 and 2885 the darkest
+area,rock pass,fade,round 2: hard wavy edge,40 thin steps,yes,363184-1ntr6k > 731170-fr3sbn
+area,street long sides,3 meshes,round 2: straight edge,rebuilt worn (street_a b c),yes,574654-hpcmuw 683761-pj3n8n
+area,roof bridges,11 parts,no way up; 1 walking surface beside the bridge,7 clay stairs; surface moved,yes,all reached; 2 with one jump

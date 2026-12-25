@@ -1,0 +1,18 @@
+# Lightning v2: Thunderbolt (helper, 2026-12-25)
+Built and filmed as a test, waits for main's yes before it replaces the present Thunderbolt (stage 2 below). First offline look: progress/jutsu/lightning-v2-look-1.jpg.
+- Look: `progress/jutsu/lightning-v2-look.jpg` (24 moments under bent's clip, 6 at night). Large: `vfx-models/elemental-3d/ingame/bolt2/big.jpg`.
+- Made by `vfx-models/elemental-3d/bolt_v2.py` (channel, ground arcs), `bolt_v2_foot.py` (crown, dust; raymarched like fire_v10), `bolt_v2_board.py` (plays them in a small stage).
+- Pictures: 14 upright beam pictures 512x1024 (3 leader, 4 stroke, 7 break-up), crown 32 moments (two 4x4), ground arcs 4x4, dust 4x4.
+
+## What the references do (frame by frame, 30 moments each)
+- bent (30 fps, 0 = peak): -0.10 white ball with spikes; -0.07 small core, dark blue spikes; -0.03 almost empty; 0 thick white column with raw foot; +0.03 star of shards, widest; +0.07 thin bent column, one arc far over the ground, dust ring starts; +0.10 and +0.13 other column shapes; +0.17 and +0.20 column out; +0.23 and +0.27 thin second stroke; +0.30 only blue-lit smoke; to +0.70 smoke goes grey, ring widens, a few sparks fly off.
+- Floppa (60 fps): arcs jump round the hand, with gaps; hit is a huge star for one or two frames, half the size 0.07 s later; then arcs over the ground come in pulses with nearly dark beats in between, about 0.6 s; blue streaks on the ground stay under it.
+- Taken over: dark beat before the peak, peak only 0.05 s, thick/thin/off/on, arcs in pulses, dust stays longest. No design copied.
+
+## Stage 2: built and filmed in main's Studio, NOT installed (2026-12-25, 10:50)
+- Look: `progress/jutsu/lightning-v2-studio.jpg` (behind the caster by day, side, night), `lightning-v2-studio-big.jpg`, film `lightning-v2.mp4` (0:39: normal speed day, night, side, each twice; then at a quarter speed). No sound in the film; sounds in the code are unchanged.
+- Code: `jutsufx/ink/lightning-v2/InkLightning.luau` = the installed InkLightning with only Thunderbolt's part replaced (tag KuraiBolt2). Fork, Needle and Pearl are untouched. `ReplicatedStorage.Kurai.InkLightning` still is the old one. To install: back it up, then put this source in.
+- Pictures: `python bolt_v2_hard.py [col foot arcs hand dust]`, `export <tag>`. Group ids: leadA 102708448775690, leadB 94611516768307, hitA 77653854515430, hitB 122475953097004, hitC 107453542436536, bitA 89919842544502, bitB 100645201600453, bitC 111298210484222, foot 91518851131495, arcs 89103096060693, hand 112818571132340, dust 112269383464744. Unused first try: foot 117981800045288.
+- Per cast: 8 beams with never more than one visible, 5 emitters for the strike (warning arcs, foot, ground arcs, dust, sparks) plus 1 in the hand, 5 to 7 stones moved by code for under 1.2 s, one lamp and one flash.
+- Found on the way: (1) a lying picture (VelocityPerpendicular) is not drawn on a part with the CFrame of `Kit.flatOn`; build the CFrame with `CFrame.fromMatrix`. (2) A beam that gets another Texture shows the old picture for a moment: one beam per picture. (3) The very first time, pictures come too late even after PreloadAsync; the first strike now shows them unseen (transparency 0.995) during the warning. (4) Studio in the background runs at about 9 frames a second and starts particles late, so films need slow motion with a wait at the strike: `film.luau`, `step.ps1`, `slow.py`, `tofilm.py`. `film.luau` is a tidied copy of what ran in Studio and has not been run in this form.
+- Not checked: a real test run with a player and an animation, other players' view, slopes, real speed on a normal frame rate.

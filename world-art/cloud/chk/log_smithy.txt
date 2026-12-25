@@ -1,0 +1,26 @@
+00:03.891  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_smithy_0.jpg'
+00:04.438  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_smithy_1.jpg'
+00:04.938  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_smithy_2.jpg'
+00:05.407  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_smithy_3.jpg'
+00:05.875  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_smithy_4.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TRI smithy 7328 {'stone': 1390, 'pane': 4, 'timber': 2562, 'dusk': 2, 'red': 176, 'tileb': 184, 'trim': 264, 'iron': 1352, 'coal': 480, 'ember': 472, 'bronze': 84, 'paper': 320, 'board': 24, 'gold': 14}
+CHECK smithy: shells 222, floating 4, doubled faces 52, open shells 20
+   FLOAT timber [6.0, 1.0, 11.4] [1.0, 1.0, 0.2]
+   FLOAT timber [6.0, 1.0, 8.7] [1.0, 1.0, 0.3]
+   FLOAT iron [6.0, 1.0, 11.9] [0.1, 0.1, 0.8]
+   FLOAT paper [6.0, 1.0, 10.1] [2.4, 2.4, 2.5]
+   DOUBLE stone red [-16.4, -11.4, 0.4] 2.4
+   DOUBLE coal coal [-7.7, 1.6, 5.0] 12.6
+   DOUBLE coal coal [-7.7, 1.8, 3.2] 1.8
+   DOUBLE coal ember [-7.7, 1.8, 3.2] 1.8
+   DOUBLE coal coal [-8.0, 1.6, 3.2] 0.3
+   DOUBLE coal coal [-8.3, 1.0, 3.2] 0.3
+   DOUBLE coal coal [-8.6, 1.2, 3.2] 0.3
+   DOUBLE coal coal [-8.6, 1.5, 3.2] 0.2
+   DOUBLE coal coal [-8.3, 1.7, 3.2] 0.3
+   DOUBLE coal coal [-8.0, 1.2, 3.2] 0.3
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

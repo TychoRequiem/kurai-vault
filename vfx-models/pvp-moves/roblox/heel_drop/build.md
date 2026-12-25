@@ -1,0 +1,7 @@
+# 6 Heel Drop (C)
+**Numbers:** only out of a jump. Press 0: forward flip, up to 9 studs (or 2.6 over who hangs in the air); own running speed at most until 0.20 s, there the spot is fixed (where the enemy will be, 52 studs/s at most); leg straight up until 0.38 s; heel down at 0.47 s. Hit area 4.6 x 5 x 5 studs round the leg, from 0.40 s until it is down. Damage 13, hit stop 0.05 s. Hit: down on the knees, pushed 3.8 studs, up after 0.62 s; caster free 0.34 s after the landing. In the air: straight down, on the feet, same 0.62 s. **Block: guard broken, 1.2 s** (the game's own break stun), no damage. Miss: heel sticks, free after 0.56 s.
+**Tested (8 times slower):** hits still 2, 7, 16 from standing, 12, 18, 25 running; sideways 4, 8, 14; away 4, 5, 7; launched 7.9 studs up; who jumps; who runs in from 14 and 26. Misses away 11; a dash or sidestep, stop or turn 0.25 s after the press.
+**Meshes:** `arc0-2` 1,232 triangles each, one at a time (`src/heel_drop.py`, plain Python, picture `air.png` 1024 x 256); paving = `stone_kickup/plate0-2`, six pieces; cracks = the game's `InkParts.Cracks`.
+**Emitters (3):** dust ring 11, chips 7, puff 5.
+**For the game:** upload `air.png` and the meshes, `AGE = 1`. Part transparency never quite 0, or Roblox draws the picture without its holes.
+**Camera in the film** looks down more than in the other films and follows 38 % of the jump (`W.low`, new in the harness), as a player looking at the enemy would.

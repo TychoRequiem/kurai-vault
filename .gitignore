@@ -1,0 +1,49 @@
+# Shared vault: only notes, scripts and small text files go to GitHub.
+# Models, textures, pictures and films stay on the owner's PC (11 GB).
+*
+!*/
+!*.md
+!*.canvas
+!*.base
+!*.luau
+!*.lua
+!*.py
+!*.ps1
+!*.js
+!*.json
+!*.csv
+!*.txt
+!/.gitignore
+!/.gitattributes
+!/.obsidian/snippets/*.css
+
+# Not ours to share, or not useful to others
+/.lihfolk/
+/.claude/
+/.agents/
+/medieval/
+/references/
+/reference-vault/hovark-2dvfx/
+/tools/vfx/read-only/
+/vfx-textures/packs/
+/vfx-textures/reference/
+venv/
+node_modules/
+__pycache__/
+
+# Personal window layout
+/.obsidian/workspace*.json
+/.obsidian/graph.json
+/.obsidian/appearance.json
+/.obsidian/plugins/obsidian-git/data.json
+
+# Never share keys or passwords
+.env*
+*secret*
+*token*.json
+*token*.txt
+*credential*
+*.local.json
+
+# Model text exports
+/armour/**/*.txt

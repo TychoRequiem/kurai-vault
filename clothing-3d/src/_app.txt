@@ -1,0 +1,138 @@
+﻿# ---------------- 2 SWORDSMAN ----------------
+HAO=dict(wine='#6E2E33',teal='#33575C',mustard='#A67B34',charblue='#3F4759')
+def openpan(s,hp,w,z0,m,off=.03):return (s.pan(hp,lambda a,b:(s.X((a-.5)*2*w),z0+(4.0-z0)*b),off,(40,40),(2,2),t=.02,puff=.1),m)
+def bell(hp,sd,zb,fb,o_,drop=.3,m='canvas_T',rag=0.,trim='deep_T',wv=.03,z1=4.07,lin=None,k=1.):
+    """wide hanging sleeve: narrow at the shoulder, deep at the back of the wrist"""
+    s=S(ARM,CAP(z1)+[(3.94,.08,.08,.08,.03),(3.5,.11,.13,.13,.04,.14),(3.0,.10+fb[0]*.45,.12+fb[1]*.45,.10+o_*.5,.05,.18),(zb,fb[0],fb[1],o_,.05,.2)],fold=AF(sd,10,(2.8,3.7),(.03,.06)).scatter(5,(zb+.1,3.0),(65,88),L=(.7,1.2),w=(.06,.1),amp=(.03,.06)),
+      jag=lambda t:-drop*np.clip(-np.cos(2*np.pi*t)+.2,0,1.2)+(0 if not rag else jagf(sd,20,rag)(t)),jp=1.8,rr=.14,flat=(2,2),wave=(wv,3.3))
+    o=[(s.body(hp,[z1,3.94,3.5,3.15,2.8,zb+.25,zb],t=.045),m)]
+    if trim:o.append((s.band(hp,zb+.06,.13,.02,.05),trim)) if hp else None
+    if hp and lin:o.append((s.band(hp,zb+.12,.26,-.05,.02),lin))
+    return s,[q for q in o if q]
+@P('haori_open','Torso','coat',HAO,px=1.05,title='Open haori jacket')
+def _(hp):
+    g=S(T,CAP(4.05)+[(3.9,.05,.05,.03,.03),(2.0,.05,.05,.03,.03)]);o=[openpan(g,hp,.62,2.05,'stripe_T',.0)]
+    if hp:o+=[(q[0],'linen') for q in lapels(g,hp,2.1,low=.5,zc=3.0,top=.42)]
+    s=S(T,CAP(4.09)+[(3.94,.10,.10,.05,.05),(3.4,.15,.14,.08,.08),(2.5,.15,.15,.09,.09,.16),(1.95,.22,.24,.14,.14,.2),(1.72,.25,.28,.16,.16,.22)],fold=TF(301,16,(.03,.055)),flat=(3,2),wave=(.03,2.4))
+    a=(s.X(.46),1-s.X(.46));o.append((s.body(hp,[4.1,3.94,3.4,2.9,2.5,2.1,1.72],arc=a,t=.05),'canvas_T'))
+    for m in(1,-1):o.append((s.diag(hp,[(m*s.X(.44)+(m<0),4.02),(m*s.X(.47)+(m<0),3.2),(m*s.X(.52)+(m<0),1.72)],s.X(.20),.05,ln=(1,4),t=.05),'deep_T'))
+    for m in(1,-1):o.append((tubep([(m*.44,-.76,3.0),(m*.25,-.82,2.90),(0,-.84,2.86)],.03,hp,8,4),'redc'))
+    o.append((knot(0,-.85,2.86,.075,hp),'redc'))
+    for m in(1,-1):o.append((ribbon(hp,[(m*.03,-.86,2.84),(m*.09,-.89,2.62),(m*.08,-.88,2.44)],(1,0,0),.05,.10,.04,ln=2),'redc'))
+    if hp:o.append((s.band(hp,1.765,.07,.012,arc=a),'deep_T'))
+    return o
+@P('haori_tail','LeftLeg','coat',HAO,mirror=True,title='Haori coat tails')
+def _(hp):return legtail(hp,303,.92,(.05,.735),.75,.0,dip=.06)[1]
+@P('sleeve_haori','LeftArm','sleeve',HAO,mirror=True,px=1.05,title='Deep haori sleeves')
+def _(hp):return bell(hp,305,2.35,(.26,.46),.34,.55,lin='linen')[1]
+@P('hakama_wide','LeftLeg','legs',dict(indigo='#46536F',ash='#7A746A',plum='#5A4152',black='#45423F'),mirror=True,px=1.05,title='Wide pleated hakama')
+def _(hp):
+    s=S(LEG,dome(.62,.05,.01)+[(2.0,.11,.12,.09,.01),(1.4,.20,.24,.20,.01,.18),(.8,.29,.36,.31,.01,.22),(.16,.36,.46,.42,.01,.24)],fold=Folds(311,AP).scatter(7,(.8,1.8),(78,90),L=(1.4,2.),w=(.04,.07),amp=(.02,.04),bend=.02),jag=lambda t:-.05*np.cos(2*np.pi*(t-.5)),rr=.16,flat=(2,2),wave=(.075,2.15))
+    o=[(s.body(hp,[2.42,2.28,2.12,2.0,1.4,.8,.16]),'stripe_T')]
+    if hp:o.append((s.band(hp,.20,.07,.012),'deep_T'))
+    return o
+@P('geta_tall','LeftLeg','feet',dict(cedar='#A9764A',black='#3E3632',red='#7E3428'),mirror=True,title='High wooden sandals')
+def _(hp):
+    sg=3 if hp else 1;o=[(f"box(1.16,1.44,.11,at=(.5,-.10,.24)) | bevel(all,.035,segs={sg})",'wood_T')]
+    for y in(-.42,.28):o.append((f"box(1.12,.17,.24,at=(.5,{y},.09)) | bevel(all,.025,segs={sg})",'wood_T'))
+    s=S(LEG,[(.7,.03,.03,.03,.02),(0,.015,.015,.015,.01)]);o.append((s.body(hp,[.7,.0]),'dleather'))
+    for m in(1,-1):o.append((tubep([(.5,-.74,.30),(.5+m*.14,-.63,.42),(.5+m*.42,-.575,.42),(.5+m*.57,-.36,.36),(.5+m*.575,.02,.30)],.05,hp,10,4),'redc'))
+    return o
+@P('obi_swords','Torso','belt',dict(cream='#C6B48E',wine='#6E2E33',teal='#33575C',grey='#6E6E6C'),px=1.05,title='Wide obi with sword')
+def _(hp):
+    f=Folds(321,PT).scatter(24,(2.12,2.5),(0,8),L=(.8,1.8),w=(.02,.035),amp=(.015,.03),bend=.05);s=S(T,[(2.56,.10,.10,.07,.07),(2.52,.15,.15,.11,.11),(2.12,.16,.16,.12,.12),(2.08,.11,.11,.08,.08)],fold=f)
+    o=[(s.body(hp,[2.56,2.52,2.12,2.08]),'loz_T'),(s.ring(hp,2.33,.035,.03),'redc')]
+    o+=mv([(knot(0,0,0,.14,hp,(1.2,.7,.9)),'loz_T')],-.45,-.74,2.33)
+    for m,L in((.06,.85),(-.08,.65)):o.append((ribbon(hp,[(-.45+m,-.76,2.3),(-.45+m*1.8,-.80,2.0),(-.45+m*2,-.80,2.3-L)],(1,0,0),.15,.22,.03,.02,ln=3),'loz_T'))
+    d=np.array([.10,2.7,-1.12]);d/=np.linalg.norm(d);sd=[]
+    for L0,L1,w,h,m in((-.02,1.78,.10,.17,'dleather'),(1.72,1.86,.12,.19,'brass'),(-.06,.06,.12,.19,'brass')):sd.append((f"box({w},{L1-L0},{h},at=(0,{(L0+L1)/2},0)) | bevel(all,{w*.35:.3f},segs={3 if hp else 1})",m))
+    sd+=[(f"cyl(.17,.045,segs={28 if hp else 8},axis=y,at=(0,-.10,0)) | bevel(all,.014,segs=1)",'iron'),(f"box(.10,.62,.14,at=(0,-.45,0)) | bevel(all,.035,segs={3 if hp else 1})",'linen'),(f"box(.12,.08,.16,at=(0,-.79,0)) | bevel(all,.025,segs={2 if hp else 1})",'brass')]
+    if hp:
+        for k_ in range(8):sd+=[(f"box(.125,.03,.18) | bevel(all,.01,segs=1) | rot({a},0,0) | move(0,{-.18-.072*k_:.3f},0)",'indigo') for a in(38,-38)]
+    a=np.degrees(np.arcsin(-d[2]));o+=[(f"({e}) | rot({-a:.2f},0,-2) | move(1.07,-.62,2.16)",m) for e,m in sd]
+    o+=[(f"({e}) | scale(.85,.62,.85) | rot({-a-7:.2f},0,3) | move(1.10,-.60,1.90)",m) for e,m in sd[:5]]
+    return o
+@P('jaw_guard','Head','mask',dict(black='#4A4542',red='#8A2F24',iron='#777A80',bone='#C9BC9C'),title='Plain lacquered jaw guard')
+def _(hp):
+    H=S(HEAD,[(4.6,.03,.03,.03,.03),(3.8,.03,.03,.03,.03)],rr=HR)
+    top=lambda q:4.36-.02*np.cos(q*np.pi)+.10*np.abs(q)**2;bot=lambda q:3.98+.20*np.abs(q)**1.5
+    def f(q,v,h):
+        q=2*q-1;th=-np.pi/2+q*np.radians(98);r=.665+.075*np.cos(q*np.pi*.5)**2*np.sin(np.pi*np.clip(v*.8+.15,0,1))-.10*(1-v)**2*0
+        if h:r=r+.018*np.exp(-((v-.88)/.06)**2)-.012*np.exp(-((v-.55+.25*np.abs(q))/.05)**2)-.012*np.exp(-((v-.32+.22*np.abs(q))/.05)**2)
+        r=r-.14*(1-v)**2.2;return r*np.cos(th),r*np.sin(th),bot(q)+(top(q)-bot(q))*v
+    o=[(gen(f,hp,120,40,12,4,.04),'lac_T')]
+    o.append((gen(lambda q,v,h:(.655*np.cos(-np.pi/2+(2*q-1)*np.pi*.62+np.pi),.655*np.sin(-np.pi/2+(2*q-1)*np.pi*.62+np.pi),4.36+.07*v),hp,60,4,8,1,.03),'redc'))
+    if hp:
+        for m in(1,-1):
+            for z in(4.32,4.43):o.append((f"sphere(.03,segs=12,rings=8) | move({m*.66},-.02,{z})",'brass'))
+    return o
+# ---------------- 3 TEMPLE MONK ----------------
+ROBE=dict(saffron='#B9782E',madder='#8C3D2C',ash='#8D877A',indigo='#465066')
+@P('basket_hood','Head','head',dict(straw='#C2A468',smoke='#6B6052',red='#8F4A34'),px=.95,title='Woven basket hood')
+def _(hp):
+    pr=[(.02,5.42),(.35,5.40),(.62,5.30),(.76,5.12),(.80,4.70),(.84,4.25),(.90,3.98)]
+    def dd(th,r,h):return 0*th
+    p=A_(pr)
+    def f(q,v,h):
+        th=2*np.pi*q;c=np.concatenate([[0],np.cumsum(np.hypot(*np.diff(p,axis=0).T))]);r=_PC_(c,p[:,0])(v*c[-1]);z=_PC_(c,p[:,1])(v*c[-1])
+        if h:r=r+np.where(r>.3,.016*np.sign(np.sin(th*22))*np.sin(z*62)+.010*np.abs(np.sin(th*22)),0)
+        return r*np.sin(th),-r*np.cos(th),z
+    o=[(gen(f,hp,264,90,14,7,.04,True),'reed_T')]
+    R=lambda z:np.interp(z,p[::-1,1],p[::-1,0])
+    for z in(4.02,5.16):o.append((tubep([(R(z)*1.02*np.sin(a),-R(z)*1.02*np.cos(a),z) for a in np.linspace(0,2*np.pi,91 if hp else 15)],.04,hp,8,4),'redc' if z<4.5 else 'rope'))
+    if hp:
+        for i in range(9):
+            a=np.radians(-34+68*i/8);o.append((f"box(.045,.05,.40) | rot(0,0,{np.degrees(a):.1f}) | move({.80*np.sin(a):.4f},{-.80*np.cos(a):.4f},4.60)",'rope'))
+        o.append((gen(lambda q,v,h:(.795*np.sin((q-.5)*1.3),-.795*np.cos((q-.5)*1.3),4.42+.36*v),hp,40,10,4,2,.045),'dleather'))
+    return o
+@P('robe_kesa','Torso','top',ROBE,px=1.1,title='Monk robe with patched mantle')
+def _(hp):
+    s=S(T,CAP(4.06)+[(3.93,.07,.07,.04,.04),(3.2,.10,.10,.07,.07),(2.4,.11,.11,.08,.08),(1.8,.17,.18,.14,.14,.2)],fold=TF(331,14),flat=(2,2),wave=(.02,2.3))
+    o=[(s.body(hp,[4.07,3.93,3.2,2.4,2.1,1.8]),'linen')]
+    if hp:o+=[(e,'indigo') for e,_m in lapels(s,hp,2.6,zc=3.3)]
+    # mantle: over the left shoulder, under the right arm
+    b=lambda t:1.02*np.clip(.5+.5*np.cos(2*np.pi*(t-.25)),0,1)
+    k=S(T,[(4.11,-.30,-.30,.05,.05),(4.05,.06,.06,.08,.08),(3.93,.15,.15,.10,.10,.16),(3.2,.17,.17,.11,.11,.18),(2.4,.19,.20,.13,.13,.2),(1.86,.23,.25,.17,.17,.22)],fold=cloak_f(333),flat=(3,2),wave=(.03,2.8),jag=lambda t:-.28*np.cos(2*np.pi*(t-.30)),jp=1.5)
+    top=lambda t:3.02+1.09*smooth(.02,.30,.5+.5*np.cos(2*np.pi*(t-.25)))
+    tt=k._t(hp,None);n=70 if hp else 6
+    o.append((sheet([k.at(tt,1.86+(top(tt)-1.86)*v,0.,hp) for v in np.linspace(0,1,n+1)],.05,True),'canvas_T'))
+    if hp:
+        for x in(.09,.21,.33,.45,.57,.69,.81,.93):o.append((k.cord(hp,[(x,1.9+(float(top(x))-1.95)*q) for q in np.linspace(0,1,6)],.016,.03),'thread'))
+        for v in(.33,.66):o.append((k.ring(hp,lambda t,v=v:1.86+(top(t)-1.86)*v,.016,.03),'thread'))
+        o.append((sheet([k.at(tt,top(tt)-.02-.09*v,.035,hp) for v in np.linspace(0,1,6)],.04,True),'deep_T'))
+    x=s.X(.50);o+=k.put([(f"torus(.12,.032,segs={28 if hp else 9},rings={10 if hp else 4}) | rot(90,0,0)",'brass')],x,3.50,.07)
+    return o
+@P('sleeve_monk','LeftArm','sleeve',dict(linen='#CDBE9E',saffron='#B9782E',ash='#8D877A',indigo='#465066'),mirror=True,title='Hanging monk sleeves')
+def _(hp):return bell(hp,335,2.55,(.20,.40),.30,.75,'lin_T',trim='lin_T')[1]
+@P('robe_skirt','LeftLeg','legs',dict(linen='#CDBE9E',saffron='#B9782E',ash='#8D877A',indigo='#465066'),mirror=True,title='Layered robe skirt')
+def _(hp):
+    F_=lambda sd:Folds(sd,AP).scatter(9,(.5,1.8),(78,90),L=(1.4,2.),w=(.06,.09),amp=(.035,.06),bend=.03)
+    a=S(LEG,dome(.62,.05,.01)+[(2.0,.11,.12,.09,.01),(1.2,.17,.19,.17,.01,.18),(.30,.20,.24,.24,.01,.2)],fold=F_(341),rr=.16,flat=(2,2),wave=(.03,1.8));b=S(LEG,[(2.1,.10,.10,.08,.01),(1.95,.16,.17,.13,.01),(1.4,.22,.26,.23,.01,.2),(.78,.28,.35,.34,.01,.22)],fold=F_(343),rr=.16,flat=(2,2),wave=(.05,1.9),jag=lambda t:.10*np.cos(2*np.pi*(t-.02)))
+    o=[(a.body(hp,[2.42,2.2,2.0,1.2,.30]),'deep_T'),(b.body(hp,[2.1,1.95,1.4,1.1,.78]),'lin_T')]
+    if hp:o+=[(b.band(hp,.83,.08,.012),'lin_T'),(a.band(hp,.35,.08,.012),'deep_T')]
+    return o
+@P('prayer_beads','Torso','neck',dict(wood='#7A4A2C',black='#403A38',jade='#5F7C66',bone='#CFC3A4'),title='Great prayer beads')
+def _(hp):
+    o=[];n=17
+    for i in range(n):
+        q=i/(n-1)*2-1;a=np.pi*q*.98;x=.80*np.sin(a)*(1-.12*(1-np.cos(a))*0);fr_=np.cos(a);y=-.68*fr_ if fr_<0 else -.74*min(1,fr_*2.2);z=4.13 if fr_<0 else 4.13-1.12*(fr_**1.25);big=i==n//2
+        x=x*(1 if fr_<.2 else 1-.10*fr_)
+        o.append((f"sphere({.155 if big else .122},segs={20 if hp else 6},rings={14 if hp else 4}) | move({x:.4f},{y-(.10 if fr_>0 else 0):.4f},{z:.4f})",'wood_T' if not big else 'brass'))
+    o.append((ribbon(hp,[(0,-.88,2.90),(.02,-.90,2.72),(0,-.88,2.46)],(1,0,0),.07,.15,.04,ln=2),'redc'));return o
+@P('cord_sash_panel','Torso','belt',dict(madder='#8C3D2C',ink='#3E4353',saffron='#B9782E',moss='#626A48'),title='Sash with hanging front panel')
+def _(hp):
+    s=S(T,[(2.5,.12,.12,.09,.09),(2.46,.17,.17,.13,.13),(2.16,.18,.18,.14,.14),(2.12,.13,.13,.10,.10)],fold=Folds(351,PT).scatter(18,(2.15,2.45),(0,8),L=(.8,1.8),w=(.02,.035),amp=(.015,.028),bend=.05))
+    o=[(s.body(hp,[2.5,2.46,2.16,2.12]),'canvas_T'),(s.ring(hp,2.31,.04,.03),'rope')]
+    o.append((ribbon(hp,[(0,-.71,2.20),(0,-.80,1.95),(0,-.90,1.4),(0,-.92,.95)],(1,0,0),.50,.60,.045,.03,3,5),'canvas_T'))
+    if hp:
+        for x in(-.22,.22):o.append((ribbon(hp,[(x,-.75,2.20),(x*1.05,-.835,1.95),(x*1.15,-.935,1.4),(x*1.2,-.955,.95)],(1,0,0),.03,.03,.03,0,3),'thread'))
+        o.append((ribbon(hp,[(0,-.93,1.12),(0,-.95,1.0),(0,-.95,.95)],(1,0,0),.59,.62,.03,.03,3),'deep_T'))
+    o+=mv([(knot(0,0,0,.09,hp),'rope')],.38,-.73,2.31);o+=[(tubep([(.38,-.75,2.30),(.40+m*.05,-.80,2.1),(.40+m*.08,-.82,1.72-m*.06)],.028,hp,8,4),'rope') for m in(1,-1)]
+    return o
+@P('split_sock_sandals','LeftLeg','feet',dict(straw='#C2A060',dark='#5A4636',ash='#8B8373'),mirror=True,title='Split-toe socks and sandals')
+def _(hp):
+    s=S(LEG,[(.62,.045,.045,.045,.03),(.58,.055,.055,.055,.03),(.3,.05,.05,.05,.03),(.08,.07,.05,.06,.03)],fold=Folds(361,AP).scatter(7,(.2,.55),(0,25),amp=(.012,.022),w=(.03,.04)));o=[(s.body(hp,[.62,.58,.3,.08]),'linen')]
+    if hp:o.append((s.cord(hp,[(0,.08),(0,.34)],.018,.0),'dleather'))
+    o.append((f"box(1.18,1.40,.13,at=(.5,-.09,.045)) | bevel(all,.05,segs={4 if hp else 1})",'straw_T'))
+    for m in(1,-1):o.append((tubep([(.5,-.70,.12),(.5+m*.13,-.63,.26),(.5+m*.42,-.60,.25),(.5+m*.60,-.36,.20),(.5+m*.60,0,.14)],.042,hp,10,4),'dleather'))
+    return o

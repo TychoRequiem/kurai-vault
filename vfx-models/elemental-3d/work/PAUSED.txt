@@ -1,0 +1,5 @@
+PAUSED 2026-12-21 for Studio memory (Fire, Lightning, Wind). Nothing of mine running.
+FIRE: fire_sim.py = flame shapes approved by me on CPU preview (work\fsim.jpg); last patch (thinner smoke, less flat base) is in the script but not simulated. stage.py (shared courtyard, R6 figures, strips) and fire.py are written, never rendered.
+ Resume: fire_sim.py 0, 1, 2, then "pack"; then work\rw.ps1 '8,13,16,20,26,34,46,58,66,72,82,98' 'fa' 50 10 3 740 'fire.py' = low-res round 1 of 3.
+LIGHTNING (not coded): R6 caster on stage.py. Jagged branching arcs as mitred ribbons (white core, yellow, amber rim), reseeded every 2 frames, body-to-body and body-to-ground; start burst, about 2 s hold, end burst; star sparks, thin rings, ground arcs, lifted pebbles, yellow light flicker. No blue.
+WIND (not coded): dome radius about 4.2 round the caster, faint refraction and pale rim; tapered white-green crescent cuts spinning on the sphere, pressure lines, dust and stones pulled inward; pops at the end with a ring, dummy shoved back.

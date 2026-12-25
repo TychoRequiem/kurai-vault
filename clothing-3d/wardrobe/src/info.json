@@ -1,0 +1,943 @@
+{
+"kasa_wide": {
+"atlas": "A",
+"slot": "head",
+"cols": {
+"straw": "#C9A868",
+"weathered": "#8E8468",
+"rust": "#A8693C",
+"dusk": "#5E6470"
+},
+"title": "Wide straw travel hat"
+},
+"wrap_top": {
+"atlas": "A",
+"slot": "top",
+"cols": {
+"clay": "#9C5B3C",
+"moss": "#6B7250",
+"slate": "#566173",
+"sand": "#B79F74"
+},
+"title": "Crossed travel jacket"
+},
+"drift_cloak": {
+"atlas": "A",
+"slot": "cloak",
+"cols": {
+"ash": "#6F6A5E",
+"umber": "#6A4632",
+"pine": "#46574B",
+"ink": "#3D4558",
+"bone": "#B3A78C"
+},
+"title": "One-sided travel cloak"
+},
+"drift_cloak_arm": {
+"atlas": "A",
+"slot": "cloak",
+"cols": {
+"ash": "#6F6A5E",
+"umber": "#6A4632",
+"pine": "#46574B",
+"ink": "#3D4558",
+"bone": "#B3A78C"
+},
+"title": "Cloak arm drape"
+},
+"drift_cloak_tail": {
+"atlas": "A",
+"slot": "cloak",
+"cols": {
+"ash": "#6F6A5E",
+"umber": "#6A4632",
+"pine": "#46574B",
+"ink": "#3D4558",
+"bone": "#B3A78C"
+},
+"title": "Cloak leg tails"
+},
+"sleeve_travel": {
+"atlas": "A",
+"slot": "sleeve",
+"cols": {
+"clay": "#9C5B3C",
+"moss": "#6B7250",
+"slate": "#566173",
+"sand": "#B79F74"
+},
+"title": "Loose travel sleeves"
+},
+"hand_guard_cloth": {
+"atlas": "A",
+"slot": "hands",
+"cols": {
+"ink": "#434B5C",
+"clay": "#8A4F36",
+"moss": "#5E6547",
+"ash": "#77726A"
+},
+"title": "Corded cloth hand guards"
+},
+"trousers_gathered": {
+"atlas": "A",
+"slot": "legs",
+"cols": {
+"char": "#4F4A46",
+"olive": "#5F6146",
+"indigo": "#3E4A63",
+"dust": "#8D7D62"
+},
+"title": "Gathered travel trousers"
+},
+"straw_sandals": {
+"atlas": "A",
+"slot": "feet",
+"cols": {
+"straw": "#C2A060",
+"grey": "#8B8373",
+"dark": "#6B5236"
+},
+"title": "Woven straw sandals"
+},
+"rope_belt_gourd": {
+"atlas": "A",
+"slot": "belt",
+"cols": {
+"amber": "#A8642E",
+"lacquer": "#7A2E22",
+"green": "#66703F",
+"black": "#3E3A36"
+},
+"title": "Rope belt with gourd"
+},
+"w_hair": {
+"atlas": "A",
+"slot": "-",
+"cols": {},
+"title": "w hair"
+},
+"w_hair2": {
+"atlas": "A",
+"slot": "-",
+"cols": {},
+"title": "w hair2"
+},
+"haori_open": {
+"atlas": "B",
+"slot": "coat",
+"cols": {
+"wine": "#6E2E33",
+"teal": "#33575C",
+"mustard": "#A67B34",
+"charblue": "#3F4759"
+},
+"title": "Open haori jacket"
+},
+"haori_tail": {
+"atlas": "B",
+"slot": "coat",
+"cols": {
+"wine": "#6E2E33",
+"teal": "#33575C",
+"mustard": "#A67B34",
+"charblue": "#3F4759"
+},
+"title": "Haori coat tails"
+},
+"sleeve_haori": {
+"atlas": "B",
+"slot": "sleeve",
+"cols": {
+"wine": "#6E2E33",
+"teal": "#33575C",
+"mustard": "#A67B34",
+"charblue": "#3F4759"
+},
+"title": "Deep haori sleeves"
+},
+"hakama_wide": {
+"atlas": "B",
+"slot": "legs",
+"cols": {
+"indigo": "#46536F",
+"ash": "#7A746A",
+"plum": "#5A4152",
+"black": "#45423F"
+},
+"title": "Wide pleated hakama"
+},
+"geta_tall": {
+"atlas": "B",
+"slot": "feet",
+"cols": {
+"cedar": "#A9764A",
+"black": "#3E3632",
+"red": "#7E3428"
+},
+"title": "High wooden sandals"
+},
+"obi_sword": {
+"atlas": "B",
+"slot": "belt",
+"cols": {
+"cream": "#C6B48E",
+"wine": "#6E2E33",
+"teal": "#33575C",
+"grey": "#6E6E6C"
+},
+"title": "Wide obi with slung sword"
+},
+"jaw_guard": {
+"atlas": "B",
+"slot": "mask",
+"cols": {
+"black": "#4A4542",
+"red": "#8A2F24",
+"iron": "#777A80",
+"bone": "#C9BC9C"
+},
+"title": "Plain lacquered jaw guard"
+},
+"basket_hood": {
+"atlas": "C",
+"slot": "head",
+"cols": {
+"straw": "#C2A468",
+"smoke": "#6B6052",
+"red": "#8F4A34"
+},
+"title": "Woven basket hood"
+},
+"robe_kesa": {
+"atlas": "C",
+"slot": "top",
+"cols": {
+"saffron": "#B9782E",
+"madder": "#8C3D2C",
+"ash": "#8D877A",
+"indigo": "#465066"
+},
+"title": "Monk robe with patched mantle"
+},
+"sleeve_monk": {
+"atlas": "C",
+"slot": "sleeve",
+"cols": {
+"linen": "#D6C9AC",
+"saffron": "#B9782E",
+"ash": "#8D877A",
+"indigo": "#465066"
+},
+"title": "Hanging monk sleeves"
+},
+"robe_skirt": {
+"atlas": "C",
+"slot": "legs",
+"cols": {
+"linen": "#D6C9AC",
+"saffron": "#B9782E",
+"ash": "#8D877A",
+"indigo": "#465066"
+},
+"title": "Layered robe skirt"
+},
+"prayer_beads": {
+"atlas": "C",
+"slot": "neck",
+"cols": {
+"wood": "#7A4A2C",
+"black": "#403A38",
+"jade": "#5F7C66",
+"bone": "#CFC3A4"
+},
+"title": "Great prayer beads"
+},
+"cord_sash_panel": {
+"atlas": "C",
+"slot": "belt",
+"cols": {
+"madder": "#8C3D2C",
+"ink": "#3E4353",
+"saffron": "#B9782E",
+"moss": "#626A48"
+},
+"title": "Sash with hanging front panel"
+},
+"split_sock_sandals": {
+"atlas": "C",
+"slot": "feet",
+"cols": {
+"straw": "#C2A060",
+"dark": "#5A4636",
+"ash": "#8B8373"
+},
+"title": "Split-toe socks and sandals"
+},
+"turban_veil": {
+"atlas": "D",
+"slot": "head",
+"cols": {
+"cream": "#D6C5A0",
+"terracotta": "#A85F3E",
+"dusk": "#5C5570",
+"teal": "#3F6463"
+},
+"title": "Wrapped turban with veil"
+},
+"point_mantle": {
+"atlas": "D",
+"slot": "cloak",
+"cols": {
+"sand": "#CBB083",
+"terracotta": "#A85F3E",
+"dusk": "#5C5570",
+"sage": "#7F8564"
+},
+"title": "Pointed desert mantle"
+},
+"point_mantle_shoulder": {
+"atlas": "D",
+"slot": "shoulder",
+"cols": {
+"sand": "#CBB083",
+"terracotta": "#A85F3E",
+"dusk": "#5C5570",
+"sage": "#7F8564"
+},
+"title": "Mantle shoulder drapes"
+},
+"desert_robe": {
+"atlas": "D",
+"slot": "top",
+"cols": {
+"bone": "#D2C3A0",
+"rust": "#94573A",
+"slate": "#59627A",
+"olive": "#7B7A55"
+},
+"title": "Desert under-robe"
+},
+"desert_panels": {
+"atlas": "D",
+"slot": "coat",
+"cols": {
+"bone": "#D2C3A0",
+"terracotta": "#A85F3E",
+"slate": "#59627A",
+"olive": "#7B7A55"
+},
+"title": "Split robe panels"
+},
+"sleeve_wrapped": {
+"atlas": "D",
+"slot": "sleeve",
+"cols": {
+"bone": "#D2C3A0",
+"rust": "#94573A",
+"slate": "#59627A",
+"olive": "#7B7A55"
+},
+"title": "Billowed sleeves with bound forearms"
+},
+"desert_boots": {
+"atlas": "D",
+"slot": "feet",
+"cols": {
+"tan": "#A97C4F",
+"umber": "#6B4A34",
+"grey": "#7D756A"
+},
+"title": "Bound desert boots"
+},
+"tassel_sash": {
+"atlas": "D",
+"slot": "belt",
+"cols": {
+"teal": "#2F6463",
+"madder": "#8C3D2C",
+"mustard": "#B0842F",
+"dusk": "#5C5570"
+},
+"title": "Tasselled sash with water skin"
+},
+"fur_hood": {
+"atlas": "E",
+"slot": "head",
+"cols": {
+"slate": "#5D6F80",
+"ochre": "#A57A41",
+"brick": "#874636",
+"pine": "#4C6156"
+},
+"title": "Fur-ruffed winter hood"
+},
+"quilt_coat": {
+"atlas": "E",
+"slot": "coat",
+"cols": {
+"slate": "#5D6F80",
+"ochre": "#A57A41",
+"brick": "#874636",
+"pine": "#4C6156"
+},
+"title": "Quilted winter coat"
+},
+"quilt_coat_skirt": {
+"atlas": "E",
+"slot": "coat",
+"cols": {
+"slate": "#5D6F80",
+"ochre": "#A57A41",
+"brick": "#874636",
+"pine": "#4C6156"
+},
+"title": "Quilted coat skirt"
+},
+"fur_mantle": {
+"atlas": "E",
+"slot": "neck",
+"cols": {
+"grey": "#9A958C",
+"brown": "#7E5A3E",
+"white": "#E0DACB",
+"black": "#4A4543"
+},
+"title": "Heavy fur mantle"
+},
+"fur_shoulder": {
+"atlas": "E",
+"slot": "shoulder",
+"cols": {
+"grey": "#9A958C",
+"brown": "#7E5A3E",
+"white": "#E0DACB",
+"black": "#4A4543"
+},
+"title": "Fur shoulder caps"
+},
+"sleeve_quilt": {
+"atlas": "E",
+"slot": "sleeve",
+"cols": {
+"slate": "#5D6F80",
+"ochre": "#A57A41",
+"brick": "#874636",
+"pine": "#4C6156"
+},
+"title": "Quilted sleeves with fur cuffs"
+},
+"fur_boots": {
+"atlas": "E",
+"slot": "feet",
+"cols": {
+"grey": "#9A958C",
+"brown": "#7E5A3E",
+"white": "#E0DACB"
+},
+"title": "Fur-topped snow boots"
+},
+"slit_goggles": {
+"atlas": "E",
+"slot": "mask",
+"cols": {
+"bone": "#D8CCAE",
+"driftwood": "#8A7358",
+"dark": "#4D4541"
+},
+"title": "Carved snow goggles"
+},
+"hide_roll": {
+"atlas": "E",
+"slot": "back",
+"cols": {
+"grey": "#9A958C",
+"brown": "#7E5A3E",
+"white": "#E0DACB"
+},
+"title": "Rolled hide on closed straps"
+},
+"reed_bowl_hat": {
+"atlas": "F",
+"slot": "head",
+"cols": {
+"straw": "#B79A5E",
+"moss": "#7C7B4E",
+"grey": "#8A8373",
+"dark": "#5B4A38"
+},
+"title": "Drooping reed hat"
+},
+"straw_cape": {
+"atlas": "F",
+"slot": "cloak",
+"cols": {
+"gold": "#BC9A55",
+"grey": "#8A8270",
+"green": "#7D7D4C",
+"dark": "#65523A"
+},
+"title": "Layered straw rain cape"
+},
+"straw_cape_arm": {
+"atlas": "F",
+"slot": "shoulder",
+"cols": {
+"gold": "#BC9A55",
+"grey": "#8A8270",
+"green": "#7D7D4C",
+"dark": "#65523A"
+},
+"title": "Straw shoulder tiers"
+},
+"straw_skirt": {
+"atlas": "F",
+"slot": "coat",
+"cols": {
+"gold": "#BC9A55",
+"grey": "#8A8270",
+"green": "#7D7D4C",
+"dark": "#65523A"
+},
+"title": "Straw skirt"
+},
+"bog_breeches": {
+"atlas": "F",
+"slot": "legs",
+"cols": {
+"peat": "#5A4A3B",
+"moss": "#666846",
+"slate": "#525C66",
+"clay": "#8A6247"
+},
+"title": "Baggy knee breeches"
+},
+"wader_boots": {
+"atlas": "F",
+"slot": "feet",
+"cols": {
+"black": "#4E5150",
+"brown": "#7A5638",
+"olive": "#666A48"
+},
+"title": "Turned-down wading boots"
+},
+"cloth_half_mask": {
+"atlas": "F",
+"slot": "mask",
+"cols": {
+"moss": "#5F6447",
+"ink": "#3F4654",
+"clay": "#8A5A40",
+"ash": "#87817A"
+},
+"title": "Loose cloth half-mask"
+},
+"creel_belt": {
+"atlas": "F",
+"slot": "belt",
+"cols": {
+"straw": "#B79A5E",
+"grey": "#8A8373",
+"dark": "#6A543C"
+},
+"title": "Rope belt with fishing creel"
+},
+"tied_headscarf": {
+"atlas": "G",
+"slot": "head",
+"cols": {
+"madder": "#A04432",
+"teal": "#2F6463",
+"cream": "#CDBB92",
+"plum": "#5D4458"
+},
+"title": "Sailor headscarf with loose ends"
+},
+"storm_coat": {
+"atlas": "G",
+"slot": "coat",
+"cols": {
+"kelp": "#5B6A58",
+"ochre": "#A97F35",
+"navy": "#3F506B",
+"oxblood": "#743A33"
+},
+"title": "Oilskin storm coat"
+},
+"storm_coat_skirt": {
+"atlas": "G",
+"slot": "coat",
+"cols": {
+"kelp": "#5B6A58",
+"ochre": "#A97F35",
+"navy": "#3F506B",
+"oxblood": "#743A33"
+},
+"title": "Storm coat skirts"
+},
+"sleeve_storm": {
+"atlas": "G",
+"slot": "sleeve",
+"cols": {
+"kelp": "#5B6A58",
+"ochre": "#A97F35",
+"navy": "#3F506B",
+"oxblood": "#743A33"
+},
+"title": "Caped sleeves with turned cuffs"
+},
+"sailor_breeches": {
+"atlas": "G",
+"slot": "legs",
+"cols": {
+"ticking": "#A79C82",
+"rust": "#8C5238",
+"slate": "#525C66",
+"olive": "#666846"
+},
+"title": "Rolled striped breeches"
+},
+"deck_boots": {
+"atlas": "G",
+"slot": "feet",
+"cols": {
+"black": "#4C4F52",
+"tan": "#94683F",
+"oxblood": "#6E3A32"
+},
+"title": "Buckled deck boots"
+},
+"rope_coil": {
+"atlas": "G",
+"slot": "back",
+"cols": {
+"hemp": "#B79B68",
+"tarred": "#5B4A38",
+"red": "#8C3D2C"
+},
+"title": "Rope coil worn across the body"
+},
+"cargo_belt": {
+"atlas": "G",
+"slot": "belt",
+"cols": {
+"tan": "#94683F",
+"black": "#4A4542",
+"green": "#5E6547"
+},
+"title": "Broad belt with hook and tin box"
+},
+"ridge_helm": {
+"atlas": "H",
+"slot": "head",
+"cols": {
+"rust": "#8C4A34",
+"teal": "#3A5E62",
+"ochre": "#A37A3A",
+"iron": "#6F757C"
+},
+"title": "Ridged helm with lamellar neck guard"
+},
+"lamellar_cuirass": {
+"atlas": "H",
+"slot": "coat",
+"cols": {
+"rust": "#8C4A34",
+"teal": "#3A5E62",
+"ochre": "#A37A3A",
+"iron": "#6F757C"
+},
+"title": "Laced lamellar cuirass"
+},
+"lamellar_tassets": {
+"atlas": "H",
+"slot": "coat",
+"cols": {
+"rust": "#8C4A34",
+"teal": "#3A5E62",
+"ochre": "#A37A3A",
+"iron": "#6F757C"
+},
+"title": "Lamellar hip plates"
+},
+"plate_shoulder": {
+"atlas": "H",
+"slot": "shoulder",
+"cols": {
+"rust": "#8C4A34",
+"teal": "#3A5E62",
+"ochre": "#A37A3A",
+"iron": "#6F757C"
+},
+"title": "Stacked shoulder plates"
+},
+"splint_sleeve": {
+"atlas": "H",
+"slot": "sleeve",
+"cols": {
+"cream": "#C6B48E",
+"rust": "#94573A",
+"teal": "#3A5E62",
+"moss": "#666846"
+},
+"title": "Padded sleeves with iron splints"
+},
+"guard_greaves": {
+"atlas": "H",
+"slot": "feet",
+"cols": {
+"brown": "#7A5638",
+"black": "#4A4745",
+"tan": "#A97C4F"
+},
+"title": "Plated mountain boots"
+},
+"wool_scarf": {
+"atlas": "H",
+"slot": "neck",
+"cols": {
+"madder": "#8F3B2C",
+"ochre": "#B0842F",
+"teal": "#2F6463",
+"grey": "#8A867C"
+},
+"title": "Heavy wool scarf with trailing end"
+},
+"round_shield": {
+"atlas": "H",
+"slot": "back",
+"cols": {
+"rust": "#8C4A34",
+"teal": "#3A5E62",
+"ochre": "#A37A3A",
+"iron": "#6F757C"
+},
+"title": "Round travel shield on closed straps"
+},
+"knotted_headcloth": {
+"atlas": "I",
+"slot": "head",
+"cols": {
+"cream": "#D3C6A4",
+"teal": "#3F6F6C",
+"clay": "#A85F3E",
+"ink": "#4A5468"
+},
+"title": "Folded headcloth"
+},
+"medic_coat": {
+"atlas": "I",
+"slot": "coat",
+"cols": {
+"cream": "#D3C6A4",
+"sage": "#8C9A7A",
+"blue": "#6C7F92",
+"clay": "#B0805C"
+},
+"title": "Field medic coat with apron"
+},
+"medic_skirt": {
+"atlas": "I",
+"slot": "coat",
+"cols": {
+"cream": "#D3C6A4",
+"sage": "#8C9A7A",
+"blue": "#6C7F92",
+"clay": "#B0805C"
+},
+"title": "Medic coat skirts and apron"
+},
+"sleeve_tied": {
+"atlas": "I",
+"slot": "sleeve",
+"cols": {
+"cream": "#D3C6A4",
+"sage": "#8C9A7A",
+"blue": "#6C7F92",
+"clay": "#B0805C"
+},
+"title": "Tied-back sleeves"
+},
+"field_shoes": {
+"atlas": "I",
+"slot": "feet",
+"cols": {
+"tan": "#A97C4F",
+"umber": "#6B4A34",
+"sage": "#737A5E"
+},
+"title": "Laced field shoes with gaiters"
+},
+"herb_pack": {
+"atlas": "I",
+"slot": "back",
+"cols": {
+"willow": "#B79A5E",
+"grey": "#8A8373",
+"dark": "#6A543C"
+},
+"title": "Willow frame pack with bedroll"
+},
+"scholar_cap": {
+"atlas": "J",
+"slot": "head",
+"cols": {
+"ink": "#3F4454",
+"plum": "#5D4458",
+"jade": "#3F6256",
+"brown": "#5E4636"
+},
+"title": "Tall folded scholar cap"
+},
+"scholar_robe": {
+"atlas": "J",
+"slot": "coat",
+"cols": {
+"jade": "#54796B",
+"plum": "#6A4A63",
+"ochre": "#A97F35",
+"ink": "#3F4A63"
+},
+"title": "Layered scholar robe"
+},
+"scholar_skirt": {
+"atlas": "J",
+"slot": "legs",
+"cols": {
+"jade": "#54796B",
+"plum": "#6A4A63",
+"ochre": "#A97F35",
+"ink": "#3F4A63"
+},
+"title": "Long scholar robe skirt"
+},
+"sleeve_scholar": {
+"atlas": "J",
+"slot": "sleeve",
+"cols": {
+"jade": "#54796B",
+"plum": "#6A4A63",
+"ochre": "#A97F35",
+"ink": "#3F4A63"
+},
+"title": "Long scholar sleeves with patterned cuffs"
+},
+"great_scroll": {
+"atlas": "J",
+"slot": "back",
+"cols": {
+"cream": "#D3C6A4",
+"ochre": "#B98F4C",
+"teal": "#4C7674",
+"red": "#96483A"
+},
+"title": "Great scroll slung on closed straps"
+},
+"scroll_belt": {
+"atlas": "J",
+"slot": "belt",
+"cols": {
+"brown": "#7A5638",
+"black": "#4A4542",
+"green": "#5E6547"
+},
+"title": "Belt with scroll loops and ink case"
+},
+"cloth_shoes": {
+"atlas": "J",
+"slot": "feet",
+"cols": {
+"ink": "#3F4454",
+"jade": "#3F6256",
+"tan": "#A97C4F"
+},
+"title": "Upturned cloth shoes"
+},
+"night_hood": {
+"atlas": "K",
+"slot": "head",
+"cols": {
+"plum": "#5A4460",
+"teal": "#2F5A60",
+"rust": "#7E4632",
+"moss": "#565F42"
+},
+"title": "Close-wrapped night hood"
+},
+"night_wrap": {
+"atlas": "K",
+"slot": "top",
+"cols": {
+"plum": "#5A4460",
+"teal": "#2F5A60",
+"rust": "#7E4632",
+"moss": "#565F42"
+},
+"title": "Slant-cut wrap with harness band"
+},
+"night_shoulder": {
+"atlas": "K",
+"slot": "shoulder",
+"cols": {
+"plum": "#5A4460",
+"teal": "#2F5A60",
+"rust": "#7E4632",
+"moss": "#565F42"
+},
+"title": "Single draped shoulder guard"
+},
+"sleeve_bound": {
+"atlas": "K",
+"slot": "sleeve",
+"cols": {
+"plum": "#5A4460",
+"teal": "#2F5A60",
+"rust": "#7E4632",
+"moss": "#565F42"
+},
+"title": "Slim bound sleeves"
+},
+"night_trousers": {
+"atlas": "K",
+"slot": "legs",
+"cols": {
+"plum": "#5A4460",
+"teal": "#2F5A60",
+"rust": "#7E4632",
+"moss": "#565F42"
+},
+"title": "Slim trousers with thigh wrap"
+},
+"night_tabi": {
+"atlas": "K",
+"slot": "feet",
+"cols": {
+"ink": "#3E4353",
+"brown": "#5E4636",
+"grey": "#6E6B66"
+},
+"title": "Split-toe climbing boots"
+},
+"trail_scarf": {
+"atlas": "K",
+"slot": "neck",
+"cols": {
+"madder": "#A04432",
+"mustard": "#B98F3C",
+"teal": "#3F7A78",
+"cream": "#CDBB92"
+},
+"title": "Long trailing scarf"
+},
+"tool_sash": {
+"atlas": "K",
+"slot": "belt",
+"cols": {
+"rust": "#7E4632",
+"ink": "#3E4353",
+"ochre": "#A97F35"
+},
+"title": "Knotted sash with tool roll"
+}
+}

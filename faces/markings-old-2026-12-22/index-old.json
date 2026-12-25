@@ -1,0 +1,1183 @@
+{
+ "sheets": {
+  "Eye_M1Y": [
+   "Eye_M1Y_OpenLeft",
+   "Eye_M1Y_OpenRight",
+   "Eye_M1Y_BlinkLeft",
+   "Eye_M1Y_BlinkRight"
+  ],
+  "Eye_M2Y": [
+   "Eye_M2Y_OpenLeft",
+   "Eye_M2Y_OpenRight",
+   "Eye_M2Y_BlinkLeft",
+   "Eye_M2Y_BlinkRight"
+  ],
+  "Eye_M3Y": [
+   "Eye_M3Y_OpenLeft",
+   "Eye_M3Y_OpenRight",
+   "Eye_M3Y_BlinkLeft",
+   "Eye_M3Y_BlinkRight"
+  ],
+  "Eye_M4Y": [
+   "Eye_M4Y_OpenLeft",
+   "Eye_M4Y_OpenRight",
+   "Eye_M4Y_BlinkLeft",
+   "Eye_M4Y_BlinkRight"
+  ],
+  "Eye_M5Y": [
+   "Eye_M5Y_OpenLeft",
+   "Eye_M5Y_OpenRight",
+   "Eye_M5Y_BlinkLeft",
+   "Eye_M5Y_BlinkRight"
+  ],
+  "Eye_M6Y": [
+   "Eye_M6Y_OpenLeft",
+   "Eye_M6Y_OpenRight",
+   "Eye_M6Y_BlinkLeft",
+   "Eye_M6Y_BlinkRight"
+  ],
+  "Eye_M7Y": [
+   "Eye_M7Y_OpenLeft",
+   "Eye_M7Y_OpenRight",
+   "Eye_M7Y_BlinkLeft",
+   "Eye_M7Y_BlinkRight"
+  ],
+  "Eye_M8Y": [
+   "Eye_M8Y_OpenLeft",
+   "Eye_M8Y_OpenRight",
+   "Eye_M8Y_BlinkLeft",
+   "Eye_M8Y_BlinkRight"
+  ],
+  "Eye_M9Y": [
+   "Eye_M9Y_OpenLeft",
+   "Eye_M9Y_OpenRight",
+   "Eye_M9Y_BlinkLeft",
+   "Eye_M9Y_BlinkRight"
+  ],
+  "Eye_M10Y": [
+   "Eye_M10Y_OpenLeft",
+   "Eye_M10Y_OpenRight",
+   "Eye_M10Y_BlinkLeft",
+   "Eye_M10Y_BlinkRight"
+  ],
+  "Mouth_M1Y": [
+   "Mouth_M1Y",
+   "Talk2_short_Y",
+   "Talk3_short_Y",
+   "Talk4_short_Y"
+  ],
+  "Mouth_M2Y": [
+   "Mouth_M2Y",
+   "Talk2_straight_Y",
+   "Talk3_straight_Y",
+   "Talk4_straight_Y"
+  ],
+  "Mouth_M3Y": [
+   "Mouth_M3Y",
+   "Talk2_broad_Y",
+   "Talk3_broad_Y",
+   "Talk4_broad_Y"
+  ],
+  "Mouth_M4Y": [
+   "Mouth_M4Y",
+   "Talk2_short_Y",
+   "Talk3_short_Y",
+   "Talk4_short_Y"
+  ],
+  "Mouth_M5Y": [
+   "Mouth_M5Y",
+   "Talk2_hook_Y",
+   "Talk3_hook_Y",
+   "Talk4_hook_Y"
+  ],
+  "Mouth_M6Y": [
+   "Mouth_M6Y",
+   "Talk2_button_Y",
+   "Talk3_button_Y",
+   "Talk4_button_Y"
+  ],
+  "Mouth_M7Y": [
+   "Mouth_M7Y",
+   "Talk2_straight_Y",
+   "Talk3_straight_Y",
+   "Talk4_straight_Y"
+  ],
+  "Mouth_M8Y": [
+   "Mouth_M8Y",
+   "Talk2_dot_Y",
+   "Talk3_dot_Y",
+   "Talk4_dot_Y"
+  ],
+  "Mouth_M9Y": [
+   "Mouth_M9Y",
+   "Talk2_broad_Y",
+   "Talk3_broad_Y",
+   "Talk4_broad_Y"
+  ],
+  "Mouth_M10Y": [
+   "Mouth_M10Y",
+   "Talk2_hook_Y",
+   "Talk3_hook_Y",
+   "Talk4_hook_Y"
+  ],
+  "Eye_M1A": [
+   "Eye_M1A_OpenLeft",
+   "Eye_M1A_OpenRight",
+   "Eye_M1A_BlinkLeft",
+   "Eye_M1A_BlinkRight"
+  ],
+  "Eye_M2A": [
+   "Eye_M2A_OpenLeft",
+   "Eye_M2A_OpenRight",
+   "Eye_M2A_BlinkLeft",
+   "Eye_M2A_BlinkRight"
+  ],
+  "Eye_M3A": [
+   "Eye_M3A_OpenLeft",
+   "Eye_M3A_OpenRight",
+   "Eye_M3A_BlinkLeft",
+   "Eye_M3A_BlinkRight"
+  ],
+  "Eye_M4A": [
+   "Eye_M4A_OpenLeft",
+   "Eye_M4A_OpenRight",
+   "Eye_M4A_BlinkLeft",
+   "Eye_M4A_BlinkRight"
+  ],
+  "Eye_M5A": [
+   "Eye_M5A_OpenLeft",
+   "Eye_M5A_OpenRight",
+   "Eye_M5A_BlinkLeft",
+   "Eye_M5A_BlinkRight"
+  ],
+  "Eye_M6A": [
+   "Eye_M6A_OpenLeft",
+   "Eye_M6A_OpenRight",
+   "Eye_M6A_BlinkLeft",
+   "Eye_M6A_BlinkRight"
+  ],
+  "Eye_M7A": [
+   "Eye_M7A_OpenLeft",
+   "Eye_M7A_OpenRight",
+   "Eye_M7A_BlinkLeft",
+   "Eye_M7A_BlinkRight"
+  ],
+  "Eye_M8A": [
+   "Eye_M8A_OpenLeft",
+   "Eye_M8A_OpenRight",
+   "Eye_M8A_BlinkLeft",
+   "Eye_M8A_BlinkRight"
+  ],
+  "Eye_M9A": [
+   "Eye_M9A_OpenLeft",
+   "Eye_M9A_OpenRight",
+   "Eye_M9A_BlinkLeft",
+   "Eye_M9A_BlinkRight"
+  ],
+  "Eye_M10A": [
+   "Eye_M10A_OpenLeft",
+   "Eye_M10A_OpenRight",
+   "Eye_M10A_BlinkLeft",
+   "Eye_M10A_BlinkRight"
+  ],
+  "Mouth_M1A": [
+   "Mouth_M1A",
+   "Talk2_short_A",
+   "Talk3_short_A",
+   "Talk4_short_A"
+  ],
+  "Mouth_M2A": [
+   "Mouth_M2A",
+   "Talk2_straight_A",
+   "Talk3_straight_A",
+   "Talk4_straight_A"
+  ],
+  "Mouth_M3A": [
+   "Mouth_M3A",
+   "Talk2_broad_A",
+   "Talk3_broad_A",
+   "Talk4_broad_A"
+  ],
+  "Mouth_M4A": [
+   "Mouth_M4A",
+   "Talk2_short_A",
+   "Talk3_short_A",
+   "Talk4_short_A"
+  ],
+  "Mouth_M5A": [
+   "Mouth_M5A",
+   "Talk2_hook_A",
+   "Talk3_hook_A",
+   "Talk4_hook_A"
+  ],
+  "Mouth_M6A": [
+   "Mouth_M6A",
+   "Talk2_button_A",
+   "Talk3_button_A",
+   "Talk4_button_A"
+  ],
+  "Mouth_M7A": [
+   "Mouth_M7A",
+   "Talk2_straight_A",
+   "Talk3_straight_A",
+   "Talk4_straight_A"
+  ],
+  "Mouth_M8A": [
+   "Mouth_M8A",
+   "Talk2_dot_A",
+   "Talk3_dot_A",
+   "Talk4_dot_A"
+  ],
+  "Mouth_M9A": [
+   "Mouth_M9A",
+   "Talk2_broad_A",
+   "Talk3_broad_A",
+   "Talk4_broad_A"
+  ],
+  "Mouth_M10A": [
+   "Mouth_M10A",
+   "Talk2_hook_A",
+   "Talk3_hook_A",
+   "Talk4_hook_A"
+  ],
+  "Eye_M1O": [
+   "Eye_M1O_OpenLeft",
+   "Eye_M1O_OpenRight",
+   "Eye_M1O_BlinkLeft",
+   "Eye_M1O_BlinkRight"
+  ],
+  "Eye_M2O": [
+   "Eye_M2O_OpenLeft",
+   "Eye_M2O_OpenRight",
+   "Eye_M2O_BlinkLeft",
+   "Eye_M2O_BlinkRight"
+  ],
+  "Eye_M3O": [
+   "Eye_M3O_OpenLeft",
+   "Eye_M3O_OpenRight",
+   "Eye_M3O_BlinkLeft",
+   "Eye_M3O_BlinkRight"
+  ],
+  "Eye_M4O": [
+   "Eye_M4O_OpenLeft",
+   "Eye_M4O_OpenRight",
+   "Eye_M4O_BlinkLeft",
+   "Eye_M4O_BlinkRight"
+  ],
+  "Eye_M5O": [
+   "Eye_M5O_OpenLeft",
+   "Eye_M5O_OpenRight",
+   "Eye_M5O_BlinkLeft",
+   "Eye_M5O_BlinkRight"
+  ],
+  "Eye_M6O": [
+   "Eye_M6O_OpenLeft",
+   "Eye_M6O_OpenRight",
+   "Eye_M6O_BlinkLeft",
+   "Eye_M6O_BlinkRight"
+  ],
+  "Eye_M7O": [
+   "Eye_M7O_OpenLeft",
+   "Eye_M7O_OpenRight",
+   "Eye_M7O_BlinkLeft",
+   "Eye_M7O_BlinkRight"
+  ],
+  "Eye_M8O": [
+   "Eye_M8O_OpenLeft",
+   "Eye_M8O_OpenRight",
+   "Eye_M8O_BlinkLeft",
+   "Eye_M8O_BlinkRight"
+  ],
+  "Eye_M9O": [
+   "Eye_M9O_OpenLeft",
+   "Eye_M9O_OpenRight",
+   "Eye_M9O_BlinkLeft",
+   "Eye_M9O_BlinkRight"
+  ],
+  "Eye_M10O": [
+   "Eye_M10O_OpenLeft",
+   "Eye_M10O_OpenRight",
+   "Eye_M10O_BlinkLeft",
+   "Eye_M10O_BlinkRight"
+  ],
+  "Mouth_M1O": [
+   "Mouth_M1O",
+   "Talk2_short_O",
+   "Talk3_short_O",
+   "Talk4_short_O"
+  ],
+  "Mouth_M2O": [
+   "Mouth_M2O",
+   "Talk2_straight_O",
+   "Talk3_straight_O",
+   "Talk4_straight_O"
+  ],
+  "Mouth_M3O": [
+   "Mouth_M3O",
+   "Talk2_broad_O",
+   "Talk3_broad_O",
+   "Talk4_broad_O"
+  ],
+  "Mouth_M4O": [
+   "Mouth_M4O",
+   "Talk2_short_O",
+   "Talk3_short_O",
+   "Talk4_short_O"
+  ],
+  "Mouth_M5O": [
+   "Mouth_M5O",
+   "Talk2_hook_O",
+   "Talk3_hook_O",
+   "Talk4_hook_O"
+  ],
+  "Mouth_M6O": [
+   "Mouth_M6O",
+   "Talk2_button_O",
+   "Talk3_button_O",
+   "Talk4_button_O"
+  ],
+  "Mouth_M7O": [
+   "Mouth_M7O",
+   "Talk2_straight_O",
+   "Talk3_straight_O",
+   "Talk4_straight_O"
+  ],
+  "Mouth_M8O": [
+   "Mouth_M8O",
+   "Talk2_dot_O",
+   "Talk3_dot_O",
+   "Talk4_dot_O"
+  ],
+  "Mouth_M9O": [
+   "Mouth_M9O",
+   "Talk2_broad_O",
+   "Talk3_broad_O",
+   "Talk4_broad_O"
+  ],
+  "Mouth_M10O": [
+   "Mouth_M10O",
+   "Talk2_hook_O",
+   "Talk3_hook_O",
+   "Talk4_hook_O"
+  ],
+  "Brow_M1": [
+   "Brow_M1Y",
+   "Brow_M1A",
+   "Brow_M1O"
+  ],
+  "Brow_M2": [
+   "Brow_M2Y",
+   "Brow_M2A",
+   "Brow_M2O"
+  ],
+  "Brow_M3": [
+   "Brow_M3Y",
+   "Brow_M3A",
+   "Brow_M3O"
+  ],
+  "Brow_M4": [
+   "Brow_M4Y",
+   "Brow_M4A",
+   "Brow_M4O"
+  ],
+  "Brow_M5": [
+   "Brow_M5Y",
+   "Brow_M5A",
+   "Brow_M5O"
+  ],
+  "Brow_M6": [
+   "Brow_M6Y",
+   "Brow_M6A",
+   "Brow_M6O"
+  ],
+  "Brow_M7": [
+   "Brow_M7Y",
+   "Brow_M7A",
+   "Brow_M7O"
+  ],
+  "Brow_M8": [
+   "Brow_M8Y",
+   "Brow_M8A",
+   "Brow_M8O"
+  ],
+  "Brow_M9": [
+   "Brow_M9Y",
+   "Brow_M9A",
+   "Brow_M9O"
+  ],
+  "Brow_M10": [
+   "Brow_M10Y",
+   "Brow_M10A",
+   "Brow_M10O"
+  ],
+  "Brow_M11": [
+   "Brow_M11Y",
+   "Brow_M11A",
+   "Brow_M11O"
+  ],
+  "Brow_M12": [
+   "Brow_M12Y",
+   "Brow_M12A",
+   "Brow_M12O"
+  ],
+  "Brow_M13": [
+   "Brow_M13Y",
+   "Brow_M13A",
+   "Brow_M13O"
+  ],
+  "Brow_M14": [
+   "Brow_M14Y",
+   "Brow_M14A",
+   "Brow_M14O"
+  ],
+  "Brow_M15": [
+   "Brow_M15Y",
+   "Brow_M15A",
+   "Brow_M15O"
+  ],
+  "Brow_M16": [
+   "Brow_M16Y",
+   "Brow_M16A",
+   "Brow_M16O"
+  ],
+  "Brow_M17": [
+   "Brow_M17Y",
+   "Brow_M17A",
+   "Brow_M17O"
+  ],
+  "Brow_M18": [
+   "Brow_M18Y",
+   "Brow_M18A",
+   "Brow_M18O"
+  ],
+  "Brow_M19": [
+   "Brow_M19Y",
+   "Brow_M19A",
+   "Brow_M19O"
+  ],
+  "Brow_M20": [
+   "Brow_M20Y",
+   "Brow_M20A",
+   "Brow_M20O"
+  ],
+  "Eye_F1Y": [
+   "Eye_F1Y_OpenLeft",
+   "Eye_F1Y_OpenRight",
+   "Eye_F1Y_BlinkLeft",
+   "Eye_F1Y_BlinkRight"
+  ],
+  "Eye_F2Y": [
+   "Eye_F2Y_OpenLeft",
+   "Eye_F2Y_OpenRight",
+   "Eye_F2Y_BlinkLeft",
+   "Eye_F2Y_BlinkRight"
+  ],
+  "Eye_F3Y": [
+   "Eye_F3Y_OpenLeft",
+   "Eye_F3Y_OpenRight",
+   "Eye_F3Y_BlinkLeft",
+   "Eye_F3Y_BlinkRight"
+  ],
+  "Eye_F4Y": [
+   "Eye_F4Y_OpenLeft",
+   "Eye_F4Y_OpenRight",
+   "Eye_F4Y_BlinkLeft",
+   "Eye_F4Y_BlinkRight"
+  ],
+  "Eye_F5Y": [
+   "Eye_F5Y_OpenLeft",
+   "Eye_F5Y_OpenRight",
+   "Eye_F5Y_BlinkLeft",
+   "Eye_F5Y_BlinkRight"
+  ],
+  "Eye_F6Y": [
+   "Eye_F6Y_OpenLeft",
+   "Eye_F6Y_OpenRight",
+   "Eye_F6Y_BlinkLeft",
+   "Eye_F6Y_BlinkRight"
+  ],
+  "Eye_F7Y": [
+   "Eye_F7Y_OpenLeft",
+   "Eye_F7Y_OpenRight",
+   "Eye_F7Y_BlinkLeft",
+   "Eye_F7Y_BlinkRight"
+  ],
+  "Eye_F8Y": [
+   "Eye_F8Y_OpenLeft",
+   "Eye_F8Y_OpenRight",
+   "Eye_F8Y_BlinkLeft",
+   "Eye_F8Y_BlinkRight"
+  ],
+  "Eye_F9Y": [
+   "Eye_F9Y_OpenLeft",
+   "Eye_F9Y_OpenRight",
+   "Eye_F9Y_BlinkLeft",
+   "Eye_F9Y_BlinkRight"
+  ],
+  "Eye_F10Y": [
+   "Eye_F10Y_OpenLeft",
+   "Eye_F10Y_OpenRight",
+   "Eye_F10Y_BlinkLeft",
+   "Eye_F10Y_BlinkRight"
+  ],
+  "Mouth_F1Y": [
+   "Mouth_F1Y",
+   "Talk2_dot_Y",
+   "Talk3_dot_Y",
+   "Talk4_dot_Y"
+  ],
+  "Mouth_F2Y": [
+   "Mouth_F2Y",
+   "Talk2_short_Y",
+   "Talk3_short_Y",
+   "Talk4_short_Y"
+  ],
+  "Mouth_F3Y": [
+   "Mouth_F3Y",
+   "Talk2_broad_Y",
+   "Talk3_broad_Y",
+   "Talk4_broad_Y"
+  ],
+  "Mouth_F4Y": [
+   "Mouth_F4Y",
+   "Talk2_button_Y",
+   "Talk3_button_Y",
+   "Talk4_button_Y"
+  ],
+  "Mouth_F5Y": [
+   "Mouth_F5Y",
+   "Talk2_straight_Y",
+   "Talk3_straight_Y",
+   "Talk4_straight_Y"
+  ],
+  "Mouth_F6Y": [
+   "Mouth_F6Y",
+   "Talk2_short_Y",
+   "Talk3_short_Y",
+   "Talk4_short_Y"
+  ],
+  "Mouth_F7Y": [
+   "Mouth_F7Y",
+   "Talk2_button_Y",
+   "Talk3_button_Y",
+   "Talk4_button_Y"
+  ],
+  "Mouth_F8Y": [
+   "Mouth_F8Y",
+   "Talk2_dot_Y",
+   "Talk3_dot_Y",
+   "Talk4_dot_Y"
+  ],
+  "Mouth_F9Y": [
+   "Mouth_F9Y",
+   "Talk2_hook_Y",
+   "Talk3_hook_Y",
+   "Talk4_hook_Y"
+  ],
+  "Mouth_F10Y": [
+   "Mouth_F10Y",
+   "Talk2_straight_Y",
+   "Talk3_straight_Y",
+   "Talk4_straight_Y"
+  ],
+  "Eye_F1A": [
+   "Eye_F1A_OpenLeft",
+   "Eye_F1A_OpenRight",
+   "Eye_F1A_BlinkLeft",
+   "Eye_F1A_BlinkRight"
+  ],
+  "Eye_F2A": [
+   "Eye_F2A_OpenLeft",
+   "Eye_F2A_OpenRight",
+   "Eye_F2A_BlinkLeft",
+   "Eye_F2A_BlinkRight"
+  ],
+  "Eye_F3A": [
+   "Eye_F3A_OpenLeft",
+   "Eye_F3A_OpenRight",
+   "Eye_F3A_BlinkLeft",
+   "Eye_F3A_BlinkRight"
+  ],
+  "Eye_F4A": [
+   "Eye_F4A_OpenLeft",
+   "Eye_F4A_OpenRight",
+   "Eye_F4A_BlinkLeft",
+   "Eye_F4A_BlinkRight"
+  ],
+  "Eye_F5A": [
+   "Eye_F5A_OpenLeft",
+   "Eye_F5A_OpenRight",
+   "Eye_F5A_BlinkLeft",
+   "Eye_F5A_BlinkRight"
+  ],
+  "Eye_F6A": [
+   "Eye_F6A_OpenLeft",
+   "Eye_F6A_OpenRight",
+   "Eye_F6A_BlinkLeft",
+   "Eye_F6A_BlinkRight"
+  ],
+  "Eye_F7A": [
+   "Eye_F7A_OpenLeft",
+   "Eye_F7A_OpenRight",
+   "Eye_F7A_BlinkLeft",
+   "Eye_F7A_BlinkRight"
+  ],
+  "Eye_F8A": [
+   "Eye_F8A_OpenLeft",
+   "Eye_F8A_OpenRight",
+   "Eye_F8A_BlinkLeft",
+   "Eye_F8A_BlinkRight"
+  ],
+  "Eye_F9A": [
+   "Eye_F9A_OpenLeft",
+   "Eye_F9A_OpenRight",
+   "Eye_F9A_BlinkLeft",
+   "Eye_F9A_BlinkRight"
+  ],
+  "Eye_F10A": [
+   "Eye_F10A_OpenLeft",
+   "Eye_F10A_OpenRight",
+   "Eye_F10A_BlinkLeft",
+   "Eye_F10A_BlinkRight"
+  ],
+  "Mouth_F1A": [
+   "Mouth_F1A",
+   "Talk2_dot_A",
+   "Talk3_dot_A",
+   "Talk4_dot_A"
+  ],
+  "Mouth_F2A": [
+   "Mouth_F2A",
+   "Talk2_short_A",
+   "Talk3_short_A",
+   "Talk4_short_A"
+  ],
+  "Mouth_F3A": [
+   "Mouth_F3A",
+   "Talk2_broad_A",
+   "Talk3_broad_A",
+   "Talk4_broad_A"
+  ],
+  "Mouth_F4A": [
+   "Mouth_F4A",
+   "Talk2_button_A",
+   "Talk3_button_A",
+   "Talk4_button_A"
+  ],
+  "Mouth_F5A": [
+   "Mouth_F5A",
+   "Talk2_straight_A",
+   "Talk3_straight_A",
+   "Talk4_straight_A"
+  ],
+  "Mouth_F6A": [
+   "Mouth_F6A",
+   "Talk2_short_A",
+   "Talk3_short_A",
+   "Talk4_short_A"
+  ],
+  "Mouth_F7A": [
+   "Mouth_F7A",
+   "Talk2_button_A",
+   "Talk3_button_A",
+   "Talk4_button_A"
+  ],
+  "Mouth_F8A": [
+   "Mouth_F8A",
+   "Talk2_dot_A",
+   "Talk3_dot_A",
+   "Talk4_dot_A"
+  ],
+  "Mouth_F9A": [
+   "Mouth_F9A",
+   "Talk2_hook_A",
+   "Talk3_hook_A",
+   "Talk4_hook_A"
+  ],
+  "Mouth_F10A": [
+   "Mouth_F10A",
+   "Talk2_straight_A",
+   "Talk3_straight_A",
+   "Talk4_straight_A"
+  ],
+  "Eye_F1O": [
+   "Eye_F1O_OpenLeft",
+   "Eye_F1O_OpenRight",
+   "Eye_F1O_BlinkLeft",
+   "Eye_F1O_BlinkRight"
+  ],
+  "Eye_F2O": [
+   "Eye_F2O_OpenLeft",
+   "Eye_F2O_OpenRight",
+   "Eye_F2O_BlinkLeft",
+   "Eye_F2O_BlinkRight"
+  ],
+  "Eye_F3O": [
+   "Eye_F3O_OpenLeft",
+   "Eye_F3O_OpenRight",
+   "Eye_F3O_BlinkLeft",
+   "Eye_F3O_BlinkRight"
+  ],
+  "Eye_F4O": [
+   "Eye_F4O_OpenLeft",
+   "Eye_F4O_OpenRight",
+   "Eye_F4O_BlinkLeft",
+   "Eye_F4O_BlinkRight"
+  ],
+  "Eye_F5O": [
+   "Eye_F5O_OpenLeft",
+   "Eye_F5O_OpenRight",
+   "Eye_F5O_BlinkLeft",
+   "Eye_F5O_BlinkRight"
+  ],
+  "Eye_F6O": [
+   "Eye_F6O_OpenLeft",
+   "Eye_F6O_OpenRight",
+   "Eye_F6O_BlinkLeft",
+   "Eye_F6O_BlinkRight"
+  ],
+  "Eye_F7O": [
+   "Eye_F7O_OpenLeft",
+   "Eye_F7O_OpenRight",
+   "Eye_F7O_BlinkLeft",
+   "Eye_F7O_BlinkRight"
+  ],
+  "Eye_F8O": [
+   "Eye_F8O_OpenLeft",
+   "Eye_F8O_OpenRight",
+   "Eye_F8O_BlinkLeft",
+   "Eye_F8O_BlinkRight"
+  ],
+  "Eye_F9O": [
+   "Eye_F9O_OpenLeft",
+   "Eye_F9O_OpenRight",
+   "Eye_F9O_BlinkLeft",
+   "Eye_F9O_BlinkRight"
+  ],
+  "Eye_F10O": [
+   "Eye_F10O_OpenLeft",
+   "Eye_F10O_OpenRight",
+   "Eye_F10O_BlinkLeft",
+   "Eye_F10O_BlinkRight"
+  ],
+  "Mouth_F1O": [
+   "Mouth_F1O",
+   "Talk2_dot_O",
+   "Talk3_dot_O",
+   "Talk4_dot_O"
+  ],
+  "Mouth_F2O": [
+   "Mouth_F2O",
+   "Talk2_short_O",
+   "Talk3_short_O",
+   "Talk4_short_O"
+  ],
+  "Mouth_F3O": [
+   "Mouth_F3O",
+   "Talk2_broad_O",
+   "Talk3_broad_O",
+   "Talk4_broad_O"
+  ],
+  "Mouth_F4O": [
+   "Mouth_F4O",
+   "Talk2_button_O",
+   "Talk3_button_O",
+   "Talk4_button_O"
+  ],
+  "Mouth_F5O": [
+   "Mouth_F5O",
+   "Talk2_straight_O",
+   "Talk3_straight_O",
+   "Talk4_straight_O"
+  ],
+  "Mouth_F6O": [
+   "Mouth_F6O",
+   "Talk2_short_O",
+   "Talk3_short_O",
+   "Talk4_short_O"
+  ],
+  "Mouth_F7O": [
+   "Mouth_F7O",
+   "Talk2_button_O",
+   "Talk3_button_O",
+   "Talk4_button_O"
+  ],
+  "Mouth_F8O": [
+   "Mouth_F8O",
+   "Talk2_dot_O",
+   "Talk3_dot_O",
+   "Talk4_dot_O"
+  ],
+  "Mouth_F9O": [
+   "Mouth_F9O",
+   "Talk2_hook_O",
+   "Talk3_hook_O",
+   "Talk4_hook_O"
+  ],
+  "Mouth_F10O": [
+   "Mouth_F10O",
+   "Talk2_straight_O",
+   "Talk3_straight_O",
+   "Talk4_straight_O"
+  ],
+  "Brow_F1": [
+   "Brow_F1Y",
+   "Brow_F1A",
+   "Brow_F1O"
+  ],
+  "Brow_F2": [
+   "Brow_F2Y",
+   "Brow_F2A",
+   "Brow_F2O"
+  ],
+  "Brow_F3": [
+   "Brow_F3Y",
+   "Brow_F3A",
+   "Brow_F3O"
+  ],
+  "Brow_F4": [
+   "Brow_F4Y",
+   "Brow_F4A",
+   "Brow_F4O"
+  ],
+  "Brow_F5": [
+   "Brow_F5Y",
+   "Brow_F5A",
+   "Brow_F5O"
+  ],
+  "Brow_F6": [
+   "Brow_F6Y",
+   "Brow_F6A",
+   "Brow_F6O"
+  ],
+  "Brow_F7": [
+   "Brow_F7Y",
+   "Brow_F7A",
+   "Brow_F7O"
+  ],
+  "Brow_F8": [
+   "Brow_F8Y",
+   "Brow_F8A",
+   "Brow_F8O"
+  ],
+  "Brow_F9": [
+   "Brow_F9Y",
+   "Brow_F9A",
+   "Brow_F9O"
+  ],
+  "Brow_F10": [
+   "Brow_F10Y",
+   "Brow_F10A",
+   "Brow_F10O"
+  ],
+  "Brow_F11": [
+   "Brow_F11Y",
+   "Brow_F11A",
+   "Brow_F11O"
+  ],
+  "Brow_F12": [
+   "Brow_F12Y",
+   "Brow_F12A",
+   "Brow_F12O"
+  ],
+  "Brow_F13": [
+   "Brow_F13Y",
+   "Brow_F13A",
+   "Brow_F13O"
+  ],
+  "Brow_F14": [
+   "Brow_F14Y",
+   "Brow_F14A",
+   "Brow_F14O"
+  ],
+  "Brow_F15": [
+   "Brow_F15Y",
+   "Brow_F15A",
+   "Brow_F15O"
+  ],
+  "Brow_F16": [
+   "Brow_F16Y",
+   "Brow_F16A",
+   "Brow_F16O"
+  ],
+  "Brow_F17": [
+   "Brow_F17Y",
+   "Brow_F17A",
+   "Brow_F17O"
+  ],
+  "Brow_F18": [
+   "Brow_F18Y",
+   "Brow_F18A",
+   "Brow_F18O"
+  ],
+  "Brow_F19": [
+   "Brow_F19Y",
+   "Brow_F19A",
+   "Brow_F19O"
+  ],
+  "Brow_F20": [
+   "Brow_F20Y",
+   "Brow_F20A",
+   "Brow_F20O"
+  ],
+  "Scar_Brow": [
+   "Scar_Brow_Fresh",
+   "Scar_Brow_Stitched",
+   "Scar_Brow_Healed"
+  ],
+  "Scar_Eye": [
+   "Scar_Eye_Fresh",
+   "Scar_Eye_Stitched",
+   "Scar_Eye_Healed"
+  ],
+  "Scar_Cheek": [
+   "Scar_Cheek_Fresh",
+   "Scar_Cheek_Stitched",
+   "Scar_Cheek_Healed"
+  ],
+  "Scar_Nose": [
+   "Scar_Nose_Fresh",
+   "Scar_Nose_Stitched",
+   "Scar_Nose_Healed"
+  ],
+  "Scar_Lip": [
+   "Scar_Lip_Fresh",
+   "Scar_Lip_Stitched",
+   "Scar_Lip_Healed"
+  ],
+  "Scar_Jaw": [
+   "Scar_Jaw_Fresh",
+   "Scar_Jaw_Stitched",
+   "Scar_Jaw_Healed"
+  ],
+  "Scar_Slash": [
+   "Scar_Slash_Fresh",
+   "Scar_Slash_Stitched",
+   "Scar_Slash_Healed"
+  ],
+  "Marks_1": [
+   "Mark_Eclipse",
+   "Mark_Kintsugi",
+   "Mark_Thorns",
+   "Mark_Moth"
+  ],
+  "Marks_2": [
+   "Mark_Moons",
+   "Mark_SacredRope",
+   "Mark_Embers",
+   "Mark_Frost"
+  ],
+  "Marks_3": [
+   "Mark_StormSea",
+   "Mark_Feather",
+   "Mark_Centipede",
+   "Mark_FallingStar"
+  ],
+  "Marks_4": [
+   "Mark_GraveLily",
+   "Mark_Foxfire",
+   "Mark_BlackRoots",
+   "Mark_AshRain"
+  ],
+  "Npc_1": [
+   "Kid_M1_Face",
+   "Kid_M1_Brows",
+   "Kid_M2_Face",
+   "Kid_M2_Brows"
+  ],
+  "Npc_2": [
+   "Kid_F2_Face",
+   "Kid_F2_Brows",
+   "Rogue_M1_Face",
+   "Rogue_M1_Brows"
+  ],
+  "Npc_3": [
+   "Rogue_M2_Face",
+   "Rogue_M2_Brows",
+   "Rogue_F1_Face",
+   "Rogue_F1_Brows"
+  ],
+  "Npc_4": [
+   "Rogue_F2_Face",
+   "Rogue_F2_Brows",
+   "Boss_M2_Face",
+   "Boss_M2_Brows"
+  ],
+  "Npc_5": [
+   "Boss_M3_Face",
+   "Boss_M3_Brows",
+   "Boss_F1_Face",
+   "Boss_F1_Brows"
+  ],
+  "Npc_6": [
+   "Boss_F2_Face",
+   "Boss_F2_Brows"
+  ]
+ },
+ "families": {
+  "Male": {
+   "1": {
+    "eye": 1,
+    "mouth": 1
+   },
+   "2": {
+    "eye": 2,
+    "mouth": 2
+   },
+   "3": {
+    "eye": 3,
+    "mouth": 8
+   },
+   "4": {
+    "eye": 4,
+    "mouth": 6
+   },
+   "5": {
+    "eye": 5,
+    "mouth": 4
+   },
+   "6": {
+    "eye": 6,
+    "mouth": 7
+   },
+   "7": {
+    "eye": 7,
+    "mouth": 3
+   },
+   "8": {
+    "eye": 8,
+    "mouth": 5
+   },
+   "9": {
+    "eye": 9,
+    "mouth": 9
+   },
+   "10": {
+    "eye": 10,
+    "mouth": 10
+   },
+   "11": {
+    "eye": 1,
+    "mouth": 2
+   },
+   "12": {
+    "eye": 2,
+    "mouth": 6
+   },
+   "13": {
+    "eye": 3,
+    "mouth": 9
+   },
+   "14": {
+    "eye": 4,
+    "mouth": 5
+   },
+   "15": {
+    "eye": 5,
+    "mouth": 10
+   },
+   "16": {
+    "eye": 6,
+    "mouth": 3
+   },
+   "17": {
+    "eye": 7,
+    "mouth": 4
+   },
+   "18": {
+    "eye": 8,
+    "mouth": 1
+   },
+   "19": {
+    "eye": 9,
+    "mouth": 8
+   },
+   "20": {
+    "eye": 10,
+    "mouth": 7
+   }
+  },
+  "Female": {
+   "1": {
+    "eye": 2,
+    "mouth": 2
+   },
+   "2": {
+    "eye": 1,
+    "mouth": 1
+   },
+   "3": {
+    "eye": 3,
+    "mouth": 3
+   },
+   "4": {
+    "eye": 4,
+    "mouth": 5
+   },
+   "5": {
+    "eye": 5,
+    "mouth": 9
+   },
+   "6": {
+    "eye": 6,
+    "mouth": 4
+   },
+   "7": {
+    "eye": 7,
+    "mouth": 6
+   },
+   "8": {
+    "eye": 8,
+    "mouth": 8
+   },
+   "9": {
+    "eye": 9,
+    "mouth": 7
+   },
+   "10": {
+    "eye": 10,
+    "mouth": 10
+   },
+   "11": {
+    "eye": 1,
+    "mouth": 7
+   },
+   "12": {
+    "eye": 2,
+    "mouth": 9
+   },
+   "13": {
+    "eye": 3,
+    "mouth": 6
+   },
+   "14": {
+    "eye": 4,
+    "mouth": 1
+   },
+   "15": {
+    "eye": 5,
+    "mouth": 3
+   },
+   "16": {
+    "eye": 6,
+    "mouth": 2
+   },
+   "17": {
+    "eye": 7,
+    "mouth": 5
+   },
+   "18": {
+    "eye": 8,
+    "mouth": 4
+   },
+   "19": {
+    "eye": 9,
+    "mouth": 10
+   },
+   "20": {
+    "eye": 10,
+    "mouth": 8
+   }
+  }
+ }
+}

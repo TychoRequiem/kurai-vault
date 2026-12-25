@@ -1,0 +1,15 @@
+﻿M=r'C:\Users\matvo\Documents\Claude Game\ui-gritty\menu3d'
+def sub(t,a,b):
+    assert t.count(a)==1,(t.count(a),a[:60]);return t.replace(a,b)
+t=open(M+r'\r1.py',encoding='utf-8-sig').read()
+t=sub(t,"e,hh=worley(x,y,.62,3);dome=np.clip(e/.42,0,1)**.55","e,hh=worley(x,y,.86,3);dome=np.clip(e/.30,0,1)**.5")
+t=sub(t,"H=base+dome*(.085+.05*hh)","H=base+dome*(.07+.05*hh)")
+t=sub(t,"g=N('cob');","""TW,TH=2048,1112;tu,tv=np.meshgrid(-420+2760*(np.arange(TW)+.5)/TW,1250-1500*(np.arange(TH)+.5)/TH);tr_=np.stack([(tu-960)/F,(tv-540)/F,np.ones_like(tu)],-1)@Q;tt_=-CP[2]/tr_[...,2];tp=CP+tr_*tt_[...,None];je,jh=worley(tp[...,0],tp[...,1],.86,3);jp=np.ones((TH,TW,4),np.float32);jp[...,0]=np.clip(je/.17,0,1);jp[...,1]=jh;ji=bpy.data.images.new('joint',TW,TH,float_buffer=True);ji.colorspace_settings.name='Non-Color';ji.pixels.foreach_set(jp.ravel())
+g=N('cob');jt=g.n('ShaderNodeTexImage',image=ji);js=g.n('ShaderNodeSeparateColor');g.L(jt.outputs[0],js.inputs[0]);jo,jv=js.outputs[0],js.outputs[1];""")
+t=sub(t,"(.020,.018,.016),(.085,.076,.066));","(.011,.0105,.010),(.046,.042,.038));sl_=g.rng(asl,.35,.6);jo=g.math('MAXIMUM',jo,sl_);tone=g.fmix(sl_,g.math('MULTIPLY',g.fmix(jo,.10,1.),g.rng(jv,0.,1.,.55,1.35)),1.);c=g.mix(1.,c,tone,'MULTIPLY');")
+t=sub(t,"(.10,.10,.10),(.26,.26,.255)","(.085,.085,.085),(.20,.20,.196)")
+t=sub(t,"g.L(g.math('ADD',n2,","g.L(g.math('ADD',g.math('ADD',g.math('MULTIPLY',n2,.6),g.math('MULTIPLY',jo,1.1)),")
+open(M+r'\r1.py','w',encoding='utf-8').write(t)
+s=open(M+r'\r2.py',encoding='utf-8-sig').read()
+s=sub(s,"(.022,.036,.058,1)","(.013,.023,.038,1)")
+open(M+r'\r2.py','w',encoding='utf-8').write(s)

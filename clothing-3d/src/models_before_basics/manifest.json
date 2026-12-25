@@ -1,0 +1,1426 @@
+{
+ "badge_leaf": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_leaf": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_sand": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_sand": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_mist": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_mist": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_stone": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_stone": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_cloud": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_cloud": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_sound": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_sound": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_rain": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_rain": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_snow": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_snow": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_waterfall": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_waterfall": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_whirlpool": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_whirlpool": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "badge_rogue": {
+  "weld": "Head",
+  "tint": null,
+  "atlas": "emblems",
+  "tris": 44,
+  "size": [
+   0.34,
+   0.225,
+   0.03
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.31,
+   -0.725
+  ]
+ },
+ "patch_rogue": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "emblems",
+  "tris": 182,
+  "size": [
+   0.575,
+   0.575,
+   0.05
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.5,
+   0.665
+  ]
+ },
+ "vest_chunin": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 1700,
+  "size": [
+   2.355,
+   2.54,
+   1.648
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.23,
+   -0.063
+  ]
+ },
+ "inner_torso": {
+  "weld": "Torso",
+  "tint": "secondary",
+  "atlas": "shinobi",
+  "tris": 140,
+  "size": [
+   2.07,
+   2.09,
+   1.07
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.015,
+   0.0
+  ]
+ },
+ "sleeve_long_L": {
+  "weld": "LeftArm",
+  "tint": "secondary",
+  "atlas": "shinobi",
+  "tris": 422,
+  "size": [
+   1.3,
+   1.76,
+   1.348
+  ],
+  "offset_from_part_centre": [
+   -0.006,
+   0.19,
+   0.018
+  ]
+ },
+ "sleeve_long_R": {
+  "weld": "RightArm",
+  "tint": "secondary",
+  "atlas": "shinobi",
+  "tris": 422,
+  "size": [
+   1.3,
+   1.76,
+   1.348
+  ],
+  "offset_from_part_centre": [
+   0.006,
+   0.19,
+   0.018
+  ]
+ },
+ "glove_L": {
+  "weld": "LeftArm",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 204,
+  "size": [
+   1.205,
+   0.33,
+   1.18
+  ],
+  "offset_from_part_centre": [
+   -0.013,
+   -0.715,
+   0.0
+  ]
+ },
+ "glove_R": {
+  "weld": "RightArm",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 204,
+  "size": [
+   1.205,
+   0.33,
+   1.18
+  ],
+  "offset_from_part_centre": [
+   0.013,
+   -0.715,
+   0.0
+  ]
+ },
+ "belt": {
+  "weld": "Torso",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 405,
+  "size": [
+   2.435,
+   0.415,
+   1.89
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.973,
+   0.0
+  ]
+ },
+ "holster_L": {
+  "weld": "LeftLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 360,
+  "size": [
+   1.472,
+   0.515,
+   1.29
+  ],
+  "offset_from_part_centre": [
+   -0.091,
+   0.468,
+   0.0
+  ]
+ },
+ "holster_R": {
+  "weld": "RightLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 360,
+  "size": [
+   1.472,
+   0.515,
+   1.29
+  ],
+  "offset_from_part_centre": [
+   0.091,
+   0.468,
+   0.0
+  ]
+ },
+ "headband": {
+  "weld": "Head",
+  "tint": "accent",
+  "atlas": "shinobi",
+  "tris": 419,
+  "size": [
+   1.335,
+   1.076,
+   1.807
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.113,
+   0.195
+  ]
+ },
+ "tunic": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 516,
+  "size": [
+   2.337,
+   2.165,
+   1.414
+  ],
+  "offset_from_part_centre": [
+   0.002,
+   0.002,
+   -0.026
+  ]
+ },
+ "sleeve_short_L": {
+  "weld": "LeftArm",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 328,
+  "size": [
+   1.47,
+   1.065,
+   1.51
+  ],
+  "offset_from_part_centre": [
+   -0.012,
+   0.562,
+   0.007
+  ]
+ },
+ "sleeve_short_R": {
+  "weld": "RightArm",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 328,
+  "size": [
+   1.47,
+   1.065,
+   1.51
+  ],
+  "offset_from_part_centre": [
+   0.012,
+   0.562,
+   0.007
+  ]
+ },
+ "sash": {
+  "weld": "Torso",
+  "tint": "accent",
+  "atlas": "shinobi",
+  "tris": 366,
+  "size": [
+   2.36,
+   1.194,
+   1.575
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -1.127,
+   -0.108
+  ]
+ },
+ "shorts_L": {
+  "weld": "LeftLeg",
+  "tint": "secondary",
+  "atlas": "shinobi",
+  "tris": 327,
+  "size": [
+   1.466,
+   1.18,
+   1.481
+  ],
+  "offset_from_part_centre": [
+   0.004,
+   0.49,
+   0.002
+  ]
+ },
+ "shorts_R": {
+  "weld": "RightLeg",
+  "tint": "secondary",
+  "atlas": "shinobi",
+  "tris": 327,
+  "size": [
+   1.466,
+   1.18,
+   1.481
+  ],
+  "offset_from_part_centre": [
+   -0.004,
+   0.49,
+   0.002
+  ]
+ },
+ "sandal_L": {
+  "weld": "LeftLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 436,
+  "size": [
+   1.22,
+   0.785,
+   1.32
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.632,
+   -0.05
+  ]
+ },
+ "sandal_R": {
+  "weld": "RightLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 436,
+  "size": [
+   1.22,
+   0.785,
+   1.32
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.632,
+   -0.05
+  ]
+ },
+ "satchel": {
+  "weld": "Torso",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 414,
+  "size": [
+   2.093,
+   2.148,
+   1.839
+  ],
+  "offset_from_part_centre": [
+   -0.191,
+   0.104,
+   0.17
+  ]
+ },
+ "kerchief": {
+  "weld": "Torso",
+  "tint": "accent",
+  "atlas": "shinobi",
+  "tris": 386,
+  "size": [
+   1.595,
+   0.762,
+   1.522
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.858,
+   -0.001
+  ]
+ },
+ "jacket": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 636,
+  "size": [
+   2.282,
+   2.135,
+   1.4
+  ],
+  "offset_from_part_centre": [
+   -0.011,
+   0.018,
+   -0.035
+  ]
+ },
+ "jacket_skirt_L": {
+  "weld": "LeftLeg",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 304,
+  "size": [
+   1.544,
+   0.745,
+   1.59
+  ],
+  "offset_from_part_centre": [
+   -0.041,
+   0.732,
+   -0.005
+  ]
+ },
+ "jacket_skirt_R": {
+  "weld": "RightLeg",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 304,
+  "size": [
+   1.544,
+   0.745,
+   1.59
+  ],
+  "offset_from_part_centre": [
+   0.041,
+   0.732,
+   -0.005
+  ]
+ },
+ "trousers_crop_L": {
+  "weld": "LeftLeg",
+  "tint": "secondary",
+  "atlas": "shinobi",
+  "tris": 432,
+  "size": [
+   1.323,
+   1.34,
+   1.414
+  ],
+  "offset_from_part_centre": [
+   0.014,
+   0.41,
+   0.003
+  ]
+ },
+ "trousers_crop_R": {
+  "weld": "RightLeg",
+  "tint": "secondary",
+  "atlas": "shinobi",
+  "tris": 432,
+  "size": [
+   1.323,
+   1.34,
+   1.414
+  ],
+  "offset_from_part_centre": [
+   -0.014,
+   0.41,
+   0.003
+  ]
+ },
+ "arm_wrap_L": {
+  "weld": "LeftArm",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 224,
+  "size": [
+   1.185,
+   0.845,
+   1.185
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.278,
+   0.0
+  ]
+ },
+ "arm_wrap_R": {
+  "weld": "RightArm",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 224,
+  "size": [
+   1.185,
+   0.845,
+   1.185
+  ],
+  "offset_from_part_centre": [
+   0.0,
+   -0.278,
+   0.0
+  ]
+ },
+ "shin_wrap_L": {
+  "weld": "LeftLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 85,
+  "size": [
+   1.14,
+   0.6,
+   1.14
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.5,
+   0.0
+  ]
+ },
+ "shin_wrap_R": {
+  "weld": "RightLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 85,
+  "size": [
+   1.14,
+   0.6,
+   1.14
+  ],
+  "offset_from_part_centre": [
+   0.0,
+   -0.5,
+   0.0
+  ]
+ },
+ "scarf": {
+  "weld": "Torso",
+  "tint": "accent",
+  "atlas": "shinobi",
+  "tris": 614,
+  "size": [
+   1.814,
+   2.05,
+   1.95
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.444,
+   0.11
+  ]
+ },
+ "pack": {
+  "weld": "Torso",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 637,
+  "size": [
+   1.704,
+   2.042,
+   1.827
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.139,
+   0.169
+  ]
+ },
+ "shoulder_flap_L": {
+  "weld": "LeftArm",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 409,
+  "size": [
+   1.435,
+   0.762,
+   1.435
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.739,
+   0.0
+  ]
+ },
+ "shoulder_flap_R": {
+  "weld": "RightArm",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 409,
+  "size": [
+   1.435,
+   0.762,
+   1.435
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.739,
+   0.0
+  ]
+ },
+ "armguard_L": {
+  "weld": "LeftArm",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 368,
+  "size": [
+   1.352,
+   0.53,
+   1.34
+  ],
+  "offset_from_part_centre": [
+   -0.006,
+   -0.245,
+   0.0
+  ]
+ },
+ "armguard_R": {
+  "weld": "RightArm",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 368,
+  "size": [
+   1.352,
+   0.53,
+   1.34
+  ],
+  "offset_from_part_centre": [
+   0.006,
+   -0.245,
+   0.0
+  ]
+ },
+ "trousers_L": {
+  "weld": "LeftLeg",
+  "tint": "secondary",
+  "atlas": "shinobi",
+  "tris": 283,
+  "size": [
+   1.435,
+   1.42,
+   1.501
+  ],
+  "offset_from_part_centre": [
+   -0.005,
+   0.37,
+   -0.005
+  ]
+ },
+ "trousers_R": {
+  "weld": "RightLeg",
+  "tint": "secondary",
+  "atlas": "shinobi",
+  "tris": 283,
+  "size": [
+   1.435,
+   1.42,
+   1.501
+  ],
+  "offset_from_part_centre": [
+   0.005,
+   0.37,
+   -0.005
+  ]
+ },
+ "boot_L": {
+  "weld": "LeftLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 612,
+  "size": [
+   1.326,
+   0.75,
+   1.427
+  ],
+  "offset_from_part_centre": [
+   -0.016,
+   -0.66,
+   -0.066
+  ]
+ },
+ "boot_R": {
+  "weld": "RightLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 612,
+  "size": [
+   1.326,
+   0.75,
+   1.427
+  ],
+  "offset_from_part_centre": [
+   0.016,
+   -0.66,
+   -0.066
+  ]
+ },
+ "scroll_back": {
+  "weld": "Torso",
+  "tint": "accent",
+  "atlas": "shinobi",
+  "tris": 542,
+  "size": [
+   1.86,
+   0.863,
+   0.598
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.189,
+   0.939
+  ]
+ },
+ "coat": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 984,
+  "size": [
+   2.294,
+   2.721,
+   1.654
+  ],
+  "offset_from_part_centre": [
+   0.006,
+   0.32,
+   0.021
+  ]
+ },
+ "coattail_front_L": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 248,
+  "size": [
+   1.504,
+   1.288,
+   1.046
+  ],
+  "offset_from_part_centre": [
+   -0.799,
+   -1.52,
+   -0.508
+  ]
+ },
+ "coattail_front_R": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 248,
+  "size": [
+   1.504,
+   1.288,
+   1.046
+  ],
+  "offset_from_part_centre": [
+   0.799,
+   -1.52,
+   -0.508
+  ]
+ },
+ "coattail_back_L": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 248,
+  "size": [
+   1.525,
+   1.627,
+   1.036
+  ],
+  "offset_from_part_centre": [
+   -0.742,
+   -1.69,
+   0.51
+  ]
+ },
+ "coattail_back_R": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 248,
+  "size": [
+   1.525,
+   1.627,
+   1.036
+  ],
+  "offset_from_part_centre": [
+   0.742,
+   -1.69,
+   0.51
+  ]
+ },
+ "pauldron_L": {
+  "weld": "LeftArm",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 710,
+  "size": [
+   1.675,
+   0.987,
+   1.675
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.706,
+   0.0
+  ]
+ },
+ "pauldron_R": {
+  "weld": "RightArm",
+  "tint": "primary",
+  "atlas": "shinobi",
+  "tris": 710,
+  "size": [
+   1.675,
+   0.987,
+   1.675
+  ],
+  "offset_from_part_centre": [
+   0.0,
+   0.706,
+   0.0
+  ]
+ },
+ "bracer_L": {
+  "weld": "LeftArm",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 502,
+  "size": [
+   1.356,
+   0.712,
+   1.442
+  ],
+  "offset_from_part_centre": [
+   -0.043,
+   -0.204,
+   0.0
+  ]
+ },
+ "bracer_R": {
+  "weld": "RightArm",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 502,
+  "size": [
+   1.356,
+   0.712,
+   1.442
+  ],
+  "offset_from_part_centre": [
+   0.043,
+   -0.204,
+   0.0
+  ]
+ },
+ "greave_L": {
+  "weld": "LeftLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 410,
+  "size": [
+   1.489,
+   0.908,
+   1.562
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.074,
+   -0.064
+  ]
+ },
+ "greave_R": {
+  "weld": "RightLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 410,
+  "size": [
+   1.489,
+   0.908,
+   1.562
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.074,
+   -0.064
+  ]
+ },
+ "cordbelt": {
+  "weld": "Torso",
+  "tint": "accent",
+  "atlas": "shinobi",
+  "tris": 644,
+  "size": [
+   2.481,
+   1.311,
+   1.614
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -1.295,
+   -0.066
+  ]
+ },
+ "blade_back": {
+  "weld": "Torso",
+  "tint": "accent",
+  "atlas": "shinobi",
+  "tris": 359,
+  "size": [
+   1.975,
+   2.462,
+   0.366
+  ],
+  "offset_from_part_centre": [
+   -0.099,
+   -0.039,
+   0.8
+  ]
+ },
+ "vest_leaf": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "vestleaf",
+  "tris": 1660,
+  "size": [
+   2.385,
+   2.45,
+   1.664
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.175,
+   0.021
+  ]
+ },
+ "shoulder_pad_L": {
+  "weld": "LeftArm",
+  "tint": "primary",
+  "atlas": "vestleaf",
+  "tris": 206,
+  "size": [
+   1.295,
+   0.46,
+   1.295
+  ],
+  "offset_from_part_centre": [
+   0.0,
+   0.89,
+   0.0
+  ]
+ },
+ "shoulder_pad_R": {
+  "weld": "RightArm",
+  "tint": "primary",
+  "atlas": "vestleaf",
+  "tris": 206,
+  "size": [
+   1.295,
+   0.46,
+   1.295
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.89,
+   0.0
+  ]
+ },
+ "thigh_wrap_L": {
+  "weld": "LeftLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 92,
+  "size": [
+   1.34,
+   0.52,
+   1.34
+  ],
+  "offset_from_part_centre": [
+   0.0,
+   0.44,
+   0.0
+  ]
+ },
+ "thigh_wrap_R": {
+  "weld": "RightLeg",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 92,
+  "size": [
+   1.34,
+   0.52,
+   1.34
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.44,
+   0.0
+  ]
+ },
+ "hip_pouch": {
+  "weld": "Torso",
+  "tint": null,
+  "atlas": "shinobi",
+  "tris": 71,
+  "size": [
+   0.657,
+   0.435,
+   0.264
+  ],
+  "offset_from_part_centre": [
+   -0.438,
+   -0.873,
+   0.822
+  ]
+ },
+ "vest_sand": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "villages",
+  "tris": 1211,
+  "size": [
+   2.355,
+   2.369,
+   1.72
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.134,
+   0.022
+  ]
+ },
+ "vest_mist": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "villages",
+  "tris": 998,
+  "size": [
+   2.382,
+   2.28,
+   1.494
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.09,
+   0.016
+  ]
+ },
+ "vest_cloud": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "villages",
+  "tris": 1150,
+  "size": [
+   2.429,
+   2.291,
+   1.532
+  ],
+  "offset_from_part_centre": [
+   -0.001,
+   0.096,
+   -0.029
+  ]
+ },
+ "vest_stone": {
+  "weld": "Torso",
+  "tint": "primary",
+  "atlas": "villages",
+  "tris": 828,
+  "size": [
+   2.355,
+   2.285,
+   1.742
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   0.092,
+   0.011
+  ]
+ },
+ "warmer_arm_L": {
+  "weld": "LeftArm",
+  "tint": "primary",
+  "atlas": "villages",
+  "tris": 97,
+  "size": [
+   1.215,
+   0.8,
+   1.215
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.28,
+   0.0
+  ]
+ },
+ "warmer_arm_R": {
+  "weld": "RightArm",
+  "tint": "primary",
+  "atlas": "villages",
+  "tris": 97,
+  "size": [
+   1.215,
+   0.8,
+   1.215
+  ],
+  "offset_from_part_centre": [
+   0.0,
+   -0.28,
+   0.0
+  ]
+ },
+ "warmer_leg_L": {
+  "weld": "LeftLeg",
+  "tint": "primary",
+  "atlas": "villages",
+  "tris": 101,
+  "size": [
+   1.324,
+   0.92,
+   1.324
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.2,
+   0.0
+  ]
+ },
+ "warmer_leg_R": {
+  "weld": "RightLeg",
+  "tint": "primary",
+  "atlas": "villages",
+  "tris": 101,
+  "size": [
+   1.324,
+   0.92,
+   1.324
+  ],
+  "offset_from_part_centre": [
+   -0.0,
+   -0.2,
+   0.0
+  ]
+ }
+}

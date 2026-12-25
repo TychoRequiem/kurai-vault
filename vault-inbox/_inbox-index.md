@@ -1,0 +1,168 @@
+---
+tags: [index]
+status: current
+updated: 2026-12-21
+---
+# Inbox
+
+New notes from agents land here. Everything older is sorted in [[notes-index]].
+
+**Rules for agents:** one note per task, named `YYYY-MM-DD-<agent>-<topic>.md`, plus one line below. When a batch is done, Claude moves each note into the right `notes/` folder without the date in its name (the date goes in its properties) and moves its line to [[notes-index]].
+
+## New
+- [[2026-12-21-gritty-ui-in-studio]] - headband HUD and load menu are in Studio
+- [[2026-12-21-branding]] - logo, mark, Roblox and Discord art in branding/
+- [[2026-12-22-region-leaf]]: new Leaf region built in Workspace.KuraiRegions.Leaf (kit, assets, markers)
+- [[2026-12-22-claude-house-finetune]]: medieval house + knight in Blight look, undo steps
+
+- [[2026-12-22-claude-medieval-town]]: medieval town in the approved house style, open helmets, undo steps
+- [[roblox-library]]: Roblox how-to library added for agents, best notes per topic, undo steps
+- [[2026-12-22-claude-leaf-halls-and-shops]]: Leaf academy, main hall and walk-in shops, own designs, walked through
+- [[2026-12-22-claude-animations-immersive]]: new basic and combat animations, idle lean and walk leg fix, undo steps
+- [[2026-12-22-claude-leaf-forest-treejump]]: giant forest around the village, clearings, tree jump aiming, undo steps
+- [[2026-12-22-claude-leaf-gate-water-outskirts]]: star gate, brush-painted signs, water walking, open land outside the gate, undo steps
+
+- [[2026-12-22-claude-friends-test-page]]: everyone spawns in Leaf, village marks, live game page art, undo steps
+- [[2026-12-22-claude-faces]]: first 12 faces live in Studio; 40 young/adult/old families, scars and markings drawn, not uploaded
+- [[2026-12-22-claude-katana-spawnfix]]: main katana remade, tool stall, spawning gray and limp fixed, undo steps
+- [[2026-12-22-claude-leaf-refine]]: new leaves, thinner trees, main office, four shops and signs, undo steps; not play-tested
+- [[framework-packages]]: shared framework is now 85 linked packages (ids, how to update all places, undo); not play-tested
+
+- [[2026-12-22-claude-sand-and-places]]: start place is the menu, Leaf and Sand in their own places (ids, versions, undo); saved, not published, not play-tested
+- [[2026-12-22-claude-old-map-out]]: old map scenery moved to a backup, working spots kept, Mist/Cloud/Stone reference sheets; not play-tested
+- [[2026-12-22-claude-main-file-cleanup]]: 1.2M to 157k objects, backups removed (all in version 819), licensed pieces in KuraiLicensed; not play-tested
+- [[2026-12-22-agent-tool-grips]]: weapons held in the fist in run, hold and cuts; one dash for ground and air that ends in the sprint; 9 packages to publish; not play-tested
+- [[2026-12-22-claude-leaf-lived-in]]: Leaf inside the walls: solid houses, bigger classrooms, gate yard, village life
+- [[2026-12-22-agent-leaf-surroundings]]: eight themed squares around Leaf in a 3x3 grid, Sand pass moved to the east edge; not play-tested
+- [[2026-12-22-agent-sand-refine]]: Sand village all-out round, now v76: two playtests, edge closed, interiors furnished; undo = version 5; frame rate not measured
+- [[2026-12-22-agent-character-creation]]: first-join character creation, behind flag CharacterCreator (off); AppearanceHandler patch and a real join still needed
+- [[2026-12-22-agent-clothing]]: 14 emblem-free outfits with slim 3D pieces, blank symbol spots; two script patches to apply; not play-tested
+- [[2026-12-22-agent-npc-system]]: NPC system for the Leaf (23 people, routines, talking, memory), behind flag NPCSystem (off); packages and three patches needed; not play-tested
+- [[2026-12-22-agent-items]]: weak item models remade and in (main v903, Leaf shop counter v45), kunai and shuriken included; not play-tested
+- [[2026-12-22-agent-leaf-allout]]: Leaf all-out night: mountain, edge, trees, Training Fields, part-by-part
+- [[2026-12-22-agent-night-ink-ui]]: Night ink UI in the main place (v871), all screens, talking module, icons from real models; Clothing waits for its data; not play-tested
+- [[2026-12-22-agent-mist]]: Mist village built in its own place (v35): areas, numbers, playtests, travel patches, old-map leftovers
+- [[2026-12-23-agent-mist-round2]]: Mist round two (v52): rooms, cliffs, water, streets, forest, shops and boards moved in; one playtest; open points
+- [[2026-12-23-agent-ui-connect]]: Night ink shop, mission and training boards connected in main (v927), Esc and overlap rules, playtest table; not play-tested
+- [[2026-12-23-agent-sand-round2]]: Sand round two (v89): inspector's list fixed, shops and boards moved in, rooms coloured, gate camp; one playtest; open points
+- [[2026-12-22-agent-npc-system]]: NPC round 2 (Main 940): 37 people in their own clothes, keepers behind the counters, limit 20 in view, script for the move into the Leaf, playtest table; not play-tested
+- [[2026-12-23-agent-missions]]: Missions work from named spots in Leaf, Sand and Mist, village names on screen, playtest table; not play-tested
+
+- [[2026-12-23-agent-hair]]: 14 new hairstyles (20 in all) in the creator and on the 37 Leaf people (Main 947), packages to update; not play-tested
+- [[2026-12-23-agent-leaf-round3]]: Leaf round three (v126): gate square, tunnel arches, hall stairs, path along the wall, checks, one playtest; open points
+- [[2026-12-23-agent-sand-round3]]: Sand round three (v103): 7 rows, caravan camp, sand slopes, checks, one playtest with purchases; script faults listed
+- [[2026-12-23-agent-menufix]]: five menu faults, Settings, throwables, creator with the 3D beginner set (Main v955); 7 packages to update, 3 parts to copy to the villages
+- [[2026-12-23-agent-leaf-round4]]: Leaf round four: north arch, east gates, five small scenes, less grass, classrooms, checks, playtest; open points
+- [[2026-12-23-agent-mist-round3]]: Mist round three (v65): lighter wood and rock, stone kiln, calmer rooms, waterfalls, ores; checks, one playtest (cut short); script faults: yellow plates, dead kitchen, PlaceRole
+- [[2026-12-23-agent-loose-faults]]: loose script faults in main fixed (stand, limit, boards, fishing, kitchen, pickaxe, Studio guards, jutsus, creator); packages to publish, what Leaf and Mist still need, faults left
+- [[2026-12-23-agent-npc-sand-mist]]: 32 people for the Sand, 33 for the Mist (plans in main, looks, head cloth), transfer scripts not run, what is not proven
+- [[2026-12-23-agent-leaf-rooms]]: Leaf mission office furnished, tea house on the east road got a real room, bath house sill; checks, undo, open points
+- [[2026-12-23-agent-guests]]: everyone living in Leaf is served there (shops, missions, mine, squads) through Travel.Serves; kitchen shows only real dishes; two Studio guards; packages and handwork for the villages
+- [2026-12-23-publish-list](2026-12-23-publish-list.md): 40 changed packages, order, what is copied by hand
+- [[2026-12-23-agent-hawk-mask]]: Hawk mask remade without loose feathers, nothing through long hair; ids, undo, copy by hand to the villages
+- [[2026-12-23-agent-sand-round4]]: Sand yard, way in, Mist road, colour, inspection list done; model list for training rock and signal mast
+- [[2026-12-23-agent-hair-catalogue]]: all hair now from the Roblox catalogue, 44 styles, players and townspeople; our own hair is out of the place; not play-tested
+
+- [[2026-12-23-agent-runcut]]: running slash A built but switched off (sword turns in the fist), old sprint cut live in main v978; which katana cuts stab instead of slice; switch, ids, undo
+
+- [[2026-12-23-agent-models]]: Mist smelter really modelled (furnace, bellows, tool rack), version 74; MODEL-BACKLOG.md started with 24 open rows; not play-tested
+
+- [[2026-12-23-agent-mist-round4]]: Mist round four, 12 inspection rows, flicker/collision/reach measured, village stands out across the lake; what the playtest showed and what is still open
+
+- [[2026-12-23-agent-leaf-final]]: Leaf last fixes, all 14 inspection rows handled, version 142; playtest walked, frame time not proven
+
+- [[2026-12-23-agent-unstick]]: stuck in trees after tree jump: cause reproduced, landing check plus KuraiUnstick, Leaf version 150, main has the scripts but is not saved
+
+- [[2026-12-23-agent-slices]]: katana cuts are slices, handle fixed in the fist, running cut on, air dash keeps its stride; main saved, clip old next to new
+
+- [[2026-12-23-agent-models-1]]: campfires, boards, training rocks, ore counter, rope coils, training posts and staff rack modelled in the villages; Mist 91, Sand 121, Leaf 147+; not played yet
+
+- [[2026-12-23-agent-mist-photoround]]: Mist photo faults done: goods in the shops, new counters, benches, signs, sails, fish, braziers, waterfalls, steps out of the water; slivers were a camera fault
+- [[2026-12-23-agent-sand-photoround]]: Sand photo faults done: cloth, fires, water, counters, great hall, street, dummies, rugs, way station; version 126; 3D view of the Sand window went dark, last details still to be looked at
+- [[2026-12-23-agent-village-update]]: Leaf v159, Mist v100, Sand v129 equal to main (85 packages) and played; barber fix; open: Sand shop plate click
+- [[2026-12-23-agent-symbols]]: one picture per village in ReplicatedStorage.KuraiSymbols; main, Leaf, Mist saved, Sand still to do; Leaf played, rest not
+- [[2026-12-23-agent-fixes]]: mission text, rock training, rope, Grip, shop plates, headband symbol, clicks with a drawn sword at all stands; saved in main, Leaf, Sand, Mist
+- [[2026-12-23-agent-leaf-photoround]]: Leaf v174, signs to Sand Village, new lanterns, grates, office, plants; tree crowns only as a proposal
+- [[2026-12-23-agent-models-2]]: ore rocks, signal masts, goods and new price board at the shops; Mist v120, Leaf v181, Sand v138, main v1002; 27 vegetable beds in Leaf; craft board in main, comes with the package; mining, Antenna mission and buying not played
+- [[2026-12-23-agent-katana-air]]: air cuts, draw cut, spin (7 ids) and the other sword clips (21 ids) in main; still to go to Leaf, Sand and Mist; air combo for the plain Katana explained
+- [[2026-12-22-agent-npc-system]]: people live in the Leaf (37, v188), Sand (32, v146) and Mist (33, v126), flag on; fallbacks v187, v142, v123 with the flag off; Main v1010 has the scripts
+- [[2026-12-23-agent-speed]]: speed of the villages measured, read only; Leaf about 12.1 M triangles, Sand and Mist about 2.4 M; tiny shadows off and box collision applied in Leaf v192 and Sand v146, no GPU gain shown, undo list in ServerStorage
+- [[2026-12-23-agent-lighter-plants]]: bamboo in Leaf v189 from 835,776 to 282,945 triangles; lighter trees built but not placed, because their collision would change
+
+- [[2026-12-23-agent-wipe-menu]]: a wipe goes to the main menu instead of a kick; in main only, tested outside play mode, not played, not published
+- [[2026-12-23-agent-menu-rain]]: main menu rain in 3D (behind and in front of the character, rings, splashes, mist, soft sound); main only, not published
+- [[2026-12-23-agent-leaf-indoors]]: Leaf v208, Hokage's office floor and stairs fixed and walked, shops and academy collision cleaned; check script for Sand and Mist
+- [[2026-12-23-agent-leaf-paths]]: Leaf paths, curbs and shop doors repaired with modelled curb stones; Leaf only, not published
+- [[2026-12-23-claude-wipe-test]]: wipe played, money/chakra save fix, test clans
+- [[2026-12-23-agent-r-visuals]]: new look for chakra dash and substitution (R), main v1036, 5 packages changed, not published
+- [[2026-12-23-claude-face-lock]]: fighting faces the camera, packages v3, not published
+- [[2026-12-23-agent-cloud-village]]: Cloud Village first version, place v21, 175 working objects moved, open script points, not published
+- [[2026-12-23-agent-stone]]: Stone Village first version, place v25, 169 working objects moved, open script points, not published
+- [[2026-12-23-agent-jutsubook]]: new lightning, Thrown Stone and Storm Pearl effects, not published
+
+- [[2026-12-24-agent-sand-polish]]: Sand polish, street ends, shop floors, spices, lamps, rock pass; saved v165, not published
+- [[2026-12-23-agent-accessories]]: accessories and village clothing for men and women, textures to 1024, why parts stay flat, not published
+- [[2026-12-24-agent-mist-polish]]: Mist polish, smithy and food modelled, boats, gorge, texture pack check and method; saved v145, not published
+- [[2026-12-24-agent-leaf-small]]: Leaf, 110 missing texture packs repaired, kerb at the gate, well; saved v224, not published
+- [[2026-12-24-agent-cloud-models]]: Cloud kitchen, boards, furnace, ores, training rocks and waste tubs really modelled (v55, ore lumps v58); Stone boards, ores, coal bed, training rocks, ore carts (v48); not published
+- [[2026-12-24-agent-leaf-move]]: tonight's jutsu and clothing to Leaf, six packages wait for the owner's yes
+
+- [[2026-12-24-agent-mist-ledges]]: Mist, 117 bridge, stair and quay junctions rebuilt (v155), not published
+- [[2026-12-24-vfx-method-research]]: how to make jutsu effects like the references; layered method, new Fireball recipe, check list (research, not built)
+- [[2026-12-24-vfx-method-research-2]]: round 2, corrected Fireball recipe, methods ranked, recipes per element, limits, tools to ask for (research, not built; wider method search unfinished)
+- [[2026-12-24-helpers-status]]: are the VFX research and the clothing drafts done?
+- [[2026-12-24-vfx-method-research-3]]: better jutsu effects, round 3: own fire simulation (tools/vfx/warp-fire), sourced ranking, tools waiting for the owner
+- [[2026-12-24-helper-clothing-redesign]]: clothing redesign, PAUSED before any building; findings on the present system
+- [[2026-12-24-helper-fireball-burnout]]: Fireball v10 burns out longer (third sheet), in main v1182, video and 30 moments
+- [[2026-12-24-helper-leaf-check]]: Leaf check item 50, open points and areas 1 to 3 (gate, main street, square), v241; round 2: areas 4 to 8 (leftovers, north shops, academy, canal, tower), v246; round 3: canal exit, west, east, graveyard, outskirts, second scan, v252
+- [[2026-12-24-helper-clothing-set1]]: clothing after the drafts, Leaf 1 to 3: method, ids, undo, what is open
+
+- [[2026-12-24-helper-class-skill-concepts]]: six new class skills as film and Roblox files, one per class; how to make the next one
+- [[2026-12-24-helper-clothing-drafts-2]]: clothing drafts 42 to 71, six per village incl. townspeople, plus accessory sheets; HD versions: Leaf complete, Sand started, stopped on credits
+- [[2026-12-24-helper-class-concepts-2b]]: round 2b of the class skills (Medical, Fuinjutsu, Genjutsu) in the look of the game; state, scripts, how to go on
+- [[2026-12-24-helper-class-concepts-2a]]: round 2a of the class skills (Taijutsu, Kenjutsu, Ninjutsu); Bell Body done first, five prepared; how to go on
+- [[2026-12-24-helper-clothing-set2]]: clothing set 2 handover: Leaf 4, 5, 6 in HD are in main (v1209); accessories of 4-6 still to do, plan inside
+
+- [[2026-12-24-helper-leaf-root]]: big root arch on the Leaf square as one grown skin, in Leaf v254 (not published), with what moved, measurements and undo
+- [[2026-12-24-helper-pvp-moves]]: sixteen PvP moves checked by numbers; Stone Kick-up tested on a dummy in Studio and filmed, waits for the owner
+- [[2026-12-25-helper-pvp-group-a]]: PvP moves 8 (new landing), 1, 3, 7 on the dummy
+- [[2026-12-25-helper-hd-drawings]]: HD drawings: Leaf accessories redone, Sand 7-12 complete
+- [[2026-12-25-helper-fire-sounds]]: Fireball: real recordings from the Creator Store, three per moment, film v12 (softer, lower hit); built into main, not in a package, waits for the owner
+- [[2026-12-25-helper-leaf42]]: Leaf 42 garments (half cape, high neck, shorts, boots): ids, undo, open points
+- [[2026-12-25-helper-blue-lightning]]: the four lightning jutsu in blue: ids, colour values, undo, not checked
+- [[2026-12-25-helper-leaf42-acc]]: Leaf 42 cape shoulder fix and its accessories
+
+- [[2026-12-25-helper-pvp-group-b]]: PvP moves 2 Shoulder Check, 4 Smoke Step, 5 Water Lash, tested and filmed on the dummy
+
+- [[2026-12-25-helper-lightning-v2]]: new look for lightning, first Thunderbolt: built and filmed as a test, not installed yet
+
+- [[2026-12-25-helper-leaf43]]: Leaf 43 garments (new closed flak vest from chunin, long split skirt) in main, checked in Edit
+- [[2026-12-25-helper-leaf45]]: Leaf 45 garments (night guard with hood) in HD
+- [[2026-12-25-helper-leaf43-45-acc]]: accessories of Leaf 43 and 45 (acc43), wine sash colour
+- [[2026-12-25-helper-set3-fix]]: set 3 faults: eared masks take the night hood off, wool shawl hides the neck headband, map wallet looked at
+
+- [[2026-12-25-helper-pvp-group-c]]: PvP moves 6 Heel Drop, 9 Hook Wind, 10 Tag Kick on the dummy
+- [[2026-12-25-helper-sand-check]]: Sand check round 1, scan and fixes, list for the looking round
+- [[2026-12-25-helper-sand-look-east]]: Sand looking round, east part (pass, camp, gate, main street), lanterns glow at night
+- [[2026-12-25-helper-pvp-group-d]]: PvP moves Mire, Throat Catch, Burning Wheel on the dummy, films in progress/pvp-moves
+- [[2026-12-25-helper-sand-look-west]]: Sand looking round, middle and west (hall, tea house, clinic, dojo, puppet house, shops)
+- [[2026-12-25-helper-lightning-new]]: Three new lightning looks (torn sky, ink thunder, spear ring), Blender look test
+- [[2026-12-25-helper-sand-look-rest]]: Sand looking round, last part (north and south rows, roofs, bridges, exit, tunnel), second scan, list of all open points
+- [[2026-12-25-discord-bot]]: own Discord bot built, then dropped (owner uses public bots); draft of the testers' post inside
+
+- [[2026-12-25-helper-pvp-group-e]]: PvP moves 14 Straw Double and 16 Breaker Palm on the dummy, films, what beats them
+- [[2026-12-25-plan-zonitovisuals]] - plan: better particles with the ZonitoVisuals plugin
+- [[2026-12-25-helper-leaf46]]: Leaf 46 garments, finished, in main's wardrobe (not saved, not published)
+
+- [[2026-12-25-helper-zonito-particles]]: better dust, crumbs and water drops for the new jutsu, in main (not saved, not published)
+- [[2026-12-25-helper-pvp-group-f]]: PvP moves 14 Clone Technique and 16 Breaker Palm, filmed, times on the dummy
+- [[2026-12-25-helper-leaf44]]: Leaf 44 garments (wrap dress, apron, straw sandals), finished, motion fix done, in main's wardrobe (not saved, not published)
+
+- [[2026-12-25-lightning-aftermath-reference]]: what we take from the owner's lightning video
+- [[2026-12-25-helper-lightning-install]]: new Thunderbolt look installed in main, ids, backup, test run
+- [[2026-12-25-helper-lightning-aftermath]]: Thunderbolt at 65% with aftermath (arcs, stones, thin smoke), test version with film, not installed
+- [[2026-12-25-helper-discord-peeks]]: five sneak peeks for Discord with captions, in progress/discord, not posted
+- [[2026-12-25-helper-leaf47]]: Leaf 47 garments (work jacket, belly wrap, work trousers) in main: ids, undo, room for the accessories
+- [[2026-12-25-helper-lightning-family]]: Forked Bolt, Thunder Needle, Storm Pearl in the look of Thunderbolt + slope fix, test version with film, not installed, 3 pictures to upload
+- [[2026-12-25-helper-acc4446]]: the six accessories of Leaf 44 and 46 (headscarf, fan, pouch, pack, cap, wraps) in main: ids, slots, rules, undo
+- [[2026-12-25-helper-lightning-sound]]: real sounds for the four lightning moves (Creator Store), film with sound, settings and install steps, not installed

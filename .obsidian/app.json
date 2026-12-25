@@ -1,0 +1,13 @@
+{
+  "userIgnoreFilters": [
+    "progress/",
+    "jutsufx/",
+    "tools/",
+    "vfx-models/",
+    "vfx-textures/",
+    "archive/"
+  ],
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "vault-inbox"
+}

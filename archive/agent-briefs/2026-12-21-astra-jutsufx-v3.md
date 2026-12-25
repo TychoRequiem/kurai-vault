@@ -1,0 +1,13 @@
+JutsuFX v3 for Kurai: The Return. Goal (owner): IMPROVE ON the owner's reference clips. v2 (jutsufx\v2, now in Studio as ReplicatedStorage.Kurai.JutsuFX) fell far short: too small, too few layers, and some textures rendered as white squares.
+
+REFERENCES (study first, briefly): vfx-textures\reference\owner-clips\REF-SHEET.jpg (8 frames per clip, 11 clips) + the mp4s in that folder (extract a few more frames with ffmpeg if needed; don't watch everything). What they do well: many layered flipbooks per hit (core flash, main burst, secondary puffs, sparks, smoke, ground ring/decal), strong anticipation and a 1-2 frame white flash, big readable sizes, fast-in/slow-out timing, glow on dark smoke, rotating slash/swirl sheets, branching bolts with sweeps, twisting tornado ribbons, earth chunks bursting with glowing dust.
+Kurai keeps: Lightning YELLOW (white core, yellow, amber rim). Wall variants: Fire flame wall, Water water wall, Earth stone wall, Lightning = lightning armour on the caster, Wind = vacuum dome around the caster.
+
+RULES
+- Parts only for Earth rocks (irregular Wedge/CornerWedge clusters tinted to the ground under data.origin via one raycast; terrain colour via Terrain:GetMaterialColor). Everything else is particles (Intelfy flipbooks), Beams, Trails; invisible 0.05 anchor parts are fine.
+- Intelfy library: `python -I C:\Users\matvo\.claude\skills\intelfy-vfx\scripts\vfx.py` (INTELFY_VFX_SEARCH_CONTEXT=0, 10 req/min). Decisive: <=2 searches per need. You may reuse v2 sheets that worked. Layer 4-6 flipbooks per impact.
+- Same API: JutsuFX.play(element, form, phase, data) -> Folder (see jutsufx\v2\MANIFEST.md). Client-only, Debris cleanup, preload once. Budget per cast <=8 emitters, <=200 particles alive.
+- Write to jutsufx\v3\. Import into Studio yourself (instance 1d39abe8-f9a3-4889-a210-57a94bc277b5 only): upload PNGs with upload_image (local `python -m http.server 8765 --bind 127.0.0.1 --directory <dir>`, stop after); module via Studio content folder <RobloxStudioBeta.exe dir>\content\kurai\JutsuFX.rbxmx + game:GetObjects("rbxasset://kurai/JutsuFX.rbxmx") + loadstring check + ScriptEditorService:UpdateSourceAsync on ReplicatedStorage.Kurai.JutsuFX (back up current to ServerStorage.KuraiCombatOld.JutsuFX_v2_2026-12-21). Ids -> vfx-textures\ASSET-IDS.md "JutsuFX v3".
+- WHITE SQUARES: after uploading, in execute_luau (Edit) run ContentProvider:PreloadAsync on every IMG id with a callback and report each id's status; replace/re-upload any that fail. Also check FlipbookLayout matches each sheet's grid.
+- No playtests/recording (Claude records), no wiring into jutsu scripts, no publishing.
+- Make jutsufx\v3\PICKS.jpg and look at it. jutsufx\v3\MANIFEST.md <=25 lines. Final message <=6 lines.

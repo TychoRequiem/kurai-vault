@@ -1,0 +1,9 @@
+# PvP moves, group D (helper, 25 December 2026)
+Moves 11, 12, 13 on the dummy in main's Studio editor. Films and strips in `progress/pvp-moves/`. How it works: [[2026-12-24-helper-pvp-moves]].
+
+- **11 Mire: done.** `11-mire.mp4`. Surge hits still 10 to 36, sideways 10 to 30, away 14 and 18; sprint becomes 12 studs/s, the caster catches up within 1 s. Beaten by a stop, turn, dash or sidestep 0.25 s after the press, or by a jump or dash out to the side. Block does not help. Weak: away from 24 out of reach; who runs across it is out after 0.65 s.
+- **12 Throat Catch: done.** `12-throat-catch.mp4`. A collar grab, no choking. Hits still 3 to 8 through a block, away 4 to 8, sideways 6 to 16 when the caster runs after them. Beaten by a punch, dash, sidestep or jump 0.25 s after the press; a miss leaves the caster open 0.7 s. Changed: start-up 0.50 s instead of 0.40, or a punch could never break it. Weak: the punch has only 0.03 s to spare, so with lag it often comes too late; a caster who stands still never catches a sprinter.
+- **13 Burning Wheel: done.** `13-burning-wheel.mp4`. Hits still 5 to 34, sideways 8 to 26, away 6 to 18. Beaten by a stop, turn, dash, sidestep or jump 0.25 s after the press, or by a block on the third hit (caster open 0.62 s). Weak: from 8 studs only a block is fast enough; from behind the wheel hides the enemy for a moment.
+- **Fire:** new pictures made with the Fireball v10 shader (`src/wheel.py`), the burst is the Fireball's own.
+- **To know:** a see-through picture on a MeshPart needs Transparency 0.02 or more. `studio/Mire.luau`, `ThroatCatch.luau`, `BurningWheel.luau`; `Harness.luau` and `Run.luau` unchanged. At the first look at Mire I sent "free" together with the test; from then on in a message of its own.
+- Nothing saved, uploaded or left in the place; no game scripts changed. Not tested: real playtest, two players, lag, slopes, walls.

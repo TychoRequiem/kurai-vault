@@ -1,0 +1,104 @@
+00:11.625  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_a_0.jpg'
+00:16.781  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_a_1.jpg'
+00:21.359  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_a_2.jpg'
+00:26.172  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_a_3.jpg'
+00:31.281  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_b_0.jpg'
+00:36.781  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_b_1.jpg'
+00:41.812  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_b_2.jpg'
+00:46.484  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_b_3.jpg'
+00:52.172  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_c_0.jpg'
+00:57.656  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_c_1.jpg'
+01:02.609  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_c_2.jpg'
+01:07.406  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_pine_c_3.jpg'
+01:12.297  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_umb_a_0.jpg'
+01:17.031  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_umb_a_1.jpg'
+01:21.625  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_umb_a_2.jpg'
+01:26.015  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_umb_a_3.jpg'
+01:31.047  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_umb_b_0.jpg'
+01:36.265  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_umb_b_1.jpg'
+01:41.219  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_umb_b_2.jpg'
+01:45.797  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_umb_b_3.jpg'
+01:50.750  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cyp_a_0.jpg'
+01:55.687  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cyp_a_1.jpg'
+02:01.062  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cyp_a_2.jpg'
+02:05.890  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cyp_a_3.jpg'
+02:11.109  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cyp_b_0.jpg'
+02:16.109  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cyp_b_1.jpg'
+02:21.219  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cyp_b_2.jpg'
+02:25.953  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cyp_b_3.jpg'
+02:31.015  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shrub_0.jpg'
+02:36.328  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shrub_1.jpg'
+02:41.375  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shrub_2.jpg'
+02:46.000  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_shrub_3.jpg'
+02:50.937  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cedar_a_0.jpg'
+02:55.640  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cedar_a_1.jpg'
+03:00.469  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cedar_a_2.jpg'
+03:04.890  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cedar_a_3.jpg'
+03:09.890  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cedar_b_0.jpg'
+03:14.672  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cedar_b_1.jpg'
+03:19.437  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cedar_b_2.jpg'
+03:23.906  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_cedar_b_3.jpg'
+03:38.844  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_a_0.jpg'
+03:54.406  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_a_1.jpg'
+04:14.656  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_a_2.jpg'
+04:30.469  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_a_3.jpg'
+04:46.000  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_b_0.jpg'
+05:00.328  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_b_1.jpg'
+05:16.687  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_b_2.jpg'
+05:31.094  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_b_3.jpg'
+05:44.750  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_c_0.jpg'
+05:57.390  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_c_1.jpg'
+06:12.859  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_c_2.jpg'
+06:25.953  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_under_c_3.jpg'
+06:45.812  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_reeds_0.jpg'
+06:57.047  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_reeds_1.jpg'
+07:17.312  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_reeds_2.jpg'
+07:32.187  render           | Saved: 'C:\Users\matvo\Documents\Claude Game\world-art\cloud\chk\_reeds_3.jpg'
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+TREE pine_a: PASS | clumps 6, least hold 2.8, trunk in crown 2.8
+TRI pine_a 2564 {'bark': 1510, 'leaf4': 1054}
+TREE pine_b: PASS | clumps 6, least hold 3.2, trunk in crown 3.7
+TRI pine_b 2564 {'bark': 1510, 'leaf4': 1054}
+TREE pine_c: PASS | clumps 5, least hold 2.4, trunk in crown 2.4
+TRI pine_c 2248 {'bark': 1356, 'leaf4': 892}
+TREE umb_a: PASS | clumps 7, least hold 6.0, trunk in crown 6.0
+TRI umb_a 4438 {'bark': 2424, 'leaf4': 2014}
+TREE umb_b: PASS | clumps 6, least hold 4.0, trunk in crown 4.0
+TRI umb_b 3934 {'bark': 2168, 'leaf4': 1766}
+TREE cyp_a: PASS | clumps 7, least hold 5.7, trunk in crown 5.7
+TRI cyp_a 1922 {'bark': 312, 'leaf4': 1610}
+TREE cyp_b: PASS | clumps 6, least hold 3.8, trunk in crown 3.8
+TRI cyp_b 1676 {'bark': 312, 'leaf4': 1364}
+TREE shrub: PASS | clumps 3, least hold 2.0, trunk in crown 2.2
+TRI shrub 602 {'bark': 108, 'leaf4': 494}
+TREE cedar_a: FAIL clump 13 held 1.5 | clumps 14, least hold 1.5, trunk in crown 8.5
+TRI cedar_a 5180 {'bark': 816, 'branch': 1872, 'leaf4': 2492}
+TREE cedar_b: FAIL clump 10 held 1.4 | clumps 11, least hold 1.4, trunk in crown 6.6
+TRI cedar_b 4054 {'bark': 816, 'branch': 1248, 'leaf4': 1990}
+TRI under_a 748 {'fern': 96, 'basalt': 192, 'moss': 192, 'leaf4': 268}
+TRI under_b 508 {'fern': 120, 'basalt': 128, 'moss': 128, 'leaf4': 132}
+TRI under_c 864 {'fern': 60, 'basalt': 128, 'moss': 128, 'leaf4': 548}
+TRI reeds 24 {'reed': 24}
+CHECK pine_a: shells 189, floating 0, doubled faces 1, open shells 172
+   DOUBLE leaf4 leaf4 [6.2, -8.1, 25.4] 2.1
+CHECK pine_b: shells 189, floating 0, doubled faces 1, open shells 172
+   DOUBLE leaf4 leaf4 [-3.5, -7.3, 18.1] 2.1
+CHECK pine_c: shells 161, floating 0, doubled faces 0, open shells 146
+CHECK umb_a: shells 347, floating 0, doubled faces 1, open shells 327
+   DOUBLE leaf4 leaf4 [18.9, -9.6, 49.2] 9.3
+CHECK umb_b: shells 307, floating 0, doubled faces 1, open shells 289
+   DOUBLE leaf4 leaf4 [3.2, 8.4, 30.2] 3.7
+CHECK cyp_a: shells 279, floating 0, doubled faces 0, open shells 266
+CHECK cyp_b: shells 237, floating 0, doubled faces 0, open shells 225
+CHECK shrub: shells 86, floating 0, doubled faces 0, open shells 80
+CHECK cedar_a: shells 435, floating 0, doubled faces 0, open shells 405
+CHECK cedar_b: shells 347, floating 0, doubled faces 1, open shells 323
+   DOUBLE leaf4 leaf4 [10.6, -5.5, 28.2] 2.3
+CHECK under_a: shells 99, floating 0, doubled faces 0, open shells 91
+CHECK under_b: shells 86, floating 0, doubled faces 0, open shells 81
+CHECK under_c: shells 127, floating 0, doubled faces 0, open shells 119
+CHECK reeds: shells 12, floating 0, doubled faces 0, open shells 12
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit

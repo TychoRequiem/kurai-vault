@@ -1,0 +1,167 @@
+# Prompts for the HD pictures. Tool: Figma generate_image, file hTZ7muBiW6kDCECv31dOuL, default model.
+# Names ending in -hd: width 1408, height 2048. Names ending in -garments or -acc: width 2048, height 1365.
+# Fetch: python get.py <look-over.png> <name>=<asset id> ...
+
+######## STILL TO MAKE ########
+
+=== 8-hd
+High-definition costume construction drawing for a 3D modeller: ONE adult woman shown exactly twice side by side, left FRONT view, right BACK view, same size, filling the whole height of the frame with a small margin, full figure from hair to shoes, nothing cropped, no overlap. Clean anime line art, crisp thin dark outlines, three-tone cel shading, classic 2000s shinobi action anime look, muted slightly faded colours, clothing worked out in high detail: visible weave texture per material, double topstitching, seams, hems, closures, linings, a few folds, light wear only at the edges. Plain flat grey-beige background (#cbc1b4). Strictly orthographic, relaxed A-pose, legs apart, arms slightly away from the body, empty open hands with five fingers, serious neutral face, slim athletic build, practical modest straight-cut clothing. Big colour areas stay calm and readable.
+
+Dark brown skin, black hair in two low round buns.
+- wide loose cowl collar of dusty burgundy (#6d3a3f) wool lying around the neck and shoulders, over a black neck band with a plain blank steel plate.
+- dark brown (#3f2f2c) wrap top to the waist, heavy cotton, with ONE long wide sleeve to the wrist and the other arm bare: in the front picture the sleeve is on the RIGHT side of the picture, in the back picture on the LEFT side of the picture.
+- brown leather forearm guard with two buckle straps on the bare arm.
+- sand tan (#b39c7c) cloth drape tied around the hips over a brown sash, hanging down to the knee on ONE side as a pointed panel: in the front picture on the RIGHT side of the picture, in the back picture on the LEFT side.
+- black wide canvas trousers to just below the knee, double-stitched seams, wide hem.
+- black diamond net stockings on the calves, bound edge.
+- dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, thick stitched sole, bare toes.
+
+The back view is exactly the same outfit. No bag, no pouch. Metal is completely plain. No symbols, emblems, logos, text, labels, letters, numbers, weapons.
+
+=== 9-hd
+High-definition costume construction drawing for a 3D modeller: ONE adult woman shown exactly twice side by side, left FRONT view, right BACK view, same size, filling the whole height of the frame with a small margin, full figure from hair to shoes, nothing cropped, no overlap. Clean anime line art, crisp thin dark outlines, three-tone cel shading, classic 2000s shinobi action anime look, muted slightly faded colours, clothing worked out in high detail: visible weave texture per material, double topstitching, seams, hems, closures, linings, a few folds, light wear only at the edges. Plain flat grey-beige background (#cbc1b4). Strictly orthographic, relaxed A-pose, legs apart, arms slightly away from the body, empty open hands with five fingers, serious neutral face, slim athletic build, practical modest straight-cut clothing. Big colour areas stay calm and readable.
+
+Light skin, long dark plum-brown hair.
+- black cloth headband with a plain blank steel plate with rivets on the forehead; from its back a plain cream linen neck cloth hangs over the hair to between the shoulder blades, stitched hem.
+- sand beige (#b8a27e) padded canvas vest to the waist, closed in front with a hidden zip, stiff high collar, horizontal quilting seams, bound edges, back yoke; a plain rounded beige padded shoulder guard with rivets on each shoulder.
+- under it a tight black cotton shirt with long sleeves to the wrist.
+- long black (#2f2b2b) heavy cotton skirt to mid-calf, split in the middle of the front and in the middle of the back, stitched slit edges, wide waistband.
+- dark brown (#4b3834) loose trousers gathered at the ankle, visible under the skirt.
+- dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, thick stitched sole, bare toes.
+
+The back view is exactly the same outfit. No bag, no pouch. Metal is completely plain. No symbols, emblems, logos, text, labels, letters, numbers, weapons.
+
+=== 10-hd
+High-definition costume construction drawing for a 3D modeller: ONE adult man shown exactly twice side by side, left FRONT view, right BACK view, same size, filling the whole height of the frame with a small margin, full figure from head to shoes, nothing cropped, no overlap. Clean anime line art, crisp thin dark outlines, three-tone cel shading, classic 2000s shinobi action anime look, muted slightly faded colours, clothing worked out in high detail: visible weave texture per material, double topstitching, seams, hems, closures, linings, a few folds, light wear only at the edges. Plain flat grey-beige background (#cbc1b4). Strictly orthographic, relaxed A-pose, legs apart, arms slightly away from the body, empty open hands with five fingers, serious neutral face, athletic build. Big colour areas stay calm and readable.
+
+Tan skin, brown eyes.
+- cream linen head cloth covering all the hair and hanging down the back to between the shoulder blades, held by a dark brown cloth headband with a plain blank steel plate with rivets; knot at the back.
+- sand beige (#b8a27e) padded canvas vest to the hips, closed with a front zip, high collar, a thick padded shoulder guard with rivets on each side, chest seam, two large flap pockets with snaps low in front and two at the back, bound edges, back yoke seam.
+- under it a dark brown (#4b3834) cotton shirt with round neck and long sleeves, stitched cuffs.
+- dark brown canvas trousers, straight, gathered at the ankle, knee seam, double-stitched side seams.
+- dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, thick stitched sole, bare toes.
+
+The back view is exactly the same outfit. No bag. Metal is completely plain. No symbols, emblems, logos, text, labels, letters, numbers, weapons.
+
+=== 11-hd
+High-definition costume construction drawing for a 3D modeller: ONE adult man shown exactly twice side by side, left FRONT view, right BACK view, same size, filling the whole height of the frame with a small margin, full figure from hair to shoes, nothing cropped, no overlap. Clean anime line art, crisp thin dark outlines, three-tone cel shading, classic 2000s shinobi action anime look, muted slightly faded colours, clothing worked out in high detail: visible weave texture per material, double topstitching, seams, hems, closures, linings, a few folds, light wear only at the edges. Plain flat grey-beige background (#cbc1b4). Strictly orthographic, relaxed A-pose, legs apart, arms slightly away from the body, empty open hands with five fingers, serious neutral face, athletic build. Big colour areas stay calm and readable.
+
+Tan skin, long black hair in a topknot ponytail, thin moustache.
+- black cloth headband on the forehead with a plain blank steel plate with rivets.
+- tight black sleeveless high-neck top, ribbed knit.
+- large sand tan (#b39c7c) linen drape over ONE shoulder: it runs from that shoulder diagonally over the chest to the opposite hip, is knotted at the hip and hangs down to below the knee as an asymmetric panel in front and at the back, stitched hems, soft folds. In the front picture it lies on the shoulder on the LEFT side of the picture, in the back picture on the shoulder on the RIGHT side.
+- white cotton bandage wraps on both arms from the wrist to above the elbow.
+- at the back of the waist a wide dark brown leather belt holding two thick rolled brown scroll cases one above the other, two buckle straps.
+- dark brown (#4b3834) canvas trousers gathered below the knee; off-white bandage wraps on the shins.
+- dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, thick stitched sole, bare toes.
+
+The back view is exactly the same outfit. Metal is completely plain. No symbols, emblems, logos, text, labels, letters, numbers, weapons, no gourd.
+
+=== 12-hd
+High-definition costume construction drawing for a 3D modeller: ONE adult man shown exactly twice side by side, left FRONT view, right BACK view, same size, filling the whole height of the frame with a small margin, full figure from hair to shoes, nothing cropped, no overlap. Clean anime line art, crisp thin dark outlines, three-tone cel shading, classic 2000s shinobi action anime look, muted slightly faded colours, clothing worked out in high detail: visible weave texture per material, double topstitching, seams, hems, closures, linings, a few folds, light wear only at the edges. Plain flat grey-beige background (#cbc1b4). Strictly orthographic, relaxed A-pose, legs apart, arms slightly away from the body, empty open hands with five fingers, serious neutral face, athletic build. Big colour areas stay calm and readable.
+
+Dark brown skin, short black hair, short goatee.
+- black cloth headband on the forehead with a plain blank steel plate with rivets, knot at the back.
+- long open robe in dusty burgundy (#6d3a3f), to the knee, wide straight sleeves to the elbow, flat collar band in the same colour, heavy linen weave, lining in darker brown, centre back seam.
+- under it a black diamond net shirt with round neck.
+- cream wide cloth waist wrap in several layers, worn over the robe at the back and visible in front, tied with a thin flat black cord belt.
+- black loose canvas trousers gathered at the ankle, double-stitched seams.
+- dark brown fingerless leather gloves with stitched wrist strap.
+- dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, thick stitched sole, bare toes.
+
+The back view is exactly the same outfit. No bag, no pouch. Metal is completely plain. No symbols, emblems, logos, text, labels, letters, numbers, weapons.
+
+=== 7-hd-garments
+High-definition costume parts sheet for a 3D modeller: the loose garments of one outfit laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: weave texture, double topstitching, seams, hems, linings. Plain flat grey-beige background (#cbc1b4). Strict grid of 3 columns and 2 rows, exactly six items, one centred in each cell, as large as the cell allows, clear empty space between them, no grid lines, no overlap. Garments keep the shape they have when worn, empty, orthographic view, straight cut.
+
+Row 1: 1) long narrow sleeveless dress in faded sand tan (#b39c7c) coarse linen, small stand-up collar, to mid-calf, split at both sides from the hip with bar tacks, front view, no belt. 2) the same dress, back view with yoke seam and centre seam. 3) wide dark brown leather belt with plain steel buckle and a second thinner belt lying diagonally below it, front view.
+Row 2: 4) black loose trousers gathered at the ankle, front view. 5) a pair of long white cotton bandage arm wraps from hand to above the elbow, two separate empty tubes, woven texture. 6) a pair of dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, thick stitched sole, front three-quarter view.
+
+No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons.
+
+=== 8-hd-garments
+High-definition costume parts sheet for a 3D modeller: the loose garments of one outfit laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: weave texture, double topstitching, seams, hems, linings. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them, no grid lines, no overlap. Garments keep the shape they have when worn, empty, orthographic view, straight cut.
+
+Row 1: 1) wide loose cowl collar of dusty burgundy (#6d3a3f) wool, a closed soft ring lying over the shoulders, front view. 2) dark brown (#3f2f2c) wrap top to the waist with ONLY ONE long wide sleeve: the sleeve is on the RIGHT side of the picture, an armhole on the LEFT side; front view. 3) the same top, back view: the sleeve is on the LEFT side of the picture, the armhole on the RIGHT. 4) one brown leather forearm guard with two buckle straps.
+Row 2: 5) sand tan (#b39c7c) cloth hip drape on a brown sash, tied, hanging down to the knee on one side as a pointed panel, front view. 6) black wide canvas trousers to below the knee, front view. 7) a pair of black diamond net calf stockings with bound edges, two empty tubes. 8) a pair of dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, front three-quarter view.
+
+No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons.
+
+=== 9-hd-garments
+High-definition costume parts sheet for a 3D modeller: the loose garments of one outfit laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: weave texture, double topstitching, seams, hems, linings. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them, no grid lines, no overlap. Garments keep the shape they have when worn, empty, orthographic view, straight cut.
+
+Row 1: 1) sand beige (#b8a27e) padded canvas vest to the waist, closed with a hidden front zip, stiff high collar, horizontal quilting seams, bound edges, without shoulder guards, front view. 2) the same vest, back view with yoke seam. 3) a pair of plain rounded beige padded shoulder guards with rivets and arm strap. 4) tight black cotton shirt with long sleeves and round neck, front view.
+Row 2: 5) long black (#2f2b2b) heavy cotton skirt to mid-calf with wide waistband, split in the middle of the front, front view. 6) the same skirt, back view, split in the middle of the back. 7) dark brown (#4b3834) loose trousers gathered at the ankle, front view. 8) a pair of dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, front three-quarter view.
+
+No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons.
+
+=== 10-hd-garments
+High-definition costume parts sheet for a 3D modeller: the loose garments of one outfit laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: weave texture, double topstitching, seams, hems, linings. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them, no grid lines, no overlap. Garments keep the shape they have when worn, empty, orthographic view, men's cut.
+
+Row 1: 1) sand beige (#b8a27e) padded canvas vest to the hips, front zip, high collar, two large flap pockets with snaps low in front, bound edges, front view. 2) the same vest, back view with yoke seam and two flap pockets low at the back. 3) a pair of thick padded beige shoulder guards with rivets and arm strap. 4) dark brown (#4b3834) cotton shirt with round neck and long sleeves, front view.
+Row 2: 5) the same shirt, back view. 6) dark brown straight canvas trousers gathered at the ankle, knee seam, front view. 7) the same trousers, back view with two flat pockets. 8) a pair of dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, front three-quarter view.
+
+No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons.
+
+=== 11-hd-garments
+High-definition costume parts sheet for a 3D modeller: the loose garments of one outfit laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: weave texture, double topstitching, seams, hems, linings. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them, no grid lines, no overlap. Garments keep the shape they have when worn, empty, orthographic view, men's cut.
+
+Row 1: 1) large sand tan (#b39c7c) linen drape for one shoulder, front view: from the shoulder on the LEFT side of the picture diagonally to the hip on the RIGHT, knotted there, hanging down to the knee as an asymmetric panel. 2) the same drape, back view, over the shoulder on the RIGHT side of the picture. 3) tight black sleeveless high-neck ribbed top, front view. 4) wide dark brown leather belt with plain steel buckle, front view.
+Row 2: 5) dark brown (#4b3834) canvas trousers gathered below the knee, front view. 6) a pair of long white cotton bandage arm wraps, two empty tubes. 7) a pair of off-white bandage shin wraps, two shorter empty tubes. 8) a pair of dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, front three-quarter view.
+
+No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons.
+
+=== 12-hd-garments
+High-definition costume parts sheet for a 3D modeller: the loose garments of one outfit laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: weave texture, double topstitching, seams, hems, linings. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them, no grid lines, no overlap. Garments keep the shape they have when worn, empty, orthographic view, men's cut.
+
+Row 1: 1) long open robe in dusty burgundy (#6d3a3f) heavy linen, to the knee, wide straight elbow-length sleeves, flat collar band, darker brown lining, front view. 2) the same robe, back view with centre seam. 3) black diamond net shirt with round neck, sleeveless, front view. 4) cream wide cloth waist wrap in several layers with a flat black cord belt, a closed ring, front view.
+Row 2: 5) black loose canvas trousers gathered at the ankle, front view. 6) the same trousers, back view. 7) a pair of dark brown fingerless leather gloves with stitched wrist strap. 8) a pair of dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, front three-quarter view.
+
+No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons.
+
+=== 7+8-acc
+High-definition accessory parts sheet for a 3D modeller: loose shinobi costume accessories of a desert village laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: stitching, seams, rivets, buckles, leather, wood and cloth texture. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them and a clear empty strip between the two rows, no grid lines, no overlap. Items keep the shape they have when worn, but are empty. Simple sturdy shapes, no thin dangling details.
+
+Everything belongs to an old ninja world: only cloth, leather, wood, bamboo, straw, bone, horn, bronze and iron, closed with knots, cords, wooden pegs or simple iron rings. Nothing modern: no plastic, no clear windows, no snap buttons, no modern buckles, no knitwear, no safety gear. Row 1: 1) black cloth headband with a plain blank steel plate with rivets, front view. 2) a horizontal dark brown leather scroll case with a belt loop, closed with two cords and wooden pegs. 3) a sand-coloured cloth half veil covering nose and mouth, wide and loose, tied behind the head. 4) a pair of broad plain hammered bronze bangles.
+Row 2: 5) a black neck band with a plain blank steel plate, front view. 6) a goatskin water bag with wooden stopper and shoulder strap. 7) narrow slit sun goggles carved from pale bone, tied with a burgundy cloth band. 8) a pair of large plain bronze disc earrings.
+
+All metal is completely plain and blank. No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons, blades.
+
+=== 9+10-acc
+High-definition accessory parts sheet for a 3D modeller: loose shinobi costume accessories of a desert village laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: stitching, seams, rivets, buckles, leather, wood and cloth texture. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them and a clear empty strip between the two rows, no grid lines, no overlap. Items keep the shape they have when worn, but are empty. Simple sturdy shapes, no thin dangling details.
+
+Everything belongs to an old ninja world: only cloth, leather, wood, bamboo, straw, bone, horn, bronze and iron, closed with knots, cords, wooden pegs or simple iron rings. Nothing modern: no plastic, no clear windows, no snap buttons, no modern buckles, no knitwear, no safety gear. Row 1: 1) black headband with a plain blank steel plate and a cream linen neck cloth hanging from its back, front view. 2) the same headband with neck cloth, back view. 3) a pair of black soft leather puppeteer gloves with small bronze rings on the fingertips. 4) a bamboo document tube with leather ends worn upright on the hip, tied with two cords.
+Row 2: 5) cream linen head cloth hanging down at the back, held by a dark brown band with a plain blank steel plate, front view. 6) the same head cloth, back view with knot. 7) a wide brown leather belt with four small round ceramic jars with cork lids in leather loops. 8) a short polished drinking horn with bronze rim on a thick leather neck cord.
+
+All metal is completely plain and blank. No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons, blades.
+
+=== 11+12-acc
+High-definition accessory parts sheet for a 3D modeller: loose shinobi costume accessories of a desert village laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: stitching, seams, rivets, buckles, leather, wood and cloth texture. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them and a clear empty strip between the two rows, no grid lines, no overlap. Items keep the shape they have when worn, but are empty. Simple sturdy shapes, no thin dangling details.
+
+Everything belongs to an old ninja world: only cloth, leather, wood, bamboo, straw, bone, horn, bronze and iron, closed with knots, cords, wooden pegs or simple iron rings. Nothing modern: no plastic, no clear windows, no snap buttons, no modern buckles, no knitwear, no safety gear. Row 1: 1) a back belt carrier of dark brown leather holding two thick rolled brown scroll cases one above the other, view from behind. 2) a wide-brimmed flat straw sun hat with a tan cloth band. 3) a thick rolled sleeping blanket with two leather carrying straps. 4) a necklace of three large flat bone-coloured plates on a thick cord.
+Row 2: 5) a dark red cloth face wrap for neck, mouth and nose, wound in thick layers. 6) a pair of broad brown leather upper-arm bands with a plain bronze ring. 7) a small wooden medicine box with leather straps worn on the hip. 8) a plain bronze ear cuff pair, wide and smooth.
+
+All metal is completely plain and blank. No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons, blades.
+
+######## LEAF, ACCESSORIES TO REDO (too modern) ########
+
+=== 42+43-acc
+High-definition accessory parts sheet for a 3D modeller: loose shinobi costume accessories laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: stitching, seams, rivets, knots, leather, wood and cloth texture. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them and a clear empty strip between the two rows, no grid lines, no overlap. Items keep the shape they have when worn, but are empty. Simple sturdy shapes, no thin dangling details. Everything belongs to an old ninja world: only cloth, leather, wood, bamboo, straw, bone, horn, bronze and iron, closed with knots, cords, wooden pegs or simple iron rings. Nothing modern: no plastic, no clear windows, no snap buttons, no modern buckles, no knitwear, no safety gear. Row 1: 1) a flat folded map wallet of olive waxed cloth with leather edges, tied shut with a cord and wooden peg, on a shoulder strap. 2) a pair of padded canvas knee pads with a leather cap, tied with cloth bands. 3) a brown leather eye patch on a leather cord. 4) a thick leather cord necklace with a plain short wooden signal whistle. Row 2: 5) a pair of layered dark iron shoulder plates, three overlapping plates each, laced with leather cords. 6) a belt holder of dark leather with two small closed scrolls with wooden ends. 7) round reading glasses with a carved dark horn frame and cloth ribbon. 8) a burgundy wool shoulder shawl, folded triangle closed in front with a plain round bronze clasp. All metal is completely plain and blank. No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons, blades.
+
+=== 46+47-acc
+High-definition accessory parts sheet for a 3D modeller: loose shinobi costume accessories laid out separately, no people, no body, no mannequin, no skin. Clean anime line art, crisp thin dark outlines, three-tone cel shading, muted slightly faded colours, high detail: stitching, seams, rivets, knots, leather, wood and cloth texture. Plain flat grey-beige background (#cbc1b4). Strict grid of 4 columns and 2 rows, exactly eight items, one centred in each cell, as large as the cell allows, clear empty space between them and a clear empty strip between the two rows, no grid lines, no overlap. Items keep the shape they have when worn, but are empty. Simple sturdy shapes, no thin dangling details. Everything belongs to an old ninja world: only cloth, leather, wood, bamboo, straw, bone, horn, bronze and iron, closed with knots, cords, wooden pegs or simple iron rings. Nothing modern: no plastic, no clear windows, no snap buttons, no modern buckles, no knitwear, no safety gear. Row 1: 1) a small navy cloth travel pack, a square wooden back frame wrapped in cloth and tied with cords, front view. 2) the same pack, back view with two cloth shoulder straps. 3) a burgundy padded cloth cap with ear flaps, tied under the chin. 4) a pair of cream cloth wrist wraps with navy cord. Row 2: 5) rolled cream towel headband with a knot. 6) a brown leather tool belt closed with an iron ring, one empty open pouch on each hip. 7) a wooden ink-line reel, a boat-shaped wooden tool with a cord wheel, on a belt cord. 8) a pair of brown hide work mittens with open fingers, laced at the wrist. All metal is completely plain and blank. No symbols, emblems, logos, text, labels, arrows, letters, numbers, weapons, blades.
+
+######## MADE, AS EXAMPLES ########
+
+=== example worn (Sand 7)
+High-definition costume construction drawing for a 3D modeller: ONE adult woman shown exactly twice side by side, left FRONT view, right BACK view, same size, filling the whole height of the frame with a small margin, full figure from hair to shoes, nothing cropped, no overlap. Clean anime line art, crisp thin dark outlines, three-tone cel shading, classic 2000s shinobi action anime look, muted slightly faded colours, clothing worked out in high detail: visible weave texture per material, double topstitching, seams, hems, closures, linings, a few folds, light wear only at the edges. Plain flat grey-beige background (#cbc1b4). Strictly orthographic, relaxed A-pose, legs apart, arms slightly away from the body, empty open hands with five fingers, serious neutral face, slim athletic build, practical modest straight-cut clothing. Big colour areas stay calm and readable.
+
+Tan skin, light brown chin-length hair, bangs beside the face.
+- black cloth headband on the forehead with a plain blank steel plate with rivets, plain band at the back.
+- long narrow sleeveless dress in faded sand tan (#b39c7c) coarse linen, small stand-up collar, down to mid-calf, split at BOTH sides from the hip so front and back are two long straight panels, stitched slit edges with bar tacks, bust seam, back yoke and centre back seam.
+- wide dark brown leather belt with a plain steel buckle, a second thinner brown belt lying diagonally over the hips; at the back of the belt one small horizontal leather scroll case.
+- white cotton bandage wraps on both arms from the hand to above the elbow, woven texture, tucked end.
+- black loose trousers gathered at the ankle, visible in the side splits and under the dress.
+- dark brown leather sandals with a broad strap over the toes, ankle strap and heel cap, thick stitched sole, bare toes.
+
+The back view is exactly the same outfit. Metal is completely plain. No symbols, emblems, logos, text, labels, letters, numbers, weapons.

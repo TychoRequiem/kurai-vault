@@ -1,0 +1,2 @@
+PACK r2_data.png 10719 sum 714036
+{'shop_f': 4, 'tea_f': 4, 'clinic2': 27, 'dojo_f': 8, 'smithy_f': 4, 'hall_f': 12, 'stall_a': 5, 'stall_b': 5, 'stall_c': 5, 'rack2': 1, 'sacks': 1, 'pots': 1, 'lampline': 2, 'tableout': 1, 'notice': 1, 'woodpile': 1, 'lily': 0, 'piles': 5, 'dock': 7, 'weir': 0, 'under_a': 0, 'under_b': 0, 'under_c': 0, 'deadlog': 1, 'cedar_a': 1, 'cedar_b': 1}

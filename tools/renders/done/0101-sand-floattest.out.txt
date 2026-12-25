@@ -1,0 +1,2 @@
+ground ['a', 'b', 'c']
+chunks [1, 2, 3, 4, 5] meshes 920

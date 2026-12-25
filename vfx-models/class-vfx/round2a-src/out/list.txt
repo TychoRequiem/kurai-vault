@@ -1,0 +1,85 @@
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0000.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0002.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0004.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0006.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0008.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0010.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0012.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0014.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0016.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0018.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0020.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0022.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0024.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0026.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0028.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0030.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0032.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0034.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0036.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0038.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0040.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0042.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0044.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0046.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0048.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0050.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0052.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0054.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0056.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0058.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0060.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0062.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0064.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0066.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0068.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0070.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0072.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0074.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0076.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0078.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0080.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0082.png'
+duration 0.066667
+file 'C:\Users\matvo\Documents\Claude Game\vfx-models\class-vfx\round2a-src/out/bell_body-full\0082.png'

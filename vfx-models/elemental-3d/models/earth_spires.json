@@ -1,0 +1,222 @@
+[
+{
+"name": "spire0",
+"x": -6.6,
+"y": 0.5,
+"h": 4.4,
+"w": 1.5,
+"frags": [
+"spire0_f0",
+"spire0_f1",
+"spire0_f2",
+"spire0_f3"
+]
+},
+{
+"name": "spire1",
+"x": -5.7,
+"y": -0.9,
+"h": 6.6,
+"w": 1.4,
+"frags": [
+"spire1_f0",
+"spire1_f1",
+"spire1_f2",
+"spire1_f3"
+]
+},
+{
+"name": "spire2",
+"x": -3.9,
+"y": 0.7,
+"h": 9.0,
+"w": 1.7,
+"frags": [
+"spire2_f0",
+"spire2_f1",
+"spire2_f2",
+"spire2_f3"
+]
+},
+{
+"name": "spire3",
+"x": -1.9,
+"y": -1.0,
+"h": 8.6,
+"w": 1.5,
+"frags": [
+"spire3_f0",
+"spire3_f1",
+"spire3_f2",
+"spire3_f3"
+]
+},
+{
+"name": "spire4",
+"x": -1.7,
+"y": 0.9,
+"h": 10.3,
+"w": 1.6,
+"frags": [
+"spire4_f0",
+"spire4_f1",
+"spire4_f2",
+"spire4_f3"
+]
+},
+{
+"name": "spire5",
+"x": 0.75,
+"y": 0.6,
+"h": 10.6,
+"w": 1.6,
+"frags": [
+"spire5_f0",
+"spire5_f1",
+"spire5_f2",
+"spire5_f3"
+]
+},
+{
+"name": "spire6",
+"x": 1.0,
+"y": -1.35,
+"h": 7.6,
+"w": 1.3,
+"frags": [
+"spire6_f0",
+"spire6_f1",
+"spire6_f2",
+"spire6_f3"
+]
+},
+{
+"name": "spire7",
+"x": 2.9,
+"y": 0.6,
+"h": 9.7,
+"w": 1.7,
+"frags": [
+"spire7_f0",
+"spire7_f1",
+"spire7_f2",
+"spire7_f3"
+]
+},
+{
+"name": "spire8",
+"x": 4.55,
+"y": -0.8,
+"h": 7.9,
+"w": 1.5,
+"frags": [
+"spire8_f0",
+"spire8_f1",
+"spire8_f2",
+"spire8_f3"
+]
+},
+{
+"name": "spire9",
+"x": 5.9,
+"y": 0.5,
+"h": 6.7,
+"w": 1.5,
+"frags": [
+"spire9_f0",
+"spire9_f1",
+"spire9_f2",
+"spire9_f3"
+]
+},
+{
+"name": "spire10",
+"x": 6.7,
+"y": -0.5,
+"h": 4.1,
+"w": 1.3,
+"frags": [
+"spire10_f0",
+"spire10_f1",
+"spire10_f2",
+"spire10_f3"
+]
+},
+{
+"name": "spire11",
+"x": -6.2,
+"y": -1.9,
+"h": 2.7,
+"w": 1.3,
+"frags": [
+"spire11_f0",
+"spire11_f1"
+]
+},
+{
+"name": "spire12",
+"x": -4.3,
+"y": -2.5,
+"h": 3.3,
+"w": 1.4,
+"frags": [
+"spire12_f0",
+"spire12_f1"
+]
+},
+{
+"name": "spire13",
+"x": -2.1,
+"y": -2.7,
+"h": 2.4,
+"w": 1.3,
+"frags": [
+"spire13_f0",
+"spire13_f1"
+]
+},
+{
+"name": "spire14",
+"x": -0.1,
+"y": -2.75,
+"h": 3.6,
+"w": 1.5,
+"frags": [
+"spire14_f0",
+"spire14_f1"
+]
+},
+{
+"name": "spire15",
+"x": 2.0,
+"y": -2.7,
+"h": 2.8,
+"w": 1.3,
+"frags": [
+"spire15_f0",
+"spire15_f1"
+]
+},
+{
+"name": "spire16",
+"x": 3.9,
+"y": -2.55,
+"h": 3.4,
+"w": 1.5,
+"frags": [
+"spire16_f0",
+"spire16_f1"
+]
+},
+{
+"name": "spire17",
+"x": 5.9,
+"y": -1.9,
+"h": 2.6,
+"w": 1.3,
+"frags": [
+"spire17_f0",
+"spire17_f1"
+]
+}
+]

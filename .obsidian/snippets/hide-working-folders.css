@@ -1,0 +1,8 @@
+/* Hides agent working folders from the file list. Turn off in Settings > Appearance > CSS snippets. */
+.nav-folder:has(> .nav-folder-title[data-path="progress"]),
+.nav-folder:has(> .nav-folder-title[data-path="jutsufx"]),
+.nav-folder:has(> .nav-folder-title[data-path="tools"]),
+.nav-folder:has(> .nav-folder-title[data-path="vfx-models"]),
+.nav-folder:has(> .nav-folder-title[data-path="vfx-textures"]) {
+  display: none;
+}

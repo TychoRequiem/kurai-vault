@@ -1,0 +1,25 @@
+﻿import re
+t=open('more.py',encoding='utf-8-sig').read()
+for bad,good in(('\u00e2\u20ac\u0153','&ldquo;'),('\u00e2\u20ac\u009d','&rdquo;'),('\u00e2\u20ac','&rdquo;'),('\u201c','&ldquo;'),('\u201d','&rdquo;')):t=t.replace(bad,good)
+t=re.sub('&rdquo;[\u009d\ufffd]','&rdquo;',t)
+i=t.index('def invite');j=t.index('def board_list')
+t=t[:i]+'''def invite():
+    b=members()+im('cast_strip',590,30,740,127)+ink('Sana Miyajima',590,52,740,33,'center')+ink('asks you to join their squad',590,94,740,25,'center','opacity:.86')
+    b+=tx('Join',790,170,160,31,'serif',OW,'center')+tx('Turn away',970,172,180,28,'serif',OW+';opacity:.75','center')
+    return page(b+hud(H1),'bg_night')
+
+'''+t[j:]
+t=t.replace("im('slip_fire',900,34,120,158,'transform:rotate(-2deg)')+tx('Fire Ball',460,196,1000,50","im('slip_fire',912,14,96,126,'transform:rotate(-2deg)')+tx('Fire Ball',460,142,1000,46").replace("You felt it settle.',460,260,1000,27","You felt it settle.',460,200,1000,26").replace("50% 190px","50% 130px")
+t=t.replace("tx('???',1100,150,300,28,'serif',OW,'center')+nm('H',610,520,40,28","tx('???',1300,196,300,28,'serif',OW,'center')+nm('H',900,560,40,28").replace("tx('Introduce yourself',648,517","tx('Introduce yourself',938,557")
+t=t.replace("im('sheet_plain',170,92,604,896);X=242","im('sheet_plain',230,92,604,896);X=302")
+open('more.py','w',encoding='utf-8').write(t);print([l for l in t.split('\n') if 'dquo' in l][0][:150])
+s=open('scenes.py',encoding='utf-8-sig').read()
+s=s.replace("spot((5,15,10),(0,0,2.6),2600,20","spot((5,15,10),(0,0,2.6),8500,20")
+s=s.replace("(4.6,0,0),math.radians(188)","(-4.4,0,0),math.radians(172)").replace("Matrix.Translation((4.6,0,0))@Matrix.Rotation(math.radians(188)","Matrix.Translation((-4.4,0,0))@Matrix.Rotation(math.radians(172)")
+s=s.replace("spot((0,14,9),(4.6,0,2.8),3600,26,(1,.88,.74));spot((12,-8,8),(4.6,0,3.4),3200,26,(.5,.72,1));spot((-4,-8,7),(4.6,0,3.4),1600,26,(1,.5,.2))","spot((3,14,9),(-4.4,0,2.8),11000,28,(1,.90,.78));spot((-12,-8,8),(-4.4,0,3.4),9000,26,(.5,.72,1));spot((4,-8,7),(-4.4,0,3.4),4000,26,(1,.5,.2));area((14,-60,42),(0,-6,0),30000,16,16,(.52,.68,.92))")
+s=s.replace("sc=reset(110,exp=.35);sc.render.film_transparent=False;sc.cycles.volume_bounces=1;sc.cycles.volume_step_rate=4;village(False);world(((.05,.055,.075),(.020,.026,.045)),1.)","sc=reset(110,exp=.45);sc.render.film_transparent=False;sc.cycles.volume_bounces=1;sc.cycles.volume_step_rate=4;village(False);world(((.085,.095,.13),(.035,.048,.085)),1.)").replace("camera((0,13.5,4.3),(0,-3,2.9),35)","camera((0,16,4.4),(0,-3,2.9),35)")
+s=s.replace("area((0,13,6),(0,1,0),1500,12,2,(.50,.66,.92))","area((0,13,6),(0,1,0),1500,12,2,(.50,.66,.92)).visible_glossy=False;area((-3,14,9),(0,2,0),120,16,3,(.4,.55,.8))")
+open('scenes.py','w',encoding='utf-8').write(s)
+a=open('assets.py',encoding='utf-8-sig').read()
+a=a.replace("if n=='bg_day':a=","if n=='bg_day':\n            l=a.mean(-1,keepdims=True);a=np.clip((l+(a-l)*1.22)*1.28*np.array((1.03,1.,.96)),0,1);a=")
+open('assets.py','w',encoding='utf-8').write(a)

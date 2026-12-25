@@ -1,0 +1,98 @@
+type,name_or_xz,items,fault,fixed,looked_at_again,pictures_or_verdict
+building,academy,1,upper storey did not touch the lower one; grass through the floor,link slab; ground painted under it,yes,
+building,box_a,4,none found,,only in area pictures,
+building,box_b,3,none found,,only in area pictures,
+building,box_c,6,none found,,only in area pictures,
+building,clinic,1,same storey gap; grass through the floor,link slab; ground painted,yes,
+building,dojo,1,same storey gap; grass through the floor,link slab; ground painted,yes,
+building,gate,1,none found,,only in area pictures,
+building,lordtower,1,loose finials and windows; post before the office banner,joined; post removed,yes,
+building,rnd_a,8,none found,,only in area pictures,
+building,rnd_b,7,none found,,only in area pictures,
+building,rnd_c,7,none found,,only in area pictures,
+building,rnd_d,4,none found,,only in area pictures,
+building,shop,1,same storey gap; wood pile before the door; grass through the floor,link slab; door path kept free; ground painted,yes,
+building,smithy,1,none found,,only in area pictures,
+building,tea,1,grass through the floor,ground painted,yes,
+building,twin,6,none found,,only in area pictures,
+cliff,cliff_a,10,none found,,only in area pictures,
+cliff,cliff_b,10,none found,,only in area pictures,
+cliff,cliff_c,10,none found,,only in area pictures,
+far rock,mount_a,3,none found,,only in area pictures,
+far rock,mount_b,3,none found,,only in area pictures,
+far rock,mount_c,3,none found,,only in area pictures,
+far rock,pod,4,none found,,only in area pictures,
+far rock,spire_a,2,none found,,only in area pictures,
+far rock,spire_b,3,none found,,only in area pictures,
+far rock,spire_c,9,none found,,only in area pictures,
+tree,cedar_a,12,top clump barely held,moved to the trunk; one clump still under the rule (1.5 of 2.0),yes,
+tree,cedar_b,18,top clump barely held,moved to the trunk,yes,
+tree,cyp_a,10,none found,,only in area pictures,
+tree,cyp_b,33,none found,,only in area pictures,
+tree,pine_a,50,none found,,only in area pictures,
+tree,pine_b,19,none found,,only in area pictures,
+tree,pine_c,27,none found,,only in area pictures,
+tree,umb_a,6,none found,,only in area pictures,
+tree,umb_b,16,none found,,only in area pictures,
+undergrowth,bould_a,40,none found,,only in area pictures,
+undergrowth,bould_b,4,a notch a player could get stuck in,closed collision,yes,
+undergrowth,bould_c,45,none found,,only in area pictures,
+undergrowth,reeds,6,none found,,only in area pictures,
+undergrowth,shrub,74,none found,,only in area pictures,
+undergrowth,under_a,29,none found,,only in area pictures,
+undergrowth,under_b,26,none found,,only in area pictures,
+undergrowth,under_c,16,none found,,only in area pictures,
+prop,banner,10,foot ring loose,joined,yes,
+prop,barberset,1,none found,,only in area pictures,
+prop,barrels,7,none found,,only in area pictures,
+prop,bench_,18,none found,,only in area pictures,
+prop,cart,1,none found,,only in area pictures,
+prop,craftb,3,benches closed in the middle of the pavilion,moved apart,yes,
+prop,crates,3,none found,,only in area pictures,
+prop,dummies,2,none found,,only in area pictures,
+prop,fence,2,fences crossed each other at the kitchen,one arc behind it,yes,
+prop,flowerbox,5,none found,,only in area pictures,
+prop,lampc,49,one stood at the furnace; foot ring loose,moved; joined,yes,
+prop,lstone,5,none found,,only in area pictures,
+prop,notice,2,none found,,only in area pictures,
+prop,oretools,2,none found,,only in area pictures,
+prop,pavil,4,barber pavilion stood on the street; mission board hidden by a tree,moved; sight line kept free,yes,
+prop,planter,13,no bushes,bushes added,yes,
+prop,pots,1,none found,,only in area pictures,
+prop,sacks,1,none found,,only in area pictures,
+prop,shrine,2,none found,,only in area pictures,
+prop,sign_,4,none found,,only in area pictures,
+prop,spout,1,none found,,only in area pictures,
+prop,stall_a,4,none found,,only in area pictures,
+prop,stall_b,4,none found,,only in area pictures,
+prop,stall_c,3,none found,,only in area pictures,
+prop,tableout,2,none found,,only in area pictures,
+prop,target,4,none found,,only in area pictures,
+prop,well,2,none found,,only in area pictures,
+prop,woodpile,6,none found,,only in area pictures,
+area,plaza and gate street,,none left,,yes,good
+area,market street,,none left,,yes,good
+area,"north square, grand stair, leader tower",,trash can on the square,cans moved behind houses,yes,good
+area,pass outside the gate,,bare grey slopes,"8 rock faces, earth cut back",yes,good; a little bare earth at the gate
+area,"four small tops (isle, pine, moon, crane)",4,see-through gap between lawn and stone ring,paved apron under the lawn,"all four yes",good
+area,behind terraces,,drop behind the parapet with no way out,edge wall moved onto the parapet,walk check,closed
+area,outer face of the rim,,"plain earth wall, only seen from outside",,yes,weak
+check,parts / triangles / lights,4454 / ~1.62M / 39,,,measured,
+check,floating pieces,0,spout hangs on the cliff on purpose,,measured,
+check,goals reached on foot,115 of 115,,,"measured, 2.5 stud grid",
+check,stuck places,0,,,measured,
+check,edge,closed,,,measured,
+found at start,old regions: none; no terrain,,,,,Shops Leaf/Whirlpool/Akatsuki/Cloud/Sand/Mist/Stone/Rogue 170 parts; MissionBoard 654; TrainingBoard 180; MineStuff; Missions 365; Train 246; Map 576; KuraiOldFunctional 3309; Areas 79; ClanSpawn 63; QoL 143; 7 KageChair; 35 headbands
+round2,STATE,,"done, place version 47 saved (undo to round 1: version 21)",,,"walk and floating check run on the final state"
+round2,1 rocks,,stacked boxes,"remodelled columns, boulders, far peaks; flat picture on faces that would smear",yes,good
+round2,2 grass on ledges,,flat green triangles,draped grass caps,yes,good
+round2,3 bare slopes,,grey earth,"cut, grassed; open trench behind the rim filled (2972 columns)",yes,good
+round2,4 pass end,,bare drop,"landing, travel gate, red bridge to a far pillar; travel trigger moved to the gate",yes,travel not tested in play
+round2,5 clouds,,reads as snow,"flat low sea, separate round banks, 34 slow mist emitters, haze ring and veil fading into the sky",yes,good; still smooth close to the far bridge
+round2,"6 lanterns, paper sheets",,"octagonal; huge sheets","round ribbed paper; real sheet size",yes,good
+round2,7 lawns,,empty,"gardens, side paths, shrines, fences, benches, wash lines, woodpiles",yes,good
+round2,"8 lamp, sell table",,in the grass; bright yellow,"on the path edge; plain wood",yes,good
+round2,9 board text,23,Chunnin,Chunin,read back,good
+round2,10 timber houses,6,crosses on white walls,"corner posts, boarded foot with low rail, small roof between the floors",yes,good
+round2,11 hall roofs,7,almost black,"light boards between dark beams, blue and gold boss in the leader hall, one lamp added",yes,lamp light does not show in the Edit view
+round2,12 training ground,,bare oval,"worn edge, tracks to the targets, bow rack, staff rack",yes,good

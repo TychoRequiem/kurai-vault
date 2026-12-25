@@ -1,0 +1,1 @@
+& 'C:\Users\matvo\Documents\Claude Game\tools\studio-lock.ps1' @args # take <name> | free <name> | who. "take" ALONE in its message, read MINE, the test in the NEXT message, "free" in its own message after that

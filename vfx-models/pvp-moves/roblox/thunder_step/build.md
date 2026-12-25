@@ -1,0 +1,8 @@
+# 7 Thunder Step (C)
+**Numbers:** press 0; crouch, flash at 0.20 s, 0.07 s long, in a straight line at an enemy within 30 studs and 6 studs past them (nobody within 30: a flash of 30). Marked: who is in a box 5 wide round the line. The lightning strikes 0.34 s after the pass. Damage 10, stun 0.60 s, free again about 1.1 s.
+**How it is beaten:** block at the second beat, or be more than 22 studs from the caster then (new): the lightning breaks. Running, turning, stopping or jumping does not help.
+**Caster:** skids round to face the enemy after the flash. In the film the view is thrown round too, as a player would; in the game nothing turns the camera yet.
+**Colour:** the game's own blue, `H.BLUE` in `Harness.luau`: core 226 241 255, body 20 88 255, edge 8 38 190, light 110 165 255. Pictures: bolt0-3, boltGhost, boltArc, boltPop (blue ids, see `vault-inbox/2026-12-25-helper-blue-lightning.md`), Color white, Brightness 1.5, LightEmission 0.
+**Parts:** no meshes. 2 beams (line 4.6 to 5.6 wide, fork 6), 1 light (range 18, 0.25 s), 3 unseen hosts.
+**Emitters (4):** arcs on the legs 26 a second for 0.16 s, arcs on the marked enemy 16 a second for 0.34 s, one burst 5.5 studs, dust 5 / 5 / 4.
+**Tested:** hits still 10, 18, 30; sideways 10, 18, 28; away 10, 18. Misses still 36 and away 26 (out of reach). A dummy that answers 0.25 s after the crouch: dash breaks it (24.7 and 26.4 studs), stop, turn and jump are hit. One that answers 0.25 s after the pass: block works with 0.08 s to spare, a dash is too late.

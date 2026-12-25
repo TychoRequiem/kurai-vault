@@ -1,0 +1,7 @@
+﻿t=open('assets.py',encoding='utf-8').read()
+t=t.replace("    save(fit(shadow(grade(o('it_kunai'),.9,1.1),(8,16),10,.8),512),'item_kunai')","    for n in('kunai','katana','rice','bandage','scroll'):save(fit(shadow(grade(o('it_'+n),.9,1.1),(8,16),10,.8),512),'item_'+n)\n    save(fit(shadow(grade(o('it_coin'),.9,1.15),(6,12),9,.8),64),'coin')\n    c=o('chak').crop((60,20,470,680));c=c.resize((280,int(280*c.height/c.width)),3);tg=np.zeros((c.height,280),np.float32);s=280/98\n    for p in(((49,24),(49,150)),((24,42),(74,38)),((22,70),(76,70)),((30,100),(68,96)),((22,124),(76,126)),((26,70),(24,100)),((74,70),(70,98))):cv2.line(tg,tuple(int(q*s) for q in p[0]),tuple(int(q*s) for q in p[1]),1.,16,cv2.LINE_AA)\n    ik=np.asarray(inkmask(tg,4)).copy();ik[...,:3]=(78,12,10);c.alpha_composite(Image.fromarray(ik));c=c.rotate(-14,3,expand=True);z=Image.new('RGBA',(560,560));z.paste(c,((560-c.width)//2,(560-c.height)//2),c);save(fit(shadow(z,(8,16),10,.8),512),'item_tag')\ndef tiles():\n    for n in('title','fallen'):\n        i=Image.open(f'{W}/bg/{n}.jpg').convert('RGB')\n        for k in range(4):i.crop((k%2*960,k//2*540,k%2*960+960,k//2*540+540)).save(f'{A}/{n}_{k+1}.png',optimize=True)")
+t=t.replace("if sys.argv[1:]==['extra']:extra()","if sys.argv[1:]==['extra']:extra();tiles()")
+open('assets.py','w',encoding='utf-8').write(t)
+u=open('ui.py',encoding='utf-8-sig').read()
+u=u.replace("cell('items',IT['coin'],4,2,910,181,30)","im('coin',910,181,30,30)")
+open('ui.py','w',encoding='utf-8').write(u)

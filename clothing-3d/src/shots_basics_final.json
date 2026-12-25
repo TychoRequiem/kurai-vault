@@ -1,0 +1,772 @@
+{
+    "spp":  48,
+    "shots":  [
+                  {
+                      "out":  "b_front.jpg",
+                      "res":  [
+                                  2400,
+                                  820
+                              ],
+                      "cam":  [
+                                  0,
+                                  -32,
+                                  4.8
+                              ],
+                      "focus":  [
+                                    0,
+                                    0,
+                                    2.75
+                                ],
+                      "lens":  46,
+                      "spread":  1.6,
+                      "chars":  [
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_short",
+                                                       "shorts",
+                                                       "sandal",
+                                                       "satchel"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    -9,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -20,
+                                        "hair":  "hair_b",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_short",
+                                                       "arm_wrap",
+                                                       "belt",
+                                                       "trousers_crop",
+                                                       "shin_wrap",
+                                                       "sandal",
+                                                       "headband",
+                                                       "pack"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    -4.5,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -20,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_long",
+                                                       "trousers",
+                                                       "thigh_wrap_R",
+                                                       "holster_R",
+                                                       "shin_wrap",
+                                                       "sandal",
+                                                       "headband",
+                                                       "hip_pouch",
+                                                       "throwing_knife_R"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -20,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_long",
+                                                       "armguard",
+                                                       "glove",
+                                                       "trousers",
+                                                       "boot",
+                                                       "greave",
+                                                       "headband",
+                                                       "blade_back",
+                                                       "belt"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    4.5,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -20,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_long",
+                                                       "trousers",
+                                                       "boot",
+                                                       "glove",
+                                                       "headband",
+                                                       "scroll_back",
+                                                       "holster_L",
+                                                       "thigh_wrap_L"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    9,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -20,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    }
+                                ]
+                  },
+                  {
+                      "out":  "b_back.jpg",
+                      "res":  [
+                                  2400,
+                                  820
+                              ],
+                      "cam":  [
+                                  0,
+                                  -32,
+                                  4.8
+                              ],
+                      "focus":  [
+                                    0,
+                                    0,
+                                    2.75
+                                ],
+                      "lens":  46,
+                      "spread":  1.6,
+                      "chars":  [
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_short",
+                                                       "shorts",
+                                                       "sandal",
+                                                       "satchel"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    -9,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  204,
+                                        "hair":  "hair_b",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_short",
+                                                       "arm_wrap",
+                                                       "belt",
+                                                       "trousers_crop",
+                                                       "shin_wrap",
+                                                       "sandal",
+                                                       "headband",
+                                                       "pack"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    -4.5,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  204,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_long",
+                                                       "trousers",
+                                                       "thigh_wrap_R",
+                                                       "holster_R",
+                                                       "shin_wrap",
+                                                       "sandal",
+                                                       "headband",
+                                                       "hip_pouch",
+                                                       "throwing_knife_R"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  204,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_long",
+                                                       "armguard",
+                                                       "glove",
+                                                       "trousers",
+                                                       "boot",
+                                                       "greave",
+                                                       "headband",
+                                                       "blade_back",
+                                                       "belt"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    4.5,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  204,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_long",
+                                                       "trousers",
+                                                       "boot",
+                                                       "glove",
+                                                       "headband",
+                                                       "scroll_back",
+                                                       "holster_L",
+                                                       "thigh_wrap_L"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    9,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  204,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "LeftArm":  [
+                                                                     0,
+                                                                     -5,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      0,
+                                                                      5,
+                                                                      0
+                                                                  ]
+                                                 }
+                                    }
+                                ]
+                  },
+                  {
+                      "out":  "b_run.jpg",
+                      "res":  [
+                                  2400,
+                                  820
+                              ],
+                      "cam":  [
+                                  0,
+                                  -32,
+                                  4.8
+                              ],
+                      "focus":  [
+                                    0,
+                                    0,
+                                    2.75
+                                ],
+                      "lens":  46,
+                      "spread":  1.6,
+                      "chars":  [
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_short",
+                                                       "shorts",
+                                                       "sandal",
+                                                       "satchel"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    -9,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -48,
+                                        "hair":  "hair_b",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "Torso":  [
+                                                                   -10,
+                                                                   0,
+                                                                   0
+                                                               ],
+                                                     "LeftArm":  [
+                                                                     65,
+                                                                     -6,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      -75,
+                                                                      6,
+                                                                      0
+                                                                  ],
+                                                     "LeftLeg":  [
+                                                                     -65,
+                                                                     0,
+                                                                     0
+                                                                 ],
+                                                     "RightLeg":  [
+                                                                      50,
+                                                                      0,
+                                                                      0
+                                                                  ],
+                                                     "drop":  0.15
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_short",
+                                                       "arm_wrap",
+                                                       "belt",
+                                                       "trousers_crop",
+                                                       "shin_wrap",
+                                                       "sandal",
+                                                       "headband",
+                                                       "pack"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    -4.5,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -48,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "Torso":  [
+                                                                   -10,
+                                                                   0,
+                                                                   0
+                                                               ],
+                                                     "LeftArm":  [
+                                                                     65,
+                                                                     -6,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      -75,
+                                                                      6,
+                                                                      0
+                                                                  ],
+                                                     "LeftLeg":  [
+                                                                     -65,
+                                                                     0,
+                                                                     0
+                                                                 ],
+                                                     "RightLeg":  [
+                                                                      50,
+                                                                      0,
+                                                                      0
+                                                                  ],
+                                                     "drop":  0.15
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_long",
+                                                       "trousers",
+                                                       "thigh_wrap_R",
+                                                       "holster_R",
+                                                       "shin_wrap",
+                                                       "sandal",
+                                                       "headband",
+                                                       "hip_pouch",
+                                                       "throwing_knife_R"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    0,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -48,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "Torso":  [
+                                                                   -10,
+                                                                   0,
+                                                                   0
+                                                               ],
+                                                     "LeftArm":  [
+                                                                     65,
+                                                                     -6,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      -75,
+                                                                      6,
+                                                                      0
+                                                                  ],
+                                                     "LeftLeg":  [
+                                                                     -65,
+                                                                     0,
+                                                                     0
+                                                                 ],
+                                                     "RightLeg":  [
+                                                                      50,
+                                                                      0,
+                                                                      0
+                                                                  ],
+                                                     "drop":  0.15
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_long",
+                                                       "armguard",
+                                                       "glove",
+                                                       "trousers",
+                                                       "boot",
+                                                       "greave",
+                                                       "headband",
+                                                       "blade_back",
+                                                       "belt"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    4.5,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -48,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "Torso":  [
+                                                                   -10,
+                                                                   0,
+                                                                   0
+                                                               ],
+                                                     "LeftArm":  [
+                                                                     65,
+                                                                     -6,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      -75,
+                                                                      6,
+                                                                      0
+                                                                  ],
+                                                     "LeftLeg":  [
+                                                                     -65,
+                                                                     0,
+                                                                     0
+                                                                 ],
+                                                     "RightLeg":  [
+                                                                      50,
+                                                                      0,
+                                                                      0
+                                                                  ],
+                                                     "drop":  0.15
+                                                 }
+                                    },
+                                    {
+                                        "pieces":  [
+                                                       "inner_torso",
+                                                       "sleeve_long",
+                                                       "trousers",
+                                                       "boot",
+                                                       "glove",
+                                                       "headband",
+                                                       "scroll_back",
+                                                       "holster_L",
+                                                       "thigh_wrap_L"
+                                                   ],
+                                        "pal":  {
+                                                    "primary":  "#5B5F5A",
+                                                    "secondary":  "#474B52",
+                                                    "accent":  "#6A3F2E"
+                                                },
+                                        "pos":  [
+                                                    9,
+                                                    0,
+                                                    0
+                                                ],
+                                        "rotz":  -48,
+                                        "hair":  "hair_a",
+                                        "haircol":  [
+                                                        0.17,
+                                                        0.13,
+                                                        0.12
+                                                    ],
+                                        "pose":  {
+                                                     "Torso":  [
+                                                                   -10,
+                                                                   0,
+                                                                   0
+                                                               ],
+                                                     "LeftArm":  [
+                                                                     65,
+                                                                     -6,
+                                                                     0
+                                                                 ],
+                                                     "RightArm":  [
+                                                                      -75,
+                                                                      6,
+                                                                      0
+                                                                  ],
+                                                     "LeftLeg":  [
+                                                                     -65,
+                                                                     0,
+                                                                     0
+                                                                 ],
+                                                     "RightLeg":  [
+                                                                      50,
+                                                                      0,
+                                                                      0
+                                                                  ],
+                                                     "drop":  0.15
+                                                 }
+                                    }
+                                ]
+                  }
+              ]
+}
