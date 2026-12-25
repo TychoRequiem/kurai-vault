@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing: sand_50hd.py, skirt_50.py, look_s50*, *_s50*, models/*50*
+- doing: Sand 50 outfit (offline)
+- started: 2026-12-25 20:27 UTC
+- last sign of life: 2026-12-25 20:27 UTC
