@@ -43,6 +43,14 @@ return function(View)
 			it.Part.CFrame = cf * CFrame.new(it.Mid * size) * TURN
 		end
 		function body.destroy() for _, it in parts do it.Part:Destroy() end end
+		-- KuraiOldForms 2026-12-25: darker water (Black Downpour)
+		function body.tint(color)
+			for _, it in parts do
+				it.Part.Color = Color3.new(it.Part.Color.R * color.R, it.Part.Color.G * color.G, it.Part.Color.B * color.B)
+				local skin = it.Part:FindFirstChildOfClass("SurfaceAppearance")
+				if skin then skin.Color = color end
+			end
+		end
 		return body
 	end
 	local FRAME, SPIN = 0.07, 8 -- seconds per shape, turns of the body round its flight in radians a second
@@ -281,13 +289,27 @@ return function(View)
 		while cam.CameraType ~= Enum.CameraType.Custom do task.wait(1) end
 		task.wait(1)
 		local body = {}
-		for _, set in { { "wball", 3 }, { "wsplash", 5 }, { "wjet", 3 }, { "wjethead", 3 }, { "wpool", 2 }, { "wspring", 5 }, { "wtide", 5 }, { "wcrash", 5 } } do
+		for _, set in { { "wball", 3 }, { "wsplash", 5 }, { "wjet", 3 }, { "wjethead", 3 }, { "wpool", 2 }, { "wspring", 5 }, { "wtide", 5 }, { "wcrash", 5 }, { "wfalls", 3 } } do
 			for k = 0, set[2] do
 				local p = FX.stone(set[1] .. k)
 				p.Size *= 7 / math.max(p.Size.X, p.Size.Y, p.Size.Z)
 				p.Transparency, p.CastShadow = 0.97, false
 				table.insert(body, p)
 			end
+		end
+		-- KuraiOldForms 2026-12-25: the bell, and the pieces of the dragon in its water skin
+		local more = { FX.stone("wbell") }
+		local dragon, skin = FX.Parts:FindFirstChild("Dragon"), FX.Parts.wball0:FindFirstChildOfClass("SurfaceAppearance")
+		for _, src in dragon and dragon:GetChildren() or {} do
+			local p = src:Clone()
+			if skin then skin:Clone().Parent = p end
+			p.Parent = FX.Home
+			table.insert(more, p)
+		end
+		for _, p in more do
+			p.Size *= 7 / math.max(p.Size.X, p.Size.Y, p.Size.Z)
+			p.Transparency, p.CastShadow = 0.97, false
+			table.insert(body, p)
 		end
 		FX.run(2.4, 0, function()
 			for n, p in body do p.CFrame = cam.CFrame * CFrame.new((n % 7 - 3) * 9, (n // 7 - 2.5) * 9, -70) end
@@ -440,4 +462,6 @@ return function(View)
 		return { stop = function() off = true end }
 	end
 	View.Hit.Water_Tide = function(d) FX.sound(d.at, "waterHit", 0.5, 1.2) end -- the wave itself covers them: no second splash inside it
+	-- KuraiOldForms 2026-12-25: the same tools for InkTides
+	View.Water = { solid = solid, drops = drops, light = light, growing = growing }
 end

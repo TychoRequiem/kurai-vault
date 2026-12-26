@@ -397,7 +397,7 @@ function View.hunt(d, draw, over, done)
 end
 
 View.FX, View.Kit = FX, { crown = crown, ribbon = ribbon, bits = bits, stone = STONE, flight = flight }
-for _, name in { "InkGround", "InkFire", "InkWater", "InkLightning", "InkWind", "InkRock", "InkFlame", "InkThorns", "InkBolts", "InkDragon", "InkSeals", "InkBlaze", "InkGusts", "InkCrags" } do
+for _, name in { "InkGround", "InkFire", "InkWater", "InkLightning", "InkWind", "InkRock", "InkFlame", "InkThorns", "InkBolts", "InkDragon", "InkSeals", "InkBlaze", "InkGusts", "InkCrags", "InkTides" } do
 	local m = script.Parent:FindFirstChild(name)
 	if m then require(m)(View) end
 end

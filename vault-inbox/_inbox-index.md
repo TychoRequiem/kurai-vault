@@ -200,7 +200,7 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-waffles-castanim]]: smooth cast animations for all jutsu, ready, not installed; needs a playtest slot in main
 - [[2026-12-25-helper-sand-set8]]: set 8 (Sand 51, 52, 53) in main, last of the Sand village, and the repair in Wear.Dress for loose pieces: ids, assets, count, undo, small faults
 - [[2026-12-25-waffles-castanim]]: smooth cast animations for all jutsu, in main and tested; new Moves use `strike` instead of `Core.playAnim`
-- [[2026-12-25-waffles-old-forms]]: older jutsu redone, 30 of 38 in main (SmexyWaffles)
+- [[2026-12-25-waffles-old-forms]]: older jutsu redone, all 38 in main: the whole book has the new look (SmexyWaffles)
 - [[2026-12-25-waffles-old-forms]]: older jutsu redone, 22 of 38 in main (SmexyWaffles)
 - [[2026-12-25-helper-mist-shared]]: shared Mist clothing pieces (sandal, sleeves, shins, mottled trousers, waist wrap), names, sizes and room
 - [[2026-12-25-helper-mist13]]: Mist 13, toggle jacket, ready offline
