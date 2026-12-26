@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: vault: world-art/clothing/src/mist_54hd.py, models/hq_v54_*color* maps
+- doing: dark wrap and edges of Mist 54 less brown
+- started: 2026-12-26 01:37 UTC
+- last sign of life: 2026-12-26 01:37 UTC
