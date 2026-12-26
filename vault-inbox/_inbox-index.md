@@ -259,3 +259,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-stone-set14]]: Stone 22, 23, 24 in main (v1417), flakvest.stone is the rank vest, measured dyes, stoneshared uploaded
 
 - [[2026-12-26-helper-clothing-import]]: Stone 60 to 65, Cloud 25 to 30 and 66 to 70 with accessories in main (v1427), Cloud has its own catalog module, assets, dyes, undo; 71 waits for its drawing
+- [[2026-12-26-helper-tiktok]]: 8 TikToks ready, how to film sharp and vertical, fight script, weapon check after the clean-up
