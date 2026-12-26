@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: HANDOFF.md (Stone block in section 0), later progress/clothing/stone-set*.jpg
-- doing: Coordinates the Stone outfits (Discord session)
-- started: 2026-12-26 09:23 UTC
-- last sign of life: 2026-12-26 09:23 UTC
