@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: notes/performance-plan.md, one line in notes/notes-index.md
-- doing: Write the performance plan (nothing in Studio)
-- started: 2026-12-26 19:12 UTC
-- last sign of life: 2026-12-26 19:12 UTC
