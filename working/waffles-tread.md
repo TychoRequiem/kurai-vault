@@ -1,5 +1,0 @@
-- works for: SmexyWaffles, on PC BIGDADDYPC
-- where: main: ReplicatedStorage.Kurai.InkClans, ServerStorage.KuraiCombatOld (backups), test runs; vault jutsufx/ink/, vfx-models/elemental-3d/real-lightning/, vfx-textures/lightning-cloak/, progress/jutsu/
-- doing: Thunder Tread (Rai) in the style of the Lightning Cloak
-- started: 2026-12-26 20:57 UTC
-- last sign of life: 2026-12-26 20:57 UTC
