@@ -240,3 +240,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-stone61]]: Stone 61, short-sleeved shirt, laced leather chest guard, narrow belt: ready offline, picture, ids, measures
 - [[2026-12-26-helper-stone63]]: Stone 63, mustard tunic and big cloak over one arm, moving to the knee: ready offline, picture, bone tables, dry test, ids
 - [[2026-12-26-helper-stone64]]: Stone 64, elder, peg jacket and long moving cloth front and back with side tails: ready offline, picture, bone tables, dry test, ids
+- [[2026-12-26-helper-stone62]]: Stone 62, townswoman's wrap tunic with moving panels, tied under-sleeves, moving apron with bow: ready offline, picture, bone table, ids
