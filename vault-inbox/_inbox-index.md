@@ -231,3 +231,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-stone19]]: Stone 19, sleeveless toggle jacket with a moving maroon cloth over the left thigh: ready offline, picture, bone tables, ids, room for accessories
 - [[2026-12-26-helper-stone22]]: Stone 22, slanting loop jacket with leather shoulders and a moving maroon cloth from the sash: ready offline, picture, bone tables, ids, room for accessories
 - [[2026-12-26-helper-stone20]]: Stone 20, maroon shoulder cape with hood and mustard wrap tunic with moving panels: ready offline, picture, bone tables, ids, room for accessories
+- [[2026-12-26-helper-stone21]]: Stone 21, one-shoulder maroon robe with three moving panels, black high-neck top, laced belt: ready offline, picture, bone tables, ids, room for accessories
