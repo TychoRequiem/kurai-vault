@@ -253,3 +253,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-cloud29]]: Cloud 29, short white jacket with ochre edge over a crimson crossover tunic with moving panels: ready offline, picture, bone table, dry test, ids
 - [[2026-12-26-helper-cloud66]]: Cloud 66, sleeveless white hooded top with a diagonal front, ochre edge and three black knots: ready offline, picture, ids
 - [[2026-12-26-helper-stone-set13]]: main v1414: Stone 19, 20, 21 with accessories, cloth fix in sweep and slide, SandPlan and MistPlan from the villages; measured Stone colours, hide rules, undo
+- [[2026-12-26-helper-cloud30]]: Cloud 30, long black split coat with crimson edge over moving pleated trousers, flat belt: ready offline, picture, bone table, dry test, 44 bones in all, ids

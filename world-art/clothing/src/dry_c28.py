@@ -4,9 +4,8 @@ import os, sys, shutil, subprocess, json, tempfile
 H = os.path.dirname(os.path.abspath(__file__)); M = os.path.dirname(H) + '/models'; T = tempfile.gettempdir() + '/cloth-dryc28'; C = T + '/a/b/c/d/cloth-motion'; nr = sys.argv[1]
 ENTRIES = {'29': '''	CloudCrossTunicFront = { Bones = "XTF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Edge = 0.05 },
 	CloudCrossTunicBack = { Bones = "XTB_c%d_r%d", Side = 1, Rows = 3, Follow = 1, Air = 0.95, Edge = 0.05 },
-''', '30': '''	CloudLongCoatFrontR = { Bones = "LCR_c%d_r%d", Side = -1, Columns = 2, Rows = 4, Follow = 1, Edge = 0.05 },
-	CloudLongCoatFrontL = { Bones = "LCL_c%d_r%d", Side = -1, Columns = 2, Rows = 4, Follow = 1, Edge = 0.05 },
-	CloudLongCoatBack = { Bones = "LCB_c%d_r%d", Side = 1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Air = 0.95, Edge = 0.05 },
+''', '30': '''	CloudLongCoatFront = { Bones = "LCF_c%d_r%d", Side = -1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Margin = 0.3, Edge = 0.05 },
+	CloudLongCoatBack = { Bones = "LCB_c%d_r%d", Side = 1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Air = 0.95, Margin = 0.3, Edge = 0.05 },
 '''}
 if __name__ == '__main__':
     shutil.rmtree(T, ignore_errors=True); shutil.copytree(H + '/studio/cloth-motion', C); p = C + '/ClothMotion.luau'; s = open(p, encoding='utf8').read(); a = 'ClothMotion.Garments = {\n'; assert s.count(a) == 1; open(p, 'w', encoding='utf8').write(s.replace(a, a + ENTRIES[nr]))
