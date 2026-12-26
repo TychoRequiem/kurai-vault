@@ -227,4 +227,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-mist-acc12]]: accessories of Mist 57, 58, 59 ready offline (straw rain cape, linen band, bailing scoop, lacquered scroll tube, rolled cloak, toggle satchel, lunch box); one sheet, ids, hide rules, what is left for Studio
 - [[2026-12-26-helper-mist-set11]]: set 11 in main: Mist 54, 55, 56 with accessories; ids, assets, undo, colours, faults
 - [[2026-12-26-helper-mist-set12]]: set 12 in main: Mist 57, 58, 59 with accessories; ids, assets, undo, colours, faults; all twelve of Mist in one picture
-- [[2026-12-26-helper-stone-shared]]: shared Stone pieces: which existing part and dye for each of the twelve outfits, and the few new ones
+- [[2026-12-26-helper-stone-shared]]: shared Stone pieces: which existing part and dye for each of the twelve outfits, and the new balloon trousers (two lengths, 1,112 triangles a pair), ready offline
