@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing: own files with 23 / v23 (src/stone_23hd.py, sim_t23, skirt_fbx23, look*23*, gen23, pic_t23, build_t23.ps1, models/*23*), progress/clothing/stone-23-wip.jpg, vault-inbox/2026-12-26-helper-stone23.md
-- doing: Models outfit Stone 23 offline in Blender
-- started: 2026-12-26 09:31 UTC
-- last sign of life: 2026-12-26 09:39 UTC
