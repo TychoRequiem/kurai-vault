@@ -206,3 +206,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-mist13]]: Mist 13, toggle jacket, ready offline
 - [[2026-12-25-helper-mist17]]: Mist 17, sleeveless teal turtleneck, ready offline, room for the crossed straps
 - [[2026-12-25-helper-mist16]]: Mist 16, high-collar long vest with toggles, moving lower part, ready offline
+- [[2026-12-25-helper-mist15]]: Mist 15, sleeveless waisted tunic with a diagonal closing, moving short hem, ready offline
