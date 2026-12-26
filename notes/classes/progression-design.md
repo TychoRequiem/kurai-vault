@@ -14,6 +14,7 @@ Earlier decisions: [[next-overhaul-character-stats-jutsu]]. Built parts: [[build
 - **Every execution is a wipe**: "i want it to be so realistic that executing a player any time is a wipe. it should be a consequential decision to execute a player". No difference in or out of PD.
 - **Leaving during a fight:** no body stays behind; "just give the other player the same reward as winning against the player as if they knocked him out".
 - **Leaving while hunted or in PD:** "for any reason is an instant wipe".
+- **No protection for beginners:** "academy students can be wiped".
 - **Missions are won by knocking the other side out**, not by killing them (owner: "so winning missions is by knocking them out. rather than killing them").
 
 ## Proposed, waits for the owner
@@ -21,7 +22,6 @@ Earlier decisions: [[next-overhaul-character-stats-jutsu]]. Built parts: [[build
 - P: leaving in any other fight outside PD costs the leaver 3 levels, never below the start of the rank.
 - P: server restart, update and travel between villages never count as leaving; a crash does.
 - P: PD is a state per player: hunted, bounty, fighting an enemy village in a war, PD event by staff, boss or hardest mission.
-- P: academy students cannot be executed and cannot be in PD.
 - P: ordinary death (fall, drowning, ordinary NPC) is never permanent; bosses and the hardest missions can be.
 - P: the XP for winning comes at the knock-out; executing adds no XP.
 - P: consequences for the executor, see the chat order below.
