@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: main place Edit: Kit parts of set v18 (maps, TideCoatFront), workspace.KuraiClothTestS10 (test figures); vault: src/mist_18hd.py, src/skirt_18.py, models/hq_v18*, progress/clothing/set-10.jpg and mist-18-rain.jpg, note helper-mist-set10
-- doing: Mist 18: dark edge matt and blue-black, kink in the front panel
-- started: 2026-12-26 00:57 UTC
-- last sign of life: 2026-12-26 00:57 UTC
