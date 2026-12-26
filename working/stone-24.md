@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing: own files with 24 / v24 (src/stone_24hd.py, sim_t24, skirt_fbx24, look*24*, gen24, pic_t24, build_t24.ps1, models/*24*), progress/clothing/stone-24-wip.jpg, vault-inbox/2026-12-26-helper-stone24.md
-- doing: Models outfit Stone 24 offline in Blender
-- started: 2026-12-26 09:31 UTC
-- last sign of life: 2026-12-26 09:31 UTC
