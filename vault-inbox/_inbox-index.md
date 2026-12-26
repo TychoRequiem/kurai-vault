@@ -256,3 +256,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-cloud30]]: Cloud 30, long black split coat with crimson edge over moving pleated trousers, flat belt: ready offline, picture, bone table, dry test, 44 bones in all, ids
 - [[2026-12-26-helper-cloud67]]: Cloud 67, long light grey tabard with a diagonal front, moving cloth in front and behind over black balloon trousers: ready offline, picture, bone table, dry test, ids
 - [[2026-12-26-helper-cloud68]]: Cloud 68, tea house server: straw blouse, crimson waistcoat, long pleated moving skirt, cloth shoes with socks: ready offline, picture, bone table, dry test, ids
+- [[2026-12-26-helper-stone-set14]]: Stone 22, 23, 24 in main (v1417), flakvest.stone is the rank vest, measured dyes, stoneshared uploaded
