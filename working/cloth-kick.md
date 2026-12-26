@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: DISK only: world-art/clothing/src/studio/cloth-motion/ (ClothMotion.luau, dry-test/), vault-inbox/2026-12-26-helper-cloth-kick.md
-- doing: Limits how high moving cloth flies in sweep, slide, high kick; dry test
-- started: 2026-12-26 09:14 UTC
-- last sign of life: 2026-12-26 09:34 UTC
