@@ -1,5 +1,5 @@
 - works for: Tycho, on PC MATILDE
-- where: vault progress/tiktok and vault-inbox/2026-12-26-helper-tiktok.md only (Leaf is free)
-- doing: Cutting the TikToks
-- started: 2026-12-26 18:35 UTC
-- last sign of life: 2026-12-26 18:57 UTC
+- where: Leaf Studio (108793610032865): only play tests for checking combat and filming, nothing saved; vault progress/tiktok, vault-inbox/2026-12-26-helper-tiktok.md
+- doing: Combat check and combat clips (batch 2), until about 20:10
+- started: 2026-12-26 18:58 UTC
+- last sign of life: 2026-12-26 18:58 UTC
