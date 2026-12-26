@@ -51,7 +51,7 @@
 
 ## Other than drawn
 - 55: ring of iron instead of brass (standard: no gold); leather edge narrow; laces only where two plates meet. Shin guards shorter and wider, because the shin of the R6 body is short.
-- 54: capsules small, so everything stays above y -.50; all three on one side, clear of the bow. Bracers with seven splints round the arm, so some show from every side; four small knots left out.
+- 54: capsules small, so everything stays above y -.50; all three on one side, clear of the bow. Bracers with seven splints round the arm, so some show from every side; two small knots per bracer instead of four.
 - 56: tray on a cord over the shoulder instead of in the hands; towel without the blue tie, tucked in behind the edge of the apron.
 
 ## Small faults
