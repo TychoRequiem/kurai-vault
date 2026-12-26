@@ -101,6 +101,14 @@ ClothMotion.Garments = {
 	BoatJacketFront = { Bones = "BF_c%d_r%d", Side = -1, Rows = 2, Follow = 1, Tail = 0.37 },
 	BoatJacketBack = { Bones = "BB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Tail = 0.37 },
 	BoatSashEnds = { Bones = "SE_c%d_r%d", Side = -1, Rows = 2, Follow = 1, Tail = 0.37 },
+	-- KuraiStoneSet13 2026-12-26: Stone 19, cloth over the left thigh; Stone 20, wrap tunic; Stone 21, robe over one shoulder
+	StoneThighFront = { Bones = "STF_c%d_r%d", Side = -1, Columns = 2, Follow = 1 },
+	StoneThighBack = { Bones = "STB_c%d_r%d", Side = 1, Columns = 2, Follow = 1, Air = 0.95 },
+	StoneWrapTunicFront = { Bones = "SWF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Edge = 0.15 },
+	StoneWrapTunicBack = { Bones = "SWB_c%d_r%d", Side = 1, Rows = 3, Follow = 1, Air = 0.95, Edge = 0.15 },
+	StoneOneRobeFrontR = { Bones = "ORR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
+	StoneOneRobeFrontL = { Bones = "ORL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
+	StoneOneRobeBack = { Bones = "ORB_c%d_r%d", Side = 1, Rows = 3, Follow = 1, Air = 0.95 },
 	-- Leaf 44: wrap dress and apron, .03 apart on the same grid
 	WrapSkirtFront = { Bones = "WF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54, Edge = 0.05 },
 	WrapSkirtBack = { Bones = "WB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Air = 0.95 },
