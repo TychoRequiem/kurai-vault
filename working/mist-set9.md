@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: MAIN PLACE: KuraiClothingCatalog, KuraiClothingWear, KuraiClothingWardrobe, KuraiWardrobeNet (Dress, ClothMotion), StarterGui.KuraiWardrobe.Dress, KuraiClothFar, clothing Kit, KuraiCombatOld.*mistset9*, own test figures in Workspace.MistSet9 | DISK: world-art/clothing/src/studio/cloth-motion/ClothMotion.luau, dry-test/garments.js, src/slots.json, progress/clothing/set-9.jpg, vault-inbox/2026-12-26-helper-mist-set9.md
+- doing: Mist 13, 14, 15 into the wardrobe of main
+- started: 2026-12-26 00:14 UTC
+- last sign of life: 2026-12-26 00:14 UTC
