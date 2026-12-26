@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing: src/stone_20hd.py, *20* stone files, models/hq_v20*, progress/clothing/stone-20-wip.jpg, vault-inbox/2026-12-26-helper-stone20.md
-- doing: Stone 20 cape and wrap tunic, offline Blender
-- started: 2026-12-26 09:14 UTC
-- last sign of life: 2026-12-26 09:27 UTC
