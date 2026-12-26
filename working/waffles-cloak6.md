@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main: ReplicatedStorage.Kurai.InkClans, ServerStorage.KuraiCombatOld (backup), one test run, save; vault jutsufx/ink/, vault-inbox/
+- doing: Lightning Cloak: install the finished version in main
+- started: 2026-12-26 20:52 UTC
+- last sign of life: 2026-12-26 20:52 UTC
