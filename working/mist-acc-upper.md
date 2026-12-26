@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/mist_nosecloth.py, build_nose.ps1, look_mau_16n.json, pic_nose.py, look_mau.py, models/hq_mist_nosecloth.glb, mist_nosecloth_parts.json, progress/clothing/mist-16-nosecloth.jpg, note helper-mist-acc-upper
+- doing: Nose Cloth of 16 higher, own glb
+- started: 2026-12-26 00:25 UTC
+- last sign of life: 2026-12-26 00:25 UTC
