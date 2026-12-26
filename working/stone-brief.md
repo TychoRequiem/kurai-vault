@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/OUTFIT-BRIEF.md (new Stone block at the top)
-- doing: Brief for the Stone outfits
-- started: 2026-12-26 09:13 UTC
-- last sign of life: 2026-12-26 09:13 UTC
