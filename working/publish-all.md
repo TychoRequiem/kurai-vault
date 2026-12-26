@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: Studio places main, Leaf, Sand, Mist: package updates, save, publish (after the main chat hands over main); HANDOFF.md Stone block, WORKBOARD.md last lines
-- doing: Publishes all updates, owner's order
-- started: 2026-12-26 09:45 UTC
-- last sign of life: 2026-12-26 09:45 UTC
