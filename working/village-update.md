@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: Studio: Sand (98054327347819); vault-inbox/2026-12-26-helper-village-update.md
+- doing: Sand up to date with main, saved, not published
+- started: 2026-12-26 10:10 UTC
+- last sign of life: 2026-12-26 10:10 UTC
