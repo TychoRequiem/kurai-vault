@@ -1,3 +1,13 @@
+# STONE, from 26 December 2026 (these lines beat the Mist ones below; everything else below still holds)
+
+Outfits 19 to 24 and 60 to 65. Overview of all twelve: `progress/clothing/stone-drawings.jpg`; per outfit `clothing-drafts/2026-12-24-hd/<nr>-hd.png` and `<nr>-hd-garments.png` (accessories are a later job).
+- **Colours to start from (owner's yes comes with the first set; they are measured in the game light later, do not tune them in Blender):** maroon dye #5f3944 (the wine red of Sand, measured in the game), brown #574b46, dark brown trousers #463c38, mustard #8c7c4e, tan #989286, black-dark #303136, linen #b5ad98, wooden toggles #7d6a55. Maroon is the accent; no teal, no blue.
+- **Shared Stone pieces** are made by helper `stone-shared` (note `2026-12-26-helper-stone-shared`, model `hq_stoneshared`). Do not make these yourself: sandals, shin wraps, gathered trousers, long gloves or arm wraps, plain sleeves, plain wound waist sash. Make the garments that belong to your outfit alone. Until the shared model is there, use the Mist and Sand ones as stand-ins.
+- **Tags:** sheets and models `v<nr>` with your outfit's number, unless `src/slots.json` already has it; then `v<nr>s`. Part names begin with `Stone` or a new name of your own.
+- **Files:** `progress/clothing/stone-<nr>-wip.jpg`, `vault-inbox/2026-12-26-helper-stone<nr>.md`.
+- **Example of the newest way of working:** the notes `2026-12-25-helper-mist17.md` (closed jacket) and `2026-12-25-helper-mist18.md` (coat), next to Sand 7 for moving panels.
+
+---
 # Brief for every outfit helper (Mist, from 25 December 2026; Sand is finished)
 
 One helper makes one outfit, offline in Blender, up to a good picture. Going into Studio is a separate step later, by one helper for several outfits at once. Your own prompt says which outfit and what is special about it.
