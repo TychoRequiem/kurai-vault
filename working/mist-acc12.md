@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src: mist_acc12.py, build_ma12.ps1, gen_ma12.py, look_ma12*, pic_ma12.py; world-art/clothing/models/*mist_acc12*, textures hq_mist_acc12_*, checks/ma12_*, progress/clothing/mist-acc12-wip.jpg, vault-inbox/2026-12-26-helper-mist-acc12.md
-- doing: Accessories of Mist 57, 58, 59, offline in Blender
-- started: 2026-12-26 01:24 UTC
-- last sign of life: 2026-12-26 01:37 UTC
