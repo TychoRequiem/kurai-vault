@@ -223,3 +223,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-mist-acc11]]: accessories of Mist 54, 55, 56 ready offline (plates with strap, shin guards, wooden mask, capsule belt, splint bracers, fish tray, towel); one sheet, ids, hide rules, what is left for Studio
 - [[2026-12-26-helper-mist59]]: Mist 59 (boatman) ready offline: crossed jacket and pale sash with bones, rolled trousers, straw sandals; 7,388 triangles, sheet v59, ids, what is left for Studio
 - [[2026-12-26-helper-mist57]]: Mist 57 (funnel-collar top with two moving panels, knotted sash, straight trousers) ready offline; 9,378 triangles, sheet v57, ids, what is left for Studio
+- [[2026-12-26-helper-mist58]]: Mist 58 (short toggled vest, teal split coat with four moving tails, sash) ready offline; 8,542 triangles, sheet v58, ids, what is left for Studio
