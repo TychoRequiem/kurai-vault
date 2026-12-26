@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: Leaf place 108793610032865: new ServerScriptService.KuraiMissions, ServerScriptService.KuraiNPC (Dialogue, Service, Voices), ServerScriptService.Kurai (new ProgressionService, StatsBootstrap); later the same scripts in main; vault notes/classes/build-missions.md
+- doing: New base missions in Leaf, with XP and levels
+- started: 2026-12-26 15:31 UTC
+- last sign of life: 2026-12-26 15:31 UTC
