@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: notes/performance-plan.md
-- doing: Budget for the new map at the top of the plan
-- started: 2026-12-26 19:20 UTC
-- last sign of life: 2026-12-26 19:20 UTC
