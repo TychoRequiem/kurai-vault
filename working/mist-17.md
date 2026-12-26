@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/*mist17*, *_v17*, models/*mist17*, progress/clothing/mist-17-wip.jpg, vault-inbox/2026-12-25-helper-mist17.md
-- doing: Mist outfit 17, offline in Blender
-- started: 2026-12-25 23:53 UTC
-- last sign of life: 2026-12-26 00:08 UTC
