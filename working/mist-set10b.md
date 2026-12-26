@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: vault: src/mist_18hd.py, models/hq_v18_*color* maps, progress/clothing/set-9.jpg (one picture), src/studio/cloth-motion
+- doing: Mist 18: dark edge less brown; sprint picture of 15 in set-9.jpg
+- started: 2026-12-26 00:52 UTC
+- last sign of life: 2026-12-26 00:52 UTC
