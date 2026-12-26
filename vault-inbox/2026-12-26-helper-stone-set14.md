@@ -1,0 +1,2 @@
+# Stone set 14 in main: Stone 22, 23, 24, 2026-12-26 (helper stone-set14)
+**Busy.** Tag in the scripts: KuraiStoneSet14; backups `KuraiCombatOld.<Name>_stoneset14_2026-12-26`. Kit parts, Catalog, Wardrobe, KuraiClothFar and ClothMotion entries are in main's Edit, not saved yet; poses and picture still to do. Working files: scratchpad `560354463193/scratchpad/st14` (`patch.py`).

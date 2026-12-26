@@ -109,6 +109,13 @@ ClothMotion.Garments = {
 	StoneOneRobeFrontR = { Bones = "ORR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
 	StoneOneRobeFrontL = { Bones = "ORL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
 	StoneOneRobeBack = { Bones = "ORB_c%d_r%d", Side = 1, Rows = 3, Follow = 1, Air = 0.95 },
+	-- KuraiStoneSet14 2026-12-26: Stone 22, 23, 24
+	StoneDropFront = { Bones = "SDF_c%d_r%d", Side = -1, Columns = 2, Follow = 1 },
+	StoneDropBack = { Bones = "SDB_c%d_r%d", Side = 1, Columns = 2, Follow = 1, Air = 0.95 },
+	StoneOpenVestFront = { Bones = "OVF_c%d_r%d", Side = -1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Edge = 0.05 },
+	StoneOpenVestBack = { Bones = "OVB_c%d_r%d", Side = 1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Air = 0.95, Edge = 0.05 },
+	StoneLongClothFront = { Bones = "SLF_c%d_r%d", Side = -1, Follow = 1, Margin = 0.24 },
+	StoneLongClothBack = { Bones = "SLB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95, Margin = 0.24 },
 	-- Leaf 44: wrap dress and apron, .03 apart on the same grid
 	WrapSkirtFront = { Bones = "WF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54, Edge = 0.05 },
 	WrapSkirtBack = { Bones = "WB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Air = 0.95 },
