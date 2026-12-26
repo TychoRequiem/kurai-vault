@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: Leaf Studio (108793610032865): only play tests for filming, nothing saved; vault progress/tiktok, vault-inbox/2026-12-26-helper-tiktok.md
-- doing: Filming promotional TikTok 1
-- started: 2026-12-26 17:44 UTC
-- last sign of life: 2026-12-26 18:33 UTC
