@@ -206,7 +206,7 @@ return function(View)
 			destroy = function() host:Destroy() end,
 		}
 	end
-	B.coat, B.creep = coat, creep -- KuraiClanJutsu 2026-12-25: for InkClans
+	B.coat, B.creep, B.bodyOf, B.onSkin = coat, creep, bodyOf, onSkin -- KuraiClanJutsu 2026-12-25: for InkClans
 	View.Set.Lightning_Skin = function(d)
 		if not d.char then return end
 		local age = d.age or 0

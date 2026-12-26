@@ -16,3 +16,14 @@ All from the Roblox Creator Store, creator **ProSoundEffects** ("Courtesy of Pro
 - `sounds.json`: every setting; `clip.py <folder>` builds `progress/jutsu/lightning-sound.mp4` from it.
 - `real/`: name = short name, asset id, second in the recording where the file starts. Mono samples read in Studio with `AudioPlayer:GetWaveformAsync` (at most 0.1 s per call, longer calls come back short), so nothing was played aloud. Check: the Fireball hit read this way equals the recording in `sfx/fireball/real/` (correlation 0.998, level 0.999).
 - Titles with "Synth Thunder" were skipped: those are synthetic.
+
+## Lightning Cloak (26 December, in main): real arcs, Pro Sound Effects, neon transformer
+| Asset id | Title | Length | Name in the code |
+|---|---|---|---|
+| 9114237976 | Electric Arcing 1 (short soft arcing on steel) | 19.00 | arcSteel |
+| 9114236059 | Electric Arcing 2 (soft flaring arcs) | 9.72 | arcA |
+| 9114237487 | Electric Arcing 4 (zaps, sparks) | 3.43 | arcB |
+| 9114237693 | Electric Arcing 5 | 1.78 | arcC |
+| 9114237705 | Electric Arcing 6 | 1.58 | arcD |
+
+Where the snaps are: list `ARCS` in `jutsufx/ink/InkClans.luau`. What made the old spark sound like a game: one 0.05 s clip again and again at random pitches.
