@@ -9,7 +9,12 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 ## 0. LATEST STATE (25 December 2026): read this first
 
-**HOLD, 26 December (owner): "im remaking the models i dont want to make them here anymore".** No agent starts new modelling in Blender and no further new models go into main until the owner has said which models are meant and what happens with the finished ones (Stone 60 to 65, Cloud). Delete or undo nothing.
+**NEWEST, 26 December, midday (beats every block below).**
+- **HOLD on models. Owner: "im remaking the models i dont want to make them here anymore".** The owner remakes them elsewhere. No agent here starts modelling in Blender or puts further new models into main until the owner says which models are meant and what happens with the finished ones. Delete or undo nothing.
+- **Live** (published on the owner's order "publish all updates everywhere", as reported by the session "Discord", which no longer exists): main v1408 (before: v1036), Leaf v258 (v215), Sand v193 (v158), Mist v161 (v135). Not tested: travel, missions, buying, two players. KuraiFlags TestGrantOpen and TestClans are still on; only owner and team get in until the "Testing Access" pass is on sale.
+- **Main saved v1417, not live:** Stone 19 to 24 (first set approved by the owner) and the cloth fix for the sweep kick. **Modelled, not in main:** Stone 60 to 65; Cloud 25 to 30, 66, 67, 68. Not made: Cloud 69, 70, 71 and the Cloud accessories.
+- **Loading screen of 90 s:** proposed, NOT started, waits for the owner's yes: leave as soon as downloads stop making progress, limit about 25 s; test in Leaf first, then all places (what is in main goes live with it).
+- **Effects:** guide `notes/jutsu-vfx/stylised-vfx-guide.md`; second pass by helper vfx-research-2. A test hit next to the Fireball was offered, not answered.
 
 **START HERE, 26 December, 02:05 (newest; beats every block below). No helper is running; the old chat may be closed.** Earlier version of this block: `archive/handoff-block-2026-12-26-night.md`.
 
