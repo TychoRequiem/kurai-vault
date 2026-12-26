@@ -18,6 +18,8 @@ Earlier decisions: [[next-overhaul-character-stats-jutsu]]. Built parts: [[build
 - **Missions are won by knocking the other side out**, not by killing them (owner: "so winning missions is by knocking them out. rather than killing them").
 
 - **Nothing of the old mission, training and rank systems is reused**: "i dont want any of the old systems they use the old map as well". New missions, made for the new map.
+- **First step: base missions in the maps that exist now** (owner: "its not built yet. i just want to make the base missions and have them be implemented into the map"). The land between the villages comes later.
+- **Where missions are:** "academy student missions are in the village map, genin missions can be inside the village and in the areas right next to the village".
 - **Travel takes time:** "for the full realised version of the map you dont directly travel from village to village. it is supposed to take time to go from village to village".
 - **Chunin exam in one host village:** that travel gives "actual importance for the chunin exams to be hosted in one village requiring a genin squad to travel to the associated village".
 - Still valid from 21 December (`docs/overhaul/decisions.md`, the player journey): one in-game year = 4 real days, each year another village hosts; a scroll stage and a duel stage, total score decides; entry with enough missions and a squad; failing = wait for next year; explicit class pick in the academy; no world map. Replaced: "limited lives" (now one execution = wipe) and "academy is safe".
@@ -28,7 +30,7 @@ Earlier decisions: [[next-overhaul-character-stats-jutsu]]. Built parts: [[build
 - P: PD is a state per player: hunted, bounty, fighting an enemy village in a war, PD event by staff, boss or hardest mission.
 - P: ordinary death (fall, drowning, ordinary NPC) is never permanent; bosses and the hardest missions can be.
 - P: the XP for winning comes at the knock-out; executing adds no XP.
-- P: consequences for the executor, see the chat order below.
+- P: consequences for the executor: bounty or hunt target, or enemy in a war = allowed; own village = rogue at once and a bounty; other village without a war = the high ranks decide within 24 hours, rogue or act of war; opponent during a mission = the mission fails as well. The bounty grows with the level of the victim and puts the killer in PD. Executing takes a few seconds and can be interrupted.
 
 ## Order of the talk
 1 ranks, pace, loss (busy) · 2 missions and XP · 3 training and stats · 4 jutsu points · 5 academy and classes · 6 exams

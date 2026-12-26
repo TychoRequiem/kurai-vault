@@ -22,6 +22,12 @@ Note:
 
 ## To review
 
+### MISSIONS-1 Seven base missions in Leaf, through the clerk and the night watch
+Result: `progress/missions/base-missions-leaf.jpg`, Leaf v262 (not live). Chosen by the agent: the jobs, all lines, XP and ryo, cargo on the back · Backup: `KuraiCombatOld.*NPC_missions_2026-12-26`
+- [ ] Keep
+- [ ] Change (say what)
+- [ ] Undo
+Note:
 ### SAND-SET5 Sand 7, 8, 9 with accessories in the wardrobe
 Result: `progress/clothing/set-5.jpg` · Backup: `KuraiCombatOld.<Name>_sandset5_2026-12-25` · Note: [[2026-12-25-helper-sand-set5]]
 Chosen: cowl wine red #5f3944, wrap top #4d4442, leather #463c38, headbands black as drawn; names One-Sleeve Wrap, Dune Cowl, Quilted Vest, Long Slit Skirt, Bound Sandals.
