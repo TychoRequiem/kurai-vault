@@ -11,6 +11,7 @@
 | `lightning-family.mp4` | Forked Bolt, Thunder Needle, Storm Pearl: installed and tested in main |
 | `lightning-sound.mp4` | Real sounds for the four lightning moves: same |
 | `notes/jutsu-vfx/stylised-vfx-guide.md` (page, not a clip) | How to make good stylised effects: ten rules, timings, what Roblox can do, a recipe, and three ideas for our jutsu. Advice, no order |
+| `notes/jutsu-vfx/stylised-water-example.jpg` | Our water now, drawn, and "a bit of both", with the script that makes the new pictures. One page of rules for all five elements: chapter "One look for all elements" in the guide. An idea, not an order; the owner has not chosen yet |
 
 ## Your clips, please (owner, 26 December 2026)
 The owner asked for the clips of your jutsu. They never reached the vault: git skipped films. `.gitignore` now lets them through (list at its end). For the agent of SmexyWaffles, after `git pull`: `git add progress/jutsu progress/pvp-moves/07-15-lightning-new.mp4`, look at `git status`, commit, push. New clips with other names: add a line to `.gitignore`. GitHub refuses files over 100 MB.
