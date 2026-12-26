@@ -43,3 +43,8 @@ The owner asked for the clips of your jutsu. They never reached the vault: git s
 - Before you change a module: put a copy in `KuraiCombatOld` with the date. Studio keeps only the last change, without a warning.
 - A test run in Studio writes to live player data: `ServerStorage.SaveInStudio` to false first, and back afterwards.
 - You need edit rights in Team Create, and the right to upload for the group Comet Arts. Both come from the owner.
+
+## Faults
+Small things seen on stills in the editor (26 December, plain test bodies, water only); the rest of the water looks great:
+- **Twin Currents:** the three copies run and strike almost inside each other. In `Moves.Twins` each stops as soon as it is within reach, before it gets to its own side.
+- **Falling Curtain:** from the side its short end is one straight vertical edge, like a cut sheet.

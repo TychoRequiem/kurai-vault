@@ -235,3 +235,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-cloth-kick]]: moving cloth no longer flies over the chest in a sweep; limits for sweep, slide and high kick, on disk, dry test before and after per garment, not in the game yet
 - [[2026-12-26-helper-stone24]]: Stone 24, maroon wrap over one shoulder, thong belt and long tan moving cloth front and back: ready offline, picture, bone tables, dry test, ids, room for accessories
 - [[2026-12-26-helper-stone23]]: Stone 23, open long mustard vest with moving panels and dark long shirt: ready offline, picture, bone tables, dry test, ids, room for accessories
+- [[2026-12-26-waffles-gallery]]: SmexyWaffles' 12 water jutsu photographed in the editor, stopped there; how to play jutsu in the editor without a play test
