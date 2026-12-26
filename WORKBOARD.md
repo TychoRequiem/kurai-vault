@@ -978,3 +978,4 @@ Owner, 23:49: "make sure the usage doesnt run out before 2 AM when the session l
 
 - **26 December, about 09:55.** OWNER (literal): 'publish all updates everywhere, ill be on my phoe' and 'and continue modeling the rest on a subagent'. -> Session "Discord" publishes main, Leaf, Sand, Mist after the main chat has saved main (Stone and Cloud not: not connected). Goes live with it: the closed testing lock (pass 2133218563, off sale: everybody outside the free list and the team roles reads 'Closed'). Stone 60 to 65: helpers stone-60s-a and stone-60s-b.
 - **26 December, 09:49.** **LIVE NOW: main v1408** (log: publishType=1; test run before: 91 looks on, 0 loose, no new server errors). Way back: v1036. Next: packages, then Leaf, Sand, Mist.
+- **26 December, 10:10.** **LIVE NOW: main v1408, LEAF v258** (publishType=1; way back for Leaf: v215 live before, v256 the save before this update). Sand next, then Mist. All twelve Stone outfits are modelled offline.
