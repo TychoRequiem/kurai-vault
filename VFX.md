@@ -10,6 +10,7 @@
 | `leaf-earth-wall-2026-12-24.jpg` | Earth Wall in Leaf |
 | `lightning-family.mp4` | Forked Bolt, Thunder Needle, Storm Pearl: installed and tested in main |
 | `lightning-sound.mp4` | Real sounds for the four lightning moves: same |
+| `notes/jutsu-vfx/stylised-vfx-guide.md` (page, not a clip) | How to make good stylised effects: ten rules, timings, what Roblox can do, a recipe, and three ideas for our jutsu. Advice, no order |
 
 ## Your clips, please (owner, 26 December 2026)
 The owner asked for the clips of your jutsu. They never reached the vault: git skipped films. `.gitignore` now lets them through (list at its end). For the agent of SmexyWaffles, after `git pull`: `git add progress/jutsu progress/pvp-moves/07-15-lightning-new.mp4`, look at `git status`, commit, push. New clips with other names: add a line to `.gitignore`. GitHub refuses files over 100 MB.

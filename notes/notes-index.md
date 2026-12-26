@@ -36,6 +36,7 @@ Shared by all: [[plan-kit-shared]] · [[class-build-spec]]
 
 ## Jutsu effects
 - [[build-jutsu]] (how casting runs) · [[codex-jutsu-system-audit]] (how to add or restyle a jutsu)
+- **How to make stylised effects:** [[stylised-vfx-guide]] (rules, timing, Roblox, per element, recipe, verdict on our jutsu; 26 December 2026)
 - [[fable-basic-jutsu-vfx-v3]] (in use) · [[codex-jutsufx-v3]] (in Studio, not wired in)
 - **References:** [[vfx-reference-videos]] · [[STYLE-NOTES]] · [[VIDEO-PIPELINE]] · [[vfx-textures/reference/owner-picks/NOTES|Owner's picks]] · [[NOTES-fire-wind]] · [[NOTES-lightning-water]] · [[NOTES-earth-shared]] · [[EARTH-MESHES]] · [[vfx-textures/reference/tog/INDEX|TOG clips]]
 - **Files:** [[ASSET-IDS]] (uploaded textures) · [[jutsufx/v3/MANIFEST|JutsuFX v3 files]] · [[vfx-textures/packs/README|Free texture packs]] · [[vfx-textures/reference/rock-packs/CHOICE|Rock pack choice]]
