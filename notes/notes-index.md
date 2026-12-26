@@ -13,7 +13,7 @@ Every build and fix note, by topic. New ones land in [[_inbox-index]] first. Bac
 - [[jutsu-vfx-prompts]]: elemental jutsu effects, lessons from v1 to v4
 
 ## Classes and stats
-- **Design:** [[progression-design]] (levels, loss, execution; newest, 26 December) · [[build-missions]] (base missions in Leaf) · [[next-overhaul-character-stats-jutsu]] (all owner decisions) · [[character-and-stats-map]] (how it worked before) · [[asset-library]] (old jutsu and weapon tools)
+- **Design:** [[progression-design]] (levels, loss, execution; newest, 26 December) · [[build-progression]] (stats, XP, training, execution) · [[build-missions]] (base missions in Leaf) · [[next-overhaul-character-stats-jutsu]] (all owner decisions) · [[character-and-stats-map]] (how it worked before) · [[asset-library]] (old jutsu and weapon tools)
 - **Foundation:** [[build-classdata]] · [[build-stats]] · [[build-framework]] · [[build-kit-shared]] · [[build-ui]] · [[build-player-menu]]
 - **Finish and test:** [[build-classes-followup]] · [[playtest-classes]] · [[qc-classes]] · [[slice-playtest]] · [[build-showcase-mode]] (test commands)
 

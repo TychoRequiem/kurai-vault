@@ -22,6 +22,12 @@ Note:
 
 ## To review
 
+### PROGRESSION-1 Stats that grow, training on the fields, knock-out XP, price of jutsu
+Result: in Leaf, numbers in `notes/classes/build-progression.md`. Chosen by the agent: all amounts, which weapon uses Strength or Dexterity, the eight training spots and their lines · Backup: `KuraiCombatOld.*_growth_2026-12-26`, `*_execution_2026-12-26`
+- [ ] Keep
+- [ ] Change (say what)
+- [ ] Undo
+Note:
 ### MISSIONS-1 Seven base missions in Leaf, through the clerk and the night watch
 Result: `progress/missions/base-missions-leaf.jpg`, Leaf v262 (not live). Chosen by the agent: the jobs, all lines, XP and ryo, cargo on the back · Backup: `KuraiCombatOld.*NPC_missions_2026-12-26`
 - [ ] Keep

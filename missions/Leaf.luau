@@ -95,4 +95,17 @@ Leaf.Missions = {
 	},
 }
 
+-- Training: always there, for everybody of the village. One exercise = Gain points of the stat (slower the higher it is);
+-- after Rounds exercises in an hour the body is tired of that stat. Anim = one name, or a list that is played in turn. Face = what you turn to.
+Leaf.Training = { Gain = 0.5, Rounds = 6, Spots = {
+	{ Stat = "Strength", At = v(684.9, 308.3, 23352.3), Face = v(682, 308, 23354), Hold = 6, Range = 4, Do = "Strike the post", Anim = { "Hit0", "Hit1", "Hit2", "Hit3" } },
+	{ Stat = "Strength", At = v(706.4, 306.8, 23351.6), Face = v(704, 307, 23353), Hold = 6, Range = 4, Do = "Strike the post", Anim = { "Hit0", "Hit1", "Hit2", "Hit3" } },
+	{ Stat = "Dexterity", At = v(773, 305.5, 23279), Face = v(773, 305, 23272), Hold = 6, Range = 6, Do = "Practise your footwork", Anim = { "Dodge1", "Dodge2", "Dodge3" } },
+	{ Stat = "Health", At = v(717.5, 307, 23464.5), Face = v(721, 307, 23468), Hold = 7, Range = 5, Do = "Heave the training stones", Anim = { "KKneelHeal" } },
+	{ Stat = "Chakra", At = v(799.7, 305.2, 23403.3), Face = v(793, 305, 23410), Hold = 8, Range = 6, Do = "Sit by the fire and breathe", Anim = "SageMeditate" },
+	{ Stat = "Chakra", At = v(506, 305.5, 23170), Face = v(506, 305, 23161), Hold = 8, Range = 6, Do = "Sit down and breathe", Anim = "SageMeditate" },
+	{ Stat = "HandsignSpeed", At = v(553.6, 307.3, 23340.7), Face = v(552, 307, 23338), Hold = 6, Range = 5, Do = "Practise your signs", Anim = { "KSign1", "KSign2", "KSign3", "KSign4", "KSign5", "KSign6" } },
+	{ Stat = "HandsignSpeed", At = v(563.4, 307, 23322.3), Face = v(565, 307, 23325), Hold = 6, Range = 5, Do = "Practise your signs", Anim = { "KSign1", "KSign2", "KSign3", "KSign4", "KSign5", "KSign6" } },
+} }
+
 return Leaf

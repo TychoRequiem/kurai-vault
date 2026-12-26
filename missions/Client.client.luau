@@ -10,7 +10,7 @@ local Points, Act, Props = Shared:WaitForChild("Points"), Shared:WaitForChild("A
 local View = require(player:WaitForChild("PlayerScripts"):WaitForChild("KuraiNPCClient"):WaitForChild("View"))
 
 local FLAT = Vector3.new(1, 0, 1)
-local places, folder, running = {}, nil, false
+local places, grounds, folder, running = {}, {}, nil, false
 local target, showing, doing
 
 local function rootOf()
@@ -78,19 +78,28 @@ local function work(place)
 	if doing or not root then return end
 	doing = place
 	local from, health, untilThen = root.Position, human.Health, os.clock() + place.Hold
+	if place.Face then root.CFrame = CFrame.lookAt(root.Position, Vector3.new(place.Face.X, root.Position.Y, place.Face.Z)) end
 	Act:FireServer("begin", place.N)
 	hint(nil)
-	local clip, track = place.Anim and ReplicatedStorage.DefaultAnims:FindFirstChild(place.Anim), nil
-	if clip then
+	-- one animation, or a list played in turn until the time is over
+	local anims, turn, track, nextAt = type(place.Anim) == "table" and place.Anim or { place.Anim }, 0, nil, 0
+	local function play()
+		if #anims == 0 or os.clock() < nextAt or type(place.Anim) ~= "table" and track then return end
+		turn = turn % #anims + 1
+		local clip = ReplicatedStorage.DefaultAnims:FindFirstChild(anims[turn])
+		if not clip then nextAt = math.huge return end
+		if track then track:Stop(0.1) end
 		track = human:FindFirstChildOfClass("Animator"):LoadAnimation(clip)
 		track.Looped = false
-		track:Play(0.15)
+		track:Play(0.12)
+		nextAt = os.clock() + math.clamp(track.Length > 0 and track.Length or 0.6, 0.35, 1.6)
 	end
 	while os.clock() < untilThen + 0.1 do
+		play()
 		task.wait()
 		local now, h = rootOf()
 		-- walking off or being hit ends it; nothing is lost
-		if places[place.N] ~= place or not now or (now.Position - from).Magnitude > 2.5 or h.Health < health - 0.5 then
+		if places[place.N] ~= place and grounds[place.N] ~= place or not now or (now.Position - from).Magnitude > 2.5 or h.Health < health - 0.5 then
 			doing = nil
 			if track then track:Stop(0.15) end
 			letGo()
@@ -99,7 +108,7 @@ local function work(place)
 	end
 	Act:FireServer("done", place.N)
 	if track then track:Stop(0.25) end
-	task.wait(0.4)
+	task.wait(place.Quiet or 0.4) -- first the thought, then the hint again
 	doing = nil
 	letGo()
 end
@@ -114,14 +123,26 @@ end
 local function look()
 	if running then return end
 	running = true
-	while next(places) do
-		task.wait(0.15)
+	local pause = 0.15
+	while next(places) or next(grounds) do
+		task.wait(pause)
 		local root = rootOf()
 		local best, bestD
+		-- in a fight E belongs to the fight
+		local effects = root and root.Parent:FindFirstChild("Effects")
+		local fighting = effects ~= nil and effects:FindFirstChild("Combat") ~= nil
+		local near = false
+		for _, place in grounds do
+			local d = root and ((root.Position - place.Floor) * FLAT).Magnitude or math.huge
+			near = near or d < 90
+			if not fighting and d < place.Range and math.abs(root.Position.Y - place.Floor.Y) < 9 and (not bestD or d < bestD) then best, bestD = place, d end
+		end
+		-- nowhere near anything: one look a second is enough
+		pause = (near or next(places)) and 0.15 or 1
 		for _, place in places do
 			local d = root and ((root.Position - place.Floor) * FLAT).Magnitude or math.huge
 			if place.Dark and d < 260 then dim(place, true) end
-			if d < place.Range and math.abs(root.Position.Y - place.Floor.Y) < 9 and (not bestD or d < bestD) then best, bestD = place, d end
+			if not fighting and d < place.Range and math.abs(root.Position.Y - place.Floor.Y) < 9 and (not bestD or d < bestD) then best, bestD = place, d end
 		end
 		if doing then continue end
 		if best and talking() then
@@ -146,7 +167,11 @@ local function look()
 	running = false
 end
 
-Points.OnClientEvent:Connect(function(list)
+Points.OnClientEvent:Connect(function(list, always)
+	if always then
+		grounds = {}
+		for _, place in always do grounds[place.N] = place end
+	end
 	if not folder then
 		folder = Instance.new("Folder")
 		folder.Name = "KuraiMissionThings"
@@ -164,5 +189,5 @@ Points.OnClientEvent:Connect(function(list)
 	end
 	for _, place in places do away(place) end
 	places = fresh
-	if next(places) then task.spawn(look) end
+	if next(places) or next(grounds) then task.spawn(look) end
 end)

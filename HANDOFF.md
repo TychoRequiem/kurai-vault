@@ -11,7 +11,8 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 **PROGRESSION, 26 December, afternoon (newest).** Owner tunes progression step by step: decisions in `notes/classes/progression-design.md` (levels only, every execution is a wipe, travel takes time, exam in a host village).
 - **Seven base missions built and tested in Leaf, saved v262, not live:** `notes/classes/build-missions.md`, picture `progress/missions/base-missions-leaf.jpg`, code in `missions/`. Waits for the owner's remarks.
-- **Next:** 1) thieves by the great stump (opponents that fight); 2) copy to main (packages KuraiNPC and Kurai) BEFORE Leaf is updated from main, then Sand and Mist; 3) the talk goes on: consequences for the executor (table proposed in chat, summed up in progression-design), then training and stats, jutsu points, academy and classes, exams.
+- **Evening: the engine is in Leaf too** (see the version below), `notes/classes/build-progression.md`: stats grow by fighting and training, knock-out XP, jutsu points, old ranks stand still, every execution is a wipe, leaving while hunted or in PD as well.
+- **Next:** 1) the owner's answer on the consequences for the executor; 2) test with two throwaway characters: execution, leaving a fight, hunted, PD; 3) thieves by the great stump; 4) the same into main (patches in `missions/`), packages, then Sand and Mist, BEFORE Leaf is updated from main; 5) class choice and graduation, exams. **Do not publish before 2.**
 - Main was closed to open Leaf; nothing in main was changed. Leaf's Studio is open.
 **NEWEST, 26 December, midday (beats every block below).**
 - **HOLD on models. Owner: "im remaking the models i dont want to make them here anymore".** The owner remakes them elsewhere. No agent here starts modelling in Blender or puts further new models into main until the owner says which models are meant and what happens with the finished ones. Delete or undo nothing.

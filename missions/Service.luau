@@ -126,7 +126,49 @@ local function advance(player)
 	tell(player)
 end
 
+---------------------------------------------------------------- training (KuraiGrowth 2026-12-26)
+local tired = {} -- [player][stat] = { Since, Rounds }
+local WORN = { Strength = "Your arms won't come up any more. Enough for now.", Dexterity = "Your legs shake. Enough for now.", Health = "Your back has had enough. Rest first.",
+	Chakra = "You can't sit still any longer. Later again.", HandsignSpeed = "Your fingers are stiff. Rest them for a while." }
+local BETTER = { Strength = "The post gave way a little.", Dexterity = "Your feet were there before you thought of it.", Health = "The stone felt lighter than last time.",
+	Chakra = "For a moment there was nothing but the breath.", HandsignSpeed = "One sign flowed into the next." }
+
+local function spots()
+	local list = {}
+	for i, spot in def.Training and def.Training.Spots or {} do
+		table.insert(list, { N = "T" .. i, Floor = spot.At, Do = spot.Do, Hold = spot.Hold, Range = spot.Range, Anim = spot.Anim, Face = spot.Face, Quiet = 3.4 })
+	end
+	return list
+end
+
+local function train(player, what, n)
+	local spot, root = def.Training and def.Training.Spots[tonumber(string.match(n, "^T(%d+)$")) or 0], rootOf(player)
+	local fight = saved(player, "InCombat")
+	if not spot or not root or fight and fight.Value or ((root.Position - spot.At) * Vector3.new(1, 0, 1)).Magnitude > spot.Range + SLACK or math.abs(root.Position.Y - spot.At.Y) > 12 then
+		begun[player] = nil
+		return
+	end
+	tired[player] = tired[player] or {}
+	local mine = tired[player][spot.Stat]
+	if not mine or os.clock() - mine.Since > 3600 then
+		mine = { Since = os.clock(), Rounds = 0 }
+		tired[player][spot.Stat] = mine
+	end
+	if what == "begin" then
+		begun[player] = { N = n, At = os.clock() }
+	elseif what == "done" then
+		local since = begun[player]
+		begun[player] = nil
+		if not since or since.N ~= n or os.clock() - since.At < spot.Hold * 0.85 then return end
+		if mine.Rounds >= def.Training.Rounds then thought(player, WORN[spot.Stat]) return end
+		mine.Rounds += 1
+		local gained = stats.train(player, spot.Stat, def.Training.Gain, "train")
+		if gained > 0 then thought(player, BETTER[spot.Stat]) end
+	end
+end
+
 function Service.Act(player, what, n)
+	if type(n) == "string" then return train(player, what, n) end
 	local job, root = jobs[player], rootOf(player)
 	local floor = job and job.Points and type(n) == "number" and job.Points[n]
 	if not floor or not root then begun[player] = nil return end
@@ -250,6 +292,7 @@ function Service.Start(village, npc)
 	people, hour, def = npc, npc.Hour, village
 	Act.OnServerEvent:Connect(function(player, what, n) Service.Act(player, what, n) end)
 	local function hook(player)
+		Points:FireClient(player, {}, spots())
 		player.CharacterAdded:Connect(function(character)
 			begun[player] = nil
 			if jobs[player] and jobs[player].Cargo and character:WaitForChild("Torso", 10) then
@@ -260,7 +303,7 @@ function Service.Start(village, npc)
 	end
 	Players.PlayerAdded:Connect(hook)
 	for _, player in Players:GetPlayers() do hook(player) end
-	Players.PlayerRemoving:Connect(function(player) jobs[player], last[player], begun[player] = nil, nil, nil end)
+	Players.PlayerRemoving:Connect(function(player) jobs[player], last[player], begun[player], tired[player] = nil, nil, nil, nil end)
 end
 
 -- a list of everything that is wrong in a village file (for tests)
