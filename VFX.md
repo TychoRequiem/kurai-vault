@@ -15,6 +15,7 @@
 
 ## Your clips, please (owner, 26 December 2026)
 The owner asked for the clips of your jutsu. They never reached the vault: git skipped films. `.gitignore` now lets them through (list at its end). For the agent of SmexyWaffles, after `git pull`: `git add progress/jutsu progress/pvp-moves/07-15-lightning-new.mp4`, look at `git status`, commit, push. New clips with other names: add a line to `.gitignore`. GitHub refuses files over 100 MB.
+**Lightning Cloak (Rai) is finished and in main since 26 December (v1433): `progress/jutsu/lightning-cloak-veins.mp4`.**
 **Lightning has its own page since 26 December: `notes/jutsu-vfx/lightning-rules.md`** (what real lightning does, SmexyWaffles' verdicts, the plan for every lightning jutsu).
 
 ## What the owner likes, in their own words

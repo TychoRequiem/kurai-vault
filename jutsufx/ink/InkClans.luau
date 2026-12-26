@@ -142,7 +142,7 @@ return function(View)
 						for _, m in { x.bolts[x.n], x.embers[x.n] } do
 							m.Width0, m.Width1, m.CurveSize0, m.CurveSize1 = long * x.wide, long * x.wide, long * 0.3, long * 0.3
 						end
-						x.bolts[x.n].Transparency = NumberSequence.new(1 - math.min(now, 1))
+						x.bolts[x.n].Transparency = key({ 0, 1 - math.min(now, 1) }, { 0.9, 1 - math.min(now, 1) }, { 1, 1 })
 						x.embers[x.n].Transparency = NumberSequence.new(1 - after)
 					end
 				end
@@ -150,7 +150,7 @@ return function(View)
 			end,
 		}
 	end
-	-- one discharge of somebody's body: into the ground a few studs away, or down along a limb
+	-- one discharge of somebody's body: it leaps out and ends in the air, or runs down along a limb
 	local function strikeFrom(root, parts, set, t, o)
 		local from = parts[rng:NextInteger(1, #parts)]
 		local at = from.CFrame:PointToObjectSpace((B.onSkin(from)))
@@ -161,9 +161,8 @@ return function(View)
 			return set.fire(t, p, function() return to.Parent and to.CFrame * goal or root.Position end, { weak = true, wide = 0.42 })
 		end
 		local a, far = r(0, TAU), r(o.near or 2, o.far or 5)
-		local foot = FX.ground(root.Position + V3(math.cos(a), 0, math.sin(a)) * far, 2)
-		-- the place in the ground stays where it is, he moves on: while he runs his lightning hangs behind him
-		return set.fire(t, p, function() return foot end, { wide = 0.5 }), foot
+		local way = V3(math.cos(a), r(-0.3, 0.8), math.sin(a)).Unit * far
+		return set.fire(t, p, function() return root.Position + way end, { wide = 0.5 }), root.Position + way
 	end
 
 	-- KuraiRealSparks 2026-12-26 (SmexyWaffles: "the sparks every once in a while were too video game like"): real arcs of a neon transformer at their own pitch (Pro Sound Effects, sfx/lightning/README.md)
@@ -180,7 +179,7 @@ return function(View)
 		FX.sound(at, x[1], volume, 1, x[2], x[3], 0.1)
 	end
 
-	-- before: first one now and then, then more and more, each into the ground beside him
+	-- before: first one now and then, then more and more, each out into the air
 	View.Charge.Rai_Blood = function(d)
 		local root = d.char:FindFirstChild("HumanoidRootPart")
 		local parts = root and B.bodyOf(d.char) or {}
@@ -201,53 +200,155 @@ return function(View)
 		end)
 	end
 
-	-- KuraiLightningCloak 2026-12-26 (SmexyWaffles: "more like other naruto games like ni2"): the coat of NI2's own Lightning Cloak, with its three pictures: a tall flame of chakra round the whole body,
-	-- haze on every limb, bold sparks that jump over him. Always there, never dark in between. About 70 particles at once; NI2 had over 350.
+	-- KuraiRaiMantle 2026-12-26 (SmexyWaffles: "an original design ... stylized vfx real life lightning"): our own cloak. Two things real lightning does:
+	-- on his body it does not spark, it glows (SmexyWaffles: "less sparky and more aura like"): St. Elmo's fire, a still halo round whatever is charged, and under it the fern of light that a strike
+	-- leaves on the skin (a Lichtenberg figure), from the heart down every limb, soft and breathing;
+	-- the strands: a few at a time run from him down into the ground ("make it less like a cape but keep some strands going down into the ground"), loose from each other ("dont make it like a web").
+	-- Each one gropes first, strikes white with branches, strikes again without them along the very same path, and breaks up into beads.
+	-- Pictures of the marks: vfx-models/elemental-3d/real-lightning/fern.py; the strands are Thunderbolt's own. Rules: notes/jutsu-vfx/lightning-rules.md
 	local SKY, PALE = C(20, 120, 255), C(150, 216, 255)
-	for name, id in { cflame = 347730682, chaze = 833874434, cspark = 286673503 } do FX.Sheet[name] = "rbxassetid://" .. id end
+	for name, id in { cfernlimb = "rbxassetid://119815717204961", cfernheart = "rbxassetid://76645315434548", chaze = "rbxassetid://833874434" } do FX.Sheet[name] = id end
 	FX.Sound.cloakHum = 838152983
-	local function mist(parent, name, o)
-		local e = Instance.new("ParticleEmitter")
-		e.Texture, e.Color, e.Rate, e.Enabled = FX.Sheet[name], ColorSequence.new(o.color), o.rate or 0, o.rate ~= nil
-		e.LightEmission, e.LightInfluence, e.Brightness, e.ZOffset, e.LockedToPart = o.glow or 1, 0, o.bright or 1, o.z, not o.free
-		e.Lifetime, e.Speed, e.SpreadAngle, e.Acceleration = NumberRange.new(o.life[1], o.life[2]), NumberRange.new(o.speed or 0), Vector2.zero, o.pull or Vector3.zero
-		e.Size, e.Transparency, e.Rotation = o.size, o.clear, NumberRange.new(-(o.turn or 0), o.turn or 0)
-		e.Parent = parent
-		return e
-	end
-	local function grow(big, wild) return NumberSequence.new({ NumberSequenceKeypoint.new(0, big * 0.2), NumberSequenceKeypoint.new(0.5, big, wild), NumberSequenceKeypoint.new(1, big * 0.15) }) end
-	local function thin(c) return key({ 0, 1 }, { 0.3, c }, { 0.65, c }, { 1, 1 }) end
-	local function cloak(root, parts)
-		local all, sparks = {}, {}
-		local body = root
-		for _, p in parts do if p.Name == "Torso" or p.Name == "UpperTorso" then body = p end end
-		local low = Instance.new("Attachment") -- the flames stand on the ground, not on his belt
-		low.Position, low.Parent = V3(0, -1.4, 0), body
-		local function add(...) local e = mist(...) table.insert(all, { e = e, rate = e.Rate }) return e end
-		-- rises with 9 and is pulled back by 30, so every flame shoots up and sinks again (NI2)
-		local UP = V3(0, -30, 0)
-		add(low, "cflame", { color = SKY, rate = 34, life = { 0.5, 0.6 }, speed = 9, pull = UP, size = grow(4.3, 0.5), clear = thin(0.72), z = -1.2 })
-		add(low, "cflame", { color = PALE, rate = 16, life = { 0.36, 0.46 }, speed = 7, pull = UP, size = grow(3, 0.4), clear = thin(0.74), z = -0.9 })
-		add(low, "cflame", { color = SKY, rate = 14, life = { 0.5, 0.6 }, speed = 9, pull = UP, size = grow(3.7, 0.5), clear = thin(0.88), z = 1.6 })
-		-- stays behind in the air: only while he runs
-		local tail = mist(body, "cflame", { color = SKY, rate = 0, life = { 0.3, 0.45 }, speed = 3, size = key({ 0, 3 }, { 1, 0.8 }), clear = key({ 0, 0.7 }, { 1, 1 }), z = -1.4, free = true })
-		table.insert(all, { e = tail, rate = 0 })
-		for _, p in parts do
-			add(p, "chaze", { color = SKY, rate = 11, life = { 0.4, 0.5 }, size = key({ 0, 1.35 }, { 1, 0 }), clear = key({ 0, 0.7 }, { 1, 1 }), z = 0.8, turn = 180 })
-			local s = mist(p, "cspark", { color = Color3.new(1, 1, 1), life = { 0.09, 0.17 }, size = NumberSequence.new({ NumberSequenceKeypoint.new(0, 1.5, 0.6), NumberSequenceKeypoint.new(1, 1.7, 0.6) }), clear = key({ 0, 0 }, { 0.6, 0 }, { 1, 1 }), z = 1.4, turn = 180, bright = 1.3, glow = 0.6 })
-			table.insert(all, { e = s, rate = 0 })
-			table.insert(sparks, s)
+	local SIDES = { Enum.NormalId.Front, Enum.NormalId.Back, Enum.NormalId.Left, Enum.NormalId.Right }
+	local LATER = { Torso = 0, UpperTorso = 0, LowerTorso = 0.12, ["Left Arm"] = 0.14, ["Right Arm"] = 0.14 } -- seconds after the heart; legs last
+	-- how thick he is there with his clothes on: the marks lie over trousers and sleeves, not inside them
+	local function girth(char, p)
+		local w, d = p.Size.X, p.Size.Z
+		for _, m in char:GetDescendants() do
+			if m:IsA("MeshPart") and m.Transparency < 1 then
+				local at = p.CFrame:PointToObjectSpace(m.Position)
+				if math.abs(at.X) < 0.3 and math.abs(at.Z) < 0.3 and math.abs(at.Y) < p.Size.Y / 2 then
+					w, d = math.max(w, math.min(m.Size.X, p.Size.X + 0.6)), math.max(d, math.min(m.Size.Z, p.Size.Z + 0.6))
+				end
+			end
 		end
-		local flare = mist(body, "cflame", { color = C(60, 160, 255), life = { 0.35, 0.6 }, speed = 14, pull = UP, size = grow(7, 1.5), clear = thin(0.68), z = -1 })
-		table.insert(all, { e = flare, rate = 0 })
+		return V3(w + 0.12, p.Size.Y, d + 0.12)
+	end
+	local function marks(host, char, parts)
+		local list = {}
+		for _, p in parts do
+			if p.Name == "Head" then continue end -- his face stays his own
+			local box = Instance.new("Part")
+			box.Anchored, box.Massless, box.CanCollide, box.CanQuery, box.CanTouch, box.CastShadow, box.Transparency = false, true, false, false, false, false, 1
+			box.Size, box.CFrame = girth(char, p), p.CFrame
+			local w = Instance.new("WeldConstraint")
+			w.Part0, w.Part1, w.Parent = p, box, box
+			local faces = {}
+			for i, face in SIDES do
+				local d = Instance.new("Decal")
+				d.Texture = FX.Sheet[p.Name:find("Torso") and i < 3 and "cfernheart" or "cfernlimb"]
+				d.Face, d.UVScale, d.Transparency, d.Parent = face, Vector2.new(0.25, 0.25), 1, box
+				faces[i] = d
+			end
+			box.Parent = host
+			table.insert(list, { faces = faces, late = LATER[p.Name] or 0.24, k = -1 })
+		end
+		-- t: seconds since they woke; back: seconds since they began to die (or nil); hot 0..1: he is struck or strikes
+		return function(t, back, much, hot)
+			for _, x in list do
+				local k
+				if back then k = 3 - math.floor((back + x.late - 0.24) * 12) -- back into the heart, the limbs first
+				elseif t < x.late + 0.32 then k = math.floor((t - x.late) * 12)
+				else k = 4 + math.floor((t - x.late) * 10) % 12 end
+				for _, d in x.faces do
+					if k ~= x.k and k >= 0 then d.UVOffset = Vector2.new(k % 4 * 0.25, k // 4 * 0.25) end
+					d.Transparency, d.EmissiveStrength = k < 0 and 1 or 1 - (0.54 + 0.12 * math.sin(t * 2.2) + 0.3 * hot) * much, 1 + 0.5 * hot
+				end
+				x.k = k
+			end
+		end
+	end
+
+	-- what one strand does, again and again: seconds, picture, how clear. The three pictures of one number show the same path. First it feels its way down; the last one is its rest
+	local LIFE = { { 0.14, "rember", 0.35 }, { 0.05, "rbolt", 0 }, { 0.035 }, { 0.05, "rcore", 0 }, { 0.035 }, { 0.06, "rcore", 0.2 }, { 0.2, "rember", 0.1 }, { 0.14, "rember", 0.6 }, { 0.18 } }
+	-- the strands: three that take turns, each time from another place on him down into the ground close by. Never a row of them and nothing from one to the next
+	local function strands(host, root, parts)
+		local list, from = {}, {}
+		for _, p in parts do if p.Name ~= "Head" then table.insert(from, p) end end
+		for i = 1, 3 do
+			local a, b = B.spot(host), B.spot(host)
+			list[i] = { a = a, b = b, bolt = B.strip(host, a, b, "rbolt0", 1, 1, 0.3), step = #LIFE, till = i * 0.22, clear = 1 }
+			list[i].bolt.Enabled = false
+		end
+		local function place(x)
+			x.n, x.part = rng:NextInteger(0, 1), from[rng:NextInteger(1, #from)]
+			local p = B.onSkin(x.part)
+			x.at = x.part.CFrame:PointToObjectSpace(p)
+			local out = (p - root.Position) * V3(1, 0, 1)
+			out = CFrame.Angles(0, r(-0.7, 0.7), 0) * (out.Magnitude > 0.2 and out.Unit or V3(0, 0, 1))
+			x.out = out
+			-- a little ahead of him while he runs, so he passes it and it drags behind
+			x.foot = FX.ground(root.Position + out * r(2, 3.8) + root.AssemblyLinearVelocity * V3(0.1, 0, 0.1), 2)
+		end
 		return {
-			flare = flare,
-			spark = function() sparks[rng:NextInteger(1, #sparks)]:Emit(1) end,
-			draw = function(much, speed)
-				for _, x in all do x.e.Rate = x.rate * much end
-				tail.Rate = 40 * math.clamp((speed - 6) / 20, 0, 1) * much
+			strike = function() for _, x in list do x.step, x.till = #LIFE, 0 end end,
+			draw = function(t, much)
+				for _, x in list do
+					if t >= x.till then
+						x.step = x.step % #LIFE + 1
+						if x.step == 1 then place(x) end
+						local s = LIFE[x.step]
+						x.t0, x.till = t, t + s[1] * r(0.7, 1.6)
+						x.bolt.Enabled = s[2] ~= nil
+						if s[2] then x.bolt.Texture = FX.Sheet[s[2] .. x.n] end
+						x.clear = s[3] or 1
+					end
+					if not x.bolt.Enabled or not x.part.Parent then continue end
+					local p = x.part.CFrame * x.at
+					local q = x.step == 1 and p:Lerp(x.foot, math.max(FX.ss(x.t0, x.till, t), 0.15)) or x.foot
+					local long = (q - p).Magnitude
+					if long > 6.5 then -- he ran on: it lets go and takes hold further along
+						x.step, x.till, x.bolt.Enabled = #LIFE, t + r(0, 0.1), false
+						continue
+					end
+					long = math.max(long, 0.3)
+					x.a.WorldCFrame, x.b.WorldCFrame = B.facing(p, (x.out + V3(0, -0.4, 0)).Unit), B.facing(q, -Vector3.yAxis)
+					x.bolt.CurveSize0, x.bolt.CurveSize1, x.bolt.Width0, x.bolt.Width1 = long * 0.35, long * 0.35, long * 0.5, long * 0.5
+					x.bolt.Transparency = NumberSequence.new(1 - (1 - x.clear) * much)
+				end
 			end,
-			destroy = function() for _, x in all do x.e:Destroy() end low:Destroy() end,
+		}
+	end
+	-- the aura: soft light that rises off him ("radiate off you upwards", "a misty aura but less choppy and follows the player cleanly"; drawn flames, rays, rings and a pillar were tried and refused).
+	-- One still picture of a cloud that turns, grows and fades, so nothing steps. Everything hangs on his root by a weld and the puffs are locked to it: it cannot fall behind.
+	-- It races ("make the misty aura sparky as in moving fast"): short stretched wisps that shoot up, a light that flickers like a current, and surges at no fixed beat
+	local function aura(root, time)
+		local list = {}
+		local function put(name, size, at, o)
+			local p = FX.host(root.CFrame * CFrame.new(at), size, time)
+			p.Anchored, p.Massless = false, true
+			local w = Instance.new("WeldConstraint")
+			w.Part0, w.Part1, w.Parent = root, p, p
+			local e = Instance.new("ParticleEmitter")
+			e.Texture, e.LightInfluence, e.LightEmission, e.ZOffset, e.LockedToPart = FX.Sheet[name], 0, o.glow, o.z, true
+			e.Shape, e.ShapeStyle, e.EmissionDirection, e.SpreadAngle = Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume, Enum.NormalId.Top, Vector2.zero
+			e.Lifetime, e.Speed, e.Drag = NumberRange.new(o.life[1], o.life[2]), NumberRange.new(o.speed[1], o.speed[2]), o.drag or 0
+			e.Rotation, e.RotSpeed, e.Squash = NumberRange.new(-(o.turn or 180), o.turn or 180), NumberRange.new(-60, 60), NumberSequence.new(o.tall or 0)
+			e.Color, e.Size, e.Transparency, e.Rate, e.Parent = o.color, o.size, o.clear, 0, p
+			table.insert(list, { p = p, e = e, rate = o.rate, seed = #list * 7.3, wild = o.wild })
+		end
+		-- "clean it up make it nice": one shape, as wide as his shoulders, that dissolves over his head in streaks of different heights (never one pointed tip: that is a flame, and refused); smooth streaks of light with only a breath of cloud in them;
+		-- one run of colour, light at his body and deep blue at the edge. They mix like paint (little LightEmission): added up they burn out to white. The places they start from are narrow: the soft edge of the light itself makes the round outline
+		local DEEP = C(22, 72, 246)
+		put("f9glow", V3(2, 3.4, 0.2), V3(0, 0, 0), { rate = 6, life = { 1.2, 1.6 }, speed = { 0.4, 0.4 }, size = NumberSequence.new(3), clear = key({ 0, 1 }, { 0.4, 0.86 }, { 1, 1 }), z = -2.6, glow = 1, color = ColorSequence.new(DEEP) })
+		put("chaze", V3(3.2, 3.8, 1.6), V3(0, -0.3, 0), { rate = 60, life = { 0.4, 0.62 }, speed = { 5, 8 }, tall = 0.35, turn = 40, size = key({ 0, 1.2 }, { 0.4, 2.3 }, { 1, 1.4 }), clear = key({ 0, 1 }, { 0.3, 0.6 }, { 0.6, 0.7 }, { 1, 1 }), z = -2.4, glow = 0.22, wild = true, color = ColorSequence.new(SKY, DEEP) })
+		put("f9glow", V3(3, 3.6, 1.4), V3(0, -0.2, 0), { rate = 52, life = { 0.3, 0.5 }, speed = { 7, 12 }, tall = 0.6, turn = 6, size = key({ 0, 1.2 }, { 0.35, 2.4 }, { 1, 1 }), clear = key({ 0, 1 }, { 0.25, 0.62 }, { 0.6, 0.66 }, { 1, 1 }), z = -2.2, glow = 0.22, wild = true, color = ColorSequence.new(C(96, 176, 255), DEEP) })
+		put("f9glow", V3(3, 2, 1.4), V3(0, 1.2, 0), { rate = 58, life = { 0.22, 0.62 }, speed = { 9, 16 }, tall = 1.3, turn = 3, size = key({ 0, 0.9 }, { 0.3, 1.7 }, { 1, 0.7 }), clear = key({ 0, 1 }, { 0.2, 0.68 }, { 0.55, 0.74 }, { 1, 1 }), z = -2.2, glow = 0.22, wild = true, color = ColorSequence.new(C(96, 176, 255), DEEP) })
+		local surge = 0
+		return {
+			draw = function(on, t)
+				for _, x in list do
+					x.e.Rate = x.rate * on
+					x.e.Brightness = 1 + (x.wild and 0.55 or 0.2) * math.noise(t * 15, x.seed) + (x.wild and 0.25 or 0.1) * math.noise(t * 38, x.seed)
+				end
+				if on > 0 and t > surge then
+					surge = t + r(0.12, 0.45)
+					local x = list[rng:NextInteger(2, #list)]
+					x.e:Emit(rng:NextInteger(3, 6))
+				end
+			end,
+			burst = function() for _, x in list do x.e:Emit(math.ceil(x.rate * 0.5)) end end,
+			destroy = function() for _, x in list do x.p:Destroy() end end,
 		}
 	end
 
@@ -260,9 +361,10 @@ return function(View)
 		local left = d.time - age
 		local host = FX.host(root.CFrame, Vector3.one * 0.2, left + 2)
 		local set = channels(host, 3)
-		local coat = cloak(root, parts)
+		local mark, strand, glow = marks(host, d.char, parts), strands(host, root, parts), aura(root, left + 2)
+		local hot = age < 0.5 and 1 or 0
 		local l = B.light(host, 17, 0)
-		l.Color = SKY
+		l.Color = AIR
 		-- the edge of his body is lit all the time, his face and clothes stay readable
 		local rim = Instance.new("Highlight")
 		rim.FillColor, rim.OutlineColor, rim.FillTransparency, rim.OutlineTransparency, rim.DepthMode = SKY, PALE, 1, 1, Enum.HighlightDepthMode.Occluded
@@ -272,10 +374,11 @@ return function(View)
 		hum.RollOffMinDistance, hum.RollOffMaxDistance, hum.RollOffMode, hum.Parent = 12, 110, Enum.RollOffMode.InverseTapered, host
 		hum:Play()
 		FX.Tween(hum, 0.3, { Volume = 0.35 })
-		local due, sparkDue, heard = r(0.3, 0.8), 0, 0
+		local due, heard = r(0.3, 0.8), 0
 		if age < 0.5 then
-			-- it breaks out of him: the aura shoots up, bolts to all sides
-			coat.flare:Emit(9)
+			-- it breaks out of him: the halo shoots up, bolts leap off him
+			strand.strike()
+			glow.burst()
 			for _ = 1, 3 do strikeFrom(root, parts, set, 0, { near = 4, far = 8 }) end
 			local lie, ground = Kit.flatOn(root.Position)
 			B.creep(ground, tiltOf(lie.UpVector), 13, 0.5)
@@ -286,37 +389,38 @@ return function(View)
 			due = 0.6
 		end
 		local ending, clock = nil, 0
-		local run = FX.run(left + 1.5, 0, function(_, t)
+		local run = FX.run(left + 1.5, 0, function(_, t, dt)
 			clock = t
 			if not root.Parent then return end
 			host.CFrame = CFrame.new(root.Position)
 			local much = FX.ss(0, 0.15, t) * (ending and 1 - FX.ss(ending, ending + 0.4, t) or 1)
 			-- it gutters before it goes out
 			if not ending and t > left - 1.5 then much *= 0.35 + 0.65 * math.abs(math.sin(t * 9)) end
-			coat.draw(ending and 0 or much, root.AssemblyLinearVelocity.Magnitude)
-			if not ending and t >= sparkDue then
-				sparkDue = t + r(0.015, 0.06) / math.max(much, 0.3)
-				coat.spark()
-			end
+			hot = math.max(0, hot - dt * 5)
+			mark(t + (age < 0.5 and 0 or 9), ending and t - ending, ending and 1 or much, hot)
+			strand.draw(t, much)
+			glow.draw(ending and 0 or much, t)
 			if not ending and t >= due then
 				due = t + r(0.5, 1.3)
 				local ok, foot = strikeFrom(root, parts, set, t, {})
+				hot = math.max(hot, 0.7)
 				if ok and t - heard > 0.4 then
 					heard = t
 					spit(foot, 1.4)
 				end
 			end
 			local lit = set.draw(t, much)
-			l.Brightness = (1.5 + 0.7 * math.noise(t * 9, 3) + 2 * lit) * much
-			rim.FillTransparency, rim.OutlineTransparency = 1 - (0.1 + 0.1 * lit) * much, 1 - 0.6 * much
+			l.Brightness = (0.7 + 0.4 * math.noise(t * 9, 3) + 1.8 * lit) * much
+			rim.FillTransparency, rim.OutlineTransparency = 1 - (0.08 + 0.05 * lit) * much, 1 - 0.3 * much
 		end, function()
-			coat.destroy()
+			glow.destroy()
 			host:Destroy()
 		end)
 		return {
 			-- he is struck: it leaps out of him at once
 			poke = function()
-				coat.flare:Emit(3)
+				hot = 1
+				strand.strike()
 				for _ = 1, 2 do strikeFrom(root, parts, set, clock, { near = 3, far = 6 }) end
 			end,
 			stop = function()
