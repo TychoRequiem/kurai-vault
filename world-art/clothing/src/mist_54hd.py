@@ -13,7 +13,7 @@ SF, SB = .32, .52; TA, TB = SF - .02, 4 - SB - .04          # side panels reach 
 def asdye(h):
     """painted colour that ends up the same in the game as white cloth with dye h (undoes pre() of cloth.py)"""
     li = lambda v: np.where(v > .04045, ((v + .055) / 1.055) ** 2.4, v / 12.92); f = np.array([1.0, .985, .945]); q = np.clip(li(CL.pre(rgb(CLO))) * li(rgb(h)), 0, 1); q = np.where(q > .0031308, 1.055 * q ** (1 / 2.4) - .055, 12.92 * q); q = (q / f) ** (1 / CL.GAM); l = (q * [.30, .59, .11]).sum(); q = np.clip(l + (q - l) / CL.SAT, 0, 1); return '#%02x%02x%02x' % tuple(int(round(v * 255)) for v in q)
-DARK, TRIM, CORD = asdye('#2f3340'), asdye('#363c4b'), asdye('#22252e')          # waist wrap; bands and edges; ties and cords (measured Mist dyes, OUTFIT-BRIEF)
+DARK, TRIM, CORD = asdye('#363f50'), asdye('#2b3444'), asdye('#2b3444')          # waist wrap (as the trousers); bands and edges; ties and cords (dyes of sets 9 and 10). Painted cloth: c.Cl = 1, or hq.put makes it smooth as leather and it shines brown in the sun (as 18)
 at_ = lambda q, y: float(np.interp(-np.mean(y), [-a for a, _ in q], [b for _, b in q]))
 XO = lambda y: at_([(YT, .555), (YJ, .565), (YB, .665)], y)          # half of the opening in front
 OF = lambda y: at_([(YT, .100), (YJ, .108), (-1.0, .158), (-1.4, .200), (YB, .236)], y)          # side panels: distance in front, and at the side
@@ -28,7 +28,9 @@ def dash(c, d, q, m=1.):
     g = np.exp(-(d / .34) ** 2) * sstep(.36, .28, np.abs(q / 3.9 % 1 - .5)) * m; z = np.exp(-(d / .85) ** 2) * m; c.H += .38 * g - .20 * z; c.D *= (1 - .20 * z * (1 - g)) * (1 + .26 * g)
 def turned(c, e, w, q, m=1., st=1.6, col=CLO, tint=1):
     """turned edge: e = distance from the edge, w = its width"""
-    k = sstep(w + .2, w - .2, e) * m; c.layer(k, col, 1.0, tint=tint, keep=.6, shadow=.55, sr=1.7); c.D *= 1 - .38 * np.exp(-((e - w - .1) / .45) ** 2) * m; dash(c, e - w + st, q, m)
+    k = sstep(w + .2, w - .2, e) * m; T0 = c.T.copy(); c.layer(k, col, 1.0, tint=tint, keep=.6, shadow=.55, sr=1.7)
+    if not tint: c.T = lerp(T0, 0., sstep(w - .35, w - .85, e) * m); c.Cl = np.maximum(getattr(c, 'Cl', 0), k)          # the dye stops inside the dark: no undyed rim
+    c.D *= 1 - .38 * np.exp(-((e - w - .1) / .45) ** 2) * m; dash(c, e - w + st, q, m)
 def soft(c, x, y0, y1, d, a, w=3.0):
     q = S01((c.y - y0) / (y1 - y0)); g = np.sin(np.pi * q ** .75) ** 1.2; z = c.x - x - d * q - .8 * np.sin(q * 5 + x); c.H += a * g * np.exp(-(z / w) ** 2)
 WB = lambda t: np.interp(np.asarray(t, float) % 6, [0, 1.0, 1.5, 1.85, 2.3, 3.0, 4.0, 5.0, 6], [34, 35, 38.5, 41, 37.5, 34.5, 34, 35.5, 34])          # lower edge of the wrap, units under its top
@@ -46,6 +48,7 @@ def paint_jacket():
     h = (1 - SLE) * 64; A, c = split('slv', S, [(18, 500), (680, 500)], 256, h, K9, 5402, 2.3); c.ripple(.16, 9, 6)
     for x, y0, x1, y1, a in ((14, 14, 40, 30, 1.4), (76, 12, 98, 30, 1.6), (134, 16, 156, 36, 1.4), (204, 14, 218, 36, 1.5), (236, 20, 248, 40, 1.4), (92, 44, 114, 54, 1.4), (40, 50, 20, 60, 1.2), (222, 48, 200, 58, 1.3), (150, 52, 172, 60, 1.2), (74, 60, 94, 64, 1.0)): crease(c, x, y0, x1, y1, a, 2.7, .10)
     seamline(c, [(-2, 5), (258, 5)], (1.6,), .5, .7, .4); seamline(c, [(160, 0), (160, h)], (1.6,), .5, .7, .4); turned(c, h - c.y, 6., c.x * 257.4 / 256); calm(c, .4); fine(A, 1.05, .95, celshade=.27, dirt=.02, wear=.38)
+    T, c = pnt('slt', S, 1740, 520, 74, 74, 3.5, 5416, smooth=2.4); c.ripple(.10, 11, 8); [crease(c, *q) for q in ((12, 22, 34, 30, 1.0, 3.0, .08), (60, 50, 40, 44, 1.0, 3.0, -.08))]; calm(c, .4); fine(T, 1.05, 1.05, celshade=.2, dirt=.01, wear=.3)          # top of the sleeve, normal scale
 def paint_panels():
     F, c = pnt('fr', S, 1342, 500, 74, HU, K9, 5403, smooth=2.4); c.ripple(.08, 9, 6)          # wearer's right side panel: 0 back edge, ~45 corner, 72 front edge
     for x, y0, y1, d, a in ((14, 6, 60, -2, 1.4), (30, 10, 66, -2, 1.5), (52, 8, 62, -2, 1.4)): soft(c, x, y0, y1, d, a)
@@ -67,24 +70,24 @@ def paint_hood():
     turned(c, c.x, 7.4, c.y, sstep(108, 102, c.y), 2.0); seamline(c, [(149.4, -2), (149.4, 114)], (-1.8,), .7, .9, .45); c.D *= 1 - .35 * sstep(100, 107, c.y); calm(c, .4); fine(A, 1.05, .95, celshade=.25, wear=.35, dirt=.02)
     I, c = pnt('hlin', S, 890, 1750, 60, 60, 4, 5406, smooth=2.2, col='#8b8d8d'); c.ripple(.4, 8, 5); [crease(c, *q) for q in ((10, 30, 30, 48, 1.6, 2.8), (44, 20, 50, 50, 1.2, 2.8))]; seamline(c, [(6, -1), (6, 61)], (1.4,), .5, .6, .3); calm(c, .4); I.done(weave=.02, dirt=0, wear=0, sun=.06, shade=lerp(.92, .52, sstep(4, 34, c.x)), pad=12)
 def paint_wrap():
-    W, c = split('wrp', S, [(18, 1290), (18, 1520)], 384, 42, 4.95, 5407, 1.7, DARK, 0); t = c.x / 64; c.ripple(.10, 4, 14); vb = WB(t); w1 = np.cos((t - 1.7) * np.pi / 3)          # waves close round the body
+    W, c = split('wrp', S, [(18, 1290), (18, 1520)], 384, 42, 4.95, 5407, 1.7, DARK, 0); c.Cl = 1; t = c.x / 64; c.ripple(.10, 4, 14); vb = WB(t); w1 = np.cos((t - 1.7) * np.pi / 3)          # waves close round the body
     for v0, sl, ph, up in ((30, 4.0, 0, .9), (23, -4.6, .5, .9), (15, 3.8, -.4, .9), (8, -2.6, .3, .8)):          # from below: each turn lies over the one under it
         q = v0 + sl * np.cos((t - 1.7) * np.pi / 3 + ph) + .8 * np.cos((t - 1.7) * np.pi * 2 / 3 + ph); d = c.y - q; m = sstep(.25, -.25, d); c.layer(m, DARK, up, tint=0, keep=.55, shadow=.34, sr=1.8); c.H += .9 * np.exp(-((d + 1.2) / .9) ** 2); c.D *= (1 - .55 * np.exp(-((d - .3) / .5) ** 2)) * (1 + .22 * np.exp(-((d + 1.0) / .7) ** 2))
     for u, v, du, dv, a in ((92, 27, 40, 5, .9), (150, 20, -34, 5, .8), (270, 11, 44, 3, .8), (350, 22, -42, 4, .9), (290, 28, 46, -3, .8), (128, 34, 40, -4, .8), (20, 14, 36, 4, .7), (200, 26, 36, 3, .7)): crease(c, u, v, u + du, v + dv, a, 1.5, .06)
     e = vb - c.y; c.H += .6 * np.exp(-((e - .8) / .7) ** 2); dash(c, e - 2.6, c.x); calm(c, .3); fine(W, 1.05, .95, twill=.022, celshade=.22, wear=.3, dirt=.02)
 def paint_small():
-    L, c = pnt('lap', S, 18, 1970, 130, 13, 4.7, 5408, smooth=1.3, col=TRIM, tint=0); c.ripple(.18, 3, 8); c.H += .7 * np.sin(np.pi * S01(c.y / 13)) ** .5; [stitches(c, [(0, y), (130, y)], (0,)) for y in (2.0, 11.0)]; calm(c, .4); fine(L, 1.08, 1.02)
+    L, c = pnt('lap', S, 18, 1970, 130, 13, 4.7, 5408, smooth=1.3, col=TRIM, tint=0); c.Cl = 1; c.ripple(.18, 3, 8); c.H += .7 * np.sin(np.pi * S01(c.y / 13)) ** .5; [stitches(c, [(0, y), (130, y)], (0,)) for y in (2.0, 11.0)]; calm(c, .4); fine(L, 1.08, 1.02)
     N, c = pnt('neck', S, 18, 1750, 200, 24, 4.2, 5409, smooth=1.7); c.ripple(.2, 5, 9); c.H += 1.3 * np.sin(np.pi * S01(c.y / 12)) ** .7 * (c.y < 12); d = c.y - 12.2; c.D *= 1 - .36 * np.exp(-(d / .8) ** 2); [crease(c, x, 20, x + q, 14, 1.0, 2.2) for x, q in ((20, 12), (66, -10), (92, 12), (118, -11), (160, 12))]; calm(c, .3); fine(N, 1.06, .94, celshade=.2, dirt=.01)
     C, c = pnt('collar', S, 18, 1870, 200, 25, 3.5, 5410, smooth=1.6); c.ripple(.2, 4, 9); c.H += .9 * np.sin(np.pi * S01(c.y / 25)) ** .8; [crease(c, x, 22, x + q, 10, 1.1, 2.2) for x, q in ((24, 12), (70, -10), (128, 12), (172, -12))]; dash(c, c.y - 3.4, c.x); seamline(c, [(100, 0), (100, 25)], (1.6,), .5, .6, .4); calm(c, .4); fine(C, 1.05, .95)
     I, c = pnt('collarin', S, 1330, 1650, 200, 20, 3.2, 5411, smooth=2, col='#b0aeac'); c.ripple(.4, 3, 7); fine(I, .95, .62, twill=0, celshade=.15)
     T, c = pnt('should', S, 1150, 1650, 42, 60, 3.6, 5412, smooth=2); c.ripple(.2, 7, 6); stitches(c, [(39.4, 0), (39.4, 60)], (0,)); calm(c, .4); fine(T, 1.04, 1.04); lining(S, 1730, 1810, 5413, '#7b7e80')
-    C, c = pnt('cord', S, 1330, 1740, 96, 8, 5, 5414, smooth=1., col=CORD, tint=0); c.H += .9 * np.sin(np.pi * S01(c.y / 8)) ** .7; calm(c, .3); fine(C, 1.1, 1.0, celshade=0, wear=.3, dirt=0)
-    N, c = pnt('knot', S, 1330, 1810, 24, 24, 6, 5415, smooth=1.4, col=CORD, tint=0); c.H += 1.4 * np.sin(np.pi * S01(c.x / 24)) + 1.0 * np.sin(np.pi * S01(c.y / 24)); [c.fold((q, 12), (12 + (q - 12) * .1, 12 + s_ * 8), w=1.8, amp=1.0, taper=(.3, .1)) for q in (2, 22) for s_ in (1, -1)]; fine(N, 1.1, .98, celshade=.2, wear=.3, dirt=0)
+    C, c = pnt('cord', S, 1330, 1740, 96, 8, 5, 5414, smooth=1., col=CORD, tint=0); c.Cl = 1; c.D *= .90; c.H += .9 * np.sin(np.pi * S01(c.y / 8)) ** .7; calm(c, .3); fine(C, 1.1, 1.0, celshade=0, wear=.3, dirt=0)
+    N, c = pnt('knot', S, 1330, 1810, 24, 24, 6, 5415, smooth=1.4, col=CORD, tint=0); c.Cl = 1; c.D *= .92; c.H += 1.4 * np.sin(np.pi * S01(c.x / 24)) + 1.0 * np.sin(np.pi * S01(c.y / 24)); [c.fold((q, 12), (12 + (q - 12) * .1, 12 + s_ * 8), w=1.8, amp=1.0, taper=(.3, .1)) for q in (2, 22) for s_ in (1, -1)]; fine(N, 1.1, .98, celshade=.2, wear=.3, dirt=0)
 def paint_v54(): paint_jacket(); paint_panels(); paint_hood(); paint_wrap(); paint_small()
 # ---------------------------------------------------------------- jacket
 JP = [(1.02, .058, .060), (.72, .110, .098), (.42, .120, .098), (.12, .112, .096), (-.05, .132, .112), (-.14, .134, .112), (-.225, .076, .072), (BOT, .062, .062)]
 full = surf(JP, .036); md = neckmod(1.0, .985); GN = lambda y: .85 * float(S01((np.mean(y) + .62) / .3))
-FR = [.02, .5, .97, 1.03, 1.14, 1.30, 1.48, 1.66, 1.84, 2.0]; FL = [2.0001, 2.16, 2.34, 2.52, 2.70, 2.86, 2.97, 3.03, 3.5, 3.97, 4.0]; BK = [4.0, 4.03, 4.33, 4.67, 5.0, 5.33, 5.67, 5.97, 6.02]
+FR = [.02, .5, .97, 1.03, 1.14, 1.30, 1.48, 1.66, 1.84, 2.0]; FL = [2.0001, 2.16, 2.34, 2.52, 2.70, 2.86, 2.97, 3.03, 3.5, 3.97, 4.0]; BK = [3.975, 4.03, 4.33, 4.67, 5.0, 5.33, 5.67, 5.97, 6.02]
 def bow(M, c, sd=1, l=.20, w=.062, two_=True, k=1., n=(0, .04, -1)):
     """small tied bow: two loops, two ends, a knot; c = its middle on the cloth"""
     c = A3(*c); z = -1 if n[2] < 0 else 1; P3 = lambda x, y, u: c + A3(x * k, y * k, z * u); N = [n] * 4
@@ -110,7 +113,7 @@ def tiejacket():
     return M.finish(56)
 SLP = [(1.012, .052), (.90, .060), (.60, .078), (.25, .100), (-.05, .122), (SLE + .10, .132), (SLE + .012, .138), (SLE, .124)]
 def tiesleeve(M):
-    p, off = P['slv'], limb_off(SLP, .42); G = limb2(M, p, LT2, [1.012, .92, .70, .44, .18, SLE + .095, SLE + .012, SLE], off, 1.0, gain=lambda y: .85 * float(S01((1.0 - y) / .14)), line=3, lp=P['lin'], th=.036); capring(M, p, G[0])
+    p, off = P['slv'], limb_off(SLP, .42); G = limb2(M, p, LT2, [1.012, .92, .70, .44, .18, SLE + .095, SLE + .012, SLE], off, 1.0, gain=lambda y: .85 * float(S01((1.0 - y) / .14)), line=3, lp=P['lin'], th=.036); r = G[0]; q = np.array([r, r * [.90, 1, .90] + [0, .030, 0], r * [.0005, 1, .0005] + [0, .042, 0]]); face(M, q, *P['slt'].uv(37 + q[..., 0] * 64, 37 + q[..., 2] * 64), (0, 1, 0))          # own piece of the sheet: seen in every sprint
     T = np.array(LT2 + [4.02]); o = np.maximum(off(T, 0.) - .040, .012); a, b = outline(T, .5, .5, o), outline(T, .5, .5, 0 * T + .004); q = P['lin']; face(M, [np.stack([k[0], 0 * T + d, k[1]], 1) for k, d in ((a, -.02), (b, 0.))], q.uv(15 + 12 * np.sin(np.linspace(0, 6, len(T))), 0)[0], q.uv(0, np.array([6, 24]))[1], (0, -1, 0))          # dark ring: nobody looks up into the sleeve
 def closeneck():
     """close high neck, stands inside the ball of the hood"""
@@ -132,7 +135,7 @@ def tiehood():
     M = Mesh('TieHood', 'Head'); p, l = P['hood'], P['hlin']; K = np.array(KH); G = np.array([section(k, HS) for k in K]); u = HS * 149.6; v = np.interp(K[:, 0], [-.46, .10, .55, .80, .94], [103, 62, 30, 14, .8]); md_ = MED(p)
     for j in range(len(K)): n = G[j] * [1, 0, 1] - [0, 0, Z0]; n /= np.linalg.norm(n, axis=1, keepdims=True) + 1e-9; w = (p.rel(u, np.full(len(u), v[j])) - md_) * .9; w[0] = 0; G[j] += n * w[:, None]; G[j][-1, 0] = 0; G[j][0, 0] = K[j, 3]
     a0 = np.arctan2(.430, .535); an = np.interp(HS, [0, .5, 1], [a0, np.pi / 2, np.pi]); ba = [np.stack([r * np.cos(e) * np.sin(an), -.5 + r * np.sin(e) + 0 * an, -r * np.cos(e) * np.cos(an)], 1) for r, e in ((.668, np.radians(-8)), (.660, np.radians(-30)), (.63, np.radians(-52)), (.60, np.radians(-74)))]          # ball round the neck joint, open in front
-    A = np.concatenate([G[::-1], ba]); W_ = np.r_[v[::-1], 106, 108, 110, 111.5]; q = K[:, 0]; J = np.nonzero(q <= .78)[0]; e = G[J, 0]; c_ = A3(0, .05, 0); d = (c_ - e) * [1, 1, 0]; d /= np.linalg.norm(d, axis=1, keepdims=True) + 1e-9; lip = e + d * .024 + [0, 0, .020]; inn = e + d * .012 + [0, 0, .062]
+    A = np.concatenate([G[::-1], ba]); A[:, -1, 0] = -.005; W_ = np.r_[v[::-1], 106, 108, 110, 111.5]; q = K[:, 0]; J = np.nonzero(q <= .78)[0]; e = G[J, 0]; c_ = A3(0, .05, 0); d = (c_ - e) * [1, 1, 0]; d /= np.linalg.norm(d, axis=1, keepdims=True) + 1e-9; lip = e + d * .024 + [0, 0, .020]; inn = e + d * .012 + [0, 0, .062]
     si = np.array([0, .18, .38, .6, .8, 1.]); I = np.array([section(k, si, .045) for k in K[:-1]]); I[J, 0] = inn; bi = [np.stack([(np.linalg.norm(b[:, [0, 2]], axis=1) - .03) * np.sin(t_), b[:, 1], -(np.linalg.norm(b[:, [0, 2]], axis=1) - .03) * np.cos(t_)], 1) for b, t_ in ((np.array([np.interp(si, HS, r[:, i]) for i in range(3)]).T, np.interp(si, [0, .5, 1], [a0, np.pi / 2, np.pi])) for r in ba[:2])]; I = np.concatenate([bi[::-1], I])
     for sg in (1, -1):
         m = A3(sg, 1, 1); X, Y = p.uv(u, 0)[0], p.uv(0, W_)[1]; face(M, A * m, X, Y, 'c'); x3 = p.uv(np.array([.6, 2.4, 4.6]), 0)[0]; R_ = np.stack([e, lip, inn], 1) * m; P0 = np.cross(R_[4, 1] - R_[4, 0], R_[5, 0] - R_[4, 0]) @ A3(-sg, 0, -.6); M.grid(R_, x3, p.uv(0, v[J])[1], flip=P0 > 0)          # the rolled edge looks to the face
@@ -142,7 +145,7 @@ def tiehood():
 # ---------------------------------------------------------------- waist wrap and hip panels
 WO = lambda t: np.interp(np.asarray(t, float) % 6, [0, .5, 1.0, 1.35, 2.0, 2.65, 3.0, 3.5, 4.0, 4.4, 5.0, 5.6, 6.0], [.132, .134, .134, .150, .152, .150, .134, .134, .132, .144, .148, .144, .132])
 def panelwrap():
-    M = Mesh('PanelWrap', 'Torso'); p = P['wrp']; Q = [0, .03, .24, .48, .74, .97, 1.]; o = lambda t, y: WO(t) - .020 * (y in (0, 1.)) - .030 * max(0, .5 - y); TF, TK = [.02, .5, .97, 1.03, 1.3, 1.6, 1.85, 2.1, 2.4, 2.7, 2.97, 3.03], [3.03, 3.5, 3.97, 4.03, 4.35, 4.68, 5.0, 5.32, 5.65, 5.97, 6.02]
+    M = Mesh('PanelWrap', 'Torso'); p = P['wrp']; Q = [0, .03, .24, .48, .74, .97, 1.]; o = lambda t, y: WO(t) - .020 * (y in (0, 1.)) - .030 * max(0, .5 - y); TF, TK = [.02, .5, .97, 1.03, 1.3, 1.6, 1.85, 2.1, 2.4, 2.7, 2.97, 3.03], [2.99, 3.03, 3.5, 3.97, 4.03, 4.35, 4.68, 5.0, 5.32, 5.65, 5.97, 6.02]
     for T in (TF, TK): sheet(M, p, 1, .5, T, Q, o, WY, gain=.9, tuck=(1, 1), yf=lambda t, q: WY - q * WB(t) / 64, uf=lambda t: 64 * np.asarray(t, float), med=MED(p))
     yc = lambda t: -.440 - .022 * np.cos((np.asarray(t, float) - 2) * np.pi / 3); T = np.r_[.02, .5, .97, 1.03, 1.5, 2.0, 2.5, 2.97, 3.03, 3.5, 3.97, 4.03, 4.5, 5.0, 5.5, 5.97, 6.02]; c = P['cord']
     sheet(M, c, 1, .5, T, [.036, .026, 0, -.026, -.036], lambda t, y: WO(t) + (.024 if abs(y) < .03 else -.004) - .012 - .024 * side6(np.asarray(t, float) % 6), 0, gain=0, yf=lambda t, y: yc(t) + y, uf=lambda t: np.abs((np.asarray(t, float) * 64 / 95 + 1) % 2 - 1) * 94 + 1, med=MED(c), kv=0, v0=4.)

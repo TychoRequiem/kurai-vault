@@ -1,5 +1,5 @@
 import json, os
-H = os.path.dirname(os.path.abspath(__file__)); T, D, G, L, K = '#2c4a5a', '#2f3340', '#565b6e', '#c6c9cf', '#2d313c'
+H = os.path.dirname(os.path.abspath(__file__)); T, D, G, L, K = '#2c4a5a', '#363f50', '#586276', '#c6c9cf', '#2b3444'
 hide = [n + s for n in ('SandOpenSandal', 'SandCrossSandal', 'SandFoot', 'SandShinWrap', 'SandGatherLeg', 'SandGatherLegShort') for s in 'RL'] + [n for k in ('sandshared', 'mistshared') for n in json.load(open(H + f'/../models/{k}_parts.json'))] + ['MistMottleHip', 'MistWaistWrap', 'SandGatherHip', 'SandDress', 'SandHip', 'DressFront', 'DressBack', 'WrapPanelR', 'WrapPanelL', 'WrapPanelBack']
 use = lambda *a: [h for h in hide if not any(h in (n, n + 'R', n + 'L') for n in a)]
 B = dict(sets=['v54', 'v07', 'sandshared', 'mistshared'], tag=['mist54', 'sand07', 'sandshared', 'mistshared'], shirt='mist54_shirt.png', pants='leaf43_pants.png', shirt_tint=G, pants_tint=D, skin='#c68a63', tint={'TieJacket': T, 'TieSleeve': T, 'TieHood': T, 'CloseNeck': G, 'PanelWrap': '#ffffff', 'WrapPanelR': T, 'WrapPanelL': T, 'WrapPanelBack': T, 'LongWrap': L, 'SandGatherLeg': D, 'SandGatherLegShort': D, 'SandGatherHip': D, 'MistCordShin': L, 'MistCuffSandal': K, 'SandFoot': 'skin'},
