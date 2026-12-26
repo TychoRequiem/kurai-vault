@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/mist_14hd.py, models/hq_v14.glb, mist14_parts.json
+- doing: closes a hairline in the back seam of TealWrap (Mist 14), helper mist-set9
+- started: 2026-12-26 00:27 UTC
+- last sign of life: 2026-12-26 00:27 UTC
