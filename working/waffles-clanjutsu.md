@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main: ReplicatedStorage.Kurai.InkClans, InkBolts and JutsuBook, ServerStorage.KuraiCombatOld (backups), short test run; vault jutsufx/ink/, progress/jutsu/
+- doing: Lightning Cloak (was Stormblood): the look of NI2's cloak, new name
+- started: 2026-12-26 19:05 UTC
+- last sign of life: 2026-12-26 19:05 UTC
