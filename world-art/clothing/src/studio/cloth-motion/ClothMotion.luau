@@ -75,6 +75,11 @@ ClothMotion.Garments = {
 	SkirtFrontR = { Bones = "SFR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1, Edge = 0.05 },
 	SkirtFrontL = { Bones = "SFL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1, Edge = 0.05 },
 	SkirtBack = { Bones = "SB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95 },
+	-- KuraiMistSet9 2026-12-26: Mist 14, split wrap skirt; Mist 15, tunic whose lower half moves
+	FogWrapFront = { Bones = "F_c%d_r%d", Side = -1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1 },
+	FogWrapBack = { Bones = "B_c%d_r%d", Side = 1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Air = 0.95 },
+	DiagTunicFront = { Bones = "F_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Edge = 0.15 },
+	DiagTunicBack = { Bones = "B_c%d_r%d", Side = 1, Rows = 3, Follow = 1, Air = 0.95, Edge = 0.15 },
 	-- Leaf 44: wrap dress and apron, .03 apart on the same grid
 	WrapSkirtFront = { Bones = "WF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54, Edge = 0.05 },
 	WrapSkirtBack = { Bones = "WB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Air = 0.95 },

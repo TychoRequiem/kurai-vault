@@ -213,3 +213,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-mist-acc-waist]]: eleven waist and back accessories of Mist 13 to 18 (pouch, flask, bag, scroll, bandage roll, bamboo tube, rope coil, gourd, umbrella, mat, medicine case), ready offline
 - [[2026-12-26-helper-mist-acc-upper]]: six accessories of Mist 14 to 17 modelled offline (crossed straps, face mask, tied band, waist cord, stick cloth, thigh case); scarf and gloves reused
 - [[2026-12-26-discord-branding]]: Discord pictures without logos (icon, banner, invite, four headers, sneak peeks), wait for the owner's yes
+- [[2026-12-26-helper-mist-set9]]: set 9 in main: Mist 13, 14, 15 with shared pieces and accessories; ids, assets, undo, colours for the next sets
