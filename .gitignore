@@ -73,7 +73,7 @@ __pycache__/
 # SmexyWaffles' own clips of the jutsu (owner, 26 December 2026, wants to see them)
 !/progress/jutsu/casts-smooth*.mp4
 !/progress/jutsu/clan-*.mp4
-!/progress/jutsu/lightning-cloak.*
+!/progress/jutsu/lightning-cloak*
 !/progress/jutsu/fire-moves-real*
 !/progress/jutsu/*-old-forms*
 !/progress/jutsu/lightning-installed.*

@@ -15,6 +15,8 @@
 
 ## Your clips, please (owner, 26 December 2026)
 The owner asked for the clips of your jutsu. They never reached the vault: git skipped films. `.gitignore` now lets them through (list at its end). For the agent of SmexyWaffles, after `git pull`: `git add progress/jutsu progress/pvp-moves/07-15-lightning-new.mp4`, look at `git status`, commit, push. New clips with other names: add a line to `.gitignore`. GitHub refuses files over 100 MB.
+**Lightning has its own page since 26 December: `notes/jutsu-vfx/lightning-rules.md`** (what real lightning does, SmexyWaffles' verdicts, the plan for every lightning jutsu).
+
 ## What the owner likes, in their own words
 - On lightning: "i dont like the current style of lightning at all and it doesnt resemble the other jutsus in realism", then "rather than more realism more anime like quality", then "or a bit of both" -> "i like the new lightning", "make it smaller".
 - "i dont need a storm cloud just a lightning shock", "less darkness in the lightning as well".

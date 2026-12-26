@@ -58,3 +58,13 @@ Film with sound `progress/jutsu/lightning-cloak.mp4`, the start in stills `.jpg`
 - **Tested** in a play session on a test body: speed +5, fists x1.1 and 10% less damage come and are gone after 15 s; nothing left behind; no new errors; day and night.
 - **White slabs in a test?** Bolts are solid white until their picture has been drawn once. `InkView.keep` does that when a player's character spawns; test bodies without a spawned player do not get it, so draw every `FX.Sheet` picture once first.
 - **Not checked:** a real player with real signs, clothes and hair under the flames, two or more cloaks close together, a slower PC. Not published, not in the villages (package `Kurai`).
+
+## LIGHTNING CLOAK, our own design, 26 December 2026, evening: READY, NOT IN MAIN YET
+Film with sound `progress/jutsu/lightning-cloak-veins.mp4`. Main still has the NI2 look (v1431).
+- **SmexyWaffles:** "lets make an original design", "the sound is perfect", "dont make it like a web connecting to the ground", "the part on the body should be less sparky and more aura like", "i like the veins idea".
+- **What it is:** a soft halo round the whole body (St. Elmo's fire); under it veins of light from the heart down every limb (a Lichtenberg figure, what a real strike leaves on skin); six strands from his shoulders that end in the air and stream out behind him like wings when he runs. Loose bolts leap into the air, not into the ground. Only when it lights up there is one flash over the ground, half a second.
+- **Sound unchanged:** compared line by line with main, also the timing.
+- **To install:** 1) upload `vfx-textures/lightning-cloak/limb.png` and `heart.png` as Image to group 10611047. Studio refused: its list of folders to upload from is empty, SmexyWaffles has to add that folder. 2) put the two ids in place of LIMB and HEART in `jutsufx/ink/cloak-new/InkClans.luau`; 3) back up and replace `ReplicatedStorage.Kurai.InkClans`; 4) one cast through the server, film, save.
+- **Tested** in a play session, only the client side (the server part did not change): standing, running, front, back, night, over trousers and sleeves (the veins measure how thick the clothes are); no errors, nothing left behind.
+- **Not checked:** dyed outfits and long coats, several cloaks together, slower PC. On white cloth the veins are weak. Particles about 125 at once (reckoned), twice the NI2 version, small ones.
+- **Pictures:** `vfx-models/elemental-3d/real-lightning/fern.py` (needs only numpy; Blender's own Python has it). **Rules and the plan for all other lightning:** [[lightning-rules]].
