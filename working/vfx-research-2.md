@@ -2,4 +2,4 @@
 - where: notes/jutsu-vfx/stylised-*
 - doing: second pass on stylised effects
 - started: 2026-12-26 11:34 UTC
-- last sign of life: 2026-12-26 11:34 UTC
+- last sign of life: 2026-12-26 12:02 UTC
