@@ -1,3 +1,13 @@
+# CLOUD, from 26 December 2026 (for outfits 25 to 30 and 66 to 71 these lines beat all below)
+
+Overview: `progress/clothing/cloud-drawings.jpg`; per outfit `clothing-drafts/2026-12-24-hd/<nr>-hd.png` and `<nr>-hd-garments.png` (71 has no garment drawing yet), one-line descriptions in `prompts.txt` there. Accessories are a later job.
+- **Colours to start from (owner's yes with the first set, measured in the game light later, do not tune them in Blender):** cloud white #d0cfcb, light grey #9a9b9b, ink black #2b2b2e, charcoal #434346, accent crimson #5f3944 (the wine red measured in the game) unless it hardly reads as red next to black, then #7f363d; thin edge ochre #a08a55; only 68 also straw #c4b78f. White must stay clearly lighter than linen #b5ad98, not yellow. One accent per outfit.
+- **Shared Cloud pieces** come from helper `cloud-shared` (note `2026-12-26-helper-cloud-shared`, its reuse table comes first): sandals, shin wraps and guards, arm sleeves plain and striped, gathered trousers, wound sashes. Do not make these yourself; use Stone, Mist or Sand ones as stand-ins until they exist.
+- **Tags:** `v<nr>`, unless `src/slots.json` has it; part names begin with `Cloud`. **Files:** `progress/clothing/cloud-<nr>-wip.jpg`, `vault-inbox/2026-12-26-helper-cloud<nr>.md`. Before you choose a file prefix, check with `git ls-files world-art/clothing/src` that nobody has it.
+- **Closest finished examples:** closed jacket and sash Stone 22; long front and back cloth Stone 24 and 64; open long vest with tails Stone 23; robe or coat in panels Stone 21, Mist 18; wide trousers Sand 49; apron over a skirt Stone 62, Leaf 44.
+- **Dry test** moving cloth with the present `ClothMotion.luau` on disk (cloth-kick included), your own copy.
+
+---
 # STONE, from 26 December 2026 (these lines beat the Mist ones below; everything else below still holds)
 
 Outfits 19 to 24 and 60 to 65. Overview of all twelve: `progress/clothing/stone-drawings.jpg`; per outfit `clothing-drafts/2026-12-24-hd/<nr>-hd.png` and `<nr>-hd-garments.png` (accessories are a later job).
