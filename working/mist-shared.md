@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/mist_shared.py, mist_capfix.py, look_cap*4.json, models/hq_mistshared.glb, models/hq_mistcap*, vault-inbox/2026-12-25-helper-mist-shared.md
+- doing: Sleeve top repair B into the live model
+- started: 2026-12-26 00:39 UTC
+- last sign of life: 2026-12-26 00:39 UTC
