@@ -58,6 +58,9 @@ The Studio lock (`tools/studio-lock.ps1`) stays as well: that one is for the cam
 - **Write progress down as you go**, after every finished step, so a chat that breaks off loses at most one step. Helpers too: small tasks, results in files.
 - If a chat was compacted anyway: say so at once.
 
+## Dead end: research further (owner, 2026-12-26)
+"any time you have a dead end research more and try to improve further". Do not stop at "it can't be done" or at a weak result: search again with other words and other sources, find the nearest way that does work, and improve what you have. Write down what you tried, so nobody repeats it. This does not lift other rules (three looking rounds, then another method; ask before publishing, buying or deleting).
+
 ## Better tools: ask for them (owner, 2026-12-24)
 "if any ai agent ever feels like they can have better tools for the job at hand, they can ask for authorisation to find and get them"
 - Any agent may ask. Say in a few lines: which tool, what it does better for this job, where it comes from, cost, size and risk. Then wait for the owner's yes; nothing is downloaded, installed, bought or signed up for before that.
