@@ -1,0 +1,1 @@
+{"base": "look_m15.json", "script": "look_s52.py", "wear": ["CrossStraps", "StickCloth"], "xsets": {"mist_acc_upper": "mist_acc_upper"}, "wtint": {"CrossStraps": "#463c38", "StickCloth": "#c6c9cf"}, "views": [[-20, 6, "stand"], [160, 8, "stand"], [-28, 8, "sprint"], [-90, 4, "stand"]], "size": [480, 560], "cols": 4, "center": [0, -0.4, 0], "span": 5.6}

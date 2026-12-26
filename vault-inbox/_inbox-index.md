@@ -211,3 +211,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-mist18]]: Mist 18, slate wrap coat with a dark edge and rope sash, moving panels, ready offline
 - [[2026-12-25-helper-mist54]]: Mist 54, tied jacket with deep hood, waist wrap with three moving hip panels, ready offline
 - [[2026-12-26-helper-mist-acc-waist]]: eleven waist and back accessories of Mist 13 to 18 (pouch, flask, bag, scroll, bandage roll, bamboo tube, rope coil, gourd, umbrella, mat, medicine case), ready offline
+- [[2026-12-26-helper-mist-acc-upper]]: six accessories of Mist 14 to 17 modelled offline (crossed straps, face mask, tied band, waist cord, stick cloth, thigh case); scarf and gloves reused
