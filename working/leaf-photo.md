@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: Leaf place, Edit: camera, clock and Atmosphere for a picture, all put back
+- doing: Overview picture of Leaf
+- started: 2026-12-26 16:19 UTC
+- last sign of life: 2026-12-26 16:19 UTC
