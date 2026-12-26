@@ -17,6 +17,10 @@ Earlier decisions: [[next-overhaul-character-stats-jutsu]]. Built parts: [[build
 - **No protection for beginners:** "academy students can be wiped".
 - **Missions are won by knocking the other side out**, not by killing them (owner: "so winning missions is by knocking them out. rather than killing them").
 
+- **Nothing of the old mission, training and rank systems is reused**: "i dont want any of the old systems they use the old map as well". New missions, made for the new map.
+- **Travel takes time:** "for the full realised version of the map you dont directly travel from village to village. it is supposed to take time to go from village to village".
+- **Chunin exam in one host village:** that travel gives "actual importance for the chunin exams to be hosted in one village requiring a genin squad to travel to the associated village".
+- Still valid from 21 December (`docs/overhaul/decisions.md`, the player journey): one in-game year = 4 real days, each year another village hosts; a scroll stage and a duel stage, total score decides; entry with enough missions and a squad; failing = wait for next year; explicit class pick in the academy; no world map. Replaced: "limited lives" (now one execution = wipe) and "academy is safe".
 ## Proposed, waits for the owner
 - P: leaving while knocked down = wipe too, or leaving would be the way out of every execution.
 - P: leaving in any other fight outside PD costs the leaver 3 levels, never below the start of the rank.
