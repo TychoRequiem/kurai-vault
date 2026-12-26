@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: vault world-art/clothing/src and models: files with 63, 64, 65; progress/clothing/stone-63..65-wip.jpg; notes helper-stone63..65
-- doing: Stone 63, 64, 65 offline in Blender
-- started: 2026-12-26 09:45 UTC
-- last sign of life: 2026-12-26 10:03 UTC
