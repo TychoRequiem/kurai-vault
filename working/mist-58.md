@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src: mist_58hd.py, gen58.py, skirt_58.py, skirt_fbx58.py, build_m58.ps1, look_m58*, pic_m58.py; models/*58*, textures v58, progress/clothing/mist-58-wip.jpg, vault-inbox/2026-12-26-helper-mist58.md
+- doing: Mist outfit 58, offline in Blender
+- started: 2026-12-26 01:21 UTC
+- last sign of life: 2026-12-26 01:21 UTC
