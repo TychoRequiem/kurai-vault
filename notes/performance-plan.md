@@ -1,9 +1,41 @@
 ---
 tags: [performance, streaming, loading]
 date: 2026-12-26
-status: static analysis done, test run in Leaf not done yet
+status: budget for the new map on top; the rest is about the old map, measuring run cancelled
 ---
 # Performance plan (map reloads, frame drops)
+
+## Budget for the new map
+Owner, 26 December: "i dont want to use this map anymore. we've decided to clear up the map and do a complete creative restart." PC only. **R** = Roblox's advice, **K** = my proposal for Kurai, not tested.
+
+| What | Limit from the first day | |
+|---|---|---|
+| Triangles, heaviest view | 800,000 (old main street: 2.24M) | R |
+| Draw calls, heaviest view | 600 (old main street: 1,014) | R |
+| Graphics card time, heaviest view | 7 ms on the owner's PC in the real game (old: 11 to 14 ms in Studio) | K |
+| Player process in the village | 2.2 GB, no growth over 10 respawns (old: 2.7 GB) | K |
+| Textures | 512 or smaller for most, 1024 only for large surfaces; one tileable set per material, colour through `SurfaceAppearance.Color` | R |
+| Different meshes per village | 300 (old: 1,108, of which 543 used once) | K |
+
+**Building rules**
+- **Instancing:** upload a mesh once and copy it in Studio. Same mesh + same SurfaceAppearance = one draw call (R).
+- **Structure:** one Model per house or prop group, under about 64 studs, neighbours together, static things apart from things that move. No giant Models, no Folders where SLIM must work (R).
+- **Far versions:** SLIM on houses, cliffs and tree groups, not on small props (R; beta, so try it on the first house). RenderFidelity Automatic.
+- **Lights and shadows:** lamps without shadows; CastShadow off on small parts; measure the first street with GlobalShadows on and off (K).
+- **Collision:** Box or Hull; Precise only where you walk or climb on the shape. Decoration without collision, touch and query.
+- **Streaming:** min 64, target 1024, StreamOutBehavior Opportunistic, ModelStreamingBehavior Improved, PauseOutsideLoadedArea (R). Set them before building, so scripts are tested with them.
+- **Place:** build near (0, 0, 0), with the SpawnLocations inside the village. Nothing left over far away.
+- **Check:** first house, first street, then every district: Shift+F2 in the heaviest view, F9 for memory. Over the limit = fix before building on.
+
+**Faults in the scripts: fix them whatever the map is**
+1. `StarterCharacterScripts.Jin` copies `JinBeastCage` (2,874 objects) into the world at every spawn; I found nothing that removes it. Take both out, with the two `JinMeditate`.
+2. Spawning: `LoadCharacter` uses the far SpawnBox. Put the spawn in the village; before `LoadCharacter`, load that area (`ChooseName` 96, `QoL_Server` 70, `Misc.Respawn` 80). Details: section 5, step 1.
+3. `tilting test`` changes `RootJoint.C0` every frame, and `Tilt` runs next to it: make it one script, through `Motor6D.Transform`.
+4. `EconomyManager` reads shop prices one by one (320 to 856 throttled reads per test start): one record for all prices.
+5. Dead ids asked for at every start: 6670282148, 147722165, 147722098, 6002235044, 614009996 (in the owner's log), 12124872034.
+6. The loading screen preloads the whole Workspace: use `tools/patch_loading.luau` (written, not tested).
+
+**Everything below is about the old map.** Its measuring run was cancelled. Still useful: the causes in section 1 and the two-minute check in section 6.
 
 Owner: "the game sometimes fully reloads the map, im also getting framedrops that i wasnt in the base game".
 Leaf only, read only, nothing changed. **P** = proven (code, count or log), **L** = likely, **G** = guess. Clean-up rounds stay in [[cleanup-old-systems]].
