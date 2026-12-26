@@ -219,3 +219,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-waffles-clan-jutsu]]: clan jutsu, what is there and a proposal; players cannot learn them any more
 - [[2026-12-26-helper-mist-set10]]: set 10 in main: Mist 16, 17, 18 with accessories, new top of the striped sleeve; ids, assets, undo, faults
 - [[2026-12-26-helper-mist56]]: Mist 56 (fish seller) ready offline: crossed top, long apron with bones, boots; 8,270 triangles, sheet v56, ids, what is left for Studio
+- [[2026-12-26-helper-mist55]]: Mist 55 (slate high-neck top, half skirt with bones) ready offline; 7,060 triangles, sheet v55, room for the shoulder guard, ids, what is left for Studio
