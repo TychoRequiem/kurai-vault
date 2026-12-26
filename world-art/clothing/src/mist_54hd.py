@@ -13,7 +13,7 @@ SF, SB = .32, .52; TA, TB = SF - .02, 4 - SB - .04          # side panels reach 
 def asdye(h):
     """painted colour that ends up the same in the game as white cloth with dye h (undoes pre() of cloth.py)"""
     li = lambda v: np.where(v > .04045, ((v + .055) / 1.055) ** 2.4, v / 12.92); f = np.array([1.0, .985, .945]); q = np.clip(li(CL.pre(rgb(CLO))) * li(rgb(h)), 0, 1); q = np.where(q > .0031308, 1.055 * q ** (1 / 2.4) - .055, 12.92 * q); q = (q / f) ** (1 / CL.GAM); l = (q * [.30, .59, .11]).sum(); q = np.clip(l + (q - l) / CL.SAT, 0, 1); return '#%02x%02x%02x' % tuple(int(round(v * 255)) for v in q)
-DARK, TRIM, CORD = asdye('#363f50'), asdye('#2b3444'), asdye('#2b3444')          # waist wrap (as the trousers); bands and edges; ties and cords (dyes of sets 9 and 10). Painted cloth: c.Cl = 1, or hq.put makes it smooth as leather and it shines brown in the sun (as 18)
+DARK, TRIM, CORD = '#1a2d50', '#0a1b38', '#0a1b38'          # KuraiMistSet11: bluer than asdye('#363f50') and asdye('#2b3444'), which came out brown in the game (as 18).   waist wrap (as the trousers); bands and edges; ties and cords (dyes of sets 9 and 10). Painted cloth: c.Cl = 1, or hq.put makes it smooth as leather and it shines brown in the sun (as 18)
 at_ = lambda q, y: float(np.interp(-np.mean(y), [-a for a, _ in q], [b for _, b in q]))
 XO = lambda y: at_([(YT, .555), (YJ, .565), (YB, .665)], y)          # half of the opening in front
 OF = lambda y: at_([(YT, .100), (YJ, .108), (-1.0, .158), (-1.4, .200), (YB, .236)], y)          # side panels: distance in front, and at the side

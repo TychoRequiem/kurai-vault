@@ -85,6 +85,13 @@ ClothMotion.Garments = {
 	HighVestBack = { Bones = "VB_c%d_r%d", Side = 1, Rows = 2, Follow = 1 },
 	TideCoatFront = { Bones = "TCF_c%d_r%d", Side = -1, Follow = 1 },
 	TideCoatBack = { Bones = "TCB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95 },
+	-- KuraiMistSet11 2026-12-26: Mist 54, hip panels (hinge at -.70); Mist 55, half skirt round the right leg; Mist 56, long apron
+	WrapPanelR = { Bones = "HR_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
+	WrapPanelL = { Bones = "HL_c%d_r%d", Side = -1, Columns = 2, Rows = 3, Follow = 1 },
+	WrapPanelBack = { Bones = "HB_c%d_r%d", Side = 1, Rows = 3, Follow = 1, Air = 0.95 },
+	HalfSkirtFront = { Bones = "HF_c%d_r%d", Side = -1, Columns = 2, Follow = 1 },
+	HalfSkirtBack = { Bones = "HB_c%d_r%d", Side = 1, Columns = 2, Follow = 1, Air = 0.95 },
+	LongBibSkirt = { Bones = "LB_c%d_r%d", Side = -1, Follow = 1, Tail = 0.36 },
 	-- Leaf 44: wrap dress and apron, .03 apart on the same grid
 	WrapSkirtFront = { Bones = "WF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54, Edge = 0.05 },
 	WrapSkirtBack = { Bones = "WB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Air = 0.95 },

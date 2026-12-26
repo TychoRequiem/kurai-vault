@@ -9,16 +9,16 @@ A = SU.A; Q = A.Q = 'mist_acc11'; SETS.clear()
 A.SPEC = SPEC = dict(pl1=(92, 48, 6.6), pl2=(88, 30, 6.6), stp=(64, 9, 6.6), riv=(20, 20, 5), str=(150, 9, 7), lop=(24, 9, 8), rng=(20, 20, 5), lac=(64, 6, 7), shn=(44, 44, 9), shb=(24, 24, 5), crd=(96, 6, 7), rop=(128, 10, 6.6),
                      msk=(32, 72, 9), brc=(128, 36, 6.6), spl=(30, 7, 9), bam=(32, 20, 9), wea=(80, 80, 8), rim=(128, 10, 7), grp=(96, 8, 7), twl=(26, 36, 11), knt=(24, 24, 6))
 A.AT = A.layout(); print('sheet used to y', max(A.AT[n][1] + SPEC[n][1] * SPEC[n][2] for n in SPEC))
-IRON, DULL, NAVY, BAMB, WOOD, LEA = '#59626f', '#8d9298', '#141d2c', '#94845f', '#ad9f87', '#463c38'          # NAVY = painted the same as a dye of #2b3444 (asdye in mist_54hd.py)
+IRON, DULL, NAVY, BAMB, WOOD, LEA = '#40536e', '#8d9298', '#141d2c', '#94845f', '#9c7f58', '#463c38'          # KuraiMistSet11: iron and wood seen in the game light: #59626f came out beige, #ad9f87 cream; NAVY = painted the same as a dye of #2b3444 (asdye in mist_54hd.py)
 def quiet(c, k=.12):
     f = c.noise; c.noise = lambda *a: f(*a) * (k if max(a) >= 2.5 else 1.)
 def iron(c, m=1.):
-    """dull dark iron: a few broad hammer marks and thin scratches; only a quarter metal, so it stays the same grey in every light"""
-    c.M = np.maximum(c.M, .25 * m); c.H += .10 * c.noise(5, 6) * m; c.C = np.clip(c.C * (1 + ((.045 * c.noise(7, 9) + .02 * c.noise(1.4, 1.4)) * m)[..., None]), 0, 1)
+    """dull dark iron: a few broad hammer marks and thin scratches; only an eighth metal, so it stays the same grey in every light"""
+    c.M = np.maximum(c.M, .12 * m); c.H += .10 * c.noise(5, 6) * m; c.C = np.clip(c.C * (1 + ((.045 * c.noise(7, 9) + .02 * c.noise(1.4, 1.4)) * m)[..., None]), 0, 1)
 def scratch(c, n, sd, x0, x1, y0, y1):
     r = np.random.default_rng(sd)
     for x, y in zip(r.uniform(x0, x1, n), r.uniform(y0, y1, n)): d, _, _ = c.dist([(x, y), (x + r.uniform(3, 9), y + r.uniform(-4, 2))]); c.D *= 1 + .20 * np.exp(-(d / .22) ** 2)
-def done_iron(p, a, b): cel(p.c, .14); p.done(weave=0, dirt=.04, wear=.30, sun=.14, relief=1.4, rough=lerp(.70, .50, np.clip(p.c.M / .25, 0, 1)), pad=14, shade=lerp(a, b, p.c.y / p.c.h))
+def done_iron(p, a, b): cel(p.c, .14); p.done(weave=0, dirt=.04, wear=.30, sun=.14, relief=1.4, rough=lerp(.70, .62, np.clip(p.c.M / .12, 0, 1)), pad=14, shade=lerp(a, b, p.c.y / p.c.h))
 def leatheredge(c, e, w=3.4):
     """leather binding, e = distance from the edge"""
     m = sstep(w + .2, w - .2, e); c.layer(m, HIDE, 1.2, tint=1, shadow=.6, sr=1.6); c.M *= 1 - m; c.H += .5 * np.sin(np.pi * S01(e / w)) ** .6 * m; c.D *= 1 - .34 * np.exp(-((e - w - .1) / .45) ** 2); return m
