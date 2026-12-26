@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: vault missions/ (new files for lessons), notes/classes/progression-design.md, notes/classes/build-progression.md; nothing in Studio yet
+- doing: Academy lessons and class choice, written offline
+- started: 2026-12-26 18:17 UTC
+- last sign of life: 2026-12-26 18:17 UTC
