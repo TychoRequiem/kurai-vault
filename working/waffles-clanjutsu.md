@@ -2,4 +2,4 @@
 - where: main: ReplicatedStorage.Kurai.InkClans and InkBolts, ServerStorage.KuraiCombatOld (backups); vault jutsufx/ink/, progress/jutsu/
 - doing: Stormblood (Rai cloak): more like real lightning
 - started: 2026-12-26 01:00 UTC
-- last sign of life: 2026-12-26 01:00 UTC
+- last sign of life: 2026-12-26 18:58 UTC
