@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: main Studio: only Workspace.KuraiGalleryTest, camera; progress/jutsu/waffles
-- doing: photographs SmexyWaffles' jutsu
-- started: 2026-12-26 09:35 UTC
-- last sign of life: 2026-12-26 09:35 UTC
