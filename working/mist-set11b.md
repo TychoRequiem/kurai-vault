@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: vault: world-art/clothing/src/mist_acc11.py, models/hq_mist_acc11_* maps, src/studio/cloth-motion/dry-test/garments.js
-- doing: iron of Mist 55 darker and cooler
-- started: 2026-12-26 01:33 UTC
-- last sign of life: 2026-12-26 01:33 UTC
