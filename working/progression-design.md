@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: vault: notes/classes/progression-design.md, one line in notes/notes-index.md
+- doing: Progression rules agreed with the owner
+- started: 2026-12-26 15:23 UTC
+- last sign of life: 2026-12-26 15:23 UTC
