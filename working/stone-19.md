@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing: own files with 19 / v19 (src/stone_19*, gen19, skirt_19*, build_t19, pic_t19, models/hq_stone19*, textures v19), progress/clothing/stone-19-wip.jpg, vault-inbox/2026-12-26-helper-stone19.md
+- doing: Models outfit Stone 19 offline in Blender
+- started: 2026-12-26 09:13 UTC
+- last sign of life: 2026-12-26 09:13 UTC
