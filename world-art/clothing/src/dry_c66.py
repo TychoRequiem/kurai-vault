@@ -4,7 +4,9 @@ import os, sys, shutil, subprocess, json, tempfile
 H = os.path.dirname(os.path.abspath(__file__)); M = os.path.dirname(H) + '/models'; T = tempfile.gettempdir() + '/cloth-dryc66'; C = T + '/a/b/c/d/cloth-motion'; nr = sys.argv[1]
 ENTRIES = {'67': '''	CloudTabardFront = { Bones = "TBF_c%d_r%d", Side = -1, Follow = 1, Margin = 0.24 },
 	CloudTabardBack = { Bones = "TBB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95, Margin = 0.24 },
-''', '68': ''''''}
+''', '68': '''	CloudPleatSkirtFront = { Bones = "PSF_c%d_r%d", Side = -1, Follow = 1, Edge = 0.05 },
+	CloudPleatSkirtBack = { Bones = "PSB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95, Edge = 0.05 },
+'''}
 if __name__ == '__main__':
     shutil.rmtree(T, ignore_errors=True); shutil.copytree(H + '/studio/cloth-motion', C); p = C + '/ClothMotion.luau'; s = open(p, encoding='utf8').read(); a = 'ClothMotion.Garments = {\n'; assert s.count(a) == 1; open(p, 'w', encoding='utf8').write(s.replace(a, a + ENTRIES[nr]))
     D = json.load(open(f'{M}/cloud{nr}_bones.json')); p = C + '/dry-test/garments.js'; s = open(p, encoding='utf8').read(); a = 'const SETS = [\n'; assert s.count(a) == 1; open(p, 'w', encoding='utf8').write(s.replace(a, a + f"\t['Cloud {nr}', 'cloud{nr}_bones.json', " + json.dumps({d['part']: d['file'] for d in D}) + '],\n'))
