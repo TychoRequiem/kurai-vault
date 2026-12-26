@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: .gitignore (his jutsu clips), VFX.md (one section)
+- doing: Lets SmexyWaffles' clips through to the vault
+- started: 2026-12-26 09:41 UTC
+- last sign of life: 2026-12-26 09:41 UTC
