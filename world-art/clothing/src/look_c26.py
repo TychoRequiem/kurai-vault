@@ -1,0 +1,8 @@
+﻿"""look_c26.py: look_clshared.py (trouser legs with bones that hang from the leg) together with the moving panels of models/cloud<nr>_mesh.npz and _pose.npz, as look_c25.py; also the steps with the LEFT leg in front (sprint2, walk2, slide2, kick2). json as look_clshared, plus "moving": "26", "sheet": [w, h]"""
+import os, sys, json
+H1 = os.path.dirname(os.path.abspath(__file__)); SH = json.load(open(sys.argv[-1])).get('sheet', [2048, 2048]); q_ = open(H1 + '/look_4344.py', encoding='utf8').read()
+PA = q_[q_.index('PN = {}\n'):q_.index("print('TRIS'\"\"\", 1)")].replace('leaf{nr}m', 'cloud{nr}').replace("Z[n + '_UV'] / 2048.", f"Z[n + '_UV'] / np.array({[float(v) for v in SH]})").replace('def swing(k):', 'def panelshow(k):')
+def panels_(s):
+    for a, b in (("def only(d):", PA + "def only(d):"), ("ANG = dict(", "ANG = dict(sprint2={'Right Leg': (-48, 0), 'Left Leg': (62, 0), 'Right Arm': (55, 6), 'Left Arm': (-50, -6)}, walk2={'Right Leg': (-26, 0), 'Left Leg': (26, 0), 'Right Arm': (22, 0), 'Left Arm': (-22, 0)}, slide2={'Right Leg': (18, 8), 'Left Leg': (82, -10), 'Right Arm': (40, 35), 'Left Arm': (-35, -25)}, kick2={'Right Leg': (-12, 0), 'Left Leg': (112, -4), 'Right Arm': (45, 30), 'Left Arm': (-30, -30)}, "), ("pose(ps); swing(ps);", "pose(ps); swing(ps); panelshow(ps);")): assert s.count(a) == 1, (a, s.count(a)); s = s.replace(a, b)
+    return s
+t_ = open(H1 + '/look_clshared.py', encoding='utf8').read(); a = 's = more(s); __file__'; assert t_.count(a) == 1; __file__ = H1 + '/look_clshared.py'; exec(compile(t_.replace(a, 's = panels_(more(s)); __file__'), __file__, 'exec'))
