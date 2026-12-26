@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: main: ServerScriptService.Kurai (StatsService, StatsBootstrap, new ProgressionService), reward lines in ServerStorage.Trainings, PlayerInteraction.MissionQueueSystem, PlayerInteraction.Economy.EconomyManager, Services.DamageService; vault notes/classes/build-progression.md
+- doing: Levels, XP, jutsu points and stat gain
+- started: 2026-12-26 14:50 UTC
+- last sign of life: 2026-12-26 14:50 UTC
