@@ -10,8 +10,8 @@
 | 14 | Stick Cloth | `acc_hair_stickcloth` | Hair | StickCloth (Head) | 370 | #c6c9cf |
 | 15 | Thigh Case (right) | `acc_legs_thighcase` | Leg gear | ThighCase (Right Leg) | 364 | #c6c9cf |
 
-- **NoseCloth, second version (26 December): `models/hq_mist_nosecloth.glb` counts, NOT the NoseCloth inside `hq_mist_acc_upper.glb`** (that one covers too little; leave it out of the Kit). Centre and size: `models/mist_nosecloth_parts.json` (Head, 0, -.1950, .0174). It uses the maps of `hq_mist_acc_upper`; that sheet, its UV places and the other five parts are unchanged. Source `src/mist_nosecloth.py`, picture `progress/clothing/mist-16-nosecloth.jpg` (`look_mau_16n.json`, `pic_nose.py`).
-  - Upper edge: head y .105 on the nose, about .02 to .03 under the eyes. The eyes of the game end at about y .06, the mouth is at about -.24 (from `faces/png` and the picture of the heads in the game). This is higher than the present masks (BreathMask -.05 on the nose, -.125 under the eyes). Lower edge -.495 (torso 1.005).
+- **NoseCloth, final version (26 December, approved by the coordinator): `models/hq_mist_nosecloth.glb` counts, NOT the NoseCloth inside `hq_mist_acc_upper.glb`** (that one covers too little; leave it out of the Kit). Centre and size: `models/mist_nosecloth_parts.json` (Head, 0, -.2425, .0216). It uses the maps of `hq_mist_acc_upper`; that sheet, its UV places and the other five parts are unchanged. Source `src/mist_nosecloth.py`, picture `progress/clothing/mist-16-nosecloth.jpg` (`look_mau_16n.json`, `pic_nose.py`).
+  - Upper edge: head y .105 on the nose, about .02 to .03 under the eyes. The eyes of the game end at about y .06, the mouth is at about -.24 (from `faces/png` and the picture of the heads in the game). This is higher than the present masks (BreathMask -.05 on the nose, -.125 under the eyes). Lower edge in front -.59 (torso .91), against the chin; beside and behind -.52 to -.27.
 - **Sheet:** one new one, `hq_mist_acc_upper_*`, half height: 2048 x 1024 source, **1024 x 512 in the game**.
 - **Files:** `world-art/clothing/src/mist_acc_upper.py`, `build_mau.ps1 [-Paint] [-NoBuild] [-Looks '17','16',..]` (names in quotes), `look_mau.py` (can also load the old accessories of `world-art/accessories`: "gear"), `look_mau_make.py`, `pic_mau.py`, `gen_mau.py` (part list), `surf_mau.py` (measures how far finished cloth stands off the body); `models/hq_mist_acc_upper.glb`, `mist_acc_upper_parts.json`.
 - **Dyes:** straps, cloth, cord and linen take the dye. Always the same: ring and plates #8d9298, wood #7d6a55, case #463c38.
@@ -46,7 +46,7 @@
 
 ## Small faults
 - **16, sprint:** the ends of both ties come out at the foot of the collar behind when the head tips back.
-- **16, sprint:** a strip of chin shows between the Nose Cloth and the collar when the head tips back; the lower edge may not go under torso y 1.0.
+- **16, sprint:** a very small bit of chin shows in the V of the collar under the Nose Cloth when the head tips back.
 - The new Nose Cloth was not tried on 17 (turtleneck); the row "on 17" and row 16 in the big picture show the first version.
 - Waist Cord over a linen wrap: sinks in at the corners of the body; same colour, hardly visible.
 - Stick Cloth: with a fringe over it the knot and part of the stick are in the hair.
