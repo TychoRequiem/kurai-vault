@@ -323,7 +323,7 @@ In all of them: full size almost at once, and the end takes at least twice as lo
 
 ### Water
 - **Movement:** arcs, then falls. Everything ends in drops.
-- **Drawing:** separate the parts: body, crest, spray [31]. White highlights are few, rounded, at the edge; small drops are a separate layer, as in Naruto and Bleach [8]. A splash starts sharp and ends in round tips [33].
+- **Drawing:** separate the parts: body, crest, spray [31]. Several blues, some darker patches for depth, foam only where water meets air [32]. White highlights are few, rounded, at the edge; small drops are a separate layer, as in Naruto and Bleach [8]. A splash starts sharp and ends in round tips [33].
 - **How the drawn water is painted** (Avatar pictures measured next to ours [M]):
 
 | | Avatar | Ours now |
