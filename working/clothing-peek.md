@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: MAIN PLACE Edit: only my own temporary folder Workspace.KuraiSneakPeek (not saved, far away at 6000,300,14000), camera and clock only while I hold tools/studio-lock.ps1; no scripts, catalog or Kit changed, no saving | DISK: progress/discord-branding/, vault-inbox/2026-12-26-discord-branding.md
+- doing: Films a clothing sneak peek for Discord
+- started: 2026-12-26 00:41 UTC
+- last sign of life: 2026-12-26 00:41 UTC
