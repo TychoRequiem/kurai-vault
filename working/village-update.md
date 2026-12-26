@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: Studio: Mist (118521070278340); vault-inbox/2026-12-26-helper-village-update.md
+- doing: Mist up to date with main, saved, not published
+- started: 2026-12-26 10:22 UTC
+- last sign of life: 2026-12-26 10:22 UTC
