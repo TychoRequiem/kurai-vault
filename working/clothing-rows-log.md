@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: WORKBOARD.md (one line at the end)
-- doing: Log
-- started: 2026-12-26 09:17 UTC
-- last sign of life: 2026-12-26 09:17 UTC
