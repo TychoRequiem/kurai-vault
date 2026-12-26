@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: Leaf Studio (108793610032865): KuraiMissions, Kurai (ClassService, CastingService, JutsuService, ProgressionService), KuraiNPC (Dialogue, Service), StarterPlayerScripts.KuraiSchoolClient, test runs; vault missions/, notes/classes
+- doing: Academy lessons and graduation: install and test
+- started: 2026-12-26 18:38 UTC
+- last sign of life: 2026-12-26 18:38 UTC
