@@ -309,24 +309,52 @@ return function(View)
 			end,
 		}
 	end
-	-- the halo: soft light that clings to every limb and drifts up slowly. Most of it stands behind him, so it shows round his outline and his face and clothes stay clear
-	local function halo(parts)
+	-- the aura: it pours up off him ("make the aura radiate off you upwards not just a little mist around you"). A thin still glow on the skin, wisps that tear loose from every limb and shoot up,
+	-- and behind him two tall columns of light that run from his feet to far over his head. Everything stands behind him, so his face and clothes stay clear
+	local DEEP = C(22, 72, 246)
+	local function aura(host, root, parts)
 		local list = {}
+		local function put(p, name, color, o)
+			local e = Instance.new("ParticleEmitter")
+			e.Texture, e.Color, e.LightEmission, e.LightInfluence, e.ZOffset = FX.Sheet[name], color, name == "f9glow" and 1 or 0.6, 0, o.z -- not quite pure light, or many together burn out to white
+			if name ~= "f9glow" then e.FlipbookLayout, e.FlipbookMode = Enum.ParticleFlipbookLayout.Grid4x4, Enum.ParticleFlipbookMode.OneShot end
+			e.Shape, e.ShapeStyle, e.EmissionDirection, e.SpreadAngle = Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume, Enum.NormalId.Top, Vector2.new(o.wide or 0, o.wide or 0)
+			e.Lifetime, e.Speed, e.Size, e.Transparency = NumberRange.new(o.life[1], o.life[2]), NumberRange.new(o.speed or 0), o.size, o.clear
+			-- the wisps are free: always straight up, also from an arm that swings, and they trail behind him when he runs
+			e.LockedToPart, e.VelocityInheritance, e.Acceleration, e.Squash = not o.up, o.up and 0.55 or 0, V3(0, o.up or 0, 0), NumberSequence.new(o.tall or 0)
+			e.Rotation, e.Rate, e.Parent = NumberRange.new(-(o.turn or 0), o.turn or 0), 0, p
+			table.insert(list, { e = e, rate = o.rate * (p.Name == "Head" and 0.5 or 1) })
+		end
 		for _, p in parts do
-			for _, x in { { "f9glow", 7, 2.1, 0.74, 0.5, -1.4, SKY }, { "wmist", 10, 1.8, 0.6, 2.4, -0.9, SKY }, { "wmist", 4, 1.3, 0.8, 1.6, 0.8, PALE } } do
-				local e = Instance.new("ParticleEmitter")
-				e.Texture, e.Color, e.LightEmission, e.LightInfluence, e.LockedToPart, e.ZOffset = FX.Sheet[x[1]], ColorSequence.new(x[7]), 1, 0, true, x[6]
-				if x[1] ~= "f9glow" then e.FlipbookLayout, e.FlipbookMode = Enum.ParticleFlipbookLayout.Grid4x4, Enum.ParticleFlipbookMode.OneShot end
-				e.Shape, e.ShapeStyle, e.EmissionDirection, e.SpreadAngle = Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume, Enum.NormalId.Top, Vector2.zero
-				e.Lifetime, e.Speed, e.Rotation, e.RotSpeed = NumberRange.new(0.8, 1.2), NumberRange.new(x[5]), NumberRange.new(-20, 20), NumberRange.new(-15, 15)
-				e.Size = NumberSequence.new({ NumberSequenceKeypoint.new(0, x[3] * 0.8), NumberSequenceKeypoint.new(1, x[3] * 1.15) })
-				e.Transparency, e.Rate, e.Parent = key({ 0, 1 }, { 0.3, x[4] }, { 0.6, x[4] }, { 1, 1 }), 0, p
-				table.insert(list, { e = e, rate = x[2] * (p.Name == "Head" and 0.5 or 1) })
-			end
+			put(p, "f9glow", ColorSequence.new(SKY), { rate = 7, life = { 0.8, 1.2 }, size = NumberSequence.new(2.2), clear = key({ 0, 1 }, { 0.4, 0.74 }, { 1, 1 }), z = -1.4 })
+			put(p, "wmist", ColorSequence.new(SKY, DEEP), { rate = 15, life = { 0.65, 1 }, speed = 3, wide = 38, up = 21, tall = 0.9, turn = 10, z = -0.9, size = key({ 0, 1.1 }, { 0.35, 2 }, { 1, 0.5 }), clear = key({ 0, 1 }, { 0.12, 0.42 }, { 0.6, 0.55 }, { 1, 1 }) })
+		end
+		local columns = {}
+		for k, x in { { 3.4, 7.5, 1.5, 3.2, SKY }, { 2.2, 5.5, 2.3, 2.1, SKY } } do -- half width at his feet, how high over his middle, speed, how long one picture is, colour
+			local a, b = B.spot(host), B.spot(host)
+			local m = B.strip(host, a, b, "rockHaze", 1, 1, -1.6 + k * 0.1)
+			m.LightEmission, m.Brightness, m.Color = 0.7, 1, ColorSequence.new(x[5], DEEP)
+			m.TextureMode, m.TextureLength, m.TextureSpeed = Enum.TextureMode.Wrap, x[4] * 2.4, x[3]
+			columns[k] = { a = a, b = b, beam = m, x = x, top = root.Position }
 		end
 		return {
-			draw = function(much) for _, x in list do x.e.Rate = x.rate * much end end,
-			burst = function() for _, x in list do x.e:Emit(math.ceil(x.rate * 0.7)) end end,
+			-- on: does it still make new wisps; much: how strong; t: seconds since it lit up
+			draw = function(on, much, t, dt)
+				for _, x in list do x.e.Rate = x.rate * on end
+				local flare = 1 + 0.7 * (1 - FX.ss(0, 0.5, t)) -- it shoots up when he lights up
+				for k, c in columns do
+					local goal = root.Position + V3(0, c.x[2] * flare * (1 + 0.08 * math.sin(t * 5 + k * 2)), 0)
+					c.top = V3(0, goal.Y, 0) + (c.top * V3(1, 0, 1)):Lerp(goal * V3(1, 0, 1), 1 - math.exp(-dt * 9)) -- the top comes after him: it leans back when he runs
+					local foot = root.Position - V3(0, 3, 0)
+					local lean = (c.top - foot).Unit
+					c.a.WorldCFrame, c.b.WorldCFrame = B.facing(foot, Vector3.yAxis), B.facing(c.top, lean)
+					local long = (c.top - foot).Magnitude
+					c.beam.CurveSize0, c.beam.CurveSize1 = long * 0.4, long * 0.3
+					c.beam.Width0, c.beam.Width1 = c.x[1] * 2, c.x[1] * 1.1
+					c.beam.Transparency = key({ 0, 1 }, { 0.12, 1 - 0.85 * much }, { 0.5, 1 - 0.75 * much }, { 1, 1 })
+				end
+			end,
+			burst = function() for _, x in list do x.e:Emit(math.ceil(x.rate * 0.6)) end end,
 			destroy = function() for _, x in list do x.e:Destroy() end end,
 		}
 	end
@@ -340,7 +368,7 @@ return function(View)
 		local left = d.time - age
 		local host = FX.host(root.CFrame, Vector3.one * 0.2, left + 2)
 		local set = channels(host, 3)
-		local mark, strand, glow = marks(host, d.char, parts), strands(host, root, parts), halo(parts)
+		local mark, strand, glow = marks(host, d.char, parts), strands(host, root, parts), aura(host, root, parts)
 		local hot = age < 0.5 and 1 or 0
 		local l = B.light(host, 17, 0)
 		l.Color = AIR
@@ -378,7 +406,7 @@ return function(View)
 			hot = math.max(0, hot - dt * 5)
 			mark(t + (age < 0.5 and 0 or 9), ending and t - ending, ending and 1 or much, hot)
 			strand.draw(t, much)
-			glow.draw(ending and 0 or much)
+			glow.draw(ending and 0 or much, much, age < 0.5 and t or 9, dt)
 			if not ending and t >= due then
 				due = t + r(0.5, 1.3)
 				local ok, foot = strikeFrom(root, parts, set, t, {})
