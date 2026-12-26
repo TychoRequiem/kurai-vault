@@ -12,6 +12,7 @@ def more(s):
         for q in o.data.materials[0].node_tree.nodes:
             if q.type == 'MIX' and q.blend_type == 'MULTIPLY': q.inputs[7].default_value = (*lin(c), 1)
 def swing(k):""")
+    s = s.replace("ANG = dict(", "ANG = dict(armsback={'Right Arm': (-86, 4), 'Left Arm': (-86, -4), 'Right Leg': (30, 0), 'Left Leg': (-30, 0)}, ")          # tops of the sleeves towards the front, as in the sprint of the game
     return s.replace("pose(ps); swing(ps); c = cs[0]", "pose(ps); swing(ps); only(cs[2] if len(cs) > 2 else {}); c = cs[0]")
 t = t.replace("__file__ = H", "s = more(s); __file__ = H"); exec(compile(t, H + '/look_sand.py', 'exec'))
 
