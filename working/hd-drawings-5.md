@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: clothing-drafts/2026-12-24-hd
-- doing: HD drawings Cloud 25 to 30, 66 to 71
-- started: 2026-12-26 01:22 UTC
-- last sign of life: 2026-12-26 01:22 UTC
