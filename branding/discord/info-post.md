@@ -16,8 +16,8 @@ Things will change, things will break, and progress may be reset along the way.
 Kurai is built with the help of AI: the code, and a lot of the models, animations and art. The vision, the choices and the final say are ours. If that's not for you, no hard feelings. We'd just rather you hear it from us.
 
 ## Getting in
-**Wave 0 | Invite only**
-A small first group, picked by us. We look for people who are active, honest with feedback, and can keep things to themselves.
+**Wave 0 | Open now**
+Invite 5 people to this server and you get access to closed testing. They have to be real accounts and still be here when we check.
 
 **Wave 0.5 | Applications**
 A short form. We read every one. You don't need to be the best player, we want to know why you want to be here.
