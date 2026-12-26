@@ -92,6 +92,14 @@ ClothMotion.Garments = {
 	HalfSkirtFront = { Bones = "HF_c%d_r%d", Side = -1, Columns = 2, Follow = 1 },
 	HalfSkirtBack = { Bones = "HB_c%d_r%d", Side = 1, Columns = 2, Follow = 1, Air = 0.95 },
 	LongBibSkirt = { Bones = "LB_c%d_r%d", Side = -1, Follow = 1, Tail = 0.36 },
+	-- KuraiMistSet12 2026-12-26: Mist 57, hem of the top (hinge at -.62); Mist 58, split coat, a tail per leg; Mist 59, jacket and sash ends on one grid
+	FunnelTopFront = { Bones = "NF_c%d_r%d", Side = -1, Rows = 2, Follow = 1 },
+	FunnelTopBack = { Bones = "NB_c%d_r%d", Side = 1, Rows = 2, Follow = 1 },
+	SplitCoatFront = { Bones = "SCF_c%d_r%d", Side = -1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1 },
+	SplitCoatBack = { Bones = "SCB_c%d_r%d", Side = 1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Air = 0.95 },
+	BoatJacketFront = { Bones = "BF_c%d_r%d", Side = -1, Rows = 2, Follow = 1, Tail = 0.37 },
+	BoatJacketBack = { Bones = "BB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Tail = 0.37 },
+	BoatSashEnds = { Bones = "SE_c%d_r%d", Side = -1, Rows = 2, Follow = 1, Tail = 0.37 },
 	-- Leaf 44: wrap dress and apron, .03 apart on the same grid
 	WrapSkirtFront = { Bones = "WF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54, Edge = 0.05 },
 	WrapSkirtBack = { Bones = "WB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Air = 0.95 },
