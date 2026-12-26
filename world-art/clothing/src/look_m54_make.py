@@ -1,0 +1,12 @@
+import json, os
+H = os.path.dirname(os.path.abspath(__file__)); T, D, G, L, K = '#2c4a5a', '#2f3340', '#565b6e', '#c6c9cf', '#2d313c'
+hide = [n + s for n in ('SandOpenSandal', 'SandCrossSandal', 'SandFoot', 'SandShinWrap', 'SandGatherLeg', 'SandGatherLegShort') for s in 'RL'] + [n for k in ('sandshared', 'mistshared') for n in json.load(open(H + f'/../models/{k}_parts.json'))] + ['MistMottleHip', 'MistWaistWrap', 'SandGatherHip', 'SandDress', 'SandHip', 'DressFront', 'DressBack', 'WrapPanelR', 'WrapPanelL', 'WrapPanelBack']
+use = lambda *a: [h for h in hide if not any(h in (n, n + 'R', n + 'L') for n in a)]
+B = dict(sets=['v54', 'v07', 'sandshared', 'mistshared'], tag=['mist54', 'sand07', 'sandshared', 'mistshared'], shirt='mist54_shirt.png', pants='leaf43_pants.png', shirt_tint=G, pants_tint=D, skin='#c68a63', tint={'TieJacket': T, 'TieSleeve': T, 'TieHood': T, 'CloseNeck': G, 'PanelWrap': '#ffffff', 'WrapPanelR': T, 'WrapPanelL': T, 'WrapPanelBack': T, 'LongWrap': L, 'SandGatherLeg': D, 'SandGatherLegShort': D, 'SandGatherHip': D, 'MistCordShin': L, 'MistCuffSandal': K, 'SandFoot': 'skin'},
+    hide=use('SandGatherHip', 'SandGatherLegShort', 'MistCordShin', 'MistCuffSandal', 'SandFoot'), size=[420, 640], span=6.3, center=[0, -.36, 0], game=0, cols=4, heady=0, bones='mist54_bones.json', stem='v54', panels=['WrapPanelR', 'WrapPanelL', 'WrapPanelBack'],
+    cloth=dict(walk=dict(HR=[[28, 33, 30]] * 2, HL=[[0, -3, -6]] * 2, HB=[[-3, -6, -8], [-28, -33, -30], [-28, -33, -31]]), sprint=dict(HR=[[66, 69, 60]] * 2, HL=[[2, -5, -10]] * 2, HB=[[-10, -18, -25], [-54, -58, -56], [-56, -60, -58]]), slide=dict(HR=[[126, 92, 84]] * 2, HL=[[22, 24, 15]] * 2, HB=[[-6, -10, -15]] * 3)), lean=dict(slide=dict(HR=8, HL=-10)))
+out = lambda n, **k: json.dump({**B, **k}, open(f'{H}/look_{n}.json', 'w'))
+out('m54', views=[[0, 4, 'stand'], [90, 4, 'stand'], [180, 6, 'stand'], [-32, 10, 'stand'], [-28, 8, 'walk'], [90, 4, 'sprint'], [-28, 8, 'sprint'], [165, 6, 'sprint'], [200, -6, 'sprint'], [-90, 4, 'sprint'], [-55, 8, 'slide'], [90, 4, 'slide']])
+hd = [0, 1.0, 0]; out('m54h', size=[480, 480], views=[[0, 4, 'stand', hd, 2.7], [-35, 6, 'stand', hd, 2.7], [90, 4, 'stand', hd, 2.7], [150, 12, 'stand', hd, 2.7], [0, 4, 'turn', hd, 2.7], [55, 6, 'turn', hd, 2.7], [-20, 4, 'nod', hd, 2.7], [150, 8, 'nod', hd, 2.7], [0, 4, 'up', hd, 2.7], [130, 8, 'up', hd, 2.7], [0, 2, 'stand', [0, -.3, 0], 2.6], [180, 6, 'stand', [0, -.6, 0], 2.8]])
+
+
