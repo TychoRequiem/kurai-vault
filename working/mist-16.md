@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: src/*16*.py|ps1|json, models/hq_v16*, progress/clothing/mist-16*, vault-inbox/2026-12-25-helper-mist16.md, one line in _inbox-index.md
-- doing: Mist outfit 16, offline in Blender
-- started: 2026-12-25 23:54 UTC
-- last sign of life: 2026-12-26 00:05 UTC
