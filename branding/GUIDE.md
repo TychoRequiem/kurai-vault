@@ -20,7 +20,7 @@
 | Roblox game icon | `roblox/v2/icon-play-512.png` (live, owner's choice 2026-12-22; not used: `v2/icon-512.png`, `icon-main-512.png`) |
 | Roblox thumbnails, in order | `roblox/v2/thumb-0-play-screen`, `thumb-2`, `thumb-4` (live; older set in `roblox/`) |
 | Roblox group | `roblox/group-icon-512.png` |
-| Discord | `discord/server-icon-512`, `server-banner-960x540`, `invite-splash-1920x1080`, `emoji/` |
+| Discord | `progress/discord-branding/` (owner, 2026-12-26: "without the logos"); the set in `discord/` is the old one |
 | Social media header | `social/header-1500x500.jpg` |
 
 **Owner, 2026-12-22:** never use the hooded shinobi with the K headband (`work/raw/hero.png`, `lone.png`, `splash.png`) in UI, menus or new pictures.

@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: progress/discord-branding/, vault-inbox/2026-12-26-discord-branding.md, one line in vault-inbox/_inbox-index.md
-- doing: New Discord pictures without logos
-- started: 2026-12-26 00:23 UTC
-- last sign of life: 2026-12-26 00:23 UTC
