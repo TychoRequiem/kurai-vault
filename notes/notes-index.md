@@ -58,3 +58,4 @@ Shared by all: [[plan-kit-shared]] · [[class-build-spec]]
 - Code reviews from 2026-12-20, ranked: [[reviews/summary]]. Also [[reviews/map-inspection|map inspection]] and [[reviews/remote-audit|remote audit]].
 - `archive/agent-briefs/` and `archive/old-vfx-notes/`: finished briefs and replaced effect versions
 - [[cleanup-old-systems]]: clearing old systems and faster loading (first priority, 26 December)
+- [[performance-plan]]: why the map reloads, where frame drops come from, ranked measures and first steps
