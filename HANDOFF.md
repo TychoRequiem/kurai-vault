@@ -11,7 +11,7 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 **PROGRESSION, 26 December, afternoon (newest).** Owner tunes progression step by step: decisions in `notes/classes/progression-design.md` (levels only, every execution is a wipe, travel takes time, exam in a host village).
 - **Seven base missions built and tested in Leaf, saved v262, not live:** `notes/classes/build-missions.md`, picture `progress/missions/base-missions-leaf.jpg`, code in `missions/`. Waits for the owner's remarks.
-- **Evening: the engine is in Leaf too** (see the version below), `notes/classes/build-progression.md`: stats grow by fighting and training, knock-out XP, jutsu points, old ranks stand still, every execution is a wipe, leaving while hunted or in PD as well.
+- **Evening: the engine is in Leaf too** (saved, newest version of 26 December, not live; the chakra paper is the first lesson at the academy, the teacher offers a choice of jutsu), `notes/classes/build-progression.md`: stats grow by fighting and training, knock-out XP, jutsu points, old ranks stand still, every execution is a wipe, leaving while hunted or in PD as well.
 - **Next:** 1) the owner's answer on the consequences for the executor; 2) test with two throwaway characters: execution, leaving a fight, hunted, PD; 3) thieves by the great stump; 4) the same into main (patches in `missions/`), packages, then Sand and Mist, BEFORE Leaf is updated from main; 5) class choice and graduation, exams. **Do not publish before 2.**
 - Main was closed to open Leaf; nothing in main was changed. Leaf's Studio is open.
 **NEWEST, 26 December, midday (beats every block below).**
