@@ -752,3 +752,6 @@ Undo: `ServerStorage["KuraiPathsOld_2026-12-23"]`, attributes `OrigCFrame`/`Orig
 
 
 - **Small particles of the new jutsu: Earth Wall dust, stone crumbs, water drops**, 25 December: `progress/jutsu/zonito-dust.jpg`, `zonito-crumbs.jpg`, `zonito-drops.jpg`. Undo: `ServerStorage.KuraiCombatOld.*_zonito_2026-12-25` (InkFX, InkView, InkRock, InkWater together).
+
+### Academy lessons (26 December, written, not in the game yet)
+- Chosen: four chalk drawings (`missions/art/chalk-sheet.jpg`), Juro the genin who takes the hits, genjutsu is done to the pupil, the last move is the dragon of the own element. Text in `missions/School.luau`.
