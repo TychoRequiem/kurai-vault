@@ -9,6 +9,8 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 ## 0. LATEST STATE (25 December 2026): read this first
 
+**FIRST PRIORITY, 26 December, evening.** Owner: "on very first priority right now the game has way too much bloat and old systems need to be cleared so performance can be better and the game doesnt take so long to load". Beats the line that clearing old systems is the final step. The session "Kurai progression" does this; nobody starts a second clean-up, and ask that session before you open or change main or Leaf. The academy test waits.
+
 **PROGRESSION, 26 December, afternoon (newest).** Owner tunes progression step by step: decisions in `notes/classes/progression-design.md` (levels only, every execution is a wipe, travel takes time, exam in a host village).
 - **Seven base missions built and tested in Leaf, saved v262, not live:** `notes/classes/build-missions.md`, picture `progress/missions/base-missions-leaf.jpg`, code in `missions/`. Waits for the owner's remarks.
 - **Evening: the engine is in Leaf too** (saved, newest version of 26 December, not live; the chakra paper is the first lesson at the academy, the teacher offers a choice of jutsu), `notes/classes/build-progression.md`: stats grow by fighting and training, knock-out XP, jutsu points, old ranks stand still, every execution is a wipe, leaving while hunted or in PD as well.
