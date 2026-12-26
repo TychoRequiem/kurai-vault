@@ -22,6 +22,12 @@ Note:
 
 ## To review
 
+### CLOTHING-15 Stone 60 to 65 and Cloud 25 to 30, 66 to 70 in the wardrobe
+Result: `progress/clothing/set-15.jpg` to `set-20.jpg`, main v1427 (not live). Chosen by the agent: names, dyes, which accessory goes with which look, Cloud's old Flak Vest id becomes the Straight Vest (rank vest = `flakvest.cloud`) · Backup: `KuraiCombatOld.*_stoneset15_2026-12-26`, `*_cloudset17_2026-12-26`
+- [ ] Keep
+- [ ] Change (say what)
+- [ ] Undo
+Note:
 ### PROGRESSION-1 Stats that grow, training on the fields, knock-out XP, price of jutsu
 Result: in Leaf, numbers in `notes/classes/build-progression.md`. Chosen by the agent: all amounts, which weapon uses Strength or Dexterity, the eight training spots and their lines · Backup: `KuraiCombatOld.*_growth_2026-12-26`, `*_execution_2026-12-26`
 - [ ] Keep

@@ -1,4 +1,4 @@
--- KuraiCloudSet17 2026-12-26: patch that puts Cloud 25 to 30 and 66 to 70 in the Catalog and in KuraiClothFar. Use: Cloud17(catalogSource, farSource, { s26 = id, s28 = id, s29 = id }) -> new sources
+-- KuraiCloudSet17 2026-12-26: patch that puts Cloud 25 to 30 and 66 to 70 in the Catalog and in KuraiClothFar. Use: Cloud17(catalogSource, farSource, { s26 = id, s28 = id, s29 = id }) -> new sources and the source of the module Catalog.CloudSet. The Catalog had 193,679 of the 200,000 characters a script may have in Studio, so Cloud has a module of its own
 local function once(src, find, put)
 	local a, b = string.find(src, find, 1, true)
 	assert(a, "anchor missing: " .. string.sub(find, 1, 60))
@@ -88,13 +88,13 @@ draft("Cloud", 70, {
 })
 ]==]
 -- dyes, measured in the game light (note helper-clothing-import)
-local INK = { BLACK = "#2b2b2e", WHITE = "#d0cfcb", GREY = "#959aa3", WINE = "#5f4246", CHAR = "#434448", SHIRT = "#8f97a4", SASH = "#c6c9cf", PLEAT = "#a9afba", TROU = "#8f97a4", BAND = "#c3c5ca", BALL = "#c6c9cf", SHORT = "#584349", STRAW = "#aba585" }
+local INK = { BLACK = "#2b2b2e", WHITE = "#d0cfcb", GREY = "#96979a", WINE = "#5f4246", CHAR = "#444649", SHIRT = "#8a98a8", SASH = "#c6c9cf", PLEAT = "#98a4ab", TROU = "#8a98a8", BAND = "#c3c5ca", BALL = "#c6c9cf", SHORT = "#584349", STRAW = "#aba585" }
 
 local GEAR = [==[
 -- KuraiCloudSet17 2026-12-26: the accessories of drafts 25 to 30 and 66 to 69 (world-art/clothing/src/cloud_acc.py), for everyone
 do
 	local plain = rgb(1, 1, 1)
-	DYE.cloudgrey = Color3.fromHex("#959aa3")
+	DYE.cloudgrey = Color3.fromHex("#96979a")
 	for _, id in { "band_ties.cloud", "acc_legs_togglepouch" } do
 		local has = false
 		for _, c in byId[id].Colours do has = has or c.Id == "night" end
@@ -182,6 +182,7 @@ do
 		add("PlainSleeve" .. s, { "CloudArmGuard" .. s, "CloudStripeSleeve" .. s, "CloudStripeArm" .. s, "CloudAshArm" .. s }) add("CloudArmGuard" .. s, { "Bracer" .. s, "ArmGuard" .. s, "StripeWrap" .. s, "CordWrap" .. s, "ForeWrap" .. s })
 	end
 	add("CloudArmGuardL", { "BraidCuffL", "StoneBangleL" })
+	drop("DuneCowl", { "CloudServerBlouse" }) for i = 1, 4, 3 do drop(tunics[i], { "RingPendant" }) end -- the cowl is made to lie over the blouse (70), the pendant over the tunic (29)
 	-- accessories
 	add("InkHat", Catalog.Hides.FieldHat) add("IronPlateBelt", Catalog.Hides.PouchBelt) add("LaceCincher", Catalog.Hides.PouchBelt) drop("IronPlateBelt", { "LacquerBottle" }) add("CreamPack", Catalog.Hides.FramePack) drop("CreamPack", { "SpinTop" }) add("BundleBag", Catalog.Hides.FramePack)
 	for _, name in { "HandDrum", "TeaTray" } do add(name, { "CrossStraps", "RingStrap" }) end
@@ -192,14 +193,14 @@ end
 local OWNLOOKS = [==[
 -- KuraiCloudSet17 2026-12-26: Cloud alone, the Waterfall keeps its own; flakvest = the rank vest
 OWN.Cloud = table.clone(OWN.Cloud)
-OWN.Cloud.jacket = { "Cropped Jacket", { top = "longtunic$", legs = "straightshort$", over = "jacket$", belt = "stripewrap$", feet = "boundcuff$", band = { "band_ties$", "night" }, a_hip = { "acc_hip_bells", "coal" }, a_legs = { "acc_legs_togglepouch", "cloudgrey" } } } -- Cloud 27; was "Short Jacket"
+OWN.Cloud.jacket = { "Cropped Jacket", { top = "longtunic$", legs = "straightshort$", over = "jacket$", belt = "stripewrap$", feet = "boundcuff$", band = { "band_ties$", "night" }, a_legs = { "acc_legs_togglepouch", "cloudgrey" } } } -- Cloud 27; was "Short Jacket"
 OWN.Cloud.cut = { "Open Short Jacket", { top = "crosstunic$", legs = "shortgather$", over = "cut$", feet = "boundcuff$", arms = "longwrap$", band = { "band_ties$", "night" }, a_neck = { "acc_neck_ringpendant", "linen" }, a_back = { "acc_back_bundlebag", "chalk" } } } -- Cloud 29; was "Half Wrap"
 OWN.Cloud.flak_light = { "Light Flak", { top = "shirt_train", legs = { "legs_long", "ash" }, over = { "flakvest$", "pale" }, feet = "sandals", belt = { "sash_wide", "night" }, arms = "guard1$", band = "band_head$" } }
 OWN.Cloud.flak_sash = { "Loose Flak", { top = "loose$", legs = { "legs$", "charcoal" }, over = { "flakvest$", "dark" }, feet = { "wraps", "ash" }, belt = "belt_pouch", band = "band_larm$" } }
 ]==]
 
 local LOOKS = [==[
-	Cloud = {
+{
 		{ "summit", "Crossover Top", false, { top = "vneck$", legs = "pleated$", over = "summit$", belt = "ropebelt$", feet = "opensandal$", arms = "stripearm$", band = { "band_neck$", "night" }, a_hair = "acc_hair_cordbow" }, Start = true }, -- KuraiCloudSet17: Cloud 26; was "Mountain Kimono"
 		{ "evening", "Evening Wrap", false, { top = { "vneck$", "grey" }, legs = { "pleated$", "char" }, over = { "summit$", "storm" }, belt = { "waistwrap$", "white" }, feet = "opensandal$", arms = "longwrap$", band = "band_bow$" }, Start = true }, -- KuraiCloudSet17: was "Evening"
 		{ "flak_fit", "Slant Vest", false, { top = "highneck$", legs = "shortgather$", over = "fit$", belt = "waistwrap$", feet = "shinguard$", arms = "longglove$", band = { "band_ties$", "night" }, a_hands = "acc_hands_braidcuff", a_hip = "acc_hip_lacquerflask", a_legs = { "acc_legs_togglepouch", "night" } }, Start = true }, -- KuraiCloudSet17: Cloud 25; was "Fitted Flak" from chunin, now for everyone
@@ -211,9 +212,7 @@ local LOOKS = [==[
 		{ "townsfolk", "Tea House", false, { top = "serverblouse$", legs = "pleatskirt$", over = "waistcoat$", belt = { "waistwrap$", "white" }, feet = "clothshoes$", a_hair = "acc_hair_cordpin", a_hip = "acc_hip_teapot", a_back = "acc_back_teatray" } }, -- KuraiCloudSet17: Cloud 68
 		{ "shellplates", "Shell Plates", false, { top = "highneck$", legs = { "balloon$", "white" }, belt = "waistwrap$", feet = { "boundcuff$", "night" }, arms = "armguard$", band = { "band_ties$", "night" }, a_arms = "acc_arms_shellplates", a_hip = "acc_hip_platebelt", a_legs = "acc_legs_lacquerbottle" } }, -- KuraiCloudSet17: Cloud 69
 		{ "nightcowl", "Night Cowl", false, { top = { "serverblouse$", "char" }, legs = "shortgather$", over = "softcowl$", belt = "slitskirt$", feet = "ashcuff$", arms = "ashwrap$", a_head = { "acc_head_headscarf", "night" }, a_face = { "acc_face_cloth", "coal" } } }, -- KuraiCloudSet17: Cloud 70
-	},
-}
-]==]
+}]==]
 
 local SMALL = { "CloudShinGuard", "CloudCordShin", "CloudAshShin", "CloudStripeArm", "CloudAshArm", "CloudArmGuard", "CloudPleatHip", "CloudRopeEnds", "CloudFlatBelt", "CloudAshBelt", "CloudServerBlouse", "LacquerFlask", "RingPendant", "PaperLantern", "SpinTop", "WriteBoard", "CordPin", "ClayTeapot", "ShellStrap", "LacquerBottle", "CordBow", "BraidCuff", "IronRing", "IronPlateBelt" }
 local LARGE = { "CloudRopeBelt", "CloudStripeWrap", "CloudStripeSleeve", "CloudPleatLegR", "CloudPleatLegL", "CloudPleatLeg", "CloudCropSleeve", "CloudShortSleeve", "CloudServerSleeve", "CloudLongTunicFront", "CloudLongTunicBack", "CloudCrossTunicFront", "CloudCrossTunicBack", "CloudLongCoatFront", "CloudLongCoatBack", "CloudTabardFront", "CloudTabardBack", "CloudPleatSkirtFront", "CloudPleatSkirtBack", "CloudSlitSkirtFront", "CloudSlitSkirtBack", "CloudClothShoe", "CloudPlaitRope", "ShellPlate", "LaceCincher", "HandDrum", "TeaTray", "BundleBag", "CreamPack", "InkHat" }
@@ -225,16 +224,18 @@ return function(catalog, far, shirts)
 		local v = k == "S26" and shirts.s26 or k == "S28" and shirts.s28 or k == "S29" and shirts.s29 or INK[k]
 		return assert(v, "no value for " .. k)
 	end)
+	local module = "-- KuraiCloudSet17 2026-12-26: everything of Cloud 25 to 30 and 66 to 70 for the Catalog (its parent), which is close to the size limit of a script. Data and rules only; the Catalog calls the parts in the right order\n"
+		.. "local CloudSet = {}\n\nfunction CloudSet.Pieces(add, draft, byId)\n" .. pieces .. "end\n\nfunction CloudSet.Gear(byId, gear, DYE, rgb)\n" .. GEAR .. "end\n\nfunction CloudSet.Rules(Catalog)\n" .. RULES .. "end\n\nfunction CloudSet.Own(OWN)\n" .. OWNLOOKS .. "end\n\nCloudSet.Looks = " .. LOOKS .. "\n\nreturn CloudSet\n"
 	-- after the loop that gives every village its own side-tie tunic and fitted flak: their ids must be there to take over
-	catalog = once(catalog, '\ngear("a_hair", {\n\tribbon = ', "\n" .. pieces .. 'gear("a_hair", {\n\tribbon = ')
-	catalog = once(catalog, "\n-- rogues only\n", "\n" .. GEAR .. "-- rogues only\n")
-	catalog = once(catalog, "\n-- KuraiStoneSet14: the vest a new chunin gets.", "\n" .. RULES .. "-- KuraiStoneSet14: the vest a new chunin gets.")
-	catalog = once(catalog, "\n-- KuraiMistSet10 2026-12-26: the looks of Mist with its new vest and coat;", "\n" .. OWNLOOKS .. "-- KuraiMistSet10 2026-12-26: the looks of Mist with its new vest and coat;")
+	catalog = once(catalog, '\ngear("a_hair", {\n\tribbon = ', "\n-- KuraiCloudSet17 2026-12-26: Cloud 25 to 30 and 66 to 70 have a module of their own, script.CloudSet: pieces, accessories, hide rules and looks\nlocal CloudSet = require(script.CloudSet)\nCloudSet.Pieces(add, draft, byId)\n" .. 'gear("a_hair", {\n\tribbon = ')
+	catalog = once(catalog, "\n-- rogues only\n", "\nCloudSet.Gear(byId, gear, DYE, rgb) -- KuraiCloudSet17\n-- rogues only\n")
+	catalog = once(catalog, "\n-- KuraiStoneSet14: the vest a new chunin gets.", "\nCloudSet.Rules(Catalog) -- KuraiCloudSet17\n-- KuraiStoneSet14: the vest a new chunin gets.")
+	catalog = once(catalog, "\n-- KuraiMistSet10 2026-12-26: the looks of Mist with its new vest and coat;", "\nCloudSet.Own(OWN) -- KuraiCloudSet17: Cloud alone, the Waterfall keeps its own\n-- KuraiMistSet10 2026-12-26: the looks of Mist with its new vest and coat;")
 	local a = string.find(catalog, '\tCloud = {\n\t\t{ "summit", "Mountain Kimono"', 1, true)
 	local b = a and select(2, string.find(catalog, '\n\t},\n}\n', a, true))
 	assert(a and b, "looks of Cloud not found")
-	catalog = string.sub(catalog, 1, a - 1) .. LOOKS .. string.sub(catalog, b + 1)
+	catalog = string.sub(catalog, 1, a - 1) .. "\tCloud = CloudSet.Looks, -- KuraiCloudSet17\n}\n" .. string.sub(catalog, b + 1)
 	far = once(far, "local SMALL = { ", "-- KuraiCloudSet17 2026-12-26: SMALL CloudShinGuard to IronPlateBelt, LARGE CloudRopeBelt to InkHat\nlocal SMALL = { " .. words(SMALL))
 	far = once(far, "local LARGE = { ", "local LARGE = { " .. words(LARGE))
-	return catalog, far
+	return catalog, far, module
 end
