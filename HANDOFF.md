@@ -9,6 +9,14 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 ## 0. LATEST STATE (25 December 2026): read this first
 
+**CREATIVE RESTART, 26 December, 19:20 UTC (beats everything below).** Owner: "i dont want to use this map anymore. we've decided to clear up the map and do a complete creative restart."
+- **Asked, not answered yet:** does this cover only the map, or also clothing, jutsu, missions and interface? All villages, or Leaf only? Who decides with him ("we")? **Until then nobody deletes, clears, builds or models anything.**
+- Stopped: combat filming, measuring, clean-up of the present map. **Nobody publishes.** The eleven TikToks in `progress/tiktok/` show this map: not to be posted without asking him.
+- Ways back: Leaf v277 (complete) and v279 (after clean-up 1), main v1427; live are main v1408, Leaf v258, Sand v193, Mist v161. Models and sources: `world-art/`.
+- **Does not depend on the map:** levels, stats, jutsu points, chakra paper, execution rules, tester roles and pass (`missions/`, notes `build-progression`), the people and talk system, combat. The academy lessons are written, not tested. Tied to this map: mission spots and training spots in `missions/Leaf.luau`.
+- For the new map: budget and script faults at the top of `notes/performance-plan.md`; travel between villages takes time, exam in a host village (`notes/classes/progression-design.md`).
+- **Waits for his yes:** restore of his character with `missions/restore_character.luau` (wiped in live Leaf at 18:39:20 UTC, probably by the admin panel; he must be offline, no new character first). Then: admin panel must not select yourself by default and must ask for the name before a wipe.
+
 **FIRST PRIORITY, 26 December, evening.** Owner: "on very first priority right now the game has way too much bloat and old systems need to be cleared so performance can be better and the game doesnt take so long to load". Beats the line that clearing old systems is the final step. The session "Kurai progression" does this; nobody starts a second clean-up, and ask that session before you open or change main or Leaf. The academy test waits.
 
 **OWNER'S CHARACTER (Isamu Senju, Chunin), found out by the main chat:** wiped by `Services.WIPE` in the LIVE Leaf server, 26 December 18:39:20 UTC; not by a test, the clean-up or a failed load. What set it off is not proven (best guess: "Wipe player" in the admin panel, which selects yourself by default). Restore ready: `missions/restore_character.luau`, waits for the owner's yes. **Until it is done:** tests only with SaveInStudio false (read it back in the RUNNING server), no new character on the owner's account, nobody publishes.
