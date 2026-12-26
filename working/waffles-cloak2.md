@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main: ReplicatedStorage.Kurai.InkClans, ServerStorage.KuraiCombatOld (backups), test runs; vault jutsufx/ink/, vfx-models/elemental-3d/real-lightning/, notes/jutsu-vfx/, progress/jutsu/
+- doing: Lightning Cloak: own design from real lightning; then a plan for all lightning
+- started: 2026-12-26 19:15 UTC
+- last sign of life: 2026-12-26 19:15 UTC
