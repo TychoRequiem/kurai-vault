@@ -20,7 +20,7 @@ General rules for all elements: [[stylised-vfx-guide]]. This page is only lightn
 - Earlier: "less sparkly and more realistic of lightning"; hits "boomier and loud"; charging "sparkier and longer".
 
 ## Short list to check a lightning effect against
-1. Is there a dim moment before the white one? 2. Same path while it flickers? 3. Beads at the end, not a fade? 4. Body: glow and veins, no crackle? 5. Strands to the ground: few, loose, not in a row, not linked? 6. Four blues only: `#1648f6`, `#469eff`, `#b0e4ff`, white, and white in one place. 7. Snaps from real recordings, natural pitch, none twice in a row?
+1. Is there a dim moment before the white one? 2. Same path while it flickers? 3. Beads at the end, not a fade? 4. Body: glow and veins, no crackle? 5. Strands to the ground: few, loose, not in a row, not linked? 6. A picture shown as a Decal: is its name in `View.Decals`, else it is missing at the first cast. 7. Four blues only: `#1648f6`, `#469eff`, `#b0e4ff`, white, and white in one place. 8. Snaps from real recordings, natural pitch, none twice in a row?
 
 ## Plan for the other lightning (nothing changed yet; starts after the yes on the cloak)
 Checked against the notes and code, not looked at again on film.
@@ -28,7 +28,8 @@ Checked against the notes and code, not looked at again on film.
 | Round | Jutsu | What changes | Work |
 |---|---|---|---|
 | 1. Same family as the cloak | **Thunder Skin** | arcs all over the body become glow and veins (tools of the cloak); an arc only when it leaps to somebody | small |
-| | **Thunder Tread, Storm Ram** (Rai) | veins light up in the leg or arm while charging, instead of threads from the ground | small |
+| | **Thunder Tread** (Rai) | **DONE, 26 December, main v1435** (look waits for SmexyWaffles): fern over the ground as far as it hits | |
+| | **Storm Ram** (Rai) | veins light up in the arm while charging, instead of threads from the ground | small |
 | | **Thunder Twins** | the copies: veins and glow instead of the crackling coat | small |
 | 2. The strike itself | **Thunderbolt** (approved, stays the bar), **Breaking Sky**, **Seal of Five Storms** | only a dim leader before the strike, if it is missing; check that the flicker keeps one path | small, beside the old one |
 | | **Forked Bolt, Live Wire** | flicker on one path; ends in beads | small |

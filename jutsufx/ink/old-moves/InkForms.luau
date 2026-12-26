@@ -380,14 +380,18 @@ return function(Moves, K)
 		if not arm then return end
 		arm.go(0.3, 0.35)
 		local pos = Core.groundAt(root.Position)
-		show(pos, "hit", { jutsu = j.Id, at = pos, radius = v.radius })
+		-- KuraiTreadFern 2026-12-26: first who it strikes, so everybody sees it (ends), then the blow
+		local struck, ends = {}, {}
 		for _, c in foes(char, pos, v.radius) do
 			local r = c.HumanoidRootPart
 			-- it runs over the ground: who is high in the air is out of it
 			if r.Position.Y - pos.Y < 9 and not Core.behindStone(pos + Vector3.new(0, 2, 0), c) then
-				Core.applyHit(cast, c, v.damage * cast.dmgScale, { from = pos, knockback = v.knockback, stun = v.stun })
+				table.insert(struck, c)
+				table.insert(ends, r.Position)
 			end
 		end
+		show(pos, "hit", { jutsu = j.Id, at = pos, radius = v.radius, ends = ends })
+		for _, c in struck do Core.applyHit(cast, c, v.damage * cast.dmgScale, { from = pos, knockback = v.knockback, stun = v.stun }) end
 	end
 
 	-- RAI: straight through everybody in front of him; walls, houses and other people's jutsu walls stop him

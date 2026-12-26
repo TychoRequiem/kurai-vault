@@ -294,6 +294,7 @@ end
 local flying = {}
 local FLY = {} -- by jutsu id: function(d) -> { stop = function(d) }
 View.Fly, View.Charge, View.Strike, View.Hit = FLY, {}, {}, {}
+View.Decals = {} -- names in FX.Sheet that are shown as decals, see keep
 function View.charge(d)
 	if View.Charge[d.jutsu] and d.char then View.Charge[d.jutsu](d) end
 end
@@ -456,6 +457,15 @@ local function keep(char)
 			e:Emit(1)
 		end
 	end
+	-- KuraiDecalKeep 2026-12-26: a picture on a surface takes another road into memory than the same picture in an emitter: without this the veins of the Rai
+	-- and the beads of Thunder Tread were missing at the first cast. A module that shows pictures as decals puts their names into View.Decals
+	local plate = Instance.new("Part")
+	plate.Size, plate.Transparency = V3(0.8, 0.05, 0.8), 1
+	for _, name in View.Decals do
+		local d = Instance.new("Decal")
+		d.Texture, d.Face, d.Transparency, d.Parent = FX.Sheet[name], Enum.NormalId.Top, 0.98, plate
+	end
+	hold(plate)
 	char.Destroying:Once(function() for _, p in kept do p:Destroy() end end)
 end
 

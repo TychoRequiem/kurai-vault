@@ -19,7 +19,7 @@ def blur(a, s):
     return np.fft.irfft2(np.fft.rfft2(a) * np.exp(-2 * (np.pi * s) ** 2 * (fx**2 + fy**2)), a.shape)
 
 
-def grow(seed, w, h, roots, step=7.0):
+def grow(seed, w, h, roots, step=7.0, fork=(0.42, 0.14), rim=None):
     """Arms of the same charge push each other away, so nothing may cross or touch: that alone makes the fern."""
     rng = np.random.default_rng(seed)
     P, D, par, dist, order = [], [], [], [], []
@@ -36,7 +36,7 @@ def grow(seed, w, h, roots, step=7.0):
             for turn in (0, 25, -25, 50, -50):
                 b = a + np.radians(turn)
                 q = np.array(P[i]) + step * np.array([np.cos(b), np.sin(b)])
-                if not (15 < q[0] < w - 15 and min(15, roots[0][1] - 1) < q[1] < h - 15) or abs(b - home) > (1.0 if o == 0 else 1.4):
+                if not (15 < q[0] < w - 15 and min(15, roots[0][1] - 1) < q[1] < h - 15) or abs(b - home) > (1.0 if o == 0 else 1.4) or (rim and np.hypot(q[0] - w / 2, q[1] - h / 2) > rim):
                     continue
                 A = np.array(P)
                 d = np.hypot(*(A - q).T)
@@ -50,7 +50,7 @@ def grow(seed, w, h, roots, step=7.0):
                     k = len(P) - 1
                     if rng.random() < (1, 0.95, 0.88, 0.75)[min(o, 3)]:
                         nxt.append([k, b, o, since + 1, home])
-                    if o < 2 and since >= 1 and rng.random() < (0.42, 0.14)[o]:
+                    if o < 2 and since >= 1 and rng.random() < fork[o]:
                         c = b + np.radians(rng.choice([-1, 1]) * rng.uniform(34, 56))
                         nxt.append([k, c, o + 1, 0, c])
                     break

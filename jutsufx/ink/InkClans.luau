@@ -9,7 +9,7 @@ return function(View)
 	View.Set, View.Hit = View.Set or {}, View.Hit or {}
 	local function tiltOf(up) return up.Y < 0.9998 and up.Y > 0.3 and CFrame.fromAxisAngle(Vector3.yAxis:Cross(up).Unit, math.acos(up.Y)) or CFrame.identity end
 
-	-- lightning crawls over him from the ground up, before all three
+	-- lightning crawls over him from the ground up, before Storm Ram
 	local function wake(d, limb)
 		local root = d.char:FindFirstChild("HumanoidRootPart")
 		if not root then return end
@@ -41,45 +41,7 @@ return function(View)
 			for _, x in threads do x.bolt.melt(0.2, function() return ends(x, d.time) end) end
 		end)
 	end
-	View.Charge.Rai_Tread = function(d) wake(d, { "Right Leg", "RightFoot" }) end
 	View.Charge.Rai_Ram = function(d) wake(d, { "Right Arm", "RightHand" }) end
-
-	---------------------------------------------------------------- THUNDER TREAD: one stamp; a ring of lightning runs out over the ground as far as it hits. d: at, radius
-	View.Hit.Rai_Tread = function(d)
-		local lie, ground, rock = Kit.flatOn(d.at)
-		local tilt, R = tiltOf(lie.UpVector), d.radius
-		local up = tilt.UpVector
-		View.boltBurst(ground, 6, rock)
-		B.creep(ground, tilt, R * 2.1, 0.5)
-		-- the ring: bolts from post to post that all run outwards, and spokes that follow them
-		local n, first, ring = 9, r(0, TAU), {}
-		for k = 1, n do ring[k] = B.living(FX.host(CFrame.new(ground), Vector3.one * 0.2, 1.6), 4.6, 0.7) end
-		local function post(k, far, t)
-			local a = first + k / n * TAU
-			local here = FX.ground(ground + tilt * (V3(math.cos(a), 0, math.sin(a)) * far), 4)
-			return here + up * (0.5 + 0.5 * math.abs(math.sin(k * 2.4 + t * 30)))
-		end
-		local posts = {}
-		local function set(far, t) for k = 1, n do posts[k] = post(k, far, t) end end
-		FX.run(0.26, 0, function(q, t)
-			set(math.max(R * FX.out(q, 1.7), 1), t)
-			for k, bolt in ring do bolt.draw(posts[k], posts[k % n + 1], t + k * 0.2, 0) end
-		end, function()
-			set(R, 0.26)
-			for k, bolt in ring do bolt.melt(0.32, function() return posts[k], posts[k % n + 1] end) end
-		end)
-		for k = 1, 6 do
-			task.delay(0.05 + k * 0.035, function()
-				local a = r(0, TAU)
-				local spot = FX.ground(ground + V3(math.cos(a), 0, math.sin(a)) * R * r(0.45, 0.95), 4)
-				B.land(spot + V3(0, 0.6, 0), { sparks = 4, speed = 20, hops = { { 0.02, 0.06, 3 }, { 0.14, 0.05, 2.2 } } })
-			end)
-		end
-		FX.flash(ground + V3(0, 3, 0), AIR, 40, 3.6, 0.3)
-		FX.shake(ground, 1, 0.4)
-		FX.sound(ground, "earthHit", 1, 0.7, nil, nil, nil, nil, 8)
-		FX.sound(ground, "boltThunder", 2, 0.5, 0.574, 0.5, 1.6, nil, 10)
-	end
 
 	---------------------------------------------------------------- LIGHTNING CLOAK (was Stormblood until 26 December): the clan's own state.
 	-- KuraiRealCloak 2026-12-26 (SmexyWaffles: "less sparkly and more realistic of lightning"): no stars, no splinters, no small arcs all the time. Single discharges with the paths of Thunderbolt
@@ -207,7 +169,8 @@ return function(View)
 	-- Each one gropes first, strikes white with branches, strikes again without them along the very same path, and breaks up into beads.
 	-- Pictures of the marks: vfx-models/elemental-3d/real-lightning/fern.py; the strands are Thunderbolt's own. Rules: notes/jutsu-vfx/lightning-rules.md
 	local SKY, PALE = C(20, 120, 255), C(150, 216, 255)
-	for name, id in { cfernlimb = "rbxassetid://119815717204961", cfernheart = "rbxassetid://76645315434548", chaze = "rbxassetid://833874434" } do FX.Sheet[name] = id end
+	for name, id in { cfernlimb = "rbxassetid://119815717204961", cfernheart = "rbxassetid://76645315434548", chaze = "rbxassetid://833874434", ctreadhot = "rbxassetid://76077929555281", ctreadember = "rbxassetid://78333293153235" } do FX.Sheet[name] = id end
+	for _, name in { "cfernlimb", "cfernheart", "ctreadhot", "ctreadember" } do table.insert(View.Decals, name) end
 	FX.Sound.cloakHum = 838152983
 	local SIDES = { Enum.NormalId.Front, Enum.NormalId.Back, Enum.NormalId.Left, Enum.NormalId.Right }
 	local LATER = { Torso = 0, UpperTorso = 0, LowerTorso = 0.12, ["Left Arm"] = 0.14, ["Right Arm"] = 0.14 } -- seconds after the heart; legs last
@@ -224,7 +187,7 @@ return function(View)
 		end
 		return V3(w + 0.12, p.Size.Y, d + 0.12)
 	end
-	local function marks(host, char, parts)
+	local function marks(host, char, parts, late)
 		local list = {}
 		for _, p in parts do
 			if p.Name == "Head" then continue end -- his face stays his own
@@ -241,7 +204,7 @@ return function(View)
 				faces[i] = d
 			end
 			box.Parent = host
-			table.insert(list, { faces = faces, late = LATER[p.Name] or 0.24, k = -1 })
+			table.insert(list, { faces = faces, late = late or LATER[p.Name] or 0.24, k = -1 })
 		end
 		-- t: seconds since they woke; back: seconds since they began to die (or nil); hot 0..1: he is struck or strikes
 		return function(t, back, much, hot)
@@ -430,6 +393,92 @@ return function(View)
 				task.delay(0.6, function() FX.stop(run) end)
 			end,
 		}
+	end
+
+	---------------------------------------------------------------- THUNDER TREAD: one stamp, and the ground carries it. d: at, radius, ends (whom it struck)
+	-- KuraiTreadFern 2026-12-26 (SmexyWaffles: "start with another base clan move", in the style of the cloak): the veins wake in his leg; the stamp drives a fern of lightning over the ground, as real
+	-- strikes leave it there, exactly as far as it hits; it strikes twice along the same paths and breaks up into beads. Out of it a bolt leaps into everybody it struck.
+	-- Pictures: vfx-models/elemental-3d/real-lightning/tread.py
+	View.Charge.Rai_Tread = function(d)
+		local root = d.char:FindFirstChild("HumanoidRootPart")
+		local leg = {}
+		for _, n in { "Right Leg", "RightUpperLeg", "RightLowerLeg", "RightFoot" } do table.insert(leg, d.char:FindFirstChild(n)) end
+		if not root or #leg == 0 then return end
+		local down = d.time + 0.3 -- the light stays in his leg until just after the stamp
+		local host = FX.host(CFrame.new(leg[1].Position), Vector3.one * 0.2, down + 1)
+		local mark, l = marks(host, d.char, leg, 0), B.light(host, 11, 0)
+		-- a picture that nothing shows may have left the graphics card (InkView.keep). The fern is big and there for a blink only: so it is drawn now already, all but clear, under him
+		local early = FX.host(CFrame.new(FX.ground(root.Position, 2) + V3(0, 0.1, 0)), V3(24, 0.05, 24), down + 0.8)
+		for _, name in { "ctreadhot", "ctreadember" } do
+			local p = Instance.new("Decal")
+			p.Texture, p.Face, p.Transparency, p.Parent = FX.Sheet[name], Enum.NormalId.Top, 0.98, early
+		end
+		l.Color = AIR
+		FX.sound(root.Position, "boltCoil", 1.1, 0.75, 0.13, d.time, 0.3, d.time * 0.8)
+		FX.sound(root.Position, "arcSteel", 1.1, 1, 1.46, d.time, 0.1)
+		FX.run(down + 0.6, 0, function(_, t)
+			if not leg[1].Parent then return end
+			host.CFrame = CFrame.new(leg[1].Position)
+			local hot = FX.ss(d.time * 0.4, d.time, t) * (1 - FX.ss(down, down + 0.25, t))
+			mark(t, t > down and t - down or nil, 1, hot)
+			l.Brightness = 2.4 * hot
+		end, function() host:Destroy() end)
+	end
+
+	-- how bright the fern is: { seconds, 0..1 }; dark for a blink, then the second stroke along the very same paths
+	local FERN = { { 0, 1 }, { 0.15, 1 }, { 0.16, 0 }, { 0.2, 0 }, { 0.201, 1 }, { 0.27, 0.9 }, { 0.34, 0 } }
+	View.Hit.Rai_Tread = function(d)
+		local lie, ground = Kit.flatOn(d.at)
+		local tilt, R = tiltOf(lie.UpVector), d.radius
+		local up = tilt.UpVector
+		local fern = FX.host(CFrame.new(ground + up * 0.14) * tilt * CFrame.Angles(0, r(0, TAU), 0), V3(1, 0.05, 1), 2)
+		local pics = {}
+		for i, name in { "ctreadember", "ctreadhot" } do
+			local p = Instance.new("Decal")
+			p.Texture, p.Face, p.ZIndex, p.Transparency, p.EmissiveStrength, p.Parent = FX.Sheet[name], Enum.NormalId.Top, i, 1, i == 2 and 2 or 1.2, fern
+			pics[i] = p
+		end
+		FX.run(1.35, 0, function(_, t)
+			local far = 2 * R * math.max(FX.out(t / 0.11, 2.2), 0.08)
+			fern.Size = V3(far, 0.05, far)
+			pics[2].Transparency = 1 - math.min(power(FERN, t), 1)
+			pics[1].Transparency = 1 - FX.ss(0.14, 0.2, t) * (1 - FX.ss(0.55, 1.3, t))
+			pics[1].EmissiveStrength = 1.2 * (1 - 0.7 * FX.ss(0.4, 1.2, t))
+		end, function() fern:Destroy() end)
+		-- into everybody it struck, and a few that find nobody and end in the air
+		local host = FX.host(CFrame.new(ground), Vector3.one * 0.2, 2)
+		local set, goals = channels(host, 11), {}
+		for i, at in d.ends or {} do
+			if i > 4 then break end
+			local flat = (at - ground) * V3(1, 0, 1)
+			local from = FX.ground(ground + flat - (flat.Magnitude > 0.1 and flat.Unit or V3(1, 0, 0)) * math.min(3.6, flat.Magnitude * 0.7), 4)
+			table.insert(goals, { when = 0.11 * math.min(flat.Magnitude / R, 1), from = from, to = at + V3(0, 1, 0), hit = true })
+		end
+		for _ = 1, 3 do
+			local a, far = r(0, TAU), r(0.35, 0.85) * R
+			local from = FX.ground(ground + V3(math.cos(a), 0, math.sin(a)) * far, 4)
+			table.insert(goals, { when = r(0.05, 0.3), from = from, to = from + V3(r(-1.5, 1.5), r(2.4, 4), r(-1.5, 1.5)) })
+		end
+		FX.run(1.2, 0, function(_, t)
+			for _, g in goals do
+				if g.done or t < g.when then continue end
+				g.done = true
+				set.fire(t, function() return g.from end, function() return g.to end, { wide = g.hit and 0.95 or 0.55, weak = not g.hit })
+				-- twice into whoever is struck, from two sides
+				if g.hit and not g.again then table.insert(goals, { when = g.when + 0.09, from = FX.ground(g.from + V3(r(-2, 2), 0, r(-2, 2)), 4), to = g.to - V3(0, 1.4, 0), hit = true, again = true }) end
+				if g.hit then
+					FX.flash(g.to, AIR, 16, 3, 0.25)
+					if not g.again then spit(g.to, 1.3) end
+				end
+			end
+			set.draw(t, 1)
+		end, function() host:Destroy() end)
+		FX.flash(ground + V3(0, 3, 0), AIR, 42, 3.8, 0.32)
+		FX.shake(ground, 1, 0.4)
+		FX.sound(ground, "earthHit", 1, 0.7, nil, nil, nil, nil, 8)
+		FX.sound(ground, "boltCrack", 1.1, 0.8, 0.03, 0.07, 0.18, nil, 4)
+		FX.sound(ground, "boltThunder", 2, 0.5, 0.574, 0.5, 1.6, nil, 10)
+		task.delay(0.2, spit, ground, 1.2)
 	end
 
 	---------------------------------------------------------------- STORM RAM: he is gone, and he is there: one thick bolt along his whole way. d: from, to, ends (whom he ran through)
