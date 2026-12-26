@@ -10,17 +10,17 @@ General rules for all elements: [[stylised-vfx-guide]]. This page is only lightn
 | Later strokes use the same path and mostly have **no** branches [2] | It flickers: branched (`rbolt`), then bare (`rcore`) **with the same number**, so along the same path. Never a new path inside one strike |
 | While it cools the channel breaks up into glowing beads [3] | It ends in `rember` of that number: beads, no fading |
 | Before anything strikes, points and edges of a charged thing glow softly, blue [4] | A body that is charged **glows, it does not spark** |
-| Streamers of a Tesla coil end in the air [5] | Lightning that belongs to a person ends in the air. It touches the ground only where it hits something |
+| Streamers of a Tesla coil end in the air [5] | Bolts that leap off a person end in the air. A few loose strands may run into the ground, each from another place |
 | On skin and other surfaces it leaves a fern, the Lichtenberg figure; branches of one charge push each other away and never cross. Bolts branch little (fractal dimension about 1.2), these figures densely (about 1.8) [6, 7] | The veins (`fern.py`). Our own mark: use it where lightning lives **in** something: a body, a trap, a seal |
 
 ## SmexyWaffles' verdicts
 - "i like the veins idea". "the sound is perfect" (cloak: low hum, real arc snaps at their own pitch, never one clip at random pitches).
-- "dont make it like a web connecting to the ground": no strands to the floor, no arcs from strand to strand.
+- "dont make it like a web connecting to the ground", then "make it less like a cape but keep some strands going down into the ground": two or three strands at a time, from different places, never in a row, never linked, no sheet between them.
 - "the part on the body should be less sparky and more aura like".
 - Earlier: "less sparkly and more realistic of lightning"; hits "boomier and loud"; charging "sparkier and longer".
 
 ## Short list to check a lightning effect against
-1. Is there a dim moment before the white one? 2. Same path while it flickers? 3. Beads at the end, not a fade? 4. Body: glow and veins, no crackle? 5. Does anything touch the ground that does not hit it? 6. Four blues only: `#1648f6`, `#469eff`, `#b0e4ff`, white, and white in one place. 7. Snaps from real recordings, natural pitch, none twice in a row?
+1. Is there a dim moment before the white one? 2. Same path while it flickers? 3. Beads at the end, not a fade? 4. Body: glow and veins, no crackle? 5. Strands to the ground: few, loose, not in a row, not linked? 6. Four blues only: `#1648f6`, `#469eff`, `#b0e4ff`, white, and white in one place. 7. Snaps from real recordings, natural pitch, none twice in a row?
 
 ## Plan for the other lightning (nothing changed yet; starts after the yes on the cloak)
 Checked against the notes and code, not looked at again on film.

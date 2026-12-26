@@ -203,7 +203,7 @@ return function(View)
 	-- KuraiRaiMantle 2026-12-26 (SmexyWaffles: "an original design ... stylized vfx real life lightning"): our own cloak. Two things real lightning does:
 	-- on his body it does not spark, it glows (SmexyWaffles: "less sparky and more aura like"): St. Elmo's fire, a still halo round whatever is charged, and under it the fern of light that a strike
 	-- leaves on the skin (a Lichtenberg figure), from the heart down every limb, soft and breathing;
-	-- the mantle: strands stream from his shoulders and end in the air, like those of a Tesla coil. Nothing touches the ground and nothing ties one to the next ("dont make it like a web connecting to the ground").
+	-- the strands: a few at a time run from him down into the ground ("make it less like a cape but keep some strands going down into the ground"), loose from each other ("dont make it like a web").
 	-- Each one gropes first, strikes white with branches, strikes again without them along the very same path, and breaks up into beads.
 	-- Pictures of the marks: vfx-models/elemental-3d/real-lightning/fern.py; the strands are Thunderbolt's own. Rules: notes/jutsu-vfx/lightning-rules.md
 	local SKY, PALE = C(20, 120, 255), C(150, 216, 255)
@@ -259,69 +259,52 @@ return function(View)
 		end
 	end
 
-	-- what one strand does, again and again: seconds, picture, how clear. The three pictures of one number show the same path
-	local LIFE = { { 0.12, "rember", 0.45 }, { 0.05, "rbolt", 0 }, { 0.035 }, { 0.05, "rcore", 0 }, { 0.035 }, { 0.06, "rcore", 0.2 }, { 0.2, "rember", 0.1 }, { 0.12, "rember", 0.6 } }
-	-- where they leave his back (his own space, z behind him) and where their free ends float
-	local HANG = { { -1.4, 0.95, 0.3, -3, -0.9, 2.2 }, { -0.95, 1, 0.5, -1.9, -1.7, 3.4 }, { -0.3, 1.05, 0.55, -0.6, -1.1, 4.4 }, { 0.4, 1.05, 0.55, 0.8, -1.8, 3.8 }, { 1, 1, 0.5, 2, -1, 3.6 }, { 1.4, 0.95, 0.3, 2.9, -1.5, 2 } }
-	local function mantle(host, root, body)
-		local list = {}
-		for i, h in HANG do
+	-- what one strand does, again and again: seconds, picture, how clear. The three pictures of one number show the same path. First it feels its way down; the last one is its rest
+	local LIFE = { { 0.14, "rember", 0.35 }, { 0.05, "rbolt", 0 }, { 0.035 }, { 0.05, "rcore", 0 }, { 0.035 }, { 0.06, "rcore", 0.2 }, { 0.2, "rember", 0.1 }, { 0.14, "rember", 0.6 }, { 0.18 } }
+	-- the strands: four that take turns, each time from another place on him down into the ground close by. Never a row of them and nothing from one to the next
+	local function strands(host, root, parts)
+		local list, from = {}, {}
+		for _, p in parts do if p.Name ~= "Head" then table.insert(from, p) end end
+		for i = 1, 4 do
 			local a, b = B.spot(host), B.spot(host)
-			local x = { a = a, b = b, h = h, step = rng:NextInteger(1, #LIFE), till = 0, n = i % 2, at = root.Position + root.CFrame.Rotation * V3(h[4], h[5], h[6]) * 2.2 }
-			-- one that never goes out and one that strikes
-			x.thread, x.bolt = B.strip(host, a, b, "rcore" .. x.n, 1, 1, -0.4), B.strip(host, a, b, "rbolt" .. x.n, 1, 1, -0.3)
-			list[i] = x
+			list[i] = { a = a, b = b, bolt = B.strip(host, a, b, "rbolt0", 1, 1, 0.3), step = #LIFE, till = i * 0.22, clear = 1 }
+			list[i].bolt.Enabled = false
 		end
-		-- between two strands a faint sheet of light, torn at the hem
-		local sheets = {}
-		for i = 1, #HANG - 1 do
-			local m = B.strip(host, B.spot(host), B.spot(host), "wstreak", 1, 1, 0.2)
-			m.LightEmission, m.Brightness, m.Color, m.TextureSpeed, m.TextureMode, m.TextureLength = 1, 1, ColorSequence.new(PALE, SKY), 0.7, Enum.TextureMode.Wrap, 5
-			sheets[i] = m
+		local function place(x)
+			x.n, x.part = rng:NextInteger(0, 1), from[rng:NextInteger(1, #from)]
+			local p = B.onSkin(x.part)
+			x.at = x.part.CFrame:PointToObjectSpace(p)
+			local out = (p - root.Position) * V3(1, 0, 1)
+			out = CFrame.Angles(0, r(-0.7, 0.7), 0) * (out.Magnitude > 0.2 and out.Unit or V3(0, 0, 1))
+			x.out = out
+			-- a little ahead of him while he runs, so he passes it and it drags behind
+			x.foot = FX.ground(root.Position + out * r(2, 3.8) + root.AssemblyLinearVelocity * V3(0.1, 0, 0.1), 2)
 		end
 		return {
-			strike = function() for _, x in list do x.step, x.till = 1, 0 end end,
-			draw = function(t, dt, much)
+			strike = function() for _, x in list do x.step, x.till = #LIFE, 0 end end,
+			draw = function(t, much)
 				for _, x in list do
-					local h = x.h
 					if t >= x.till then
 						x.step = x.step % #LIFE + 1
-						if x.step == 1 then
-							-- a new path; its end feels its way to another place
-							x.n = rng:NextInteger(0, 1)
-							x.off = V3(r(-0.5, 0.5), r(-0.5, 0.5), r(-0.4, 0.4))
-							x.thread.Texture = FX.Sheet["rcore" .. x.n]
-						end
+						if x.step == 1 then place(x) end
 						local s = LIFE[x.step]
-						x.till = t + s[1] * r(0.8, 1.5)
+						x.t0, x.till = t, t + s[1] * r(0.7, 1.6)
 						x.bolt.Enabled = s[2] ~= nil
 						if s[2] then x.bolt.Texture = FX.Sheet[s[2] .. x.n] end
 						x.clear = s[3] or 1
 					end
-					local p = body.CFrame * V3(h[1], h[2], h[3])
-					-- they float and whip as if in a wind of their own, and stream out behind him when he runs
-					local goal = root.CFrame * (V3(h[4] + 0.5 * math.noise(t * 0.9, x.h[1]), h[5] + 0.6 * math.noise(t * 1.1, x.h[1], 5), h[6]) + (x.off or Vector3.zero))
-					x.at = x.at:Lerp(goal, 1 - math.exp(-dt * 7))
-					local drag = x.at - goal
-					if drag.Magnitude > 6 then x.at = goal + drag.Unit * 6 end
-					local q = x.at
-					local long = math.max((q - p).Magnitude, 0.5)
-					local out = (root.CFrame.Rotation * V3(h[4] * 0.6, 0.5, h[6])).Unit
-					x.a.WorldCFrame, x.b.WorldCFrame = B.facing(p, out), B.facing(q, (root.CFrame.Rotation * V3(h[4] * 0.2, -0.7, 0.8) + drag * 0.3).Unit)
-					for _, m in { x.thread, x.bolt } do
-						local w = long * (m == x.bolt and 0.5 or 0.28)
-						m.CurveSize0, m.CurveSize1, m.Width0, m.Width1 = long * 0.36, long * 0.42, w, w
+					if not x.bolt.Enabled or not x.part.Parent then continue end
+					local p = x.part.CFrame * x.at
+					local q = x.step == 1 and p:Lerp(x.foot, math.max(FX.ss(x.t0, x.till, t), 0.15)) or x.foot
+					local long = (q - p).Magnitude
+					if long > 6.5 then -- he ran on: it lets go and takes hold further along
+						x.step, x.till, x.bolt.Enabled = #LIFE, t + r(0, 0.1), false
+						continue
 					end
-					x.thread.Transparency = key({ 0, 1 - 0.6 * much }, { 0.6, 1 - 0.4 * much }, { 1, 1 })
-					x.bolt.Transparency = key({ 0, 1 - (1 - x.clear) * much }, { 0.6, 1 - (1 - x.clear) * much }, { 1, 1 }) -- the end thins out into the air
-				end
-				for i, m in sheets do
-					local x, y = list[i], list[i + 1]
-					local p, q = (x.a.WorldPosition + y.a.WorldPosition) / 2, (x.b.WorldPosition + y.b.WorldPosition) / 2
-					m.Attachment0.WorldCFrame, m.Attachment1.WorldCFrame = B.facing(p, (x.a.WorldAxis + y.a.WorldAxis).Unit), B.facing(q, (x.b.WorldAxis + y.b.WorldAxis).Unit)
-					m.CurveSize0, m.CurveSize1 = (x.thread.CurveSize0 + y.thread.CurveSize0) / 2, (x.thread.CurveSize1 + y.thread.CurveSize1) / 2
-					m.Width0, m.Width1 = 0.9, (x.b.WorldPosition - y.b.WorldPosition).Magnitude * 1.25
-					m.Transparency = key({ 0, 1 - 0.75 * much }, { 0.55, 1 - 0.45 * much }, { 1, 1 })
+					long = math.max(long, 0.3)
+					x.a.WorldCFrame, x.b.WorldCFrame = B.facing(p, (x.out + V3(0, -0.4, 0)).Unit), B.facing(q, -Vector3.yAxis)
+					x.bolt.CurveSize0, x.bolt.CurveSize1, x.bolt.Width0, x.bolt.Width1 = long * 0.35, long * 0.35, long * 0.5, long * 0.5
+					x.bolt.Transparency = NumberSequence.new(1 - (1 - x.clear) * much)
 				end
 			end,
 		}
@@ -357,8 +340,7 @@ return function(View)
 		local left = d.time - age
 		local host = FX.host(root.CFrame, Vector3.one * 0.2, left + 2)
 		local set = channels(host, 3)
-		local body = d.char:FindFirstChild("Torso") or d.char:FindFirstChild("UpperTorso") or root
-		local mark, cape, glow = marks(host, d.char, parts), mantle(host, root, body), halo(parts)
+		local mark, strand, glow = marks(host, d.char, parts), strands(host, root, parts), halo(parts)
 		local hot = age < 0.5 and 1 or 0
 		local l = B.light(host, 17, 0)
 		l.Color = AIR
@@ -373,8 +355,8 @@ return function(View)
 		FX.Tween(hum, 0.3, { Volume = 0.35 })
 		local due, heard = r(0.3, 0.8), 0
 		if age < 0.5 then
-			-- it breaks out of him: the mantle falls into place from all sides, bolts leap off him
-			cape.strike()
+			-- it breaks out of him: the halo shoots up, bolts leap off him
+			strand.strike()
 			glow.burst()
 			for _ = 1, 3 do strikeFrom(root, parts, set, 0, { near = 4, far = 8 }) end
 			local lie, ground = Kit.flatOn(root.Position)
@@ -395,7 +377,7 @@ return function(View)
 			if not ending and t > left - 1.5 then much *= 0.35 + 0.65 * math.abs(math.sin(t * 9)) end
 			hot = math.max(0, hot - dt * 5)
 			mark(t + (age < 0.5 and 0 or 9), ending and t - ending, ending and 1 or much, hot)
-			cape.draw(t, dt, much)
+			strand.draw(t, much)
 			glow.draw(ending and 0 or much)
 			if not ending and t >= due then
 				due = t + r(0.5, 1.3)
@@ -417,7 +399,7 @@ return function(View)
 			-- he is struck: it leaps out of him at once
 			poke = function()
 				hot = 1
-				cape.strike()
+				strand.strike()
 				for _ = 1, 2 do strikeFrom(root, parts, set, clock, { near = 3, far = 6 }) end
 			end,
 			stop = function()
