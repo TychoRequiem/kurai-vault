@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: main Studio: only temporary test copies in Workspace.KuraiMistDyeTest, camera and clock
+- doing: measure Mist dyes in game light
+- started: 2026-12-26 00:05 UTC
+- last sign of life: 2026-12-26 00:05 UTC
