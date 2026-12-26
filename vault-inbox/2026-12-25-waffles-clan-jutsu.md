@@ -32,3 +32,19 @@
 | Houki | only Wind Fan, a weapon |
 
 - **Proposal:** no new paint on the old tools, nobody can reach them. Put clan jutsu into `JutsuBook` with a field `Clan`: signs, practice, teacher and the new look like all others, only for that clan, own names. First one clan to the end as the example: **Rai** (its look is almost all there: Thunder Skin, the ground discharge, a lightning charge), then the three Legendary clans, then the rest.
+
+## RAI is in the book: the example (in main, tested, look waits for SmexyWaffles)
+Film `progress/jutsu/clan-rai.mp4`.
+
+| Jutsu | Rank (title needed) | Signs | What | Old one |
+|---|---|---|---|---|
+| Thunder Tread | D (Academy) | 2 5 3 | 15 to everyone within 12 studs, stun 0.9 s; 25 chakra, 12 s | Lightning Stomp |
+| Stormblood | C (Genin) | 5 2 2 3 | 15 s: speed +5, fists x1.1, takes 10% less; 45 chakra, 30 s | Lightning Cloak |
+| Storm Ram | B (Chunin) | 4 4 1 6 3 | through everybody for 40 studs, 35, stun 1.2 s; 45 chakra, 22 s | Lariat |
+
+- **How a clan jutsu works:** rows in `CLANS` of `JutsuBook` (Book.ByClan, field Clan), numbers in MOVES with their own `cost` and `cool`. `JutsuService`: only that clan, one after the other, title as usual, **no class and no nature needed** (rank B is otherwise for Ninjutsu only). Any teacher offers it ("Blood of the Rai. Storm Ram."). In the book it stands under its nature.
+- **Adding a clan:** rows in CLANS and MOVES, a move in `InkForms` if none fits (Tread, Ram and Mantle with speed, tai and guard are new), the look in `InkClans`.
+- **Changed in main:** `InkView`, `InkBolts` (lends coat and creep), `JutsuBook`, `InkForms`, `Abilities.Jutsu` (one line: behindStone for the moves), `JutsuService`; new `ReplicatedStorage.Kurai.InkClans`. **Undo:** texts of `KuraiCombatOld.<Name>_clanrai_2026-12-25`, all together.
+- **Tested:** Senju gets no offer and is refused; Rai gets Tread, after 3 good tries Stormblood once Genin, then Storm Ram once Chunin, too early is refused; the signs find the jutsu. Tread 15 within reach, 0 at 16 studs; Ram 35 through him, 0 beside the way, stops before a wall; Stormblood: a stone of 15 takes 13.5, all three gifts are gone afterwards. No errors.
+- **Different from the old tools:** Tread and Ram no longer need the cloak first; Stormblood lasts 15 s instead of as long as there is chakra; Ram no longer throws people down (ragdoll).
+- **Not checked:** a real player with the real signs at a real teacher (the rules were run on the server only), whether +5 speed fits with sprinting, slopes, fences and roofs with Storm Ram, sound by ear, a player's own screen while he is moved 40 studs.

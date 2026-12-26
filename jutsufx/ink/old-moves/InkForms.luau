@@ -101,10 +101,18 @@ return function(Moves, K)
 		char:SetAttribute("KuraiJutsuArmourId", token)
 		-- v.guard: it hurts nobody but makes him hard: DamageService multiplies what he takes by every DefenseBoost in his Effects
 		local hard, felt
+		local gifts = {}
 		if v.guard and char:FindFirstChild("Effects") then
 			hard = Instance.new("NumberValue")
 			hard.Name, hard.Value, hard.Parent = "DefenseBoost", v.guard, char.Effects
 			game:GetService("Debris"):AddItem(hard, v.duration + 0.5)
+			-- KuraiClanJutsu 2026-12-25: faster on his feet, stronger with his fists (the same values the old cloak of the Rai used)
+			for name, x in { Speed = v.speed and { "IntValue", v.speed }, TaiMultiplier = v.tai and { "NumberValue", v.tai } } do
+				local e = Instance.new(x[1])
+				e.Name, e.Value, e.Parent = name, x[2], char.Effects
+				table.insert(gifts, e)
+				game:GetService("Debris"):AddItem(e, v.duration + 0.5)
+			end
 			local hum, told = char:FindFirstChildOfClass("Humanoid"), 0
 			local was = hum.Health
 			felt = hum.HealthChanged:Connect(function(h)
@@ -130,6 +138,7 @@ return function(Moves, K)
 			S.stop()
 			if felt then felt:Disconnect() end
 			if hard then hard:Destroy() end
+			for _, e in gifts do e:Destroy() end
 			if char:GetAttribute("KuraiJutsuArmourId") == token then
 				char:SetAttribute("KuraiJutsuArmour", nil)
 				char:SetAttribute("KuraiJutsuArmourId", nil)
@@ -362,5 +371,66 @@ return function(Moves, K)
 			knockback = v.knockback, ground = true, height = v.size, explodeAtEnd = true, visual = blank(0.2),
 			ink = function(P, pos, target) show(pos, "end", { id = n, jutsu = j.Id, at = met(P, pos, target), dir = P.dir, hit = target ~= nil }) end,
 		})
+	end
+
+	-- KuraiClanJutsu 2026-12-25. RAI: a stamp that hits everybody round him
+	function Moves.Tread(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm, root = begin(cast, j, "LightningStomp")
+		if not arm then return end
+		arm.go(0.3, 0.35)
+		local pos = Core.groundAt(root.Position)
+		show(pos, "hit", { jutsu = j.Id, at = pos, radius = v.radius })
+		for _, c in foes(char, pos, v.radius) do
+			local r = c.HumanoidRootPart
+			-- it runs over the ground: who is high in the air is out of it
+			if r.Position.Y - pos.Y < 9 and not Core.behindStone(pos + Vector3.new(0, 2, 0), c) then
+				Core.applyHit(cast, c, v.damage * cast.dmgScale, { from = pos, knockback = v.knockback, stun = v.stun })
+			end
+		end
+	end
+
+	-- RAI: straight through everybody in front of him; walls, houses and other people's jutsu walls stop him
+	local solidParams
+	function Moves.Ram(cast, j)
+		local v, char, Core = j.Values, cast.ctx.character, K.core()
+		local arm, root = begin(cast, j, "Lariat")
+		if not arm then return end
+		local from = root.Position
+		local dir = (cast.ctx.aim - from) * FLAT
+		dir = dir.Magnitude > 1 and dir.Unit or (root.CFrame.LookVector * FLAT).Unit
+		local far = v.range
+		-- at the knee, at the chest and over the head, so he does not end up in a fence or under a roof beam
+		for _, h in { -1.6, 0.5, 2 } do
+			local hit = workspace:Raycast(from + Vector3.new(0, h, 0), dir * (v.range + 2), Core.rayParams())
+			if hit then far = math.min(far, hit.Distance - 2.5) end
+			if not solidParams then
+				solidParams = RaycastParams.new()
+				solidParams.FilterType = Enum.RaycastFilterType.Include
+			end
+			solidParams.FilterDescendantsInstances = { Core.defFolder() }
+			local wall = workspace:Raycast(from + Vector3.new(0, h, 0), dir * (v.range + 2), solidParams)
+			if wall and wall.Instance.CanCollide then far = math.min(far, wall.Distance - 2.5) end
+		end
+		far = math.max(far, 0)
+		-- the end lies on the ground, but he does not climb a cliff or jump into a hole
+		local high = from.Y - Core.groundAt(from).Y
+		local to = from + dir * far
+		local floor = Core.groundAt(to)
+		if math.abs(floor.Y + high - from.Y) < 7 then to = Vector3.new(to.X, floor.Y + high, to.Z) end
+		local struck, ends = {}, {}
+		for _, c in foes(char, from + dir * far / 2, far / 2 + v.width + 6) do
+			local at = c.HumanoidRootPart.Position
+			local along = (at - from):Dot(dir)
+			if along > -1 and along < far + 4 and ((at - from - dir * along) * FLAT).Magnitude <= v.width and math.abs(at.Y - from.Y) < 7 then
+				table.insert(struck, c)
+				table.insert(ends, at)
+			end
+		end
+		root.CFrame = CFrame.lookAt(to, to + dir)
+		root.AssemblyLinearVelocity = Vector3.zero
+		show(from, "hit", { jutsu = j.Id, from = from, to = to, ends = ends })
+		for _, c in struck do Core.applyHit(cast, c, v.damage * cast.dmgScale, { from = from, knockback = v.knockback, stun = v.stun }) end
+		arm.go(0.35, 0.35)
 	end
 end

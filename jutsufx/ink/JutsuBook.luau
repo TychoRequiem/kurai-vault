@@ -91,6 +91,16 @@ local ROWS = {
 	},
 }
 
+-- KuraiClanJutsu 2026-12-25 (SmexyWaffles): jutsu that run in the blood. Same rows as above, with the nature in front. Only that clan can learn them, in this order, whatever its class and natures are.
+-- Their names are our own. Old tools they replace: vault-inbox/2026-12-25-waffles-clan-jutsu.md
+local CLANS = {
+	Rai = {
+		{ "Lightning", "Tread", "Thunder Tread", "D", "253", "3", {}, "One stamp, and the ground carries it to everyone near. Only the Rai can do this." },
+		{ "Lightning", "Blood", "Stormblood", "C", "5223", "63", {}, "The storm in the blood of the Rai wakes up. Faster, harder, and it hits back harder too." },
+		{ "Lightning", "Ram", "Storm Ram", "B", "44163", "4", {}, "The Rai do not run at an enemy. They are here, and then they are behind him." },
+	},
+}
+
 -- KuraiInkJutsu 2026-12-23: the jutsu made new, with their own move and numbers (ServerScriptService.Kurai.Abilities.Jutsu.InkJutsu).
 -- wind = the moment between the last sign and the move. Sizes in studs. Chakra and recovery still come from the form code.
 local MOVES = {
@@ -152,6 +162,10 @@ local MOVES = {
 	Water_Dragon = { "Dragon", { wind = 0.7, speed = 60, range = 160, size = 4.5, homing = 3, damage = 40, splash = 6, knockback = 35 } },
 	Water_Twins = { "Twins", { wind = 0.4, count = 3, speed = 38, duration = 6, every = 0.9, reach = 4.5, acquire = 45, blows = 2, damage = 12, knockback = 12 } },
 	Water_Seals = { "Seals", { wind = 0.35, range = 45, count = 3, ring = 9, delay = 1, speed = 90, reach = 40, size = 2.4, damage = 16, splash = 3 } },
+	-- KuraiClanJutsu 2026-12-25: cost and cool = chakra and seconds to recover, instead of those of the form
+	Rai_Tread = { "Tread", { wind = 0.35, radius = 12, damage = 15, knockback = 10, stun = 0.9, cost = 25, cool = 12 } },
+	Rai_Blood = { "Mantle", { wind = 0.45, duration = 15, guard = 0.9, speed = 5, tai = 1.1, cost = 45, cool = 30 } },
+	Rai_Ram = { "Ram", { wind = 0.45, range = 40, width = 5, damage = 35, knockback = 60, stun = 1.2, cost = 45, cool = 22 } },
 	Wind_Gust = { "Blade", { wind = 0.3, speed = 120, range = 64, size = 10, damage = 13, pierce = true, knockback = 30 } },
 	Wind_Gale = { "Blade", { wind = 0.4, speed = 95, range = 75, size = 9, damage = 12, pierce = true, knockback = 45, anim = "ReleasePush" } },
 	Wind_Coil = { "Fireball", { wind = 0.4, speed = 95, range = 90, size = 3.8, damage = 18, splash = 5.5 } },
@@ -166,6 +180,21 @@ for _, nature in Book.Natures do
 		if own then jutsu.Move, jutsu.Values = own[1], own[2] end
 		table.insert(Book.List, jutsu)
 		table.insert(Book.ByNature[nature], jutsu)
+		Book.ById[jutsu.Id] = jutsu
+	end
+end
+
+-- KuraiClanJutsu 2026-12-25: they stand under their nature in the book of whoever knows them
+Book.ByClan = {}
+for clan, rows in CLANS do
+	Book.ByClan[clan] = {}
+	for _, r in rows do
+		local jutsu = { Id = clan .. "_" .. r[2], Clan = clan, Nature = r[1], Name = r[3], Rank = r[4], Signs = r[5], Form = r[6], Mods = r[7], Desc = r[8] }
+		local own = MOVES[jutsu.Id]
+		if own then jutsu.Move, jutsu.Values = own[1], own[2] end
+		table.insert(Book.List, jutsu)
+		table.insert(Book.ByNature[jutsu.Nature], jutsu)
+		table.insert(Book.ByClan[clan], jutsu)
 		Book.ById[jutsu.Id] = jutsu
 	end
 end
@@ -197,6 +226,7 @@ end
 
 -- chakra and seconds to recover, before the caster's own stats
 function Book.numbers(jutsu, ClassData)
+	if jutsu.Values and jutsu.Values.cost then return jutsu.Values.cost, jutsu.Values.cool end -- KuraiClanJutsu
 	local _, form, part, mods = Book.resolve(jutsu, ClassData)
 	local cost = part and (part.chakra or 0) > 0 and part.chakra or form.base.chakra or 0
 	local wait = math.max(form.cooldown or 0, part and part.cooldown or 0)
