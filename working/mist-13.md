@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/*13* (mist_13hd.py, gen13.py, build_m13.ps1, look_m13*, pic_m13.py), models/hq_v13*, models/mist13_parts.json, progress/clothing/mist-13-wip.jpg, vault-inbox/2026-12-25-helper-mist13.md
-- doing: Mist outfit 13 offline
-- started: 2026-12-25 23:54 UTC
-- last sign of life: 2026-12-25 23:54 UTC
