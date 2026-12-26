@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src: mist_59hd.py, gen59.py, skirt_59.py, skirt_fbx59.py, build_m59.ps1, look_m59*, pic_m59.py; world-art/clothing/models/*59*, textures v59, progress/clothing/mist-59-wip.jpg, vault-inbox/2026-12-26-helper-mist59.md
-- doing: Mist outfit 59, offline in Blender
-- started: 2026-12-26 01:21 UTC
-- last sign of life: 2026-12-26 01:32 UTC
