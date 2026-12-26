@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: Leaf place, Edit: StarterCharacterScripts.AppearanceHandler (one block); missions/patch_pass.luau
-- doing: Pass alone is enough to play
-- started: 2026-12-26 18:01 UTC
-- last sign of life: 2026-12-26 18:01 UTC
