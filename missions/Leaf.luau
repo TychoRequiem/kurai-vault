@@ -108,4 +108,11 @@ Leaf.Training = { Gain = 0.5, Rounds = 6, Spots = {
 	{ Stat = "HandsignSpeed", At = v(563.4, 307, 23322.3), Face = v(565, 307, 23325), Hold = 6, Range = 5, Do = "Practise your signs", Anim = { "KSign1", "KSign2", "KSign3", "KSign4", "KSign5", "KSign6" } },
 } }
 
+-- KuraiSchool 2026-12-26: the academy. Board = the blackboard behind the teacher (the front of At looks into the room),
+-- Spots = where Juro stands in the yard, one pupil each
+Leaf.School = {
+	Board = { At = CFrame.new(-130, 306.4, 23889.05), Size = Vector2.new(9, 4.5) },
+	Spots = { CFrame.new(-164, 303, 23842), CFrame.new(-164, 303, 23858), CFrame.new(-164, 303, 23826) },
+}
+
 return Leaf

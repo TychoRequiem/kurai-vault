@@ -23,6 +23,14 @@ Earlier decisions: [[next-overhaul-character-stats-jutsu]]. Built parts: [[build
 - **Travel takes time:** "for the full realised version of the map you dont directly travel from village to village. it is supposed to take time to go from village to village".
 - **Chunin exam in one host village:** that travel gives "actual importance for the chunin exams to be hosted in one village requiring a genin squad to travel to the associated village".
 - Still valid from 21 December (`docs/overhaul/decisions.md`, the player journey): one in-game year = 4 real days, each year another village hosts; a scroll stage and a duel stage, total score decides; entry with enough missions and a squad; failing = wait for next year; explicit class pick in the academy; no world map. Replaced: "limited lives" (now one execution = wipe) and "academy is safe".
+
+## Decided later on 26 December
+- **Execution, for the killer** (owner agreed with the proposal): free = a price on the head, somebody hunted, an enemy in a war. Own village = rogue at once and a bounty that grows with the victim's level. Another village = the high ranks have 24 hours to make the killer rogue; silence = act of war (20 December). Fewer than five players in the high ranks = rogue by itself. Leaving is a wipe in the first 15 minutes after the kill and in any fight while the bounty stands, not for as long as the bounty lasts.
+- **The academy teaches this first:** "seeing as this execution ruling system is in the game the academy should probably inform the players of this pretty early in a immersive way (talk about alliances and the consequences of actions on the field)".
+- **Academy to genin:** "you need to be level 10 and have a certain amount of classes completed with the other requirements we've decided on", then: "not 3 out of 6 classes passed all of them".
+- **No lesson per class:** "i never agreed on that. one lesson should just showcase the potential of each class".
+- **Class:** one, chosen at graduation, for life; small stat for it is 5 (was 10; owner: "the other 2 points i also agree with").
+- **Class moves cost jutsu points:** 2 for a move a teacher shows; what you find yourself (scroll, exam, fight) is free.
 ## Proposed, waits for the owner
 - P: leaving while knocked down = wipe too, or leaving would be the way out of every execution.
 - P: leaving in any other fight outside PD costs the leaver 3 levels, never below the start of the rank.
@@ -30,7 +38,7 @@ Earlier decisions: [[next-overhaul-character-stats-jutsu]]. Built parts: [[build
 - P: PD is a state per player: hunted, bounty, fighting an enemy village in a war, PD event by staff, boss or hardest mission.
 - P: ordinary death (fall, drowning, ordinary NPC) is never permanent; bosses and the hardest missions can be.
 - P: the XP for winning comes at the knock-out; executing adds no XP.
-- P: consequences for the executor: bounty or hunt target, or enemy in a war = allowed; own village = rogue at once and a bounty; other village without a war = the high ranks decide within 24 hours, rogue or act of war; opponent during a mission = the mission fails as well. The bounty grows with the level of the victim and puts the killer in PD. Executing takes a few seconds and can be interrupted.
+- (decided, see above) consequences for the executor: bounty or hunt target, or enemy in a war = allowed; own village = rogue at once and a bounty; other village without a war = the high ranks decide within 24 hours, rogue or act of war; opponent during a mission = the mission fails as well. The bounty grows with the level of the victim and puts the killer in PD. Executing takes a few seconds and can be interrupted.
 
 ## Order of the talk
 1 ranks, pace, loss (busy) · 2 missions and XP · 3 training and stats · 4 jutsu points · 5 academy and classes · 6 exams

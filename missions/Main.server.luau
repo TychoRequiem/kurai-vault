@@ -13,3 +13,11 @@ local service = require(script.Parent:WaitForChild("Service"))
 village = require(village)
 for _, problem in service.Check(village, people) do warn("KuraiMissions: " .. problem) end
 service.Start(village, people)
+
+-- KuraiSchool 2026-12-26: the academy, only where the village file has a School
+local lessons = village.School and script.Parent:FindFirstChild("School")
+if lessons then
+	lessons = require(lessons)
+	for _, problem in lessons.Check() do warn("KuraiSchool: " .. problem) end
+	lessons.Start(village.School)
+end
