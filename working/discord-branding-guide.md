@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: branding/GUIDE.md (Discord row)
-- doing: Point the Discord row to the new pictures
-- started: 2026-12-26 00:30 UTC
-- last sign of life: 2026-12-26 00:30 UTC
