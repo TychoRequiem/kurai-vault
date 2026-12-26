@@ -16,6 +16,7 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 - **Moving cloth works** and is the standard for all long clothing: note `helper-moving-cloth`, script `KuraiWardrobeNet.ClothMotion`. Owner: "it needs to be animated cloth then so it can move", "the other ones get it as well".
 - **Main** is open in the only Studio on this PC, saved v1366, and again after Leaf 43 and 44.
 - **Mist outfits started 23:55: eight helpers in Blender** (mist-shared, mist-13 to mist-18, mist-54; notes `vault-inbox/2026-12-25-helper-mist-*.md`, brief `OUTFIT-BRIEF.md` is now for Mist). Then: two accessory helpers (upper body; waist and back), one helper per set into main (set 9 = 13, 14, 15; set 10 = 16, 17, 18), owner approves per set. If this chat is gone, those helpers have stopped: start fresh ones from their notes.
+- **26 December, 00:20: 13 to 18 and 54 are modelled and checked offline** (`progress/clothing/mist-<nr>-wip.jpg`). Busy: helper mist-set9 puts 13, 14, 15 into main (note `2026-12-26-helper-mist-set9`), mist-acc-upper and mist-acc-waist, last paint of mist-shared. Then set 10 = 16, 17, 18. Dyes were measured in game light: OUTFIT-BRIEF. 54 waits for the drawings of 55 and 56 (credits 01:00).
 - **State at 22:43, no helper running then.** Moving skirts of Leaf 43 and 44 are in main, saved and shown (`progress/clothing/leaf-43-44-moving.mp4`); standing they look as approved. The old chat may be closed.
 
 **Next, in this order**
