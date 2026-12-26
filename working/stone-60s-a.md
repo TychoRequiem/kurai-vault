@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src files with 60, 61, 62; models v60 v61 v62; progress/clothing/stone-60/61/62-wip.jpg; notes helper-stone60/61/62
+- doing: Stone 60, 61, 62 offline in Blender
+- started: 2026-12-26 09:45 UTC
+- last sign of life: 2026-12-26 09:45 UTC
