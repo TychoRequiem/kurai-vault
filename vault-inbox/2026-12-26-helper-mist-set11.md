@@ -59,4 +59,4 @@ Each look front, side, back and from exactly behind (no hairlines); sprint from 
 ## Next import (57, 58, 59)
 1. Painted undyed colours: do not trust `asdye()`; take the bluer values above. Undyed iron: #40536e, metal .12.
 2. Test figure: the tool does not hide hair under hoods and scarves; make it without hair.
-3. Stage: StageS5 with own folder and spot, helper code in the notes of set 10.
+3. Stage: StageS5 with own folder and spot (here x 6000, y 300, z 9800).
