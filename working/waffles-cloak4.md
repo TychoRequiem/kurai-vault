@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main: ReplicatedStorage.Kurai.InkClans, ServerStorage.KuraiCombatOld (backups), test runs; vault jutsufx/ink/, progress/jutsu/
+- doing: Lightning Cloak: aura that streams upwards
+- started: 2026-12-26 19:55 UTC
+- last sign of life: 2026-12-26 19:55 UTC
