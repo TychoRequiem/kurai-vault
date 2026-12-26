@@ -203,3 +203,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-waffles-old-forms]]: older jutsu redone, 30 of 38 in main (SmexyWaffles)
 - [[2026-12-25-waffles-old-forms]]: older jutsu redone, 22 of 38 in main (SmexyWaffles)
 - [[2026-12-25-helper-mist-shared]]: shared Mist clothing pieces (sandal, sleeves, shins, mottled trousers, waist wrap), names, sizes and room
+- [[2026-12-25-helper-mist13]]: Mist 13, toggle jacket, ready offline

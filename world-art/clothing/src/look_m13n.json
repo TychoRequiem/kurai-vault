@@ -1,0 +1,2 @@
+{"sets": ["v13", "sandshared", "mistshared"], "tag": ["mist13", "sandshared", "mistshared"], "shirt": "leaf43_shirt.png", "pants": "leaf43_pants.png", "shirt_tint": "#34353b", "pants_tint": "#34353b", "skin": "#e0b08c", "tint": {"PegJacket": "#515a6b", "PegSleeve": "#515a6b", "SandGatherLegShort": "#34353b", "SandGatherHip": "#34353b", "MistCuffSandal": "#303136", "MistPinArm": "#34353b", "MistPinShin": "#34353b", "SandFoot": "skin"}, "game": 0, "heady": 0, "views": [[-28, 8, "stand"], [152, 8, "stand"]], "size": [560, 700], "span": 3.6, "center": [0, 0.1, 0], "cols": 2}
+
