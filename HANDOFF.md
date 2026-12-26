@@ -25,16 +25,16 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 | Mist set | Where | Owner |
 |---|---|---|
 | 9 = 13, 14, 15 | in main, saved v1388 (new sleeve tops of 15 came after that) | shown (`progress/clothing/set-9.jpg`), waits for a yes |
-| 10 = 16, 17, 18 | in main's Edit, **not saved** | shown (`set-10.jpg`), waits for a yes |
-| 11 = 54, 55, 56 | in main's Edit, **not saved**; note `2026-12-26-helper-mist-set11` | shown (`set-11.jpg`, `mist-54-mask.jpg`), waits for a yes |
-| 12 = 57, 58, 59 | in main's Edit, **not saved**; note `2026-12-26-helper-mist-set12` | shown (`set-12.jpg`), waits for a yes |
+| 10 = 16, 17, 18 | in main, saved v1406 | shown (`set-10.jpg`), waits for a yes |
+| 11 = 54, 55, 56 | in main, saved v1406; note `2026-12-26-helper-mist-set11` | shown (`set-11.jpg`, `mist-54-mask.jpg`), waits for a yes |
+| 12 = 57, 58, 59 | in main, saved v1406; note `2026-12-26-helper-mist-set12` | shown (`set-12.jpg`), waits for a yes |
 
-- **Saving main:** SmexyWaffles is testing in main (Rai cloak): SaveInStudio false and TravelServer off. Save only when they are true and on, PlaceRole Menu, no `KuraiCloth*` or `*Mist*` test folder in Workspace, and no clothing helper halfway. Never change those settings for him.
+- **Main saved v1406 (26 December, 09:50)** with all twelve Mist outfits; SaveInStudio true, TravelServer on, PlaceRole Menu. SmexyWaffles is offline for now. Before every later save: check those three again and that no test folder is in Workspace.
 - **Drawings:** Mist, Stone (`progress/clothing/stone-drawings.jpg`) and Cloud (`cloud-drawings.jpg`) are done, except garments of 71 and accessories of 70+71 (credits back 27 December 01:00, prompts at the end of `prompts.txt`, note `hd-drawings`). Buy nothing. Colours of Stone and Cloud need the owner's yes with their first set.
 - **Discord branding** without logos is ready (`progress/discord-branding/`, own session), waits for the owner's yes. Nothing uploaded.
 
 **Next, in this order**
-1. **FIRST: save main** as soon as it is allowed (see "Saving main"); sets 10, 11 and 12 are ready for it. If the settings stay off for hours, ask the owner to ask SmexyWaffles.
+1. Main is saved (v1406). Pictures of SmexyWaffles' jutsu: only water made (`progress/jutsu/waffles/water.jpg`); the owner waits for their own clips.
 2. The owner's remarks on the four Mist sets, if any.
 3. After the yes: Mist colour row into CLOTHING-STANDARD (values in OUTFIT-BRIEF and the notes of sets 9 to 12) and Mist into REDESIGN-MAP.
 4. **Mist village check**, round 1 half done: note `helper-mist-check` (first the three checks at its top), then lighter models (3.19M triangles, limit 1.9M), quay gaps, three looking rounds. Needs the Studio: close main first.
