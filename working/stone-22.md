@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing: own files with 22 / v22 / t22 (src/stone_22hd.py, skirt_fbx22, sim_t22, look*22*, gen22, pic_t22, build_t22, models/*22*), progress/clothing/stone-22-wip.jpg, vault-inbox/2026-12-26-helper-stone22.md
-- doing: Models outfit Stone 22 offline in Blender
-- started: 2026-12-26 09:23 UTC
-- last sign of life: 2026-12-26 09:29 UTC
