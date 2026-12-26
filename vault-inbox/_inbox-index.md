@@ -250,3 +250,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-cloud26]]: Cloud 26, white crossover top with crimson collar, thick double rope belt with moving ends: ready offline, picture, bone table, dry test, ids
 - [[2026-12-26-helper-cloud28]]: Cloud 28, straight light grey vest with a thick plaited white rope over chest and back: ready offline, picture, ids
 - [[2026-12-26-helper-cloud27]]: Cloud 27, cropped black jacket with ochre edge, long white moving tunic, striped waist wrap: ready offline, picture, bone table, dry test, ids
+- [[2026-12-26-helper-cloud29]]: Cloud 29, short white jacket with ochre edge over a crimson crossover tunic with moving panels: ready offline, picture, bone table, dry test, ids
