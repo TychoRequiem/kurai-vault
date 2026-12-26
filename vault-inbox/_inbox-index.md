@@ -237,3 +237,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-stone23]]: Stone 23, open long mustard vest with moving panels and dark long shirt: ready offline, picture, bone tables, dry test, ids, room for accessories
 - [[2026-12-26-waffles-gallery]]: SmexyWaffles' 12 water jutsu photographed in the editor, stopped there; how to play jutsu in the editor without a play test
 - [[2026-12-26-helper-stone60]]: Stone 60, maroon top with knotted loops: ready offline, picture, hide rule for gloves under the long sleeve, ids
+- [[2026-12-26-helper-stone61]]: Stone 61, short-sleeved shirt, laced leather chest guard, narrow belt: ready offline, picture, ids, measures

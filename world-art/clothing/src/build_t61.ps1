@@ -1,0 +1,5 @@
+# build_t61.ps1 [-Paint] [-Looks t61,t61z] [-NoBuild]: builds Stone 61 (stone_61hd.py), small maps, one picture per look file (look_<name>.json -> checks\<name>.jpg). Call with &
+param([switch]$Paint, [string[]]$Looks = @('t61'), [switch]$NoBuild)
+$G = 'C:\Users\matvo\Documents\Claude Game'; $W = "$G\world-art\clothing"; Set-Location "$W\src"; $env:OMP_NUM_THREADS = '4'
+if (-not $NoBuild) { $x = @('stone_61hd.py', 'glb', 'nopic') + $(if ($Paint) { 'paint' }); & python @x | Select-Object -Last 4; if ($LASTEXITCODE) { exit 1 }; if ($Paint) { & python small.py v61 }; & python looks61.py }
+foreach ($l in $Looks) { if ($l) { & powershell -NoProfile -File "$G\tools\blender-slot.ps1" -b --python look_t60.py '::' "$W\checks\$l.jpg" "$W\src\look_$l.json" | Select-String 'TRIS|DONE|Error|line ' | % { "$_" } } }
