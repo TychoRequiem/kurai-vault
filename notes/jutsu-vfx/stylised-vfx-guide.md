@@ -1,20 +1,20 @@
 # How to make proper stylised effects (26 December 2026)
 
-For the owner and SmexyWaffles. Research only: nothing in the game was changed. It builds on the three notes `vault-inbox/2026-12-24-vfx-method-research*.md` and does not repeat them.
+For the owner and SmexyWaffles. Research only: nothing in the game was changed. Second pass on the same day: water, wind, hits, seals and one look for all elements are now measured. It builds on the three notes `vault-inbox/2026-12-24-vfx-method-research*.md` and does not repeat them.
 
-Where a claim comes from: **[1]** and so on = source at the end. **[L]** = our local library. **[D]** = Roblox documentation. **[M]** = measured or looked at here. **[E]** = own reasoning, not proven.
+Where a claim comes from: **[1]** and so on = source, listed in `stylised-vfx-sources.md`. **[L]** = our local library. **[D]** = Roblox documentation. **[M]** = measured or looked at here. **[E]** = own reasoning, not proven.
 
 ## The short version
 
 ### The ten rules
 1. **Tempo and belief beat beauty.** The makers of the Naruto Storm games judge an effect first on its rhythm (start, change, end, with pauses) and on whether it convinces. Fine textures come last [1].
 2. **One main shape.** Each effect has a main part, a second part, and small extras. If the extras are gone it must still work [2, 3].
-3. **Few tones.** 2 to 3 tones in the main shape, 4 at most, close to each other in colour. Example from the same studio: 60 to 70% yellow, 20 to 30% orange, a little dark [2, 3].
+3. **Few tones.** 2 to 3 tones in the main shape, 4 at most, close to each other in colour, plus a little of one bright colour. Example from the same studio: 60 to 70% yellow, 20 to 30% orange, a little dark [2, 3]. Their fire in Storm 4: one orange covers 74% [M].
 4. **Hard where the eye must stop, soft everywhere else.** About 30% hard edges and 70% soft ones, counted in parts [4, 5].
 5. **Light in one place.** The brightest spot is the source or the point of contact. After-waves are darker [5]. No large areas of pure white or black; Riot avoids both altogether [6].
 6. **Quick to the peak, slow out.** The peak comes in the first quarter of the life [7]. Never everything at once: parts start and stop one after the other [2].
-7. **Draw in steps, move smoothly.** New drawing 8 to 15 times a second, held unevenly; the flight itself stays smooth [8, 9].
-8. **Things die by tearing open, not by turning see-through** [10, 11].
+7. **Draw in steps, move smoothly.** New drawing 8 to 15 times a second; the flight itself stays smooth [8, 9]. Water too: 12 [M]. Only wind is drawn 24 times a second [M].
+8. **Things die by tearing open, not by turning see-through** [10, 11, 41, 42]. Exception: wind, which is see-through from the start and gone in a third of a second [M].
 9. **Say where, which way and when.** Something on the ground under it, something stretched along the movement, a sign before the hit [5].
 10. **The ground shows the power.** A small jutsu feels strong when the ground breaks and smoke rises [12].
 
@@ -22,12 +22,57 @@ Where a claim comes from: **[1]** and so on = source at the end. **[L]** = our l
 Strong: the solid water shapes, Thunderbolt's shape and timing, the colours of the Fireball. Weak: in Leaf the fire is the only blurry thing in a crisp painted street; the big water pieces have the same fine streaks everywhere; every element is made of a different kind of material; the hits have no shared "punch". Details in chapter 8.
 
 ### The three improvements that would give most
-1. **One drawing rule for all elements:** clear outline, large calm areas, 3 to 4 tones, soft only around it. "A bit of both" is possible: row 3 below.
+1. **One drawing rule for all elements** (next chapter): clear outline, large calm areas, 3 to 4 tones, soft only inside and around it. "A bit of both" is possible: row 3 of both pictures.
 2. **Better endings:** as long as now, because the owner does not want fire that burns out too quickly, but opening up after 0.3 s: holes, torn pieces, dark scraps. No large see-through blob.
 3. **One shared hit for all jutsu:** contact flash, a very short stop, a clear shape, debris along the blow, dust in the colour of the ground. Stronger rank, more of it.
 
 ![Same fire, three ways](stylised-vfx-example.jpg)
-*Own test, offline [M]. Row 1: our fire simulation. Row 2: the same frames turned into a drawing by `stylised-vfx-example.py`. Row 3: hard outline, soft inside.*
+![Same water, three ways](stylised-water-example.jpg)
+*Own tests, offline [M]. Row 1: what we have (fire simulation, present water picture). Row 2: drawn. Row 3: a bit of both. Scripts: `stylised-vfx-example.py`, `stylised-water-example.py`. The shapes in the water picture are plain test shapes and row 1 is our own render, not the game.*
+
+---
+
+## One look for all elements
+
+**Who does this well**
+| Example | What makes all elements one family |
+|---|---|
+| **Spellbreak** (fire, ice, lightning, wind, stone, poison) | One toon shader for everything; drawings change 12 to 15 times a second in a game at 60; everything ends by erosion, never by fading [41]. Each element keeps **its own shapes and its own colours** in every spell; a fire tornado has the shape of wind and the colours of fire. No blue fire: it would need explaining [43] |
+| **Sparkball** (public style guide, anime look) | At most a **two-tone gradient plus one "pop" colour** in a small amount; the gradient pushed together until it almost has steps; big shapes with a crisp edge; realistic smoke and fire pictures are the example of what not to do; no straight-line curves; no fading where it can be avoided [42] |
+| **Avatar** (series) | Same recipe everywhere: soft light inside, hard patches on top, one pale tone at the edge. Water measured, fire, smoke and air only looked at [M] |
+| **Temtem** | Fixed colours and shapes per element hold more than 350 moves together [44, summary] |
+
+So: what is the **same** is edge, number of tones, drawing speed, ending and hit. What **differs** is outline shape, colour, weight and movement. We have it the other way round now: every element has its own edge and material. [E]
+
+### Rule sheet
+**The same for all five**
+1. **Edge:** crisp. The step from effect to background takes at most 1% of the height of the effect. Measured: Storm, Hi-Fi Rush, Genshin, Zelda 0.4 to 1.3%; our Fireball 2.7% [M].
+2. **Outline:** a rim in the darkest tone of the element, 1 to 3% of the height, broken here and there; never black, never the same thickness all round. Not on wind. Demon Slayer has such a line, Storm and Avatar do without; I choose it because our streets are busy. Try both once. [E]
+3. **Four tones:** rim, body, light, core. Body covers 50 to 70%, light 20 to 30%, rim about 10%, core under 10%. Foam counts as core and may be 15 to 30%. [M, E]
+4. **Inside:** soft light over large areas, on top of it 3 to 6 patches with a hard edge that follow the movement. At least half of the surface has no detail. [M]
+5. **Drawing speed:** 12 a second, first two drawings 24. Wind always 24. Flight smooth.
+6. **Tempo:** full within a quarter of the life; the end takes at least twice as long as the start.
+7. **End:** tears open along the movement, pieces get smaller, last scraps in the rim tone. Wind: gets thinner and fades.
+8. **Glow** only behind the shape, one soft spot, gone before the shape tears.
+9. **Hit:** the shared one of chapter 5, star in the core tone of the element.
+10. **Ground:** always something, gone within 2 s after the effect.
+
+**Different per element**
+| | Fire | Water | Wind | Earth | Lightning |
+|---|---|---|---|---|---|
+| **Rim** | `#5c141a` | `#10304a` | `#6f8a90`, only as shade | `#2f2822` | `#0826be` |
+| **Body** | `#e24e1c` | `#2e7492` | `#b4c8cc`, half see-through | `#6b5a49` | `#1458ff` |
+| **Light** | `#ffa02e` | `#8ec6d2` | `#dbe7e8` | `#a48f73` | `#6ea5ff` |
+| **Core** | `#ffe896` | foam `#eef6f7`, its shade `#a8cedc` | `#f6faf8` | `#d9c7a4`, lit edges only | `#e2f1ff` |
+| **Outline shape** | tongues, points upwards, hooks | arcs, round lobes, drops | crescents, long thin ends | large flat faces, corners | long straight pieces, sudden bends |
+| **Weight** | rises | hangs, then falls | none | drops hard | none, jumps |
+| **Full size / gone** (s) | 0.12 / 0.9 | 0.2 / 0.9 (large 1.3) | 0.06 / 0.35 | 0.1 / 1.2 with dust | 0.03 / 0.5 |
+| **On the ground** | black scorch, orange light | wet ring, flat foam strings | swirl of leaves and dust | crack, raised rim | thin burnt branches |
+
+- Fire is the ramp of our test, lightning is the blue of the approved Thunderbolt. Water, wind and earth are my choice [E]; muted, next to the navy, grey-green and linen of the villages.
+- **Checked against the Leaf street [M]:** the lightness runs through the same steps in every element (about 18, 45, 70, 95 out of 100), wind has no dark step. Fire, water, wind and lightning hardly occur in the street. **Earth does: a third to almost half of the street has its rim, body and light tones.** Stone therefore has to stand out by its shadow, lit edges and pale dust, not by colour. Only Leaf was checked.
+- Two elements mixed: shape of one, colours of the other [43].
+- **Quick test:** all five next to each other, in grey, 64 pixels high. You must be able to tell them apart by outline alone, and still think one hand drew them.
 
 ---
 
@@ -65,6 +110,21 @@ The table joins [2], [5] and [6]. Riot's version of the same: main parts have st
 - "The best effects are made on the worst backgrounds" [10]: test on busy, bright, red Leaf, not on empty soil.
 - Effects are information for the player: what happened, where, how far, how long, when [5].
 
+### How known games look, measured
+From official trailers and store pictures [M, S2]. "Edge" = width of the step from effect to background, in % of the height of the effect. Colours grouped by computer into five; pictures are compressed, so take them as rough.
+| Picture | Share of the screen | Edge | Tones (share of the effect) | What you see |
+|---|---|---|---|---|
+| Storm 4, fire | 35% at the peak | 0.8% | `#e07f25` 74, `#d8562d` 14, yellow 9 | almost flat, one darker patch, no line around it; the whole scene turns orange |
+| Storm Connections, water wall | 38%, later 23% | 0.4% | `#c4e3f6` 43, `#e8f6fb` 31, `#a6c5d8` 16, `#749eb3` 7 | broad pale streams, grainy white spray at the foot, dark pool under it |
+| Storm Connections, blow | 3% | 1.3% | white 88, pale yellow 6 | uneven star, a second one in yellow behind it, a few thin rays |
+| Hi-Fi Rush, blow | 5%, ring 4% | 0.4 to 0.7% | yellow, orange, red, 3% turquoise | spiky ball with printed dots, broken white ring |
+| Genshin, fire creature | about 13% | 0.9% | five from `#fbca7a` to `#e23918`, evenly | most detail of all, but the outline stays crisp |
+| Zelda (Tears of the Kingdom), flash | 5% | 0.9% | five turquoise tones | flat spikes, broken ring in brush style, small soft glow |
+| **Our Fireball v12** | | **2.7%** | five from `#f2d165` to `#d14e3e`, evenly | soft all round |
+| **Our Falling Curtain** | | 0.9% | `#1e5a80` 34, `#3e7a99` 19, `#103e60` 18 | crisp, but darker than any of these and finely streaked |
+
+What follows: **all of them are crisp, whether flat (Storm) or rich (Genshin).** Softness is what sets our fire apart, dark and fine streaks what sets our water apart. Storm goes far over 15% of the screen, but it is one against one; for a village our limit stays. [E]
+
 ## 2. Timing
 
 ### The numbers
@@ -77,11 +137,13 @@ The table joins [2], [5] and [6]. Riot's version of the same: main parts have st
 | Guilty Gear Xrd | 15 a second as base; one move holds its poses 2, 3, 3, 1, 1, 2, 2, 3, 4 sixtieths. **Jumps and projectiles move at 60** | [9] |
 | Orbitals (retro anime game, 2026) | effects at 12, some at 6; camera at least 30 | [18], read only through search summaries |
 | Flame loop | 6 to 8 drawings | [8] |
+| Spellbreak, all effects | 12 to 15 a second in a game at 60 | [41] |
+| Water and wind in three series each | water 12 (once 8), wind 24 | [M], tables in chapter 5 |
 | Hit, as drawn by Hashimoto | 1 frame contact, an in-between, then a hold of 3 to 4 | [8] |
 | Peak of a League effect | within the first quarter | [7] |
 | Computer effects against drawn ones | a little slower, because there is more to see; Ghibli explosions 1.3 times slower | [8] |
 
-**The most useful sentence of this whole research [9]:** the drawing changes in steps, but the thing itself flies smoothly. A jutsu that stutters through the air looks broken; one whose drawing changes 12 times a second while it glides looks like anime.
+**The most useful sentence of this whole research [9]:** the drawing changes in steps, but the thing itself flies smoothly.
 
 ### The course of an effect
 | Part | Small jutsu (rank E, D) | Large (B, A) | What happens |
@@ -101,18 +163,42 @@ These are starting values [E], in line with [7], [L] and what we measured on the
 - **Too long is the usual mistake.** If it feels long, cut it hard [L].
 
 ### Hit stop, shake, impact frames
-| Strength | Stop | Shake |
-|---|---|---|
-| light | 0 to 0.05 s | none |
-| middle | 0.05 s | hardly |
-| heavy | 0.07 to 0.09 s | short, along the blow |
-| fighting games for comparison | about 9, 11 and 13 sixtieths = 0.15, 0.18, 0.22 s | [20] |
+**How long others stop** (s; 60 frames a second converted)
+| Game | Light | Middle | Heavy | Who stands still |
+|---|---|---|---|---|
+| Genshin Impact, sword / heavy sword [45] | 0.03 | | 0.15, last blow of a series | the attacker slows to 1% speed, the world goes on (about the one hit the page is not clear). +0.06 while the enemy is unshaken. **Spells and arrows: 0**, a head shot 0.12 |
+| Super Smash Bros. Ultimate [46] | 0.15 (5% damage) | 0.2 (10%) | 0.25 (15%), at most 0.5 | both. Electric x 1.5. With eight players down to x 0.75 |
+| Older fighting games [20] | 0.15 | 0.18 | 0.22 | both; a **projectile stops only the one it hits**, 0.13 to 0.2 |
+| Storm Connections, normal blows [M] | not visible, the pose moves on after 0.03 to 0.05 | | | the flash does the work |
+| Hi-Fi Rush, last blow [M] | none visible in normal blows | | slowed for more than 0.6 | everybody, single player |
 
-- Fighting games stop much longer than our library advises (first three rows [L]); they are one against one. Sakurai (Smash Bros.) keeps it short in fights with more players, because a third player profits, gives projectiles less, electric hits more, and never goes above a limit [21]. For a village with many players: the short values. [E]
-- In our game the stop can only be shown, not real: slow down the animation of caster and target on the screen for a moment and hold the drawing of the effect. Do not touch damage or position. [L, E]
-- The victim shakes: sideways on the ground, up and down in the air; starts large and dies down within the stop [21].
-- **Impact frames:** one or two pictures with extreme contrast at the moment of contact, usually in one colour [22]. Shadowverse uses only outlines: black with red edges, then red with white edges, changing every few frames [23]. Keep them for rank A, only for the caster and the person hit, and avoid fast black-white flashing: it can trigger seizures; anime puts an in-between tone in [8].
-- A softer form for every jutsu: the *effect itself* is one tone (near-white shape, dark rim) for its first drawing. No full screen needed. [E]
+**For us** [E, from the table]: Genshin is the nearest, an online game with this look. The library's short values were right.
+| | Who | How long | Shake |
+|---|---|---|---|
+| Fists, weapons | both | 0.03 to 0.05; last blow 0.08 to 0.12 | tiny; heavy: along the blow, 0.15 s |
+| **Jutsu from a distance** | **only the one hit and the effect itself; the caster goes on** | rank E, D 0.03 to 0.05; B, A 0.08 to 0.12 | only the one hit, and whoever stands close |
+| Lightning | same | x 1.5 | trembles instead of standing still |
+| Continuous damage, own summons, blows on blocks | nobody | 0 | none |
+
+- The victim shakes: sideways on the ground, up and down in the air; starts large and dies down within the stop [21]. Attacker and victim may have different times: a fist stops both, a blade that cuts through hardly stops the attacker [47].
+- **Impact frames** are pictures with extreme contrast at contact, usually in one colour [22]. Counted in six scenes of Naruto, Boruto, Jujutsu Kaisen and My Hero Academia [M]: **1, 2, 4, 4, 6 and 9 film frames, so 0.04 to 0.4 s, most under 0.2**, with a new drawing in every frame (24 a second). The series often goes black-on-white, white-on-black, then lines only, and ends on a black or coloured frame. Shadowverse: black with red edges, then red with white edges [23].
+- Keep them for rank A, only for the caster and the person hit. Fast black-white flashing can trigger seizures: no more than one series per hit, anime puts an in-between tone in [8].
+- A softer form for every jutsu: the *effect itself* is one tone (near-white shape, dark rim) for its first drawing. Storm and Hi-Fi Rush both do this: a plain white shape for 0.03 s, then the coloured one [M].
+
+**Online, with lag**
+- A stop on one screen lasts 0.03 to 0.12 s, a message to the server and on to others usually takes as long or longer. So: **never send the stop, never wait for each other.** Every PC starts its own when it hears of the hit. [E]
+- **Show at once, count later.** Advice from the Roblox forum: let the attacker's PC show sparks, sound and a short freeze as soon as it sees a touch, and leave push and movement to the server; waiting for the server is what feels slow [48]. The same goes for Roblox's new server authority: effects outside the simulated part, and written so that a wrongly guessed hit can be hidden [D10]. Another source wants stop and shake only after confirmation [49]. My middle way [E]: flash and sound at once; stop, shake and impact frame only when the server confirms.
+- **Late message** (more than 0.25 s after the hit): leave out stop and flash, start at the break-up. A stop that comes late looks like lag. [E]
+- For pure looks there is `UnreliableRemoteEvent`: may get lost, never holds up the rest [50].
+
+**What a PC in Roblox can do by itself**
+| Want | Do | Watch out |
+|---|---|---|
+| hold the effect | `ParticleEmitter.TimeScale` 0, own models: stop their clock | works, only here |
+| hold the victim | `AnimationTrack:AdjustSpeed(0.02)` on its running tracks | for others' characters only on this screen [E, from D11]. After `Play`, or it is overwritten |
+| hold yourself | same | **your own character passes it on to everybody** [D11, 51], and not always neatly. Harmless for a look, but do not let damage or the end of a move hang on the time of that animation |
+| let the victim tremble | move the picture (camera, or `Motor6D.Transform` after the animation), not the character | moving the root part = push = the server's business |
+| impact frame | `ColorCorrectionEffect` for 1 to 4 pictures | Lighting: own object, remove afterwards |
 
 ### How things end
 Erosion compares a grey picture with a rising limit: whatever is darker disappears. The shape tears where the picture is dark [11]. Fading makes everything equally weak and leaves a ghost in front of the players.
@@ -208,15 +294,26 @@ Filmed fire can go through the same steps. [E]
 
 How to read it: main > second > extras. Times count from the release. What comes from a source has a number; the rest is [E] or [L].
 
-**Measured in the owner's own reference clips [M]** (nobody publishes such tables, so I counted; share of the picture that changes, every 0.1 s, still camera, checked by eye)
-| Clip | Before | Full size | Held | Gone | What you see |
-|---|---|---|---|---|---|
-| Sevymas, lightning burst | thin curved lines close in, 0.2 s | within 0.07 s | 0.15 s | 0.3 s later; 0.7 s in all | a star with uneven points; **its middle opens first**, then shreds with small twinkling stars |
-| bent, lightning strike | ball of 0.07 s | within 0.07 s | one drawing | thin after 0.2, away at 0.5 s | bolt bends over, dies, **strikes once more, thinner**, at 0.25 s; ring and dust stay |
-| aquifye, earth spikes | almost none | 0.25 to 0.4 s, row by row | 0.4 s | 0.5 s later, dust longer | glow only at the start; stone cools to dark, dust takes over |
-| Jimmy_biscuits, small burst | none | 0.3 s | none | 0.4 to 0.5 s in all | |
+**Measured, picture by picture [M]** (nobody publishes such tables). How: single film frames of clips anyone can watch [S1, S2] and the owner's reference clips (lightning, earth), share of the picture that changes against an empty frame, checked by eye. Drawings per second = how often the picture really changes. Good to about 0.05 s; series are cut for drama, so hold and end are often longer than a game wants.
+| Clip | Before | Full size after | Held | Gone after | Drawings a second | Tones |
+|---|---|---|---|---|---|---|
+| **Lightning:** Sevymas, burst | thin lines close in, 0.2 | 0.07 | 0.15 | 0.5; its middle opens first, then shreds | | |
+| bent, strike | ball of 0.07 | 0.07 | one drawing | 0.5; strikes again, thinner, at 0.25 | | |
+| **Earth:** aquifye, spikes | almost none | 0.25 to 0.4, row by row | 0.4 | 0.5 after the hold, dust longer | | |
+| **Water:** Storm Connections, water wall (**in a game**) | none | 0.2 | 0.4 | low at 0.9, last drops 1.3; **pool on the ground from the first moment**, still there at 1.6 | 30 | 4 |
+| Avatar, column out of the sea | **foam boils at the foot for 0.35** | 0.25 to 0.3 | 0.6 or more (cut) | | 12 | 4 to 5, soft light under them |
+| Avatar, wave on a lake | sweeps in from the side | 0.15 | 0.1 | half as high at 0.45, foam strip at 0.7, flat at 0.9 | 12 | 4 |
+| Avatar, serpent's splash | | 0.4, as spikes | 0.3 | broken up at 1.0, gone at 2.3 | 8 | 3 |
+| Naruto Shippuden 134, burst from a pond | | 0.5 to 0.7 | 1.0, a sheet in the air on a few strings | 2.9 | 12 | 2 |
+| Naruto Shippuden 167, flood over the floor | | 0.4 across the screen | 0.1 | **holes at 0.5, half open at 1.0, only strings from 1.5** | 12 | 1 to 2 |
+| Demon Slayer, opening, splash | first drops | 0.25 to 0.3 | goes on moving | | 12 (24 when the camera flies in) | 4 and a dark line |
+| **Wind:** Korra 7, two gusts | none | 0.04 to 0.08 | 0.05 to 0.1 | 0.25 to 0.3 | 24 | 1 to 2 |
+| Korra 12, gusts against a belly | | 0.05 to 0.13 | 0.1 | 0.35 to 0.4 | 24 | 2 |
+| Korra 7, large whirl | | 0.2 | 0.13 | 0.9 | 24 | 2 |
+| Jujutsu Kaisen 16, swing of a spear | none | in the first picture | 0.3 | 0.6 | 24 | 1, see-through |
+| Demon Slayer 14, blows of air | | 0.05 | | shreds in 0.2, last thin lines 0.9 | 24 | 1 |
 
-In all of them: full size almost at once, short hold, and the end takes at least twice as long as the start.
+In all of them: full size almost at once, and the end takes at least twice as long as the start. **Sure:** water on 12, wind on 24, wind 2 to 4 times shorter than water. **Less sure:** the exact hold of large water; it depends on the scene. A teacher of drawn splashes comes to the same: almost full by the third drawing, a drop that hangs on top, flat again after a good second [52].
 
 ### Fire
 - **Movement:** up, faster as it rises, pieces tear off at the top and shrink there. A simple flame: a loose cone that narrows in each drawing until the tip breaks off [30].
@@ -226,16 +323,29 @@ In all of them: full size almost at once, short hold, and the end takes at least
 
 ### Water
 - **Movement:** arcs, then falls. Everything ends in drops.
-- **Drawing:** separate the parts: body, crest, spray [31]. Several blues, some darker patches for depth, foam only where water meets air [32]. White highlights are few, rounded, at the edge; small drops are drawn as a separate layer, as in Naruto and Bleach [8]. A splash starts sharp and ends in round tips [33].
-- **Layers:** 1) model in steps, as now; 2) foam rim as clear white shapes; 3) 8 to 15 drops that fall, one wet spot or ring.
-- **Time:** rise 0.12, hang 0.1, collapse 0.4, drops to 0.9 s.
-- Water may run smoother than the rest: one film draws water on ones while everything else is on twos [17].
+- **Drawing:** separate the parts: body, crest, spray [31]. White highlights are few, rounded, at the edge; small drops are a separate layer, as in Naruto and Bleach [8]. A splash starts sharp and ends in round tips [33].
+- **How the drawn water is painted** (Avatar pictures measured next to ours [M]):
+
+| | Avatar | Ours now |
+|---|---|---|
+| Middle tones | light: `#4a8fac`, `#76b5c7`, `#9dcfdc`, together 60 to 70% | dark: `#1e5869`, `#326e7c`, about 60% |
+| Foam | 16 to 30% | 14 to 15%. **So not too little foam; its shape is the difference** |
+| Shape of the foam | ribbons that swell from a thread to broad and back, fork, close to loops; closed lobes at crest and foot; with its own pale blue shadow | felt of fine threads, no shadow |
+| Dark patches | 3 to 6 long, jagged ones with a hard edge, one step darker | hundreds of fine streaks |
+| Light | soft and slow, from pale at the top to deep at the foot | the same everywhere |
+
+- **Per shape** [E, from those pictures]: **ball:** bands wind round it, foam cap in front, torn ribbons behind. **Wave:** thick white crest with lobes, below it the lightest water, deepest tone in the hollow. **Wall:** lines fall straight, foam at top and foot, **the middle third stays empty**. **Dome:** almost nothing on it, 2 or 3 long bands, foam only at the foot, bright rim. **Stream:** 2 or 3 long ribbons that wind, foam at the head.
+- **Our test** (picture near the front): the same layout as the present pictures, so it fits the present models without new ones. `python stylised-water-example.py sheets <folder> both` makes both, 1024, seamless. Next to it a much weaker, blurred copy of the present ripple picture for the wet shine. Not seen in Roblox yet.
+- **Layers:** 1) model in steps, as now; 2) foam rim as clear white shapes; 3) 8 to 15 drops that fall; 4) a flat dark pool or wet ring from the first moment.
+- **Time:** rise 0.15 to 0.2, hang 0.1 (large 0.4), collapse 0.4 to 0.6, drops to 0.9 (large 1.3); before a large one, foam on the ground for 0.3 s. The first version had 0.12 and no warning.
+- 12 drawings a second. One film draws water on 24 [17]; of the six series clips here only Demon Slayer does, and only while the camera flies in.
 
 ### Wind
 - **Movement:** you see what it carries, not the wind [34]. Fast in, long thin out.
 - **Drawing:** few tapered bands. Wind Waker keeps the line still and lets a bright section run along it; both ends fade; several lines start at different times [35, read through a search summary]. In Roblox that is exactly a `Beam` whose picture slides once.
+- See-through from the start (about half), one or two tones, greyish white; bright only at the front edge. **24 drawings a second and it may fade:** all five clips do [M].
 - **Layers:** 1) one crescent or twist with a hard front edge; 2) 2 to 3 lines; 3) leaves and dust in the colour of the ground (we have those). No dark layer: it turns into smoke [L].
-- **Time:** full in 0.06 to 0.1, gone by 0.35 s; leaves to 1 s. Faster than you think.
+- **Time:** full in 0.04 to 0.1, gone by 0.3 to 0.4 s, a large whirl 0.9; leaves to 1 s. Our guess held.
 
 ### Earth
 - **Movement:** jolt, overshoot, stop dead; heavy pieces fall fast, dust stays.
@@ -254,8 +364,8 @@ In all of them: full size almost at once, short hold, and the end takes at least
 - One mesh crescent, thickest past its middle, thin at both ends; hard bright front, coloured body, tears from the tail. Only in front of the body, 120 to 200 degrees. Sweep 0.1, hold 0.04, tear 0.35 s [L]. Trails only as an extra [25].
 
 ### Hit (shared by all)
-1. **0 to 0.04 s:** star with 4 to 7 uneven points in the lightest colour, on the point of contact, smaller than the main shape.
-2. **0.03 s:** stop (chapter 2).
+1. **0 to 0.03 s:** a plain near-white shape on the point of contact. **To 0.1:** star with 4 to 7 uneven points and a second one in the colour of the element behind it. **To 0.2:** only thin lines. That is how Storm Connections (gone after 0.23 s) and Hi-Fi Rush (0.2 s) do it [M]; about as large as a head to half a body, 3 to 5% of the screen.
+2. **0.03 s:** stop (table in chapter 2; for jutsu from a distance only the one hit).
 3. **0.04 to 0.15:** main shape of the element grows to full size; something small shrinks at the same moment. In a League-like explosion a shrinking star against growing rings gave more punch than a growing one [15].
 4. **0.05 to 0.5:** 6 to 12 pieces **along the blow**, with strong drag.
 5. **0.08 to 0.8:** ground: dust in the ground's colour, low and wide; higher rank also a crack.
@@ -265,9 +375,21 @@ In all of them: full size almost at once, short hold, and the end takes at least
 - Dies by **breaking into smaller and smaller lumps**, as in Turning Red, not by fading [37].
 - Two or three good puffs beat twenty soft ones.
 
-### Seals
-- Let it be written, not switched on. JET Studio split a magic circle into parts that appear one by one, with fire running along the lines, and kept the drawing as simple as possible so it stayed readable [40]. For us: a brush stroke along the line (strip of 8 to 12 drawings), 0.25 s, small pause, flash of the finished sign, then the jutsu [E].
-- Dark ink core with a coloured edge fits ninja better than a neon ring; one circle, one ring of signs, one middle sign [E].
+### Seals and ink writing
+Measured [M]: Okami HD (trailer) and the ink double in Naruto Shippuden 44.
+| What | Time |
+|---|---|
+| short slash with the brush | 0.2 to 0.25 s |
+| curl | 0.35 s |
+| straight line, slowly | 0.5 s |
+| circle | 0.6 s, then 0.1 s nothing, then the effect |
+| the finished ink goes | **in one picture**, while the effect starts |
+| a body turns to ink | black swallows it from below in 0.15 to 0.35 s, loose clots above it, falls apart in about 1 s, ends as a flat blot with pointed lobes |
+
+- **Appearing:** let it be written, not switched on. JET Studio splits a magic circle into parts that appear one by one, with fire running along the lines, drawn as simply as possible [40]. A tool for magic circles stores the order of drawing as grey steps in one picture; a rising limit then "writes" it [53]. In Roblox: bake that into a strip of 8 to 12 drawings.
+- **Order for us** [E]: ring 0.2 s, signs one after another or in two or three groups 0.2 s, middle sign 0.1 s, 0.1 s of nothing, flash, jutsu. Together 0.6 s; for rank E only the middle sign in 0.25 s. Under the seal the ground may turn a little paler and duller: Okami makes the whole world brown paper while you write, so the black stands out.
+- **Breaking:** 1) used up: the flash swallows it in one picture. 2) Broken: cracks from the middle, ring falls apart into 5 to 7 pieces that lose their lines, 0.3 s. 3) Runs out: ink dries, lines get gaps from the thin ends. Never fade the whole circle. [E]
+- **Drawing:** dark ink core with a coloured edge fits ninja better than a neon ring. One ring, one row of signs, one middle sign, clear differences in line width. The designer of the circles in Re:Creators builds them from circles, triangles and rays, and found that the glow added later made the outline almost unreadable [54]. So: little glow.
 - Own finding: a particle with the seal picture did not show; a Decal on a flat part does. With `UVOffset` that Decal can play the writing.
 
 ## 6. Mistakes that look amateur
@@ -359,9 +481,9 @@ end
 
 return drawnHit
 ```
-- **Stop:** 0.03 to 0.05 s for a small jutsu. Slow the hit animation on the same screen for the same time (`AnimationTrack:AdjustSpeed(0.1)` and back). Damage and position are never touched.
+- **Stop:** 0.03 to 0.05 s for a small jutsu, only the effect and the one hit (chapter 2). Damage and position are never touched.
 - **Two sheets** from two seeds, chosen by chance, are enough against copy-paste.
-- **Other elements:** change `RAMP` in the script (water: navy, blue, light blue, white; tall noise off, `tall` 1.0). For smoke two tones. [E]
+- **Other elements:** change `RAMP` in the script to the four tones of the rule sheet; for water tall noise off (`tall` 1.0). For smoke two tones. [E]
 - **If it looks wrong in Roblox:** colours too pale: `Brightness` 0.9. Edge soft: picture too small for its size on screen, or blending is on. Dark rim: colour does not run under the clear part. Moves too stiffly: more single drawings, fewer held ones.
 - **Four rounds at most**, and take back what did not help (rule from the round 3 note).
 
@@ -376,21 +498,21 @@ return drawnHit
 - **Technique:** few particles, one shared loop that stops, short lives.
 
 ### Weak
-1. **Fire does not belong in Leaf.** The street is painted, crisp, saturated. The burst is the only soft thing in the picture, so it looks out of focus rather than glowing. Causes: soft pictures, `FlipbookBlendFrames` on, shown very large. Its red end lies in front of red roofs and becomes a see-through pink smear.
+1. **Fire does not belong in Leaf.** The street is painted, crisp, saturated. The burst is the only soft thing in the picture, so it looks out of focus rather than glowing: its edge is two to seven times as wide as in the measured games (table in chapter 1). Causes: soft pictures, `FlipbookBlendFrames` on, shown very large. Its red end lies in front of red roofs and becomes a see-through pink smear.
 2. **It hides the target for about 0.7 s** from the caster's own camera, and the head of the caster sits in it.
-3. **Large water has no calm areas.** Falling Curtain, Still Water Bell and Rising Tide carry the same fine streaks from edge to edge. The eye finds nothing to rest on, and the streaks read as hair or ice. Riot's "no superfluous detail" is exactly this [6].
+3. **Large water has no calm areas.** Falling Curtain, Still Water Bell and Rising Tide carry the same fine streaks from edge to edge, in dark tones; they read as hair or ice. Chapter 5 shows what drawn water does instead.
 4. **Some outlines are plain.** Falling Curtain is a rectangle, the Bell a dome, Rising Tide a hump without a curling crest. In the two pictures of each, hardly anything changes.
-5. **No shared style.** Filmed fire, scanned stone, filmed vapour, simulated lightning, glossy water: five materials, five kinds of edge. Each approved for itself, but side by side they do not look like one game. This follows from the notes and the pictures I have; check it once with a contact sheet of all 60.
+5. **No shared style.** Filmed fire, scanned stone, filmed vapour, simulated lightning, glossy water: five materials, five kinds of edge. Check once with a contact sheet of all 60.
 6. **Quiet hits.** Thunder Needle ends in a small glow on the head; the Water Ball has a fine splash but no contact flash. In the code copies I found shake, but no hit stop. A jutsu of rank B should not hit as softly as rank E.
 
 ### The three improvements in detail
 | # | What | First small step | Work |
 |---|---|---|---|
-| **1** | **One drawing rule for all elements:** clear outline, 3 to 4 tones, calm middle, soft only around it | Fire: recipe in chapter 7. Water: a second picture for the same models with 3 to 5 broad bands instead of fine streaks, foam as clear white shapes. No new models needed | medium |
+| **1** | **One drawing rule for all elements:** clear outline, 3 to 4 tones, calm middle, soft only around it | Fire: recipe in chapter 7. Water: the pictures are ready to make (`stylised-water-example.py`); put them on one model, Falling Curtain, next to the old one | medium |
 | **2** | **Endings that tear:** same length as now, but open after 0.3 s, dark scraps last | Fireball burst: blending off and the torn end from the script on the existing pictures, next to the old one | small |
-| **3** | **One shared hit** (chapter 5) in one function, with rank as its only setting | Star, stop of 0.03 to 0.08 s, 8 pieces along the blow, dust in the ground's colour. Put it on Water Ball and Thunder Needle first | small, works for all 60 |
+| **3** | **One shared hit** (chapter 5) in one function, with rank as its only setting | White shape, star, stop for the one hit, 8 pieces along the blow, dust in the ground's colour. Put it on Water Ball and Thunder Needle first | small, works for all 60 |
 
-After that, in this order: a crest for Rising Tide, a torn top and side for Falling Curtain, dimming close to the camera.
+After that: a crest for Rising Tide, a torn top and side for Falling Curtain, dimming close to the camera.
 
 ### Careful with
 - The owner turned down flat cartoon fire with hard bands before, and chose the glowing look. Later came "rather than more realism more anime like quality" and "or a bit of both". So aim for **row 3**, not row 2. Also his: "jutsus are too focused on realism rather than quality", "dont use too many seperate particles", "BASIC jutsu": one clear move each.
@@ -398,27 +520,27 @@ After that, in this order: a crest for Rising Tide, a torn top and side for Fall
 
 ## 9. Dead ends, so nobody walks them again
 
-| Looked for | Tried | Result, and the nearest thing that works |
+What did work after a first dead end: single frames from [Sakugabooru](https://www.sakugabooru.com) (clips sorted by effect), official trailers on Steam at 60 frames a second, and player research instead of makers' words.
+
+| Looked for | Tried | Nearest thing that works |
 |---|---|---|
-| Riot's style guide itself | official link (now leads to the front page), web archive (cannot be opened by our tools) | readable preview at Yumpu [6] and a summary [7] |
-| How the Naruto Storm games make their effects | English, Japanese; interviews, talks | nothing step by step on Storm itself; **but** the studio's own training for effects [1, 2, 3] and its Demon Slayer talk [25], better than hoped |
-| Guilty Gear's own slides | the PDF does not load; two wikis refuse | long 4Gamer interview with the makers, read in the original [9] |
-| Genshin Impact, official | English, Chinese; talks, articles | no talk about effects found. Observations by a Japanese effects artist [38]. The Chinese article about "ninjutsu effects" opens empty |
-| Hi-Fi Rush, effects | GDC, 80.lv | the talks are about shading, not effects |
-| Zelda: Breath of the Wild | two threads, two articles | only guesses by others and a remake: two painted pictures that dissolve into each other, with a swirl [39] |
-| Wind Waker wind | article refuses our tools | the principle through a search summary [35] |
-| Length of impact frames | six searches | no professional source with a number; one weak page says 1 to 3. Hashimoto: 1 frame of contact [8] |
-| Timing tables per element | English, Japanese, Korean, Chinese | nobody publishes them. So I measured the owner's reference clips (table in chapter 5): lightning, earth and a small burst. Water and wind have no usable clip with a still camera; those numbers are our library and own judgement |
-| Seals, ink writing | English, Japanese | no source. Nearest: fire that runs along the lines of a magic circle, the circle split into parts that appear one by one, drawn very simply [40] |
-| Running texture on a model | documentation, forum up to 2026 | still no property. **We already have a way:** decal strip in `InkFX.shell` |
-| Erosion by script | forum module on `EditableImage` | too heavy and off by default. Bake it |
-| Whether strips above 1024 stay sharp | announcement, forum | no answer from Roblox. Stay at 1024 |
+| Riot's style guide itself | official link and the PDF lead to the front page | preview at Yumpu [6], summary [7] |
+| Makers of Storm on their method | English, Japanese | the studio's own training [1, 2, 3], Demon Slayer talk [25] |
+| Guilty Gear slides, frame data on Dustloop and the SF6 wiki | pages refuse | 4Gamer interview [9], older values [20] |
+| Genshin: makers on effects; clips of its water and wind | English, Chinese, Japanese; the fan wiki has short clips per element (Hydro, Anemo, Pyro, Geo, Electro Specter "Final Burst": **the same move in five elements**) but refuses our tools; the Chinese article on hit stop asks for a captcha | one store picture, player research [45], observations [38]. **Look at those five clips by hand once; best comparison there is** |
+| Zelda | store: one useful picture, trailers cut to 2 s; articles only guess | the remake with two dissolving pictures and a swirl [39] |
+| Hit stop online, told by a maker | six searches: For Honor, Dark Souls, Monster Hunter, 2XKO | nothing; 2XKO only says that effects were tested online first. Our rules in chapter 2 are own reasoning on top of [48, 49] |
+| Seals from Naruto itself, frame by frame | the clip archive has no tag for seals | Okami and the ink double (chapter 5) |
+| Wind Waker wind | page refuses | principle through a summary [35] |
+| Running texture on a model; erosion by script | documentation, forum up to 2026 | decal strip in `InkFX.shell`; bake it |
+| Whether strips above 1024 stay sharp | announcement, forum | no answer. Stay at 1024 |
 
 ## 10. Learning path
 
 **Free, in this order**
 1. [Artistic Principles of VFX](https://www.youtube.com/playlist?list=PLQD_sA-R5qVKVYw3EVuRT7fSJsVukLEhD), Jason Keyser (Riot): five short films on gameplay, shape, value, colour, timing. The best start.
 2. [Riot's style guide, preview](https://www.yumpu.com/pt/document/view/64528768/vfx): one evening; look mostly at the pictures.
+   And [Sparkball's style guide](https://realtimevfx.com/t/the-official-vfx-style-guide-of-sparkball/23716): 14 pages, anime look, ten minutes. **Closest to what we want.**
 3. [Cygames, 125 slides on Granblue Relink](https://speakerdeck.com/cygames/cygames_202607_cedec2026_11) (July 2026): before and after pictures speak for themselves, also without Japanese.
 4. [CyberConnect2's training](https://gamemakers.jp/article/2023_12_19_57404/) with moving pictures: explosion in layers, two tones. Their four exercises (campfire 7 days, lightning, ice, fire tornado 20 days each) are a ready-made course [1].
 5. [Hashimoto on anime effects](https://gigazine.net/gsc_news/en/20111019_anime_effect_cedec2011): how a master thinks about outline and rhythm.
@@ -427,16 +549,8 @@ After that, in this order: a crest for Rising Tide, a torn top and side for Fall
 8. [1MAFX](https://forums.unrealengine.com/t/1mafx-vfx-breakdowns-and-tutorials/2590045), Gabriel Aguiar (YouTube): how to build stylised effects; engine differs, the thinking is the same.
 9. Roblox: [particles](https://create.roblox.com/docs/effects/particle-emitters), [flipbook grids](https://devforum.roblox.com/t/client-beta-optimize-your-particle-animations-with-custom-flipbook-layouts/4005128), [Stoic Bomb remake](https://devforum.roblox.com/t/stoic-bomb-vfx-recreation-and-personal-workflow-overview/3608056).
 
-**Costs money (nothing was bought)**
-- *Elemental Magic*, Joseph Gilland, two books: the standard work on drawn effects; recommended by Riot too.
-- VFX Apprentice, courses by Keyser. Gnomon: [Real-Time VFX Fundamentals](https://bmc.thegnomonworkshop.com/workshops/real-time-vfx-fundamentals-for-unreal-engine-5), anime-like effects, timing, impact frames.
-- Johannes Fast, drawn fire, smoke and lightning (Skillshare). EmberGen, Substance: not needed for us.
+**Costs money (nothing was bought):** *Elemental Magic*, Joseph Gilland, two books, the standard work on drawn effects; courses by VFX Apprentice and [Gnomon](https://bmc.thegnomonworkshop.com/workshops/real-time-vfx-fundamentals-for-unreal-engine-5); Johannes Fast on drawn fire, smoke and lightning (Skillshare). EmberGen and Substance are not needed for us.
 
-**A good exercise for one evening:** take ten seconds of an anime fight, go through it picture by picture, and write down per drawing how long it stands, how large it is, how many tones it has.
+**A good exercise for one evening:** open [Sakugabooru](https://www.sakugabooru.com/post?tags=liquid), choose `liquid`, `wind`, `fire`, `lightning`, `smoke` or `impact_frames`, go through one clip picture by picture, and write down per drawing how long it stands, how large it is, how many tones it has.
 
-## Sources
-[1] [CyberConnect2, making good effects](https://note.com/cc2pr/n/n4fdb3cbafb6d) · [2] [Game Makers, report on CyberConnect2's talk, 2023](https://gamemakers.jp/article/2023_12_19_57404/) · [3] [4Gamer, same talk](https://www.4gamer.net/games/999/G999905/20231201050/) · [4] [Report by an effects artist on the Cygames talk, 2026](https://zenn.dev/kurie/articles/e90506f98cd5f9) (the 30 to 70 stands only here) · [5] [Cygames, slides of that talk](https://speakerdeck.com/cygames/cygames_202607_cedec2026_11), slides 18 to 107 looked at · [6] [Riot, VFX style guide, preview](https://www.yumpu.com/pt/document/view/64528768/vfx) · [7] [VFX Apprentice, ten tips from that guide](https://www.vfxapprentice.com/blog/10-league-of-legends-vfx-design-tips) · [8] [Gigazine, Takashi Hashimoto at CEDEC 2011](https://gigazine.net/news/20111019_anime_effect_cedec2011/), Japanese; the [English version](https://gigazine.net/gsc_news/en/20111019_anime_effect_cedec2011) is a poor machine translation · [9] [4Gamer, Guilty Gear Xrd graphics, part 2](https://www.4gamer.net/games/216/G021678/20140714079/) · [10] [GREE, basics of effect design](https://speakerdeck.com/gree_tech/kotusorijiao-emasu-ehuekutodezainnoiroha-a00e17af-f819-4b9e-bafe-f92da2a69bae) · [11] [Alpha erosion](https://vfxdoc.readthedocs.io/en/latest/shaders/alpha-erosion/) · [12] [Naruto official, on Storm jutsu](https://naruto-official.com/news/01_1909) · [13] [Stylised fire](https://www.vfxapprentice.com/blog/how-to-draw-stylized-fire-flames) · [14] [Anatomy of a League missile 2](https://realtimevfx.com/t/anatomy-of-a-league-of-legends-missile-part-2-what-are-we-communicating-with-our-vfx/13062) · [15] [League-like explosion](https://80.lv/articles/creating-league-of-legends-inspired-explosion-vfx-with-ue5) · [16] [Demon Slayer, visual grammar](https://jbsiraudin.github.io/blog/demon-slayer-visual-grammar) · [17] [On changing frame rates in animation](https://animationobsessive.substack.com/p/a-subtle-art-with-visceral-power) · [18] [Orbitals, Unreal tech blog](https://www.unrealengine.com/tech-blog/stepping-inside-a-retro-anime-inspired-game-a-look-into-the-rendering-of-orbitals) (page refused; summary only) · [19] [Fire beam in anime style](https://80.lv/articles/using-unreal-engine-to-make-an-anime-inspired-stylized-fire-beam-vfx) · [20] [Impact freeze](https://sonichurricane.com/?p=1043) · [21] [Sakurai on hitstop](https://sourcegaming.info/2015/11/11/thoughts-on-hitstop-sakurais-famitsu-column-vol-490-1/) · [22] [Impact frames](https://80.lv/articles/learn-how-to-add-accents-to-your-animations-with-impact-frames) · [23] [CGWORLD, Shadowverse effects](https://cgworld.jp/article/202610-cedec-svwb.html) · [24] [How artists make erosion masks](https://realtimevfx.com/t/what-is-your-alpha-opacity-mask-clip-erode-animation-workflow-like/7705) · [25] [CyberConnect2, Demon Slayer in Unreal](https://gamemakers.jp/article/2022_08_11_10558/) · [26] [Anime explosions in EmberGen](https://80.lv/articles/making-anime-inspired-stylized-3d-explosions-with-jangafx-s-embergen) · [27] [Roblox roadmap, autumn 2026](https://devforum.roblox.com/t/creator-roadmap-2026-fall-update/4880208) · [28] [Own flipbook grids](https://devforum.roblox.com/t/client-beta-optimize-your-particle-animations-with-custom-flipbook-layouts/4005128) · [29] [Impact frame module](https://devforum.roblox.com/t/open-source-impactframe-module/2963136) · [30] [Drawn lightning and fire](https://tips.clip-studio.com/en-us/articles/7688) · [31] [CGWORLD, tips for anime effects](https://cgworld.jp/feature/201611-cgw219t2-tips.html) · [32] [Layered water after Avatar](https://80.lv/articles/making-layered-water-vfx-inspired-by-avatar-the-last-airbender) · [33] [Splash with a brush](https://medibangpaint.com/en/use/2020/03/the-rule-of-concentrated-linework-how-to-draw-water-splashes-with-a-japanese-brush) and [splashes](https://www.clipstudio.net/oekaki/archives/152851) (summaries) · [34] [Disney, the wind spirit](https://media.disneyanimation.com/technology/publications/2020/Creating_The_Wind_Spirit.pdf) (summary) · [35] [Wind Waker wind lines](https://medium.com/@gordonnl/wind-f4fc7a3b366a) (summary) · [36] [JET Studio, lightning](https://cgworld.jp/feature/201606-cgw214t1-jet-4.html) · [37] [VFX Voice, the return of drawn effects](https://www.vfxvoice.com/the-return-of-hand-drawn-and-stylized-effects-animation/) · [38] [Genshin's twinkling stars](https://zenn.dev/kurie/articles/c06bdd7728db12) · [39] [Zelda-like combat effects](https://80.lv/articles/creating-stylized-combat-vfx-in-the-zelda-style/) · [40] [JET Studio, magic circle](https://cgworld.jp/feature/201606-cgw214t1-jet-2.html)
-
-**Roblox:** [D1] [ParticleEmitter](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter) · [D2] [Particle guide](https://create.roblox.com/docs/effects/particle-emitters) · [D3] [Beam](https://create.roblox.com/docs/reference/engine/classes/Beam) · [D4] [Decal](https://create.roblox.com/docs/reference/engine/classes/Decal) · [D5] [MeshPart](https://create.roblox.com/docs/reference/engine/classes/MeshPart) · [D6] [SurfaceAppearance](https://create.roblox.com/docs/reference/engine/classes/SurfaceAppearance) · [D7] [Material](https://create.roblox.com/docs/reference/engine/enums/Material) · [D8] [Highlight](https://create.roblox.com/docs/reference/engine/classes/Highlight) · [D9] [Improve performance](https://create.roblox.com/docs/performance-optimization/improve)
-
-**[L] in `.lihfolk`:** VFX Design Playbook, VFX Readability and Value, Slash VFX Recipes, Elemental VFX Kits, VFX Timing with Animation, Hit-Stop and Screen Shake Tuning by Numbers.
+Sources [1] to [54], [S], [D] and [L]: `stylised-vfx-sources.md`.
