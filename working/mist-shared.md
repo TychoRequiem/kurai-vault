@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/mist_shared.py, look_ms4.json, models/hq_mistshared*, vault-inbox/2026-12-25-helper-mist-shared.md
-- doing: Repaint top cap of MistStripeSleeve
-- started: 2026-12-26 00:35 UTC
-- last sign of life: 2026-12-26 00:35 UTC
