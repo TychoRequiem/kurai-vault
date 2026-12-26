@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/*56*, models/*mist56* and *v56*, progress/clothing/mist-56*, vault-inbox/2026-12-26-helper-mist56.md
+- doing: Mist outfit 56 (fish seller) offline in Blender
+- started: 2026-12-26 01:07 UTC
+- last sign of life: 2026-12-26 01:07 UTC
