@@ -69,7 +69,7 @@ Film with sound `progress/jutsu/lightning-cloak-veins.mp4`. The NI2 look before 
 - **Not checked:** a real player with real signs, dyed outfits, long coats and hair, a slower PC, a full village. On white cloth the veins are weak. Particles about 90 at once (reckoned), more than in main now, and larger. Slopes and stairs.
 - **Pictures:** `vfx-models/elemental-3d/real-lightning/fern.py` (needs only numpy; Blender's own Python has it). **Rules and the plan for all other lightning:** [[lightning-rules]].
 
-## THUNDER TREAD in the style of the cloak, 26 December 2026, night: IN MAIN, saved v1435, not published (look waits for SmexyWaffles)
+## THUNDER TREAD in the style of the cloak, 26 December 2026, night: IN MAIN, saved v1436, not published (look waits for SmexyWaffles)
 Film with sound `progress/jutsu/thunder-tread.mp4`. SmexyWaffles: "Start with another base clan move".
 - **Look:** the veins wake in his leg; the stamp drives a fern of lightning over the ground, its arms end exactly where it stops hitting (12 studs); dark for a blink, a second stroke along the same paths, then beads. A bolt leaps out of the ground into everybody it struck. The ring of bolts, the stars and the jumping crackle are gone. An aura on him was tried and taken out: from far it looked like a flame.
 - **Sound:** hit and thunder as before; the wind-up and the hits have the real arcs of the cloak.

@@ -28,7 +28,7 @@ Checked against the notes and code, not looked at again on film.
 | Round | Jutsu | What changes | Work |
 |---|---|---|---|
 | 1. Same family as the cloak | **Thunder Skin** | arcs all over the body become glow and veins (tools of the cloak); an arc only when it leaps to somebody | small |
-| | **Thunder Tread** (Rai) | **DONE, 26 December, main v1435** (look waits for SmexyWaffles): fern over the ground as far as it hits | |
+| | **Thunder Tread** (Rai) | **DONE, 26 December, main v1436** (look waits for SmexyWaffles): fern over the ground as far as it hits | |
 | | **Storm Ram** (Rai) | veins light up in the arm while charging, instead of threads from the ground | small |
 | | **Thunder Twins** | the copies: veins and glow instead of the crackling coat | small |
 | 2. The strike itself | **Thunderbolt** (approved, stays the bar), **Breaking Sky**, **Seal of Five Storms** | only a dim leader before the strike, if it is missing; check that the flicker keeps one path | small, beside the old one |
