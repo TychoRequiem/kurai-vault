@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: notes/jutsu-vfx/stylised-vfx-guide.md + stylised-vfx-example.jpg/.py (new files), one line in VFX.md and notes-index.md
-- doing: research on stylised effects
-- started: 2026-12-26 11:26 UTC
-- last sign of life: 2026-12-26 11:32 UTC
