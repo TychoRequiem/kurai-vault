@@ -208,3 +208,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-25-helper-mist16]]: Mist 16, high-collar long vest with toggles, moving lower part, ready offline
 - [[2026-12-25-helper-mist15]]: Mist 15, sleeveless waisted tunic with a diagonal closing, moving short hem, ready offline
 - [[2026-12-25-helper-mist14]]: Mist 14, short teal kimono jacket, waist band with cord, moving split wrap skirt, tight shorts, ready offline
+- [[2026-12-25-helper-mist18]]: Mist 18, slate wrap coat with a dark edge and rope sash, moving panels, ready offline
