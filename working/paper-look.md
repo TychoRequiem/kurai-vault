@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: Leaf place: ServerStorage.Tools and JutsuTools Chakra Paper, new ReplicatedStorage.Kurai.PaperFX; vault missions/
-- doing: New look for the chakra paper (asked by the owner)
-- started: 2026-12-26 17:15 UTC
-- last sign of life: 2026-12-26 17:15 UTC
