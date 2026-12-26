@@ -41,3 +41,9 @@ Menu ready after about 14 s (before; not measured after).
 - A quick test needs a new character (saving off starts empty): `Load.Frame.TextButton`, then `NamePicker.Root.Panel.Continue` twice, `Story.Continue` twice (8 s apart), `Panel.Continue` until "Begin", again Play. Click by instance path, not by coordinates. Set `Village` to Leaf on the server before "Begin".
 - Errors: `LogService:GetLogHistory()` on the server, only MessageError, without "DataStore".
 - Script search: live scripts only, skip comment lines; names shorter than 3 letters or common words (Model, Part, Scroll) say nothing.
+
+## From the main chat (26 December, not checked here yet)
+- More old world at far coordinates in Workspace: MissionBoard of every village and the wilderness, ClanSpawn, KamuiDimension, loose Headbands, KageChairs, EXPTHINGY, HANDSIGNEXP, parts of Map (349). It counts for loading.
+- Picture and sound ids that fail at every start: 6670282148, 6002235044, 147722165, 147722098, 614009996, 12124872034. Find who asks for them.
+- **Still in use, do not take out blindly:** `EconomyInfo.Villages` and the shops (Travel, Economy), `Rank` and `Experience` (still read in places), `ServerStorage.TestDummyMan` (thieves, Juro), spawns, `ClanSpawn` (MiscHandler, SpawnResolver), `QoL.Campfires` (training places).
+- After Play it sometimes took over 60 s in tests tonight.
