@@ -69,3 +69,21 @@ __pycache__/
 !/vfx-models/elemental-3d/real-lightning/family/*.png
 /progress/jutsu/thunderbolt-dummy.mp4
 /progress/jutsu/thunderbolt-vs-source.jpg
+
+# SmexyWaffles' own clips of the jutsu (owner, 26 December 2026, wants to see them)
+!/progress/jutsu/casts-smooth*.mp4
+!/progress/jutsu/clan-*.mp4
+!/progress/jutsu/fire-moves-real*
+!/progress/jutsu/*-old-forms*
+!/progress/jutsu/lightning-installed.*
+!/progress/jutsu/lightning-old-three*
+!/progress/jutsu/storm-dragon-seals*
+!/progress/jutsu/stone-moves.*
+!/progress/jutsu/stone-shapes.jpg
+!/progress/jutsu/river-jet-solid*
+!/progress/jutsu/wellspring-solid*
+!/progress/jutsu/water-ball-solid*
+!/progress/jutsu/water-ball-end*
+!/progress/jutsu/water-moves-real*
+!/progress/jutsu/wind-moves.*
+!/progress/pvp-moves/07-15-lightning-new.mp4
