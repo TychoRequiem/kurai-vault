@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing: own files with 21 / v21 (src/stone_21hd.py, skirt_21, skirt_fbx21, sim_t21, look*21*, build_t21, models/*21*), progress/clothing/stone-21-wip.jpg, vault-inbox/2026-12-26-helper-stone21.md
+- doing: Models outfit Stone 21 offline in Blender
+- started: 2026-12-26 09:20 UTC
+- last sign of life: 2026-12-26 09:20 UTC
