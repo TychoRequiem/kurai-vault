@@ -9,6 +9,8 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 ## 0. LATEST STATE (25 December 2026): read this first
 
+**HOLD, 26 December (owner): "im remaking the models i dont want to make them here anymore".** No agent starts new modelling in Blender and no further new models go into main until the owner has said which models are meant and what happens with the finished ones (Stone 60 to 65, Cloud). Delete or undo nothing.
+
 **START HERE, 26 December, 02:05 (newest; beats every block below). No helper is running; the old chat may be closed.** Earlier version of this block: `archive/handoff-block-2026-12-26-night.md`.
 
 **STONE, 26 December, 09:25 (session "Discord", owner: "continue the work we've been doing on subagents as well").** Helpers work offline; the Studio is not needed for this.
