@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: Leaf Studio (108793610032865): whole place, measuring for the clean-up of old systems, read only for now; vault notes/
+- doing: Owner's first priority: clear old systems, faster loading
+- started: 2026-12-26 18:38 UTC
+- last sign of life: 2026-12-26 18:38 UTC
