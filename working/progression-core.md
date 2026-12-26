@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: Leaf place: ServerScriptService.Kurai (StatsService, JutsuService, CastingService, ProgressionService, Abilities._Growth), Services.CombatCore (hook list), DataStore.Handler (one value), StarterCharacterScripts.MiscHandler, StarterPack.Grip; later the same in main; vault missions/
-- doing: Stats, XP, jutsu points, execution
-- started: 2026-12-26 16:48 UTC
-- last sign of life: 2026-12-26 16:48 UTC
