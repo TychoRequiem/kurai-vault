@@ -51,3 +51,6 @@ Menu ready after about 14 s (before; not measured after).
 - **Must keep working in every round (also needed for filming):** CombatCore with fists, Katana, Black Rod, Executioner's Blade; Fireball, Thunderbolt, Earth Wall; clothing, people, lanterns.
 - **Loading screen (step 5) is written, not installed and not run:** `tools/patch_loading.luau` (waits for 350 studs around you, no sounds or animations, limit 25 s, the rest loads behind the game). Run `check` first, then measure `WorldSeconds` before and after, twice each. Look at the first seconds in the village: does anything pop in near you?
 - Undo lines in `build-progression.md` and `build-missions.md` that name KuraiCombatOld: for Leaf that is v277 now.
+
+## Read before round 2
+`notes/performance-plan.md` (being written by the researcher with the sign `performance`). Reported by the owner through the main chat: "the game sometimes fully reloads the map, im also getting framedrops that i wasnt in the base game". Look at it together with the streaming settings (now: min 64, target 2000, Integrity Disabled) and at what is cloned at every spawn (`StarterCharacterScripts.Jin` puts 2,874 objects into the world each time).
