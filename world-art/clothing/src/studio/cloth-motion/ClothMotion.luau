@@ -116,6 +116,16 @@ ClothMotion.Garments = {
 	StoneOpenVestBack = { Bones = "OVB_c%d_r%d", Side = 1, Columns = 4, Rows = 3, Cut = { 2 }, Follow = 1, Air = 0.95, Edge = 0.05 },
 	StoneLongClothFront = { Bones = "SLF_c%d_r%d", Side = -1, Follow = 1, Margin = 0.24 },
 	StoneLongClothBack = { Bones = "SLB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95, Margin = 0.24 },
+	-- KuraiStoneSet15 2026-12-26: Stone 62 (the apron makes the turns of the tunic), 63 (cloak: front and back of the right leg in one part), 64, 65 (heavy leather)
+	StoneFolkTunicFront = { Bones = "FTF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Margin = 0.24, Tail = 0.36 },
+	StoneFolkTunicBack = { Bones = "FTB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Air = 0.95, Margin = 0.24 },
+	StoneWaistApron = { Bones = "FAP_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Margin = 0.24, Tail = 0.36, Like = "StoneFolkTunicFront" },
+	StoneRoundTunicFront = { Bones = "SMF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Edge = 0.15, Margin = 0.13 },
+	StoneRoundTunicBack = { Bones = "SMB_c%d_r%d", Side = 1, Rows = 3, Follow = 1, Air = 0.95, Edge = 0.15, Margin = 0.13 },
+	StoneSideCloakHang = { Bones = "SC_c%d_r%d", Sides = { -1, 1 }, Rows = 3, Follow = 1, Edge = 0, Margin = 0.27, Tail = 0.73 },
+	StoneElderClothFront = { Bones = "ELF_c%d_r%d", Side = -1, Follow = 1, Margin = 0.24 },
+	StoneElderClothBack = { Bones = "ELB_c%d_r%d", Side = 1, Follow = 1, Air = 0.95, Margin = 0.24 },
+	StoneCutterSkirt = { Bones = "CS_c%d_r%d", Side = -1, Follow = 1, Margin = 0.22, Stiff = 20, Damp = 1, Air = 0.55, Swing = 0.4, Sway = 0.006, Flutter = 0.015 },
 	-- Leaf 44: wrap dress and apron, .03 apart on the same grid
 	WrapSkirtFront = { Bones = "WF_c%d_r%d", Side = -1, Rows = 3, Follow = 1, Tail = 0.54, Edge = 0.05 },
 	WrapSkirtBack = { Bones = "WB_c%d_r%d", Side = 1, Rows = 2, Follow = 1, Air = 0.95 },
