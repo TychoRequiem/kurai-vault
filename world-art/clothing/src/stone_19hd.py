@@ -102,7 +102,7 @@ SPEC = dict(StoneThighFront=dict(pre='STF', x=(-.25, -.80), hinge=YJ, step=.286,
 B19 = dict(StoneToggleJacket=(jacket, S), StoneThighFront=(lambda: thigh('StoneThighFront', 0), S), StoneThighBack=(lambda: thigh('StoneThighBack', 1), S))
 # ---------------------------------------------------------------- drawn shirt: maroon, a round neck, one long sleeve (right arm only)
 def shirt19():
-    t, l = Canvas(384, 128, 5, True), Canvas(256, 128, 6, True); T_ = Template(); q = np.abs((t.x % 192) - 96); y0 = 9 + 0 * t.x; y0 = np.where(t.x < 192, 9 + 9 * S01(1 - (np.abs(t.x - 96) / 30) ** 2).clip(0) ** .5, 9.); m = sstep(-.3, .3, t.y - np.where(np.minimum(np.abs(t.x - 96), np.abs(t.x - 288)) < 34, y0, -9)); t.layer(m, '#e2e2e2', 0); t.ripple(.4, 9, 6, m)
+    t, l = Canvas(384, 128, 5, True), Canvas(256, 128, 6, True); T_ = Template(); q = np.abs((t.x % 192) - 96); y0 = 9 + 0 * t.x; y0 = np.where(t.x < 192, 9 + 9 * S01(1 - (np.abs(t.x - 128) / 30) ** 2).clip(0) ** .5, 9.); m = sstep(-.3, .3, t.y - np.where(np.minimum(np.abs(t.x - 128), np.abs(t.x - 320)) < 34, y0, -9)); t.layer(m, '#e2e2e2', 0); t.ripple(.4, 9, 6, m)
     h = 1.78 * 64; m = l.rect(-9, -9, 270, h); l.layer(m, '#e2e2e2', 0); l.ripple(.4, 9, 6, m); m = l.rect(-9, h - 7, 270, h); l.hem(m, .8, .5)
     for c in (t, l): c.light(relief=.8, wear=0, dirt=0, weave=0, brush=.01)
     T_.torso(t.image()); T_.limb(l.image(), 'R'); T_.save(f'{R}/templates/stone19_shirt.png')
