@@ -45,3 +45,12 @@ Folder `clothing-drafts/2026-12-24-hd/`. Drawings only. All looked at.
   - 21 half robe: small frayed corner and thin tie on the garment sheet only. 24: front and back apron panel are the same. 60: 3 cloth knots; the dark cuff under the long sleeve can go. 23 and 61 neck/head cloth on the accessory sheet hang wider than worn.
 - Weakest: 60 (plain), 19 and 22 are close to each other (vest and one sleeve).
 - **Left:** Cloud 25-30 and 66-71 (prompts to write). Credits: 46 pictures this run, never refused, amount left not shown, nothing bought.
+## Sixth run, 2026-12-26 (Cloud 25-30, 66-71): STOPPED two pictures before the end, credits used up
+- **Done, all looked at:** all 12 worn (`sheet-cloud-hd-1.jpg`, `-2.jpg`); garments 25-30 and 66-70; accessories 25-30 and 66-69 (`accessories-cloud-hd-1.jpg`, `-2.jpg`).
+- **Left: 2 pictures:** `71-hd-garments` and `70+71-acc`. Full texts at the end of `prompts.txt`. Credits come back 2026-12-27 00:00 UTC. After that: `python sheets.py cloud`.
+- **Colour family (new, needs the owner's yes with the first set):** cloud white #dcdbd8, light grey #a4a5a5, ink black #2c2b2e, charcoal #434346; accent crimson #7f363d; thin edge ochre #a08a55; only 68 also straw #d6cda8.
+- **Changed from the drafts:** 28 had the same diagonal vest as 25; now a straight grey vest with one thick rope across the chest. 29 and 70 without net, 70 with a cowl and grey instead of crimson. No bare skin in the slits of 26.
+- **Mind in 3D (the worn picture counts):** 25 vest strap and 28 rope: over the wearer's RIGHT shoulder. 25 shin guards end at the ankle (garment sheet shows a foot part); flask needs a closed strap. 27 no ring on the waist wrap. 28 vest is thick canvas, not a tank top. 29 has a band collar under the crossover: leave it out. 66 and 71 knots small and round, not bows; 66 backpack without strap adjusters. 68 shoes as worn; purse in #d6cda8, not yellow. 69 shoulder plates: worn picture has the strap over the chest.
+- Moving cloth: 26, 30 (coat and trousers), 67, 68, 70, 71.
+- Repaired by hand: cuffs under the gather painted out (25, 28, 29, 67, 69, 70); 67 neck band taken from 64. Originals in `raw/`.
+- Credits: 29 pictures this run (75 today), the last two refused, nothing bought. 25 worn drawn twice (first one beige).
