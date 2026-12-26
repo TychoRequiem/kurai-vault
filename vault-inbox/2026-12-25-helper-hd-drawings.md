@@ -31,3 +31,17 @@ Folder `clothing-drafts/2026-12-24-hd/`. Drawings only. All looked at.
 - Done and looked at: `54-hd.png` (worn), `54-hd-garments.png`. The next picture (55 worn) was refused: credits reset 2026-12-26 00:00 UTC. Nothing bought.
 - Mind in 3D (54): garment arm wraps cover the fingers (worn counts: bare fingers); garment trousers have cuffs under the gather (worn counts).
 - Left: 54 accessories, 55-59 all, both sheets `sheet-mist-hd-2.jpg` / `accessories-mist-hd-2.jpg` (`python sheets.py mist`), then Stone, Cloud. Outfit and accessory texts for 55-59 are ready in `prompts.txt`.
+
+## Fifth run, 2026-12-26 (Mist 54-59, Stone 19-24 and 60-65): ALL DONE
+- **Mist 54-59** complete: `sheet-mist-hd-2.jpg`, `accessories-mist-hd-2.jpg`. **Stone** complete, 12 outfits: `sheet-stone-hd-1.jpg`, `-2.jpg`, `accessories-stone-hd-1.jpg`, `-2.jpg`. Per outfit `<nr>-hd.png`, `-garments.png`, `-accessories.png`. The pictures are on this PC only (git ignores them).
+- Redone or repaired: 22 worn drawn twice, then by hand (one panel, same hip front and back, vest flap removed); 59 trousers end at the roll; 59 head cloth and 24 apron drawn again singly and pasted in. Untouched originals in `raw/`.
+- **The worn picture counts. Mind in 3D, Mist** (blues came out a little too bright: use the hex values):
+  - 55: shoulder guard and half skirt both on the wearer's RIGHT. Guard has 3 plates (accessory sheet: 4); no front placket. Top #56627a, panel #8d9bae.
+  - 56: apron is one panel, open at the back (garment sheet shows a split grey lining: ignore). Top #6b7788, apron #33434f.
+  - 58: gloves plain, no panel seams. Coat skirt = 4 panels, moving cloth. 59: chest is a bit open, close it higher if wanted.
+- **Stone:** colours in `prompts.txt` (maroon #6a3d3f, brown #5a4a3e, mustard #a98d58, tan #a39070); not in the standard yet, needs the owner's yes with the first set.
+  - One sleeve or cape is on the wearer's RIGHT everywhere (19, 21, 22, 24, 60, 63, 64); 19 and 22 have the hip panel on the LEFT.
+  - Leave out the faint fly stitching on 19, 21, 22 trousers, and cuffs or ruffles under the gather on garment sheets.
+  - 21 half robe: small frayed corner and thin tie on the garment sheet only. 24: front and back apron panel are the same. 60: 3 cloth knots; the dark cuff under the long sleeve can go. 23 and 61 neck/head cloth on the accessory sheet hang wider than worn.
+- Weakest: 60 (plain), 19 and 22 are close to each other (vest and one sleeve).
+- **Left:** Cloud 25-30 and 66-71 (prompts to write). Credits: 46 pictures this run, never refused, amount left not shown, nothing bought.
