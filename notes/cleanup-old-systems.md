@@ -38,7 +38,7 @@ Menu ready after about 14 s (before; not measured after).
 6. The same rounds in main, Sand, Mist (each its own restore version). Many folders are packages: clean in main and upload, or a village update brings the old things back.
 
 ## How to
-- A quick test needs a new character (saving off starts empty): `Load.Frame.TextButton`, then `NamePicker.Root.Panel.Continue` twice, `Story.Continue` twice (8 s apart), `Panel.Continue` until "Begin", again Play. Click by instance path, not by coordinates. Set `Village` to Leaf on the server before "Begin".
+- **STOP, 26 December: no test and no round until the lost character of the owner is cleared up** (main chat). The empty character in both tests was NOT normal: "saving off starts empty" was an assumption of mine and is wrong, a test with saving off should load the real one. An empty character at the start = stop at once and report. The way through the creation, only for a throwaway account: `Load.Frame.TextButton`, then `NamePicker.Root.Panel.Continue` twice, `Story.Continue` twice (8 s apart), `Panel.Continue` until "Begin", again Play. Click by instance path, not by coordinates. Set `Village` to Leaf on the server before "Begin".
 - Errors: `LogService:GetLogHistory()` on the server, only MessageError, without "DataStore".
 - Script search: live scripts only, skip comment lines; names shorter than 3 letters or common words (Model, Part, Scroll) say nothing.
 
