@@ -245,3 +245,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-stone65]]: Stone 65, stonecutter, linen shirt, long moving leather apron, laced boots: ready offline, picture, bone table, dry test, ids
 - [[2026-12-26-helper-stone-acc-upper]]: Stone 19 to 24 and 60 to 65, head, neck, chest, shoulder, arm and hand accessories: 13 new, rest reused, ready offline, picture, part list, hide rules
 - [[2026-12-26-helper-stone-acc-waist]]: Stone 19 to 24 and 60 to 65, waist, back, leg and carried accessories: 17 new, 5 reused, ready offline, picture, part list, hide rules
+- [[2026-12-26-helper-cloud-shared]]: shared Cloud pieces (25 to 30, 66 to 71): reuse table per outfit, new guards, stripes and pleated trousers in `hq_cloudshared`
