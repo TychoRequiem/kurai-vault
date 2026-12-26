@@ -1,5 +1,0 @@
-- works for: SmexyWaffles, on PC BIGDADDYPC
-- where: main: ReplicatedStorage.Kurai.InkClans, ServerStorage.KuraiCombatOld (backups), test runs; vault jutsufx/ink/, progress/jutsu/
-- doing: Lightning Cloak: strands into the ground instead of a cape
-- started: 2026-12-26 19:50 UTC
-- last sign of life: 2026-12-26 19:50 UTC
