@@ -13,7 +13,7 @@
 
 - **The dye** colours the cloth of band, satchel, roll and lunch box, and the cord of cape, scoop and tube. Always the same: straw #94835f, box wood #6c563f, scoop #6f5a45, toggle #7d6a55, lacquer #12161f, end caps #33435a, grey cord of the roll #36455c (caps, lacquer and grey cord painted bluer, after what mist-set11 saw with the iron of 55 in the game). StrawCapR/L have no dye: `Fixed` white. Further dyes: band #b5ad98, #2b3444; satchel #2c4a5a, #463c38; roll #424b5c, #4b5d76; lunch box #6f8198, #30505f; cords #2b3444, #463c38.
 - **Slots:** all things of one outfit fit together: 59 Shoulders + Hair + Hips + Head (hat); 58 Back + Hips + Leg gear (pouch) + Hands; 57 Back + Hips + Headband.
-- **Sheet:** one new one, `hq_mist_acc12_*` (1024 in the game), used to y about 1755 of 2048.
+- **Sheet:** one new one, `hq_mist_acc12_*` (1024 in the game), used to y 1737 of 2048.
 - **Files:** `world-art/clothing/src/mist_acc12.py`, `build_ma12.ps1 [-Paint] [-NoBuild] [-Looks '57','58','59','59h','58g']`, `look_ma12_make.py`, `look_ma12_p.py` (59 with raised arms), `pic_ma12.py`, `gen_ma12.py` (part list); `models/hq_mist_acc12.glb`, `mist_acc12_parts.json`.
 
 ## Reused
