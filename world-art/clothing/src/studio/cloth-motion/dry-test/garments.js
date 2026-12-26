@@ -36,7 +36,7 @@ function drawn(acc, m) {
 C.set('Budget', 1e9); C.set('Full', 10);
 const film = {}, tris = {};
 if (require.main === module) console.log('\nALL GARMENTS, REAL MESHES. Deepest point inside a leg (studs), below the hinge zone (.35) | in brackets: most points deeper than .02 at one moment | widest 1% of the edges against rest');
-const names = ['stand', 'walk', 'sprint', 'stop', 'slide', 'slideout', 'highkick', 'kickout', 'sidekick', 'sweep', 'jump', 'thrown', 'sit', ...REAL];
+const names = process.env.MOVES ? process.env.MOVES.split(',') : ['stand', 'walk', 'sprint', 'stop', 'slide', 'slideout', 'highkick', 'kickout', 'sidekick', 'sweep', 'jump', 'thrown', 'sit', ...REAL];
 if (require.main === module) {
 for (const [title, json, files] of SETS) {
 	if (process.argv[6] && !process.argv[6].split(',').includes(title)) continue;

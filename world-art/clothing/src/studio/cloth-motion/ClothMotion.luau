@@ -32,6 +32,7 @@ ClothMotion.Config = {
 -- Fall: lifted cloth with nothing under it drops faster, the higher it stands: Stiff x this when a piece must go down by its own length. 1 = as slow as it swings.
 -- Puff: a raised leg pushes from this much further out (trousers are thicker than the leg). Edge: how far the hinge and the held top edge (bone "hold") may ride up on a raised thigh.
 -- Hang: the limb it is joined to, "Torso" or a leg: everything is then calculated in the space of that leg and only that leg pushes it. Sides = { -1, 1 }: one part round the leg, column 1 = front, column 2 = back. Open: degrees that such a tube may stand off the leg.
+-- Lift (KuraiClothKick 2026-12-26): degrees that a piece may stand up against the torso while the body is low or leans far (sweep, slide, kick; not walk and sprint). In front 70; behind 135, because somebody who slides has it under and behind them. A raised leg takes the limit along for the columns over it.
 -- Carry: part of the movement of the point above that a point takes over at once.
 -- Loose: how far the hinge may be pushed. Margin: most room between limb and cloth. Wide: how far two columns may be pulled apart.
 local BASE = { Hang = "Torso", Columns = 3, Rows = 4, Side = 1, Follow = 0.3, Stiff = 16.5, Fall = 2.8, Damp = 0.85, Air = 0.75, Swing = 0.5, Sway = 0.012, Flutter = 0.05, Loose = 0.1, Margin = 0.18, Wide = 1.15, Carry = 0.6, Most = 1.2, Puff = 0.1, Edge = 0.3 }
@@ -109,13 +110,14 @@ for _, data in ClothMotion.Garments do
 	for key, value in BASE do
 		if data[key] == nil then data[key] = value end
 	end
+	data.Lift = data.Lift or data.Side < 0 and 70 or 135 -- KuraiClothKick 2026-12-26
 	data.Push = data.Push or data.Hang ~= "Torso" and { data.Hang } or { "Torso", "Right Leg", "Left Leg" }
 	if data.Sides then -- every side is a panel of its own
 		data.Split = {}
 		for at, side in data.Sides do
 			local one = {}
 			for key, value in data do one[key] = value end
-			one.Split, one.Sides, one.Side, one.Columns, one.First = nil, nil, side, 1, at - 1
+			one.Split, one.Sides, one.Side, one.Columns, one.First, one.Lift = nil, nil, side, 1, at - 1, 135
 			data.Split[at] = one
 		end
 	end
@@ -129,7 +131,11 @@ local SPEED = 24 -- air reaches half its strength here
 local FASTEST = 22 -- studs/s, the most a point may move in the space of the torso
 local DOWN = Vector3.new(0, -1, 0)
 local ZERO = Vector3.new(0, 0, 0)
-local abs, min, max, sin, exp, sqrt = math.abs, math.min, math.max, math.sin, math.exp, math.sqrt
+local LIDMORE = 0.1 -- KuraiClothKick 2026-12-26: radians that cloth may stand higher than the raised leg under it
+local LIDFALL = 9 -- radians a second that the limit comes down, so nothing snaps
+local FREE = 2.6 -- from here there is no limit
+local FIRST = 1.9 -- where the limit starts when the body goes low: above everything that walk, sprint and jump show
+local abs, min, max, sin, cos, exp, sqrt, atan2 = math.abs, math.min, math.max, math.sin, math.cos, math.exp, math.sqrt, math.atan2
 
 local LEG = { ["Right Leg"] = 1, ["Left Leg"] = -1 } -- the side they stand on
 local FOOT = { [-1] = 0.3, [1] = 0.1 } -- shoes stand out from the leg: toes in front, heel behind; from .3 below the middle of the leg
@@ -137,13 +143,16 @@ local FOOT = { [-1] = 0.3, [1] = 0.1 } -- shoes stand out from the leg: toes in 
 -- rest: { column = { row = place in torso space } }, half: { limb name = half size }, bottom: height of the hem
 function Solver.panel(data, rest, half, bottom)
 	local side, rows, cols = data.Side, data.Rows + 1, data.Columns
-	local panel = { Data = data, Side = side, N = rows, C = cols, P = {}, V = {}, Rest = {}, Long = {}, Dir = {}, Room = {}, Gain = {}, Wide = {}, Limbs = {}, With = {}, Beside = {}, Edge = {}, Out = {}, Even = 1 }
+	local panel = { Data = data, Side = side, N = rows, C = cols, P = {}, V = {}, Rest = {}, Long = {}, Dir = {}, Room = {}, Gain = {}, Wide = {}, Limbs = {}, With = {}, Beside = {}, Edge = {}, Out = {}, Near = {}, Lid = {}, Up = {}, Even = 1 }
+	panel.Lift = math.rad(data.Lift)
+	panel.Fold = side < 0 and Vector3.new(0, 0.48, 0.88) or nil -- the other end of that limit in front: it does not fold back to the belly over a raised leg (.5 radians)
 	if cols > 1 and rest[2][1].X < rest[1][1].X then panel.Even = -1 end
 	for c = 1, cols do
-		panel.With[c], panel.Beside[c] = {}, {}
+		panel.With[c], panel.Beside[c], panel.Near[c], panel.Lid[c] = {}, {}, {}, FIRST
 		for k, name in data.Push do -- how much this column belongs to each leg: over its middle all, between the legs half
 			local on = LEG[name]
 			panel.With[c][k] = on and data.Follow * max(0, min(1, 0.5 + on * rest[c][1].X / (2 * half[name].X))) or 0
+			panel.Near[c][k] = on and max(0, min(1, 1.35 - (abs(rest[c][1].X - on * half[name].X) - half[name].X) / 0.3)) or 0 -- 1 over the leg, 0 from .4 beside it
 			if panel.With[c][k] > 0.9 then panel.Beside[c][k] = on * rest[c][1].X - half[name].X - 0.05 end
 		end
 		for r = 1, rows do
@@ -177,6 +186,7 @@ function Solver.reset(panel)
 	for i, p in panel.Rest do
 		panel.P[i], panel.V[i] = p, ZERO
 	end
+	for c in panel.Lid do panel.Lid[c] = FIRST end
 end
 
 -- a limb as a box: middle, length axis, width axis, and the way its front looks when the limb has only been swung (not twisted)
@@ -201,7 +211,7 @@ end
 
 -- cloth that would fall into a limb lies along it: turns the wanted direction (long studs from above) towards the limb it meets
 -- the second value: how much the columns beside it may pull (cloth that lies on something stays there)
-local function lie(above, dir, long, limbs, room, side, floor, drop, puff)
+local function lie(above, dir, long, limbs, room, side, floor, height, drop, puff)
 	local most, along, loose = 0, nil, 0
 	local p = above + dir * long
 	local foot = FOOT[side]
@@ -221,7 +231,7 @@ local function lie(above, dir, long, limbs, room, side, floor, drop, puff)
 	end
 	if floor then
 		local n = floor.Normal
-		local deep = floor.Height - p:Dot(n) + long * 0.4
+		local deep = height - p:Dot(n) + long * 0.4
 		if deep > most then
 			local out = Vector3.new(0, -0.4, side) -- on the floor it spreads away from the body
 			out -= n * out:Dot(n)
@@ -293,8 +303,8 @@ local function rise(panel, limbs, rest)
 	return max(most, 0), out, max(bulge, out)
 end
 
--- one step of one panel. down: where things fall, air and lag: pulls, all in torso space (1 = as strong as gravity). floor: { Normal, Height } or nil
-function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
+-- one step of one panel. down: where things fall, air and lag: pulls, all in torso space (1 = as strong as gravity). floor: { Normal, Height } or nil. low: the body is low or leans far
+function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor, low)
 	local data, side, rows, cols = panel.Data, panel.Side, panel.N, panel.C
 	local P, V, Rest = panel.P, panel.V, panel.Rest
 	-- where the cloth wants to hang
@@ -317,6 +327,14 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 	-- a spring that cannot run away at any step (solved for the end of the step)
 	local stiff, fall, damp = data.Stiff, data.Stiff * (data.Fall - 1), 2 * data.Damp * h
 	if floor and floor.Height > -1.9 then fall = 0 end -- somebody low: soft, the cloth is still turning over
+	local Up, Lid, fold = panel.Up, panel.Lid, panel.Fold -- KuraiClothKick 2026-12-26: how high each leg is raised on this side
+	if low then
+		for k, limb in limbs do Up[k] = limb.On ~= 0 and atan2(side * limb.D.Z, -limb.D.Y) + LIDMORE or 0 end
+	end
+	if side < 0 then -- KuraiClothKick 2026-12-26: a floor that came near threw the front up over the chest; now its hem goes into the floor, where nobody sees it
+		if low then least, fall = 1, data.Stiff * (data.Fall - 1) end
+		if low or floor and floor.Height > -2.2 then floor = nil end
+	end
 	for c = 1, cols do
 		local first = (c - 1) * rows + 1
 		local up, out, bulge = 0, 0, 0
@@ -339,11 +357,20 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 			end
 		end
 		local beside = Vector3.new(lean, 0, 0)
+		-- KuraiClothKick 2026-12-26: beyond this plane no piece may stand up, and the floor carries it no higher than its hinge
+		local beyond, lid = nil, FIRST
+		if low then
+			lid = max(panel.Lift, Lid[c] - LIDFALL * h)
+			for k, near in panel.Near[c] do lid = max(lid, Up[k] * near) end
+			if lid < FREE then beyond = Vector3.new(0, sin(lid), side * cos(lid)) end
+		end
+		Lid[c] = lid
+		local height = floor and min(floor.Height, above:Dot(floor.Normal) - 0.1)
 		for r = 2, rows do
 			local i = first + r - 1
 			local old, long, room = P[i], panel.Long[i], panel.Room[i]
 			local wave = (data.Sway * sin(time * 1.4 + c * 0.5) + data.Flutter * blow * sin(time * 13 - r * 1.1 + c * 1.7)) * panel.Gain[i]
-			local dir, give = lie(above, (panel.Dir[i] + hang * panel.Gain[i] + beside).Unit, long, limbs, room, side, floor, data.Drop and down, puff)
+			local dir, give = lie(above, (panel.Dir[i] + hang * panel.Gain[i] + beside).Unit, long, limbs, room, side, floor, height, data.Drop and down, puff)
 			local want = above + dir.Unit * long + Vector3.new(0, 0, wave)
 			old += moved * data.Carry -- goes along with the point above it, so the hem does not lag four times
 			local way = want - old
@@ -368,13 +395,25 @@ function Solver.step(panel, h, limbs, down, air, lag, spin, time, floor)
 					end
 				end
 				local line = p - above
+				if beyond then
+					local back = fold and line:Dot(fold) or 0
+					if back > 0 then line -= fold * back end
+					local over = line:Dot(beyond)
+					if over > 0 then line -= beyond * over end
+				end
 				local reach = line.Magnitude
 				if not (reach > 0.001) then line, reach = panel.Dir[i], 1 end -- never divides by nothing
 				p = above + line * (max(min(reach, long), long * least) / reach)
 				if side * p.Z < 0.08 then p = Vector3.new(p.X, p.Y, side * 0.08) end
 				if floor then
-					local low = p:Dot(floor.Normal) - floor.Height
-					if low < 0 then p -= floor.Normal * low end
+					local deep = p:Dot(floor.Normal) - height
+					if deep < 0 then
+						p -= floor.Normal * deep
+						if beyond then
+							local over = (p - above):Dot(beyond)
+							if over > 0 then p -= beyond * over end
+						end
+					end
 				end
 				p = push(p, limbs, room, side, panel.Beside[c], puff)
 			end
@@ -432,7 +471,7 @@ function Solver.frame(body, dt, down, air, lag, spin, time, floor, step, most)
 				local fall, wind, late = Solver.own(body, panel, dt, down, air, lag, floor)
 				Solver.step(panel, h, panel.Limbs, fall, wind, late, ZERO, time - dt + s * h, nil)
 			else
-				Solver.step(panel, h, panel.Limbs, down, air, lag, spin, time - dt + s * h, floor)
+				Solver.step(panel, h, panel.Limbs, down, air, lag, spin, time - dt + s * h, floor, body.Low)
 			end
 		end
 	end
@@ -652,7 +691,10 @@ end
 -- the floor under somebody low or lying: one short ray, again after every fifth of a second
 local rays
 local function ground(body, at, time)
-	if at.UpVector.Y > 0.85 and body.Root.Position.Y - at.Position.Y < 0.4 then
+	local up, sunk = at.UpVector.Y, body.Root.Position.Y - at.Position.Y
+	if up < 0.8 or sunk > 0.53 then body.Down = time end -- KuraiClothKick 2026-12-26: our sprint leans to .84 and sinks .49, that must not count
+	body.Low = body.Down and time - body.Down < 0.3 -- and a little longer, until cloth and leg are down again
+	if up > 0.85 and sunk < 0.4 then
 		body.Floor, body.Cast = nil, nil
 	elseif not body.Cast or time - body.Cast > 0.2 then
 		rays = rays or RaycastParams.new()

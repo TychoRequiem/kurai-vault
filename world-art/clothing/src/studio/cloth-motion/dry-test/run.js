@@ -123,7 +123,7 @@ if (process.env.CLOTH_CLIPS && fs.existsSync(process.env.CLOTH_CLIPS)) {
 	REAL.push('our walk', 'our sprint', 'our stop', 'our sweep', 'our kick', 'our jump');
 }
 const camera = { CFrame: at(0, 3, 0), FieldOfView: 70 };
-G.workspace = { CurrentCamera: camera, Raycast: (from) => ({ Normal: new V3(0, 1, 0), Position: new V3(from.X, 0, from.Z) }) };
+G.workspace = { CurrentCamera: camera, Raycast: (from) => (process.env.FLOOR === 'none' ? undefined : { Normal: new V3(0, 1, 0), Position: new V3(from.X, +(process.env.FLOOR || 0), from.Z) }) };
 G.typeof = (x) => typeof x;
 
 const C = M.get('Config'); C.set('Budget', 1e9);
