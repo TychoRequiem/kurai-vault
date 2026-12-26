@@ -76,3 +76,5 @@ Numbers = y in the limb (R6 limb runs from +1 to -1). Dyes: black #2b2b2e, charc
 3. The two lines in the cloth script.
 
 Sources: `src/cloud_shared.py`, `build_clshared.ps1 [-Paint] [-NoBuild] [-Fbx] -Looks cl1,cl2,cl3`, `looks_cl.py`, `look_clshared.py`, `skirt_fbxcl.py`, `pic_cl.py`. It imports `sand_49hd.py` and `skirt_49.py`. Free on the sheet (2048 numbers): y 1950 to 2030, and x 1000 to 2030 from y 1700 down.
+
+**Changed later on 26 December (cloud-66-68):** the colour map `hq_cloudshared_color_game` (and `_1k`) lost 70% of its warm cast, painted white and light grey stripes included (`src/white_c66.py`; old maps beside it as `..._2026-12-26.png`, `..._2026-12-26_1k.png`): white and light grey are neutral now, seen in `checks/cl1.jpg`. Run that script again after a new `-Paint`.
