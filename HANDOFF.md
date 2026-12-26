@@ -11,6 +11,12 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 **START HERE, 26 December, 02:05 (newest; beats every block below). No helper is running; the old chat may be closed.** Earlier version of this block: `archive/handoff-block-2026-12-26-night.md`.
 
+**STONE, 26 December, 09:25 (session "Discord", owner: "continue the work we've been doing on subagents as well").** Helpers work offline; the Studio is not needed for this.
+- Ready offline and looked at: shared pieces (`helper-stone-shared`, `progress/clothing/stone-shared-wip.jpg`), **19** (`stone-19-wip.jpg`). Busy: **20, 21, 22** (notes `2026-12-26-helper-stone<nr>`) and **cloth-kick** (cloth flying up in sweep and slide, dry test; note `helper-cloth-kick`). If that chat is gone they have stopped: start fresh ones from their notes.
+- Next: 23, 24, 60 to 65; two accessory helpers; then one helper per set of three into main (set 13 = 19, 20, 21), **only after main has been saved** (Mist sets 10 to 12 are still unsaved in the open Studio; SaveInStudio and TravelServer were off at 09:20).
+- Measure in the game light with set 13: mustard #8c7c4e (greenish in the preview; try #94794c), linen #b5ad98 (yellowish; else #bfbdb7), trousers of 19 #3f3a39.
+- To decide at the install: `fit.stone` is now for women from Chunin up, the drawing has no rank vest: free for everyone. `onesleeve.stone` gets the new sleeve, used by 19, 22, 60, 64.
+- Discord pictures: owner chose the calm rows of outfits (`progress/discord-branding/sneak-peeks/`); add Mist rows after the yes (note `2026-12-26-discord-branding`).
 **State**
 - **Clothing: 24 of 60 approved (Leaf, Sand). All twelve of Mist are in main's Edit with accessories**, shown (`progress/clothing/mist-village.jpg`), wait for the owner's yes. Colours, brief and lessons: `world-art/clothing/OUTFIT-BRIEF.md` (measured in the game light).
 
