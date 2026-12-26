@@ -1,0 +1,5 @@
+- works for: SmexyWaffles, on PC BIGDADDYPC
+- where: main: ReplicatedStorage.Kurai.Ink* and JutsuBook, ServerScriptService.Kurai (JutsuService, CastingService, Abilities.Jutsu with InkJutsu and InkForms), ServerStorage.KuraiCombatOld (backups); vault jutsufx/ink/, progress/jutsu/, VFX.md
+- doing: Clan jutsu in the book, first the Rai clan
+- started: 2026-12-26 00:53 UTC
+- last sign of life: 2026-12-26 00:53 UTC
