@@ -39,7 +39,7 @@ Film `progress/jutsu/clan-rai.mp4`.
 | Jutsu | Rank (title needed) | Signs | What | Old one |
 |---|---|---|---|---|
 | Thunder Tread | D (Academy) | 2 5 3 | 15 to everyone within 12 studs, stun 0.9 s; 25 chakra, 12 s | Lightning Stomp |
-| Stormblood | C (Genin) | 5 2 2 3 | 15 s: speed +5, fists x1.1, takes 10% less; 45 chakra, 30 s | Lightning Cloak |
+| Lightning Cloak (was Stormblood until 26 December; id still `Rai_Blood`) | C (Genin) | 5 2 2 3 | 15 s: speed +5, fists x1.1, takes 10% less; 45 chakra, 30 s | Lightning Cloak |
 | Storm Ram | B (Chunin) | 4 4 1 6 3 | through everybody for 40 studs, 35, stun 1.2 s; 45 chakra, 22 s | Lariat |
 
 - **How a clan jutsu works:** rows in `CLANS` of `JutsuBook` (Book.ByClan, field Clan), numbers in MOVES with their own `cost` and `cool`. `JutsuService`: only that clan, one after the other, title as usual, **no class and no nature needed** (rank B is otherwise for Ninjutsu only). Any teacher offers it ("Blood of the Rai. Storm Ram."). In the book it stands under its nature.
@@ -48,3 +48,13 @@ Film `progress/jutsu/clan-rai.mp4`.
 - **Tested:** Senju gets no offer and is refused; Rai gets Tread, after 3 good tries Stormblood once Genin, then Storm Ram once Chunin, too early is refused; the signs find the jutsu. Tread 15 within reach, 0 at 16 studs; Ram 35 through him, 0 beside the way, stops before a wall; Stormblood: a stone of 15 takes 13.5, all three gifts are gone afterwards. No errors.
 - **Different from the old tools:** Tread and Ram no longer need the cloak first; Stormblood lasts 15 s instead of as long as there is chakra; Ram no longer throws people down (ragdoll).
 - **Not checked:** a real player with the real signs at a real teacher (the rules were run on the server only), whether +5 speed fits with sprinting, slopes, fences and roofs with Storm Ram, sound by ear, a player's own screen while he is moved 40 studs.
+
+## LIGHTNING CLOAK, 26 December 2026: new look, name and sound (in main, saved v1431, tested; SmexyWaffles still has to judge it)
+Film with sound `progress/jutsu/lightning-cloak.mp4`, the start in stills `.jpg`.
+- **SmexyWaffles:** "make it more like other naruto games like ni2", "name it lightning cloak", "a low hum is fine for keeping it activated but the sparks every once in a while were too video game like".
+- **Look:** built on NI2's own cloak (`ServerStorage.Jutsus.SkillTree.Rai["Lightning Cloak"]`), with its three pictures: flame 347730682, haze 833874434, spark 286673503. Flames from the ground up, haze on every limb, bold sparks over him, a lit edge, blue light; flames stay behind while he runs; now and then a bolt into the ground. About 60 particles standing, 75 running (reckoned from the rates; NI2 about 365).
+- **Sound:** NI2's hum 838152983, lower and quiet (0.35, speed 0.9). The sparks are 14 real snaps out of five recordings of a neon transformer (Pro Sound Effects), at their own pitch, never the same twice in a row. The clean-up of `ServerStorage.Jutsus` does not touch any of this: only the ids are used.
+- **Changed:** `ReplicatedStorage.Kurai.InkClans`, `JutsuBook` (the name). **Undo:** texts of `KuraiCombatOld.InkClans_ni2cloak_2026-12-26` and `JutsuBook_ni2cloak_2026-12-26` (= the half-finished cloak that was in main before).
+- **Tested** in a play session on a test body: speed +5, fists x1.1 and 10% less damage come and are gone after 15 s; nothing left behind; no new errors; day and night.
+- **White slabs in a test?** Bolts are solid white until their picture has been drawn once. `InkView.keep` does that when a player's character spawns; test bodies without a spawned player do not get it, so draw every `FX.Sheet` picture once first.
+- **Not checked:** a real player with real signs, clothes and hair under the flames, two or more cloaks close together, a slower PC. Not published, not in the villages (package `Kurai`).

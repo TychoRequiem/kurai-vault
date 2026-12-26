@@ -92,11 +92,11 @@ local ROWS = {
 }
 
 -- KuraiClanJutsu 2026-12-25 (SmexyWaffles): jutsu that run in the blood. Same rows as above, with the nature in front. Only that clan can learn them, in this order, whatever its class and natures are.
--- Their names are our own. Old tools they replace: vault-inbox/2026-12-25-waffles-clan-jutsu.md
+-- Their names are our own, except Lightning Cloak (NI2's name, SmexyWaffles 2026-12-26; its id stays Blood). Old tools they replace: vault-inbox/2026-12-25-waffles-clan-jutsu.md
 local CLANS = {
 	Rai = {
 		{ "Lightning", "Tread", "Thunder Tread", "D", "253", "3", {}, "One stamp, and the ground carries it to everyone near. Only the Rai can do this." },
-		{ "Lightning", "Blood", "Stormblood", "C", "5223", "63", {}, "The storm in the blood of the Rai wakes up. Faster, harder, and it hits back harder too." },
+		{ "Lightning", "Blood", "Lightning Cloak", "C", "5223", "63", {}, "The storm in the blood of the Rai wakes up. Faster, harder, and it hits back harder too." },
 		{ "Lightning", "Ram", "Storm Ram", "B", "44163", "4", {}, "The Rai do not run at an enemy. They are here, and then they are behind him." },
 	},
 }
