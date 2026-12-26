@@ -60,18 +60,9 @@ def jutsu():
     return pair(lambda W,H:calm(crop(frame(r'progress\jutsu\fireball-v12-real-sound.mp4',FT),75,95,820,820*H/W,W,H),sat=.86,red=.8,con=1.05,vig=.35),
                 lambda W,H:calm(crop(frame(r'progress\jutsu\thunderbolt-aftermath.mp4',BT),130,45,1000,1000*H/W,W,H),sat=.86,red=.8,con=1.05,vig=.35))
 FT,BT=6.71,19.32
-SV=r'progress\clothing\sand-village.jpg'
-def sand(c,r): return load(SV),(c*475+6,r*606+4,c*475+469,r*606+592),(48,44)
-OUTF=[sand(5,1),(load(r'progress\clothing\leaf-6.jpg'),(516,40,1000,740),None),sand(2,0),(load(r'progress\clothing\leaf-45.jpg'),(790,8,1262,628),None),sand(4,0),sand(2,1)]
-def outfits(W=1600,H=500,ht=352,gap=261,floor=440):
-    yy,xx=np.mgrid[0:1:H*1j,0:1:W*1j]; g=np.exp(-(((xx-.5)/.5)**2+((yy-.45)/.6)**2))[...,None]
-    im=np.array((.06,.065,.075))*(1-g)+np.array((.25,.30,.35))*g; im=im*(1-.3*np.clip((yy-(floor-30)/H)/.05,0,1)[...,None])
-    im=(im+np.random.RandomState(3).randn(H,W,1)*.005).astype(np.float32)
-    for i,o in enumerate(OUTF):
-        a,al=cut(*o); cx=W/2+(i-2.5)*gap; w=a.shape[1]*ht/a.shape[0]
-        im*=1-.6*np.exp(-(((xx*W-cx)/(w*.42))**2+((yy*H-floor+4)/13)**2))[...,None].astype(np.float32)
-        im=put(im,calm(a,sat=.92,red=.85,vig=0,exp=1.03),al,ht,cx,floor)
-    return im
+GROUP=r'progress\discord-branding\src\group-still-source.jpg'  # filmed in Studio 2026-12-26, seven approved outfits, headbands off
+def outfits(): return calm(crop(load(GROUP),86,176,1312,410,1600,500),sat=.90,red=.84,con=1.07,vig=.3)
+def group(): return calm(crop(load(GROUP),62,20,1322,743.6,1600,900),sat=.90,red=.84,con=1.07,vig=.3)
 def welcome(W=1600,H=500):
     p=calm(crop(load(STREET),512,212,1344,1344*H/1200,1200,H),sat=.84,red=.62,con=1.06,exp=1.2,vig=.2)
     im=np.zeros((H,W,3),np.float32)+np.array((.052,.055,.066),np.float32); k=np.clip((np.arange(1200)-150)/520,0,1); k=(k*k*(3-2*k))[None,:,None]

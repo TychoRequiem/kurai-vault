@@ -1,4 +1,4 @@
-﻿"""Contact sheet: every piece the way Discord shows it."""
+"""Contact sheet: every piece the way Discord shows it."""
 from brand import *
 SK=2; BG=(49,51,56); SIDE=(43,45,49); RAIL=(30,31,34); TXT=(219,222,225); DIM=(148,155,164)
 O=lambda n:Image.open(OUT+n).convert('RGB')
@@ -25,7 +25,7 @@ from os import path
 P='sneak-peeks\\'
 for i,n in enumerate(('peek-2-lantern-street.jpg','peek-3-new-outfits.jpg','peek-4-earth-wall.jpg')): paste(P+n,756+(i%2)*206,20+i//2*122,198,111,6)
 im=Image.fromarray((frame(r'progress\discord-branding\sneak-peeks\peek-5-lightning-loop.mp4',.5)*255).astype(np.uint8)); im,m=rounded(im,198,111,6); S.paste(im,(962*SK,142*SK),m)
-im=Image.fromarray((frame(r'progress\discord-branding\sneak-peeks\peek-1-teaser.mp4',1.75)*255).astype(np.uint8)); im,m=rounded(im,404,227,6); S.paste(im,(756*SK,264*SK),m)
+im=Image.fromarray((frame(r'progress\discord-branding\sneak-peeks\peek-3-new-outfits.mp4',2.6)*255).astype(np.uint8)); im,m=rounded(im,404,227,6); S.paste(im,(756*SK,264*SK),m)
 d.polygon([((946)*SK,362*SK),((946)*SK,394*SK),((974)*SK,378*SK)],fill=(255,255,255))
 # invite page
 paste('invite-background-1920x1080.jpg',332,584,728,409,8)

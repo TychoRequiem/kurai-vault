@@ -6,8 +6,8 @@ from hd import *
 from scipy.interpolate import PchipInterpolator
 S, K8 = 'v18', 4.85; TOP = 1.02; V = lambda y: (TOP - y) * 64
 YB, YJ = -2.06, -.50          # hem; hinge of the moving panels: higher than Sand (-.62), just under the sash, so a raised thigh meets moving cloth and not the still coat
-DARK, ROPE = '#151a26', '#a2a8b3'          # painted, not dyed: in the game the same as a dye of #2d313c and #c6c9cf (worked out from pre() in cloth.py)
-DARK2 = '#10141e'
+DARK, ROPE = '#0b1628', '#a2a8b3'          # painted, not dyed: in the game the same as a dye of #2d313c and #c6c9cf (worked out from pre() in cloth.py)
+DARK2 = '#091120'
 TA, TB = .40, 3.40; WS = 3.2 * 64          # each strip runs .1 past the middle of both sides
 pk = lambda q, y: float(np.interp(-np.mean(y), [-a for a, _ in q], [b for _, b in q]))
 OQ = [(-.46, .083), (YJ, .086), (-.75, .102), (-1.0, .126), (-1.4, .168), (YB, .235)]; O_ = lambda y: pk(OQ, y)          # distance from the body, front and back

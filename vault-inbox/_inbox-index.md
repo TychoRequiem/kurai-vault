@@ -216,3 +216,5 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-discord-branding]]: Discord pictures without logos (icon, banner, invite, four headers, sneak peeks), wait for the owner's yes
 - [[2026-12-26-helper-mist-set9]]: set 9 in main: Mist 13, 14, 15 with shared pieces and accessories; ids, assets, undo, colours for the next sets
 - [[2026-12-25-waffles-clan-jutsu]]: clan jutsu: what is there, how they work now, Rai in main as the first clan
+- [[2026-12-25-waffles-clan-jutsu]]: clan jutsu, what is there and a proposal; players cannot learn them any more
+- [[2026-12-26-helper-mist-set10]]: set 10 in main: Mist 16, 17, 18 with accessories, new top of the striped sleeve; ids, assets, undo, faults
