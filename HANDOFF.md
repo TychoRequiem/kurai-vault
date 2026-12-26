@@ -11,6 +11,8 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 **FIRST PRIORITY, 26 December, evening.** Owner: "on very first priority right now the game has way too much bloat and old systems need to be cleared so performance can be better and the game doesnt take so long to load". Beats the line that clearing old systems is the final step. The session "Kurai progression" does this; nobody starts a second clean-up, and ask that session before you open or change main or Leaf. The academy test waits.
 
+**STOP FIRST, 26 December, 20:00: the owner's saved character (Isamu Senju, Chunin) was replaced by an empty record at 18:39:20 UTC.** The main chat is checking old data versions, read only. Until it is clear: no test runs, no clean-up round, publish nothing. Suspicion, not proven: a failed read (DataStore throttled) is treated as a new player. Times: note `cleanup-old-systems.md` and the main chat.
+
 **FIRST PRIORITY, 26 December, late evening (owner, beats everything below): clear old systems, faster loading.** "just outright delete anything classified as old. if i need i can just get it back from version history". Plan, numbers and how to test: `notes/cleanup-old-systems.md`.
 - **Round 1 done in Leaf** (40,800 objects out, tested, not live). Restore version: **v277**. Newest good version: **v279**. **Never publish or use Leaf v278** (saved by mistake with SaveInStudio false and TravelServer off).
 - **Next:** round 2 = what every player downloads (KageCloaks, JinBeastCage, old skill tree), then boards and old missions, old jutsu, then the loading screen; after that main, Sand, Mist. Clearing up is no longer "the last step of development".
