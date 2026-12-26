@@ -9,26 +9,26 @@ Older handoffs: [[handoff-history]]. Build notes: [[notes-index]], newest in `va
 
 ## 0. LATEST STATE (25 December 2026): read this first
 
-**START HERE, 26 December, 01:45 (newest; beats every block below).** Earlier version of this block: `archive/handoff-block-2026-12-26-night.md`.
+**START HERE, 26 December, 02:05 (newest; beats every block below). No helper is running; the old chat may be closed.** Earlier version of this block: `archive/handoff-block-2026-12-26-night.md`.
 
 **State**
-- **Clothing: 24 of 60 approved (Leaf, Sand). All twelve of Mist are modelled with accessories.** Colours, brief and lessons: `world-art/clothing/OUTFIT-BRIEF.md` (measured in the game light).
+- **Clothing: 24 of 60 approved (Leaf, Sand). All twelve of Mist are in main's Edit with accessories**, shown (`progress/clothing/mist-village.jpg`), wait for the owner's yes. Colours, brief and lessons: `world-art/clothing/OUTFIT-BRIEF.md` (measured in the game light).
 
 | Mist set | Where | Owner |
 |---|---|---|
 | 9 = 13, 14, 15 | in main, saved v1388 (new sleeve tops of 15 came after that) | shown (`progress/clothing/set-9.jpg`), waits for a yes |
 | 10 = 16, 17, 18 | in main's Edit, **not saved** | shown (`set-10.jpg`), waits for a yes |
 | 11 = 54, 55, 56 | in main's Edit, **not saved**; note `2026-12-26-helper-mist-set11` | shown (`set-11.jpg`, `mist-54-mask.jpg`), waits for a yes |
-| 12 = 57, 58, 59 | since 01:45 helper mist-set12 puts them into main and makes `set-12.jpg` and `mist-village.jpg`; if its sign or note stands still, start a fresh helper from its note and those of mist57, mist58, mist59, mist-acc12 | not shown yet |
+| 12 = 57, 58, 59 | in main's Edit, **not saved**; note `2026-12-26-helper-mist-set12` | shown (`set-12.jpg`), waits for a yes |
 
 - **Saving main:** SmexyWaffles is testing in main (Rai cloak): SaveInStudio false and TravelServer off. Save only when they are true and on, PlaceRole Menu, no `KuraiCloth*` or `*Mist*` test folder in Workspace, and no clothing helper halfway. Never change those settings for him.
 - **Drawings:** Mist, Stone (`progress/clothing/stone-drawings.jpg`) and Cloud (`cloud-drawings.jpg`) are done, except garments of 71 and accessories of 70+71 (credits back 27 December 01:00, prompts at the end of `prompts.txt`, note `hd-drawings`). Buy nothing. Colours of Stone and Cloud need the owner's yes with their first set.
 - **Discord branding** without logos is ready (`progress/discord-branding/`, own session), waits for the owner's yes. Nothing uploaded.
 
 **Next, in this order**
-1. Save main when allowed (sets 10 and 11 are ready for it, 12 when its helper is done).
-2. **Set 12 into main** with a fresh helper: copy the brief from note `helper-mist-set11` and the notes above. Points: top of 57 needs a bluer dye in the game (#6f8198 came out grey); coat of 58 is in the top slot with moving parts, check that this works; 59 wears the Linen Band, rain cape and hat registered or worn, whichever stays calm; `Need = "Chunin"` on the vest of 58 only.
-3. One picture of all twelve like `sand-village.jpg` (`mist-village.jpg`), Mist colour row into CLOTHING-STANDARD after the owner's yes, REDESIGN-MAP and TASK-QUEUE item 25 up to date.
+1. **FIRST: save main** as soon as it is allowed (see "Saving main"); sets 10, 11 and 12 are ready for it. If the settings stay off for hours, ask the owner to ask SmexyWaffles.
+2. The owner's remarks on the four Mist sets, if any.
+3. After the yes: Mist colour row into CLOTHING-STANDARD (values in OUTFIT-BRIEF and the notes of sets 9 to 12) and Mist into REDESIGN-MAP.
 4. **Mist village check**, round 1 half done: note `helper-mist-check` (first the three checks at its top), then lighter models (3.19M triangles, limit 1.9M), quay gaps, three looking rounds. Needs the Studio: close main first.
 5. **Cloth in a sweep kick** flies up over the chest for a moment (Leaf 44, Sand 7): limit how high a panel can go in `ClothMotion` (dry test first, then Studio). Slide and high kick are weaker points of the same kind; in a slide most Mist fronts bunch up at the belly. Long clothes that are still stiff: Leaf 6 long coat, Desert, Medic, Dune, Fog and Ridge coats, Road Cloak (table in `helper-moving-cloth`).
 6. Stone in 3D (19 to 24, 60 to 65), then Cloud. 7. `Citizens` must learn to use the townsperson looks (Leaf 44, 47, Sand 50, 53, Mist 56, 59). 8. One play test in main: many NPCs, clothing screen, cost of the cloth. 9. The 90 s loading screen in Leaf. 10. Villages updated by package.
