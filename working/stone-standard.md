@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/CLOTHING-STANDARD.md (Stone colour row)
+- doing: Approved Stone colours
+- started: 2026-12-26 11:01 UTC
+- last sign of life: 2026-12-26 11:01 UTC
