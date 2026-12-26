@@ -60,9 +60,6 @@ def jutsu():
     return pair(lambda W,H:calm(crop(frame(r'progress\jutsu\fireball-v12-real-sound.mp4',FT),75,95,820,820*H/W,W,H),sat=.86,red=.8,con=1.05,vig=.35),
                 lambda W,H:calm(crop(frame(r'progress\jutsu\thunderbolt-aftermath.mp4',BT),130,45,1000,1000*H/W,W,H),sat=.86,red=.8,con=1.05,vig=.35))
 FT,BT=6.71,19.32
-GROUP=r'progress\discord-branding\src\group-still-source.jpg'  # filmed in Studio 2026-12-26, seven approved outfits, headbands off
-def outfits(): return calm(crop(load(GROUP),86,176,1312,410,1600,500),sat=.90,red=.84,con=1.07,vig=.3)
-def group(): return calm(crop(load(GROUP),62,20,1322,743.6,1600,900),sat=.90,red=.84,con=1.07,vig=.3)
 def welcome(W=1600,H=500):
     p=calm(crop(load(STREET),512,212,1344,1344*H/1200,1200,H),sat=.84,red=.62,con=1.06,exp=1.2,vig=.2)
     im=np.zeros((H,W,3),np.float32)+np.array((.052,.055,.066),np.float32); k=np.clip((np.arange(1200)-150)/520,0,1); k=(k*k*(3-2*k))[None,:,None]
@@ -70,7 +67,7 @@ def welcome(W=1600,H=500):
     im=Image.fromarray((im*255+.5).astype(np.uint8)); d=ImageDraw.Draw(im); F=lambda s:ImageFont.truetype(R+r'\branding\fonts\AccanthisADFStd-Regular.otf',s)
     d.text((90,250),'Kurai: The Return',font=F(62),fill=(201,194,179),anchor='lm'); return im
 ALL={'server-icon-512.png':icon,'server-banner-960x540.png':banner,'invite-background-1920x1080.jpg':invite,'header-welcome-1600x500.png':welcome,
-     'header-villages-1600x500.png':villages,'header-outfits-1600x500.png':outfits,'header-jutsu-1600x500.png':jutsu}
+     'header-villages-1600x500.png':villages,'header-jutsu-1600x500.png':jutsu}
 if __name__=='__main__':
     for n,f in ALL.items():
         if len(sys.argv)<2 or any(q in n for q in sys.argv[1:]): save(f(),n); print(n)

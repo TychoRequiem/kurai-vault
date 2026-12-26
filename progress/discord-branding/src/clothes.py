@@ -2,7 +2,7 @@
 import sys,subprocess
 from brand import *
 from framelog import read
-D=OUT+'sneak-peeks\\'; s=sys.argv[1]
+D=OUT+'extra\\'; s=sys.argv[1]
 def grade(a,v=.3):
     return calm(a,sat=.90,red=.84,con=1.07,exp=1.0,vig=v)
 def shots():
@@ -12,7 +12,7 @@ def pic(f): return np.asarray(Image.open(f).convert('RGB').crop((80,196,1272,866
 if __name__=='__main__':
     L=shots(); n=sum(len(f) for _,f in L); i=0
     S=Image.new('RGB',(5*400,7*225))
-    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1280x720','-r','30','-i','-','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',D+'peek-3-new-outfits.mp4'],stdin=subprocess.PIPE)
+    p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1280x720','-r','30','-i','-','-c:v','libx264','-preset','medium','-crf','20','-pix_fmt','yuv420p','-movflags','+faststart',D+'outfits-walking.mp4'],stdin=subprocess.PIPE)
     for r,(k,F) in enumerate(L):
         pick={int(c*(len(F)-1)/4):c for c in range(5)}
         for j,f in enumerate(F):
