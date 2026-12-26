@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/cloud_28*,cloud_29*,cloud_30*,*c28*,*c29*,*c30*; models hq_v28/29/30, cloud28/29/30_*; progress/clothing/cloud-28/29/30-wip.jpg; vault-inbox helper-cloud28/29/30.md
+- doing: Models Cloud outfits 28, 29, 30 offline in Blender
+- started: 2026-12-26 10:42 UTC
+- last sign of life: 2026-12-26 10:42 UTC
