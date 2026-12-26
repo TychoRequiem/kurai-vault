@@ -207,7 +207,7 @@ return function(View)
 	-- Each one gropes first, strikes white with branches, strikes again without them along the very same path, and breaks up into beads.
 	-- Pictures of the marks: vfx-models/elemental-3d/real-lightning/fern.py; the strands are Thunderbolt's own. Rules: notes/jutsu-vfx/lightning-rules.md
 	local SKY, PALE = C(20, 120, 255), C(150, 216, 255)
-	for name, id in { cfernlimb = "rbxassetid://LIMB", cfernheart = "rbxassetid://HEART" } do FX.Sheet[name] = id end
+	for name, id in { cfernlimb = "rbxassetid://LIMB", cfernheart = "rbxassetid://HEART", chaze = "rbxassetid://833874434" } do FX.Sheet[name] = id end
 	FX.Sound.cloakHum = 838152983
 	local SIDES = { Enum.NormalId.Front, Enum.NormalId.Back, Enum.NormalId.Left, Enum.NormalId.Right }
 	local LATER = { Torso = 0, UpperTorso = 0, LowerTorso = 0.12, ["Left Arm"] = 0.14, ["Right Arm"] = 0.14 } -- seconds after the heart; legs last
@@ -261,11 +261,11 @@ return function(View)
 
 	-- what one strand does, again and again: seconds, picture, how clear. The three pictures of one number show the same path. First it feels its way down; the last one is its rest
 	local LIFE = { { 0.14, "rember", 0.35 }, { 0.05, "rbolt", 0 }, { 0.035 }, { 0.05, "rcore", 0 }, { 0.035 }, { 0.06, "rcore", 0.2 }, { 0.2, "rember", 0.1 }, { 0.14, "rember", 0.6 }, { 0.18 } }
-	-- the strands: four that take turns, each time from another place on him down into the ground close by. Never a row of them and nothing from one to the next
+	-- the strands: three that take turns, each time from another place on him down into the ground close by. Never a row of them and nothing from one to the next
 	local function strands(host, root, parts)
 		local list, from = {}, {}
 		for _, p in parts do if p.Name ~= "Head" then table.insert(from, p) end end
-		for i = 1, 4 do
+		for i = 1, 3 do
 			local a, b = B.spot(host), B.spot(host)
 			list[i] = { a = a, b = b, bolt = B.strip(host, a, b, "rbolt0", 1, 1, 0.3), step = #LIFE, till = i * 0.22, clear = 1 }
 			list[i].bolt.Enabled = false
@@ -309,53 +309,46 @@ return function(View)
 			end,
 		}
 	end
-	-- the aura: it pours up off him ("make the aura radiate off you upwards not just a little mist around you"). A thin still glow on the skin, wisps that tear loose from every limb and shoot up,
-	-- and behind him two tall columns of light that run from his feet to far over his head. Everything stands behind him, so his face and clothes stay clear
-	local DEEP = C(22, 72, 246)
-	local function aura(host, root, parts)
+	-- the aura: soft light that rises off him ("radiate off you upwards", "a misty aura but less choppy and follows the player cleanly"; drawn flames, rays, rings and a pillar were tried and refused).
+	-- One still picture of a cloud that turns, grows and fades, so nothing steps. Everything hangs on his root by a weld and the puffs are locked to it: it cannot fall behind.
+	-- It races ("make the misty aura sparky as in moving fast"): short stretched wisps that shoot up, a light that flickers like a current, and surges at no fixed beat
+	local function aura(root, time)
 		local list = {}
-		local function put(p, name, color, o)
+		local function put(name, size, at, o)
+			local p = FX.host(root.CFrame * CFrame.new(at), size, time)
+			p.Anchored, p.Massless = false, true
+			local w = Instance.new("WeldConstraint")
+			w.Part0, w.Part1, w.Parent = root, p, p
 			local e = Instance.new("ParticleEmitter")
-			e.Texture, e.Color, e.LightEmission, e.LightInfluence, e.ZOffset = FX.Sheet[name], color, name == "f9glow" and 1 or 0.6, 0, o.z -- not quite pure light, or many together burn out to white
-			if name ~= "f9glow" then e.FlipbookLayout, e.FlipbookMode = Enum.ParticleFlipbookLayout.Grid4x4, Enum.ParticleFlipbookMode.OneShot end
-			e.Shape, e.ShapeStyle, e.EmissionDirection, e.SpreadAngle = Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume, Enum.NormalId.Top, Vector2.new(o.wide or 0, o.wide or 0)
-			e.Lifetime, e.Speed, e.Size, e.Transparency = NumberRange.new(o.life[1], o.life[2]), NumberRange.new(o.speed or 0), o.size, o.clear
-			-- the wisps are free: always straight up, also from an arm that swings, and they trail behind him when he runs
-			e.LockedToPart, e.VelocityInheritance, e.Acceleration, e.Squash = not o.up, o.up and 0.55 or 0, V3(0, o.up or 0, 0), NumberSequence.new(o.tall or 0)
-			e.Rotation, e.Rate, e.Parent = NumberRange.new(-(o.turn or 0), o.turn or 0), 0, p
-			table.insert(list, { e = e, rate = o.rate * (p.Name == "Head" and 0.5 or 1) })
+			e.Texture, e.LightInfluence, e.LightEmission, e.ZOffset, e.LockedToPart = FX.Sheet[name], 0, o.glow, o.z, true
+			e.Shape, e.ShapeStyle, e.EmissionDirection, e.SpreadAngle = Enum.ParticleEmitterShape.Box, Enum.ParticleEmitterShapeStyle.Volume, Enum.NormalId.Top, Vector2.zero
+			e.Lifetime, e.Speed, e.Drag = NumberRange.new(o.life[1], o.life[2]), NumberRange.new(o.speed[1], o.speed[2]), o.drag or 0
+			e.Rotation, e.RotSpeed, e.Squash = NumberRange.new(-(o.turn or 180), o.turn or 180), NumberRange.new(-60, 60), NumberSequence.new(o.tall or 0)
+			e.Color, e.Size, e.Transparency, e.Rate, e.Parent = o.color, o.size, o.clear, 0, p
+			table.insert(list, { p = p, e = e, rate = o.rate, seed = #list * 7.3, wild = o.wild })
 		end
-		for _, p in parts do
-			put(p, "f9glow", ColorSequence.new(SKY), { rate = 7, life = { 0.8, 1.2 }, size = NumberSequence.new(2.2), clear = key({ 0, 1 }, { 0.4, 0.74 }, { 1, 1 }), z = -1.4 })
-			put(p, "wmist", ColorSequence.new(SKY, DEEP), { rate = 15, life = { 0.65, 1 }, speed = 3, wide = 38, up = 21, tall = 0.9, turn = 10, z = -0.9, size = key({ 0, 1.1 }, { 0.35, 2 }, { 1, 0.5 }), clear = key({ 0, 1 }, { 0.12, 0.42 }, { 0.6, 0.55 }, { 1, 1 }) })
-		end
-		local columns = {}
-		for k, x in { { 3.4, 7.5, 1.5, 3.2, SKY }, { 2.2, 5.5, 2.3, 2.1, SKY } } do -- half width at his feet, how high over his middle, speed, how long one picture is, colour
-			local a, b = B.spot(host), B.spot(host)
-			local m = B.strip(host, a, b, "rockHaze", 1, 1, -1.6 + k * 0.1)
-			m.LightEmission, m.Brightness, m.Color = 0.7, 1, ColorSequence.new(x[5], DEEP)
-			m.TextureMode, m.TextureLength, m.TextureSpeed = Enum.TextureMode.Wrap, x[4] * 2.4, x[3]
-			columns[k] = { a = a, b = b, beam = m, x = x, top = root.Position }
-		end
+		-- "clean it up make it nice": one shape, as wide as his shoulders, that dissolves over his head in streaks of different heights (never one pointed tip: that is a flame, and refused); smooth streaks of light with only a breath of cloud in them;
+		-- one run of colour, light at his body and deep blue at the edge. They mix like paint (little LightEmission): added up they burn out to white. The places they start from are narrow: the soft edge of the light itself makes the round outline
+		local DEEP = C(22, 72, 246)
+		put("f9glow", V3(2, 3.4, 0.2), V3(0, 0, 0), { rate = 6, life = { 1.2, 1.6 }, speed = { 0.4, 0.4 }, size = NumberSequence.new(3), clear = key({ 0, 1 }, { 0.4, 0.86 }, { 1, 1 }), z = -2.6, glow = 1, color = ColorSequence.new(DEEP) })
+		put("chaze", V3(3.2, 3.8, 1.6), V3(0, -0.3, 0), { rate = 60, life = { 0.4, 0.62 }, speed = { 5, 8 }, tall = 0.35, turn = 40, size = key({ 0, 1.2 }, { 0.4, 2.3 }, { 1, 1.4 }), clear = key({ 0, 1 }, { 0.3, 0.6 }, { 0.6, 0.7 }, { 1, 1 }), z = -2.4, glow = 0.22, wild = true, color = ColorSequence.new(SKY, DEEP) })
+		put("f9glow", V3(3, 3.6, 1.4), V3(0, -0.2, 0), { rate = 52, life = { 0.3, 0.5 }, speed = { 7, 12 }, tall = 0.6, turn = 6, size = key({ 0, 1.2 }, { 0.35, 2.4 }, { 1, 1 }), clear = key({ 0, 1 }, { 0.25, 0.62 }, { 0.6, 0.66 }, { 1, 1 }), z = -2.2, glow = 0.22, wild = true, color = ColorSequence.new(C(96, 176, 255), DEEP) })
+		put("f9glow", V3(3, 2, 1.4), V3(0, 1.2, 0), { rate = 58, life = { 0.22, 0.62 }, speed = { 9, 16 }, tall = 1.3, turn = 3, size = key({ 0, 0.9 }, { 0.3, 1.7 }, { 1, 0.7 }), clear = key({ 0, 1 }, { 0.2, 0.68 }, { 0.55, 0.74 }, { 1, 1 }), z = -2.2, glow = 0.22, wild = true, color = ColorSequence.new(C(96, 176, 255), DEEP) })
+		local surge = 0
 		return {
-			-- on: does it still make new wisps; much: how strong; t: seconds since it lit up
-			draw = function(on, much, t, dt)
-				for _, x in list do x.e.Rate = x.rate * on end
-				local flare = 1 + 0.7 * (1 - FX.ss(0, 0.5, t)) -- it shoots up when he lights up
-				for k, c in columns do
-					local goal = root.Position + V3(0, c.x[2] * flare * (1 + 0.08 * math.sin(t * 5 + k * 2)), 0)
-					c.top = V3(0, goal.Y, 0) + (c.top * V3(1, 0, 1)):Lerp(goal * V3(1, 0, 1), 1 - math.exp(-dt * 9)) -- the top comes after him: it leans back when he runs
-					local foot = root.Position - V3(0, 3, 0)
-					local lean = (c.top - foot).Unit
-					c.a.WorldCFrame, c.b.WorldCFrame = B.facing(foot, Vector3.yAxis), B.facing(c.top, lean)
-					local long = (c.top - foot).Magnitude
-					c.beam.CurveSize0, c.beam.CurveSize1 = long * 0.4, long * 0.3
-					c.beam.Width0, c.beam.Width1 = c.x[1] * 2, c.x[1] * 1.1
-					c.beam.Transparency = key({ 0, 1 }, { 0.12, 1 - 0.85 * much }, { 0.5, 1 - 0.75 * much }, { 1, 1 })
+			draw = function(on, t)
+				for _, x in list do
+					x.e.Rate = x.rate * on
+					x.e.Brightness = 1 + (x.wild and 0.55 or 0.2) * math.noise(t * 15, x.seed) + (x.wild and 0.25 or 0.1) * math.noise(t * 38, x.seed)
+				end
+				if on > 0 and t > surge then
+					surge = t + r(0.12, 0.45)
+					local x = list[rng:NextInteger(2, #list)]
+					x.e:Emit(rng:NextInteger(3, 6))
 				end
 			end,
-			burst = function() for _, x in list do x.e:Emit(math.ceil(x.rate * 0.6)) end end,
-			destroy = function() for _, x in list do x.e:Destroy() end end,
+			burst = function() for _, x in list do x.e:Emit(math.ceil(x.rate * 0.5)) end end,
+			destroy = function() for _, x in list do x.p:Destroy() end end,
 		}
 	end
 
@@ -368,7 +361,7 @@ return function(View)
 		local left = d.time - age
 		local host = FX.host(root.CFrame, Vector3.one * 0.2, left + 2)
 		local set = channels(host, 3)
-		local mark, strand, glow = marks(host, d.char, parts), strands(host, root, parts), aura(host, root, parts)
+		local mark, strand, glow = marks(host, d.char, parts), strands(host, root, parts), aura(root, left + 2)
 		local hot = age < 0.5 and 1 or 0
 		local l = B.light(host, 17, 0)
 		l.Color = AIR
@@ -406,7 +399,7 @@ return function(View)
 			hot = math.max(0, hot - dt * 5)
 			mark(t + (age < 0.5 and 0 or 9), ending and t - ending, ending and 1 or much, hot)
 			strand.draw(t, much)
-			glow.draw(ending and 0 or much, much, age < 0.5 and t or 9, dt)
+			glow.draw(ending and 0 or much, t)
 			if not ending and t >= due then
 				due = t + r(0.5, 1.3)
 				local ok, foot = strikeFrom(root, parts, set, t, {})

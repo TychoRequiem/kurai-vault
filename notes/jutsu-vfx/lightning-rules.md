@@ -16,7 +16,7 @@ General rules for all elements: [[stylised-vfx-guide]]. This page is only lightn
 ## SmexyWaffles' verdicts
 - "i like the veins idea". "the sound is perfect" (cloak: low hum, real arc snaps at their own pitch, never one clip at random pitches).
 - "dont make it like a web connecting to the ground", then "make it less like a cape but keep some strands going down into the ground": two or three strands at a time, from different places, never in a row, never linked, no sheet between them.
-- "the part on the body should be less sparky and more aura like", then "make the aura radiate off you upwards not just a little mist around you": it streams up, to about twice his height.
+- "the part on the body should be less sparky and more aura like", then "make the aura radiate off you upwards not just a little mist around you": it streams up. Then, in this order: no lag behind a runner (weld it to the body, lock the puffs), no flame ("this aura is bad its a flame": no tongues, no pointed tip), misty but not choppy (still pictures that grow and fade, no flipbook), fast ("sparky as in moving fast"), one clean shape in one run of blue without a white core.
 - Earlier: "less sparkly and more realistic of lightning"; hits "boomier and loud"; charging "sparkier and longer".
 
 ## Short list to check a lightning effect against
