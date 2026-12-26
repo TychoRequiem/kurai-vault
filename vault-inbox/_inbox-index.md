@@ -241,3 +241,4 @@ New notes from agents land here. Everything older is sorted in [[notes-index]].
 - [[2026-12-26-helper-stone63]]: Stone 63, mustard tunic and big cloak over one arm, moving to the knee: ready offline, picture, bone tables, dry test, ids
 - [[2026-12-26-helper-stone64]]: Stone 64, elder, peg jacket and long moving cloth front and back with side tails: ready offline, picture, bone tables, dry test, ids
 - [[2026-12-26-helper-stone62]]: Stone 62, townswoman's wrap tunic with moving panels, tied under-sleeves, moving apron with bow: ready offline, picture, bone table, ids
+- [[2026-12-26-helper-village-update]]: villages brought up to date with main v1408: Leaf v258 done, Sand and Mist to do; packages, bundle, undo
