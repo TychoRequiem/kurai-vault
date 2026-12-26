@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/mist_54hd.py and v54 models, src/*mist_acc11* and *ma11*, models/*mist_acc11*, progress/clothing/mist-54-wip.jpg, mist-acc11-wip.jpg, notes helper-mist54, helper-mist-acc11
+- doing: repaint Mist 54, accessories of 54, 55, 56
+- started: 2026-12-26 01:07 UTC
+- last sign of life: 2026-12-26 01:07 UTC
