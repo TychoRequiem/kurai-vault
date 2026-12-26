@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: world-art/clothing/src/*mist_acc_upper*, *mau*, world-art/clothing/models/hq_mist_acc_upper*, mist_acc_upper_parts.json, progress/clothing/mist-acc-upper-wip.jpg, vault-inbox/2026-12-26-helper-mist-acc-upper.md, one line in _inbox-index.md
-- doing: Head, neck, chest and leg accessories of Mist 13-18, offline in Blender
-- started: 2026-12-26 00:07 UTC
-- last sign of life: 2026-12-26 00:22 UTC
