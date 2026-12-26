@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: MAIN place 18519811112 only: ReplicatedStorage wardrobe Kit, KuraiClothing.Catalog/Wardrobe, KuraiWardrobeNet.ClothMotion, KuraiClothFar, ServerStorage.KuraiCombatOld (backups); vault world-art/clothing/src and models (new files c69,c70,cloud acc), src/studio/cloth-motion/ClothMotion.luau, progress/clothing/set-15 and up, vault-inbox/2026-12-26-helper-clothing-import.md
-- doing: Stone 60-65, accessories and Cloud into main, then model Cloud 69, 70 and accessories
-- started: 2026-12-26 17:18 UTC
-- last sign of life: 2026-12-26 17:59 UTC
