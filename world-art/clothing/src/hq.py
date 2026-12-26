@@ -15,7 +15,7 @@ class Set:
     def __init__(s, name, w, h): s.name, s.w, s.h = name, w, h; s.C = np.full((h, w, 3), .5); s.T = np.zeros((h, w)); s.N = np.zeros((h, w, 3)); s.N[..., 2] = 1; s.Ro = np.full((h, w), .9); s.M = np.zeros((h, w))
     def put(s, c, x, y, smooth, rough=None, dirt=.16, wear=.5, relief=1.25, weave=.0, grain=.0, sun=.10, shade=None, pad=4):
         """smooth = what the mesh already shows; texture gets the rest. Light is only hinted: hollows, seams, dust, rubbed edges"""
-        H = c.H.copy(); lea = (1 - c.T) * (1 - c.M); k = c.k; rn = c.rng
+        H = c.H.copy(); lea = (1 - c.T) * (1 - c.M) * (1 - getattr(c, 'Cl', 0)); k = c.k; rn = c.rng
         if weave: tw = np.sin((c.x + c.y * .5) * 2 * np.pi * .62) * .6 + np.sin(c.y * 2 * np.pi * .80) * .6 + .5 * c.noise(.16, .5) + .5 * c.noise(.5, .16); H += weave * tw * np.clip(1 - lea * .9, 0, 1) * (1 - c.M)
         if grain: n = c.noise(.42); H += grain * (np.minimum(np.abs(n), 1.2) + .4 * c.noise(.2)) * np.maximum(lea, .0)
         H += .010 * c.noise(.3) * c.M; D = (H - smooth) * k * relief; gx = (np.roll(D, -1, 1) - np.roll(D, 1, 1)) / 2; gy = np.gradient(D, axis=0)

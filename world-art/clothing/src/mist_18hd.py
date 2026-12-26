@@ -6,7 +6,7 @@ from hd import *
 from scipy.interpolate import PchipInterpolator
 S, K8 = 'v18', 4.85; TOP = 1.02; V = lambda y: (TOP - y) * 64
 YB, YJ = -2.06, -.50          # hem; hinge of the moving panels: higher than Sand (-.62), just under the sash, so a raised thigh meets moving cloth and not the still coat
-DARK, ROPE = '#0b1628', '#a2a8b3'          # painted, not dyed: in the game the same as a dye of #2d313c and #c6c9cf (worked out from pre() in cloth.py)
+DARK, ROPE = '#0a1b38', '#a2a8b3'          # painted, not dyed: in the game the same as a dye of #2b3444 and #c6c9cf (worked out from pre() in cloth.py). c.Cl = 1: undyed, but cloth; without it hq.put makes undyed paint smooth as leather (rough .56), which shone brown in the sun
 DARK2 = '#091120'
 TA, TB = .40, 3.40; WS = 3.2 * 64          # each strip runs .1 past the middle of both sides
 pk = lambda q, y: float(np.interp(-np.mean(y), [-a for a, _ in q], [b for _, b in q]))
@@ -37,7 +37,8 @@ def wedge(c, x, y0, d, l, w=4.2):
     m = c.poly([(x, V(y0)), (x + d + w / 2, V(y0) + l), (x + d - w / 2, V(y0) + l)], .7); c.shade(m * sstep(V(y0) + l + 1, V(y0) + l * .45, c.y), .80)
 def band(c, e, q, m):
     """the dark band along an edge: a double layer that lies on the coat, a row of stitches along both sides"""
-    k = sstep(-.25, .25, e) * sstep(BU + .22, BU - .22, e) * m; c.layer(k, DARK, 1.5, tint=0, keep=.35, shadow=.62, sr=2.3); c.H += .45 * np.exp(-((e - BU / 2) / (BU * .42)) ** 4) * k
+    k = sstep(-.25, .25, e) * sstep(BU + .22, BU - .22, e) * m; T0 = c.T.copy(); c.layer(k, DARK, 1.5, tint=0, keep=.35, shadow=.62, sr=2.3); c.T = lerp(T0, 0., sstep(.35, .85, e) * sstep(BU - .38, BU - .88, e) * m)          # the dye stops inside the dark: no undyed brown rim
+    c.Cl = np.maximum(getattr(c, 'Cl', 0), k); c.H += .45 * np.exp(-((e - BU / 2) / (BU * .42)) ** 4) * k
     c.D *= 1 - .42 * np.exp(-((e - BU - .35) / .55) ** 2) * m; [dash(c, e - a, q, k) for a in (1.7, BU - 1.7)]
 def paint_v18():
     H = V(YB); y_ = lambda c: TOP - c.y / 64
@@ -71,8 +72,8 @@ def paint_v18():
     m = c.poly([(70, 34), (78, h + 4), (67, h + 4)], .6); c.shade(m, .88); m = c.poly([(100, 40), (110, h + 4), (101, h + 4)], .6); c.shade(m, .90)
     seam_(c, [(127.6, 0), (127.6, h)], ()); turned(c, h - c.y, 6.6, c.x); calm(c); fine(A, 1.05, .97, celshade=.34, dirt=.015, wear=.45)
     # collar band behind the neck, its inside, shoulders, lining
-    L, c = pnt('collar', S, 680, 1000, 200, BU, 3.9, 1804, smooth=1.6, col=DARK, tint=0); c.ripple(.22, 4, 9); c.H += .7 * np.sin(np.pi * S01(c.y / BU)) ** .8; [dash(c, e - 1.7, c.x, 1.) for e in (c.y, BU - c.y)]; seam_(c, [(100, 0), (100, BU)], ()); calm(c); fine(L, 1.06, .98, celshade=.2, wear=.4)
-    I, c = pnt('collarin', S, 680, 1110, 200, 20, 3.2, 1805, smooth=2, col=DARK2, tint=0); c.ripple(.4, 3, 7); fine(I, 1.02, .70, twill=0, celshade=.15)
+    L, c = pnt('collar', S, 680, 1000, 200, BU, 3.9, 1804, smooth=1.6, col=DARK, tint=0); c.Cl = 1; c.ripple(.22, 4, 9); c.H += .7 * np.sin(np.pi * S01(c.y / BU)) ** .8; [dash(c, e - 1.7, c.x, 1.) for e in (c.y, BU - c.y)]; seam_(c, [(100, 0), (100, BU)], ()); calm(c); fine(L, 1.06, .98, celshade=.2, wear=.4)
+    I, c = pnt('collarin', S, 680, 1110, 200, 20, 3.2, 1805, smooth=2, col=DARK2, tint=0); c.Cl = 1; c.ripple(.4, 3, 7); fine(I, 1.02, .70, twill=0, celshade=.15)
     T, c = pnt('should', S, 1480, 1000, 42, 60, 3.6, 1806, smooth=2); c.ripple(.2, 7, 6); calm(c); fine(T, 1.05, 1.05); lining(S, 1660, 1000, 1807, '#7d7876')
     N, c = pnt('nek', S, 680, 1200, 200, 14, 3.6, 1808, smooth=1.4); c.ripple(.2, 3, 8); seam_(c, [(0, 9.6), (200, 9.6)], (-1.6,)); fine(N, 1.05, .9, celshade=.2)
     # waist band: one broad piece of cloth, pulled in a little by the rope
@@ -82,8 +83,8 @@ def paint_v18():
     for e in (c.y, WH - c.y): turned(c, e, 3.4, c.x)
     calm(c, .4); fine(W, 1.04, .97, twill=.028, celshade=.28, wear=.35, dirt=.02)
     # rope, painted: three strands
-    R_, c = pnt('rop', S, 680, 1290, 192, 11, 5, 1810, smooth=1., col=ROPE, tint=0); f = np.abs(np.sin(np.pi * (c.x + 1.15 * c.y) / 6.4)); c.H += 1.5 * f ** .6; c.D *= 1 - .42 * np.exp(-(f / .22) ** 2); c.D *= 1 - .16 * np.abs(c.y / 11 - .5) ** 2 * 4; c.H += .10 * np.sin(2 * np.pi * (c.x * .5 - c.y * .9)); calm(c, .12); fine(R_, 1.0, 1.0, twill=0, celshade=.10, wear=.1, dirt=.03)
-    Q, c = pnt('tuf', S, 1480, 1250, 24, 16, 6, 1811, smooth=1., col='#9aa0ab', tint=0); f = np.abs(np.sin(np.pi * (c.x + .8 * np.sin(c.y * .5)) / 2.6)); c.H += .9 * f; c.D *= 1 - .34 * np.exp(-(f / .25) ** 2); calm(c, .12); fine(Q, 1.02, .90, twill=0, celshade=.1, wear=.1, dirt=.03)
+    R_, c = pnt('rop', S, 680, 1290, 192, 11, 5, 1810, smooth=1., col=ROPE, tint=0); c.Cl = 1; f = np.abs(np.sin(np.pi * (c.x + 1.15 * c.y) / 6.4)); c.H += 1.5 * f ** .6; c.D *= 1 - .42 * np.exp(-(f / .22) ** 2); c.D *= 1 - .16 * np.abs(c.y / 11 - .5) ** 2 * 4; c.H += .10 * np.sin(2 * np.pi * (c.x * .5 - c.y * .9)); calm(c, .12); fine(R_, 1.0, 1.0, twill=0, celshade=.10, wear=.1, dirt=.03)
+    Q, c = pnt('tuf', S, 1480, 1250, 24, 16, 6, 1811, smooth=1., col='#9aa0ab', tint=0); c.Cl = 1; f = np.abs(np.sin(np.pi * (c.x + .8 * np.sin(c.y * .5)) / 2.6)); c.H += .9 * f; c.D *= 1 - .34 * np.exp(-(f / .25) ** 2); calm(c, .12); fine(Q, 1.02, .90, twill=0, celshade=.1, wear=.1, dirt=.03)
 # ---------------------------------------------------------------- coat
 full = surf(DP, .040); low = lambda y: float(S01((-.26 - np.mean(y)) / .20)); GN = lambda y: .85 * float(S01((np.mean(y) - YJ) / .4)) * float(np.interp(np.mean(y), [-.05, .10], [.35, 1.]))          # no relief at the join: there both edges are straight lines
 def sides(t, y): t = np.asarray(t, float); return np.where(side6(t % 6), SD(y), lerp(full(t, max(np.mean(y), YJ)), O_(y) + 0 * t, low(y)))

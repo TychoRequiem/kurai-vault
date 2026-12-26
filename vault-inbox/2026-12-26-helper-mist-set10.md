@@ -1,5 +1,5 @@
 # Set 10 in main: Mist 16, 17, 18 with accessories, 2026-12-26 (helper, tag KuraiMistSet10)
-**In main's Edit. Not saved by me, not published, no play test.** Picture: `progress/clothing/set-10.jpg`.
+**In main's Edit. Not saved by me, not published, no play test.** Pictures: `progress/clothing/set-10.jpg`, the teal Rain Coat `mist-18-rain.jpg`.
 
 | Look (Mist) | Worn | Triangles, all in | Sheets |
 |---|---|---|---|
@@ -18,14 +18,14 @@
 ## Colours, seen at clock 8.3
 - Vest **#586276** (#55627a was too blue; lighter and cooler than tunic 15). Short mottled trousers **#72839a**: #7b8496 looked reddish on 17. 15 still has #7b8496 and is a little redder.
 - Shirt under the coat **#3b404b** (#343a4a gets blue on drawn clothes). Teal #30505f, coat #4c5b70, sash #2b3444, umbrella #4b5d76.
-- **Dark edge of the coat painted again** (`mist_18hd.py`: DARK #0b1628, DARK2 #091120; only the colour map changed): in the sun it was brown beside the sash. Now they agree in front view; in direct sun the edge is still a trace warmer.
-
+- **Dark edge of 18, brown and shiny in the sun: found and repaired (second round).** Cause: `hq.put` treats all undyed paint as leather, roughness .56 against .91 for cloth, and without twill. New in `hq.py` and `hd.py`: `c.Cl = 1` (or a mask) = undyed but cloth; default off, so other outfits do not change. Used for band, collar and rope of 18; roughness is now the same as the coat (231 against 232). Colour DARK #0a1b38, DARK2 #091120. The brown line beside the band is much fainter: the dye now stops inside the dark; from close by a trace is left in the sun.
+- In the game: band #22232d standing, sash #292830; in the sun both dark grey-blue, matt.
 ## Assets
 | Set | Models | Maps c, n, r, m |
 |---|---|---|
 | v16 | 84893608561348; HighVestFront 131670898933991, Back 89737337247720 | 103388073511373, 93753491720557, 100171501752444, 126398240607078 |
 | v17 | 86060594198686 | 83220343859841, 87111719998567, 139724148589599, 107668400111965 |
-| v18 | 134627937749340; TideCoatFront 124078173472521, Back 94153470131457 | **111249945039333**, 98940459592658, 134899628877981, 126615168254246 (first colour map 98202274772849: not used) |
+| v18 | 134627937749340; TideCoatFront **74157294465270**, Back **138820122105659** | **123461138125699, 134728311650797, 86917129660050, 79941291596007** (older models and maps of v18: not used) |
 | NoseCloth | 132642658757882 | maps of mu |
 | MistStripeSleeve, version B | 137708883089767 | maps of ms, unchanged |
 
@@ -45,15 +45,16 @@ Four lines in `ClothMotion.Garments`, on disk and in main (39,565 characters, th
 - Umbrella and Scroll Tube take off flask, gourd and coil; Banded Scroll also the mat; mat takes off the Toggle Pouch. Coil off with every belt except the linen wrap. Nose Cloth as the Half Mask.
 
 ## Undo
-Backups `KuraiCombatOld.<Name>_mistset10_2026-12-26`: KuraiClothingCatalog, KuraiClothMotionModule, KuraiClothFar (switched off: switch on); also KuraiClothingWear and KuraiClothingWardrobe (not changed). Put the first three back, set `HeadbandNeck.Under` to `DuneCowl DuskTop HighRobe:In`, remove the new Kit parts. Old sleeves: `KitSleeve_mistset10_2026-12-26`. Vest, BandTunic, HighCoat, RainMantle are still in the Kit. If the scripts were edited later, take out only what is marked KuraiMistSet10.
+Backups `KuraiCombatOld.<Name>_mistset10_2026-12-26`: KuraiClothingCatalog, KuraiClothMotionModule, KuraiClothFar (switched off: switch on); also KuraiClothingWear and KuraiClothingWardrobe (not changed). Put the first three back, set `HeadbandNeck.Under` to `DuneCowl DuskTop HighRobe:In`, remove the new Kit parts. Old sleeves: `KitSleeve_mistset10_2026-12-26`; panels of 18 before the second round: `KitPanels_mistset10c_2026-12-26`. Vest, BandTunic, HighCoat, RainMantle are still in the Kit. If the scripts were edited later, take out only what is marked KuraiMistSet10.
 
 ## Checked
 Each look front, side, back and from exactly behind (no hairlines); sprint and slide from the front; Rain Coat and the four other vest looks and `runner` once, standing. Gloves of 17 on bare arms: **no line of skin**. Motion check, 312 moments each: **not 0**, 6 to 7 points in every clip, all low on the legs, the same numbers as set 9 (the open side of the sandal, not looked up again). For 18 also 6 "flat" points at the top of the chest: the shirt in the V.
 
 ## Small faults
 - 16, sprint: a bit of chin shows in the V of the collar under the mask. In a slide the front of the vest bunches up at the belly.
-- 18: in a slide the front panel covers the Medicine Case and the trousers show; in a sprint a kink in the painted edge.
+- 18: in a slide the front panel covers the Medicine Case and the trousers show. In a sprint the painted edge still waves a little: the weights between the bone columns are smooth now (`skirt_18.py`), dry test the same.
 - Spiky hair comes through the back of the high collar of 16; the bow of the neck headband of 18 is partly under the umbrella.
+- Rain Coat, sprint: one tiny light speck in the middle of the flat top of each sleeve; not looked up.
 - 17: seven sheets is a lot.
 - In sprint the plain top of the coat sleeve shows coarse twill.
 
@@ -61,6 +62,6 @@ Each look front, side, back and from exactly behind (no hairlines); sprint and s
 
 ## Next import (54)
 1. In the Kit: MistCordShin; id `cordcuff.mist`. Uploaded: everything of ms, mw, mu.
-2. A painted dark colour gets browner in the sun than the same dye: paint it bluer (DARK of 18).
+2. Painted, undyed cloth: set `c.Cl = 1`, or it comes out smooth as leather and brown in the sun. Check the painted dark parts of 54.
 3. For a second moving pose make a **new figure**: a second `E.Start` on a bent one takes the bent shape as rest.
 4. A new picture asset can take half a minute before Studio shows it (flat blue cloth until then).

@@ -58,7 +58,7 @@ def fine(p, a=1.05, b=.92, twill=.030, celshade=.34, dirt=.07, wear=.55, **k):
     if celshade: cel(c, celshade)
     c.C = np.clip(c.C * (1 + (.035 * c.noise(9, 14) + .020 * c.noise(3, 4))[..., None]), 0, 1)          # cloth is never one flat colour
     if twill:
-        t = np.sin((c.x * round(c.w * .62) / c.w + c.y * .62) * 2 * np.pi); f = np.clip(c.T, 0, 1) * (1 - c.M); c.H += twill * t * f; c.C = np.clip(c.C * (1 + (.030 * t + .022 * c.noise(.35, .9))[..., None] * f[..., None]), 0, 1)
+        t = np.sin((c.x * round(c.w * .62) / c.w + c.y * .62) * 2 * np.pi); f = np.clip(c.T + getattr(c, 'Cl', 0), 0, 1) * (1 - c.M); c.H += twill * t * f; c.C = np.clip(c.C * (1 + (.030 * t + .022 * c.noise(.35, .9))[..., None] * f[..., None]), 0, 1)
     None if isinstance(p, Split) else k.setdefault('pad', 14)          # wide edge: smaller mips do not pull in the empty part of the sheet
     p.done(weave=.018, dirt=dirt, wear=wear, sun=.16, relief=1.5, shade=lerp(a, b, c.y / c.h), **k)
 

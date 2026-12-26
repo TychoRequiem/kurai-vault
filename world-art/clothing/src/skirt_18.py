@@ -16,7 +16,7 @@ def weights(V, d):
     for k in range(len(V)): K[k, i[k]] += 1 - f[k]; K[k, min(i[k] + 1, n)] += f[k]
     e = .5 + .5 * back; h = np.clip(1 - q / e, 0, 1); more = np.maximum(h - K[:, 0], 0); rest = 1 - K[:, 0]; g = np.where(rest > 1e-9, (1 - np.maximum(h, K[:, 0])) / np.maximum(rest, 1e-9), 0); K[:, 1:] *= g[:, None]; K[:, 0] += more
     H = np.zeros((len(V), len(X))); x = np.clip(V[:, 0], X.min(), X.max())
-    for c in range(len(X) - 1): t = (X[c] - x) / (X[c] - X[c + 1]); on = (t >= 0) & (t <= 1) & (H.sum(1) == 0); H[on, c] = 1 - t[on]; H[on, c + 1] = t[on]
+    for c in range(len(X) - 1): t = (X[c] - x) / (X[c] - X[c + 1]); on = (t >= 0) & (t <= 1) & (H.sum(1) == 0); t = t * t * (3 - 2 * t); H[on, c] = 1 - t[on]; H[on, c + 1] = t[on]          # smooth: no kink in the hem under the middle bone
     W = np.zeros((len(V), 1 + len(X) * n)); W[:, 0] = K[:, 0]
     for c in range(len(X)): W[:, 1 + c * n:1 + (c + 1) * n] = K[:, 1:] * H[:, [c]]
     return W
