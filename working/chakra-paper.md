@@ -1,5 +1,0 @@
-- works for: Tycho, on PC MATILDE
-- where: Leaf place: ServerScriptService.Kurai.JutsuService, KuraiNPC.Service and Dialogue, ServerStorage.Tools/JutsuTools Chakra Paper; vault missions/
-- doing: Chakra paper as first lesson in the academy
-- started: 2026-12-26 17:07 UTC
-- last sign of life: 2026-12-26 17:07 UTC
