@@ -55,11 +55,11 @@ Add `mistshared` (and `sandshared` for `SandFoot`) to `sets` and `tag`, and **hi
 - Checked on the plain figure: every combination above standing front, side and back; sprint for 13, 15 and 54, slide for 16, walk for 17. No gaps between trousers, shin and cuff.
 - **Not checked:** with the real tops of 13, 15, 16 and 17 (sleeve under tunic, wrap over jacket), kick, game light, Studio.
 
-## Top of the striped sleeve (26 December, after set 9): choose A or B
-**Fault:** the top reads a patch of 10 x 10 units over a face of 66 x 66, so six times stretched. The front of the sleeve shows the same pixels, so fine twill or a dark band on the top cannot be painted there without spoiling the front. Picture: `progress/clothing/mist-sleeve-top.jpg`. **The live files `hq_mistshared*` have not changed**; `src/mist_capfix.py` made both repairs beside them.
-- **A, maps only:** replace `hq_mistshared_color_game_1k.png` and `_normal_1k.png` by `hq_mistcapa_color_game_1k.png` and `_normal_1k.png` (rough and metal are the same). Top smooth and a quarter darker, without twill or band. Side effect: the light band above the first dark stripe is a quarter darker all round the sleeve. No other pixels changed.
-- **B, advised:** upload `MistStripeSleeveR` and `L` again from `hq_mistcapb.glb`; the maps stay as they are. The top gets the stripes and twill of the sleeve itself (1.4 times stretched). Triangles, size, centre and all other parts are the same; only the UV of the two tops differs.
-- **Other tops:** `MistPinArm` has no top. The tops of the mottled legs are stretched 3.2 times, the same as `SandGatherLeg`, and lie inside the hip piece; not changed.
+## Top of the striped sleeve, repaired 26 December (after set 9, repair B)
+- The top read a patch of the painting stretched six times: a pale blurred block in a sprint. It now reads the striped part of the same painting (1.4 times stretched), with the stripes and twill of the sleeve. Picture: `progress/clothing/mist-sleeve-top.jpg` (first row = old, last row = now; the middle one was not chosen).
+- **In Studio:** only the meshes `MistStripeSleeveR` and `L` from `models/hq_mistshared.glb` are new; helper mist-set10 puts them into the Kit. The maps are the same, no new upload. Triangles, sizes and centres are the same.
+- Compared part by part with the old glb: only the UV of these two sleeves differs. The change is in `mist_shared.py`, so a rebuild keeps it. `hq_mistcapb.glb` is the same model under its test name.
+- Other tops: `MistPinArm` has none; those of the mottled legs are stretched 3.2 times, as with `SandGatherLeg`, and lie inside the hip piece. Not changed.
 
 ## Left for Studio
 1. Upload the glb and the four `_1k` maps. Kit slots: sandal and shin pieces = Feet (as `SandShinWrap`), mottled legs and hip = Legs, waist wrap = belt slot, sleeve and arm piece as the present sleeves and `LongWrap`. `slots.json` not changed.

@@ -22,7 +22,7 @@ def sandal_(M):
 SLV = [(1.02, .022), (.90, .040), (.60, .050), (.35, .054), (.10, .056), (-.25, .044), (-.58, .034), (-.61, .042), (-.70, .042), (YW, .032)]
 def sleeve(M):
     p = Half(P['str']); G = sheet(M, p, .5, .5, TA, [1.02, .93, .78, .55, .32, .14, 0, -.20, -.42, -.59, -.612, YW], limb_off(SLV, .5), YT, gain=lambda y: .8 * float(S01((1.0 - np.mean(y)) / .14)), line=2, th=.026)
-    r = G[0]; flat(M, [r, r * [.90, 1, .90] + [0, .020, 0], r * [0, 1, 0] + [0, .026, 0]], P['str'], (0, 1, 0), 5, (64, 7))
+    r = G[0]; flat(M, [r, r * [.90, 1, .90] + [0, .020, 0], r * [0, 1, 0] + [0, .026, 0]], P['str'], (0, 1, 0), 47, (64, 49))          # the top reads the striped part, nearly true scale
 def tube(name, y0, y1, ys, off, v0=0., kv=1., gain=.8): return lambda M: sheet(M, Half(P[name]), .5, .5, TS, [y0, *ys, y1], limb_off(off, .9), y0, gain=gain, tuck=(1, 1), v0=v0, kv=kv)
 SH = [(SHT, .036), (-.10, .042), (-.30, .042), (-.44, .040), (SHB, .034)]; SY = [-.06, -.18, -.30, -.42]
 stripeshin = tube('str', SHT, SHB, SY, SH, 27., 1.25)
