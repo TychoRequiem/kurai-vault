@@ -1,0 +1,5 @@
+- works for: Tycho, on PC MATILDE
+- where: world-art/clothing/src/stone_shared.py, build_stshared.ps1, look_stshared.py, look_st*.json, pic_st.py; models/hq_stoneshared*, stoneshared_parts.json; progress/clothing/stone-shared-wip.jpg; vault-inbox/2026-12-26-helper-stone-shared.md
+- doing: Shared Stone pieces, offline
+- started: 2026-12-26 09:14 UTC
+- last sign of life: 2026-12-26 09:14 UTC
